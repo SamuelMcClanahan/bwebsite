@@ -1,0 +1,236 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Samuel L. McClanahan} \\ \vspace{1pt}
+    \small San Francisco, CA $|$
+    \href{mailto:porkbuns1964@gmail.com}{\underline{porkbuns1964@gmail.com}} $|$
+    \href{https://samcc.work}{\underline{samcc.work}} $|$
+    \href{https://github.com/ItzCopiouz}{\underline{github.com/ItzCopiouz}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Lowell High School}{San Francisco, CA}
+      {GPA: 3.86 UW $|$ PSAT: 1480}{Expected 2027}
+      \resumeItemListStart
+        \resumeItem{\textbf{Coursework:} AP Physics 1 \& 2, AP Calculus BC, Multivariable Calculus (West Valley College)}
+        \resumeItem{\textbf{Awards:} AP Scholar; MTAC State Honors, Piano (4x); MTAC Branch Honors, Piano (3x); SF All-City Jazz Band, 1st Trumpet (2x)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Engineering Intern}{Summer 2023 -- 2024}
+      {DoseNet Radwatch, UC Berkeley}{Berkeley, CA}
+      \resumeItemListStart
+        \resumeItem{Designed custom 3D-printed enclosures for air-quality and radiation monitoring systems in SolidWorks}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Intern}{Summer 2024 -- 2025}
+      {YuppAI (a16z-backed AI startup)}{}
+      \resumeItemListStart
+        \resumeItem{Produced go-to-market and market analyses; built a Discord bot}
+        \resumeItem{Supported operations and logistics}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Math \& SAT Tutor}{2024 -- Present}
+      {Independent}{San Francisco, CA}
+      \resumeItemListStart
+        \resumeItem{Individual math and SAT/PSAT 10/9 tutoring for middle and high school students}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------LEADERSHIP-----------
+\section{Robotics Leadership}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Captain}{2024 -- Present}
+      {Highlander Robotics (FRC), top \textasciitilde50 worldwide}{San Francisco, CA}
+      \resumeItemListStart
+        \resumeItem{Lead mechanical design of 150-lb competition robots in PTC Onshape}
+        \resumeItem{Coordinate mechanical, electrical, and software integration; run design reviews and timelines}
+        \resumeItem{Manage a \textasciitilde\$100k annual budget; keep subsystems reliable and manufacturable under strict deadlines}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mentor}{2024 -- 2026}
+      {FRC Team 10221}{}
+      \resumeItemListStart
+        \resumeItem{Teach CAD, mechanical design, and electrical fundamentals; support design reviews, build cycles, and logistics}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------CYBERSECURITY-----------
+\section{Cybersecurity Competitions}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {DEF CON 34 CTF Finalist}{2026}
+      {SuperDiceCodeLovers}{Las Vegas, NV}
+      \resumeItemListStart
+        \resumeItem{\textbf{1st overall} in DEF CON CTF Qualifiers; \textbf{3rd overall} in DEF CON 34 CTF Finals}
+        \resumeItem{Highest LiveCTF score of all teams; built bot-simulation tooling and used IDA Pro for LLM-assisted reversing}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Co-Founder}{2025 -- 2026}
+      {AFA CyberPatriot Team}{}
+      \resumeItemListStart
+        \resumeItem{Ranked \textbf{3/4787} nationally at the state round}
+        \resumeItem{Led Cisco networking (EIGRP, OSPF, VLANs, ACLs, NAT); hardened Windows and Linux systems}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Other CTFs} $|$ \emph{SquirrelCTF, picoCTF, UofTCTF}}{2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{1st overall}, Vanderbilt SquirrelCTF (Team 10221) $|$ \textbf{5th nationally}, CMU picoCTF (Cosmic Bit Flip) $|$ \textbf{17/1551} internationally, UofTCTF (Cosmic Bit Flip)}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{RAG-Based Cisco Semantic Search API} $|$ \emph{Python, FastAPI, NumPy, embeddings}}{2025}
+          \resumeItemListStart
+            \resumeItem{Turned a 16 MB Cisco IOS XE command reference into embedded summaries, with vision-model OCR for broken pages}
+            \resumeItem{Served cosine-similarity search as OpenAI-style agent tools; helped the team reach a top-5 national Cisco score}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{ESP32-CAM Portable Vision Device} $|$ \emph{C, ESP32-S3, FastAPI, SQLite}}{2025}
+          \resumeItemListStart
+            \resumeItem{Wrote C firmware as a low-power state machine: wake, capture, upload with retry/backoff, heartbeat, deep sleep}
+            \resumeItem{Designed a 3D-printed enclosure and hand-soldered wiring; backend queues images for LLM vision and phone alerts}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Currybot, WCP CADathon} $|$ \emph{PTC Onshape}}{2026}
+          \resumeItemListStart
+            \resumeItem{Full FRC robot CAD: swerve drive, hooded shooter, two-stage elevator, and wrist, designed for in-house CNC and laser manufacturing}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{CAD}{: PTC Onshape, Dassault SolidWorks, Autodesk Fusion 360 (incl. GD\&T), KiCad} \\
+     \textbf{Machine Tools}{: Manual mill, waterjet/laser, SLS/FDM/SLA printing} \\
+     \textbf{Programming}{: Java, Python, C} \\
+     \textbf{Security \& Networking}{: IDA Pro, Cisco IOS (routing, VLANs, ACLs, NAT), Windows/Linux hardening} \\
+     \textbf{Developer Tools}{: Git, ESP-IDF, NumPy, FastAPI, Figma, Claude Code} \\
+     \textbf{Other}{: Classical piano (13 years), conversational Spanish, Cantonese, Mandarin, soldering}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

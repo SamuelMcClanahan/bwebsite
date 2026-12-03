@@ -30,7 +30,9 @@ import Shell from '../layouts/Shell.astro';
             <div class="cv-row">
               <div class="cv-row-main">
                 <div class="cv-primary">Lowell High School</div>
-                <div class="cv-secondary">GPA: 3.86 UW · 1480 PSAT · AP Physics 1 & 2, AP Calculus BC, Multivariable Calculus (West Valley College)</div>
+                <div class="cv-secondary">GPA: 3.86 UW · 1480 PSAT</div>
+                <div class="cv-secondary">Coursework: AP Physics 1 &amp; 2, AP Calculus BC, Multivariable Calculus (West Valley College)</div>
+                <div class="cv-secondary">Awards: AP Scholar · MTAC State Honors, Piano (4×) · MTAC Branch Honors, Piano (3×) · SF All-City Jazz Band, 1st Trumpet (2×)</div>
               </div>
               <div class="cv-right">expected '27</div>
             </div>
@@ -38,28 +40,80 @@ import Shell from '../layouts/Shell.astro';
         </section>
 
         <section class="cv-section">
-          <h3 class="cv-h3">PROFESSIONAL EXPERIENCE</h3>
+          <h3 class="cv-h3">EXPERIENCE</h3>
           <div class="cv-list">
             <div class="cv-row">
               <div class="cv-row-main">
                 <div class="cv-primary">DoseNet Radwatch, UC Berkeley — Engineering Intern</div>
-                <div class="cv-secondary">Designed custom 3D-printed enclosures for air-quality and radiation monitoring systems using SolidWorks.</div>
+                <div class="cv-secondary">Designed custom 3D-printed enclosures for air-quality and radiation monitoring systems in SolidWorks.</div>
               </div>
               <div class="cv-right">Summer 2023–24</div>
             </div>
             <div class="cv-row">
               <div class="cv-row-main">
                 <div class="cv-primary">YuppAI — Intern</div>
-                <div class="cv-secondary">GTM and market analyses; built a Discord bot for an a16z-backed AI startup; supported operations and logistics.</div>
+                <div class="cv-secondary">Go-to-market and market analyses for an a16z-backed AI startup; built a Discord bot; supported operations and logistics.</div>
               </div>
               <div class="cv-right">Summer 2024–25</div>
             </div>
             <div class="cv-row">
               <div class="cv-row-main">
-                <div class="cv-primary">Math & SAT Tutor</div>
+                <div class="cv-primary">Math &amp; SAT Tutor</div>
                 <div class="cv-secondary">Individual math and SAT/PSAT 10/9 tutoring for middle and high school students.</div>
               </div>
               <div class="cv-right">2024 —</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h3 class="cv-h3">ROBOTICS LEADERSHIP</h3>
+          <div class="cv-list">
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <div class="cv-primary">Captain — Highlander Robotics (FRC)</div>
+                <div class="cv-secondary">Top ~50 worldwide. Lead mechanical design of 150-lb competition robots in PTC Onshape.</div>
+                <div class="cv-secondary">Coordinate mechanical, electrical, and software integration; manage a ~$100k annual budget.</div>
+              </div>
+              <div class="cv-right">2024 —</div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <div class="cv-primary">Mentor — FRC Team 10221</div>
+                <div class="cv-secondary">Teach CAD, mechanical design, and electrical fundamentals; support design reviews, build cycles, and logistics.</div>
+              </div>
+              <div class="cv-right">2024–26</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h3 class="cv-h3">CYBERSECURITY COMPETITIONS</h3>
+          <div class="cv-list">
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <div class="cv-primary">SuperDiceCodeLovers — DEF CON 34 CTF Finalist</div>
+                <div class="cv-secondary">1st overall in DEF CON CTF Qualifiers; 3rd overall in DEF CON 34 CTF Finals.</div>
+                <div class="cv-secondary">Highest LiveCTF score of all teams; built bot-simulation tooling and used IDA Pro for LLM-assisted reversing.</div>
+              </div>
+              <div class="cv-right">2026</div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <div class="cv-primary">Co-Founder — AFA CyberPatriot Team</div>
+                <div class="cv-secondary">Ranked 3/4787 nationally at the state round.</div>
+                <div class="cv-secondary">Led Cisco networking (EIGRP, OSPF, VLANs, ACLs, NAT); hardened Windows and Linux systems.</div>
+              </div>
+              <div class="cv-right">2025–26</div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <div class="cv-primary">Other CTFs</div>
+                <div class="cv-secondary">1st overall, Vanderbilt SquirrelCTF (Team 10221)</div>
+                <div class="cv-secondary">5th nationally, CMU picoCTF (Cosmic Bit Flip)</div>
+                <div class="cv-secondary">17/1551 internationally, UofTCTF (Cosmic Bit Flip)</div>
+              </div>
+              <div class="cv-right">2026</div>
             </div>
           </div>
         </section>
@@ -70,70 +124,21 @@ import Shell from '../layouts/Shell.astro';
             <div class="cv-row">
               <div class="cv-row-main">
                 <div class="cv-primary">RAG-Based Cisco Semantic Search API</div>
-                <div class="cv-secondary">Python/FastAPI + local embeddings for natural-language search across 900+ Cisco CLI commands. Deployed on OpenWebUI.</div>
+                <div class="cv-secondary">Python, FastAPI, NumPy, embeddings. Turned a 16 MB Cisco IOS XE command reference into embedded summaries served as OpenAI-style agent tools; helped the team reach a top-5 national Cisco score.</div>
               </div>
               <div class="cv-right">2025</div>
             </div>
             <div class="cv-row">
               <div class="cv-row-main">
                 <div class="cv-primary">ESP32-CAM Portable Vision Device</div>
-                <div class="cv-secondary">Firmware in C, custom 3D-printed enclosure, hand-soldered wiring. Streams to Python backend for LLM vision + SMS alerts.</div>
+                <div class="cv-secondary">C firmware on ESP32-S3 as a low-power state machine; 3D-printed enclosure and hand-soldered wiring; FastAPI backend for LLM vision and phone alerts.</div>
               </div>
               <div class="cv-right">2025</div>
             </div>
-          </div>
-        </section>
-
-        <section class="cv-section">
-          <h3 class="cv-h3">ROBOTICS</h3>
-          <div class="cv-list">
             <div class="cv-row">
               <div class="cv-row-main">
-                <div class="cv-primary">Captain — Highlander Robotics (FRC)</div>
-                <div class="cv-secondary">Top ~50 worldwide. Lead mechanical design of 150-lb competition robots in PTC Onshape; manage ~$100k budget and full-team integration.</div>
-              </div>
-              <div class="cv-right">2024 —</div>
-            </div>
-            <div class="cv-row">
-              <div class="cv-row-main">
-                <div class="cv-primary">Mentor — FRC Team 10221</div>
-                <div class="cv-secondary">Teach CAD, mechanical design, and electrical fundamentals; support design reviews and build cycles.</div>
-              </div>
-              <div class="cv-right">2024–26</div>
-            </div>
-          </div>
-        </section>
-
-        <section class="cv-section">
-          <h3 class="cv-h3">CYBERSECURITY</h3>
-          <div class="cv-list">
-            <div class="cv-row">
-              <div class="cv-row-main">
-                <div class="cv-primary">Co-Founder — AFA CyberPatriot Team</div>
-                <div class="cv-secondary">Ranked 3/4787 nationally. Cisco Packet Tracer, network hardening, agentic search tooling.</div>
-              </div>
-              <div class="cv-right">2025–26</div>
-            </div>
-            <div class="cv-row">
-              <div class="cv-row-main">
-                <div class="cv-primary">SuperDiceCodeLovers — DEF CON 34 CTF</div>
-                <div class="cv-secondary">1st overall in qualifiers; highest LiveCTF score overall.</div>
-                <div class="cv-secondary">3rd overall in DEF CON 34 CTF Finals.</div>
-              </div>
-              <div class="cv-right">2026</div>
-            </div>
-            <div class="cv-row">
-              <div class="cv-row-main">
-                <div class="cv-primary">Cosmic Bit Flip</div>
-                <div class="cv-secondary">CMU PicoCTF — 5th nationally</div>
-                <div class="cv-secondary">UofTCTF — 17/1551 internationally</div>
-              </div>
-              <div class="cv-right">2026</div>
-            </div>
-            <div class="cv-row">
-              <div class="cv-row-main">
-                <div class="cv-primary">Team 10221 — VanderbiltU SquirrelCTF</div>
-                <div class="cv-secondary">1st place overall.</div>
+                <div class="cv-primary">Currybot — WCP CADathon</div>
+                <div class="cv-secondary">Full FRC robot CAD in PTC Onshape: swerve drive, hooded shooter, two-stage elevator, and wrist.</div>
               </div>
               <div class="cv-right">2026</div>
             </div>
@@ -141,57 +146,42 @@ import Shell from '../layouts/Shell.astro';
         </section>
 
         <section class="cv-section">
-          <h3 class="cv-h3">SKILLS</h3>
+          <h3 class="cv-h3">TECHNICAL SKILLS</h3>
           <div class="cv-list">
             <div class="cv-row">
               <div class="cv-row-main">
-                <div class="cv-primary">CAD & Mechanical</div>
-                <div class="cv-secondary">PTC Onshape, SolidWorks, Autodesk Fusion 360, CAM, manual machining, 3D printing</div>
+                <div class="cv-primary">CAD</div>
+                <div class="cv-secondary">PTC Onshape, Dassault SolidWorks, Autodesk Fusion 360 (incl. GD&amp;T), KiCad</div>
+              </div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <div class="cv-primary">Machine Tools</div>
+                <div class="cv-secondary">Manual mill, waterjet/laser, SLS/FDM/SLA printing</div>
               </div>
             </div>
             <div class="cv-row">
               <div class="cv-row-main">
                 <div class="cv-primary">Programming</div>
-                <div class="cv-secondary">C, C++, Python</div>
+                <div class="cv-secondary">Java, Python, C</div>
               </div>
             </div>
             <div class="cv-row">
               <div class="cv-row-main">
-                <div class="cv-primary">Networking & Security</div>
-                <div class="cv-secondary">Cisco (EIGRP, OSPF, VLANs, ACLs, NAT, DHCP/DNS), Packet Tracer, Windows hardening</div>
+                <div class="cv-primary">Security &amp; Networking</div>
+                <div class="cv-secondary">IDA Pro, Cisco IOS (routing, VLANs, ACLs, NAT), Windows/Linux hardening</div>
               </div>
             </div>
             <div class="cv-row">
               <div class="cv-row-main">
-                <div class="cv-primary">Embedded</div>
-                <div class="cv-secondary">ESP32, soldering & wiring</div>
+                <div class="cv-primary">Developer Tools</div>
+                <div class="cv-secondary">Git, ESP-IDF, NumPy, FastAPI, Figma, Claude Code</div>
               </div>
             </div>
             <div class="cv-row">
               <div class="cv-row-main">
-                <div class="cv-primary">Languages</div>
-                <div class="cv-secondary">Spanish (Seal of Biliteracy)</div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="cv-section">
-          <h3 class="cv-h3">AWARDS</h3>
-          <div class="cv-list">
-            <div class="cv-row">
-              <div class="cv-row-main">
-                <div class="cv-primary">AP Scholar</div>
-              </div>
-            </div>
-            <div class="cv-row">
-              <div class="cv-row-main">
-                <div class="cv-primary">MTAC State Honors (Piano, 4×) · Branch Honors (3×)</div>
-              </div>
-            </div>
-            <div class="cv-row">
-              <div class="cv-row-main">
-                <div class="cv-primary">SF All-City Jazz Band, 1st Trumpet (2×)</div>
+                <div class="cv-primary">Other</div>
+                <div class="cv-secondary">Classical piano (13 years), conversational Spanish, Cantonese, Mandarin, soldering</div>
               </div>
             </div>
           </div>
