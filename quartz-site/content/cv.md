@@ -32,7 +32,7 @@ San Francisco, CA · porkbuns1964@gmail.com · [github.com/ItzCopiouz](https://g
 
 ## Technical Skills
 
-- **CAD & PCB Design** — PTC Onshape, Dassault SolidWorks, Autodesk Fusion 360 (incl. GD&T), KiCad
+- **CAD/ECAD** — PTC Onshape, Dassault SolidWorks, Autodesk Fusion 360 (incl. GD&T), KiCad
 - **Machine Tools** — Manual mill, waterjet/laser, SLS/FDM/SLA printing
 - **Programming** — Java, Python, C
 - **Security & Networking** — IDA Pro, Cisco IOS (routing, VLANs, ACLs, NAT), Windows/Linux hardening
