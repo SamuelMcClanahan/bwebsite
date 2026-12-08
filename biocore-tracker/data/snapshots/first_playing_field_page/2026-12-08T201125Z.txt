@@ -1,0 +1,111 @@
+Playing Field | FIRST Robotics Competition
+[meta description] Detailed information about the FIRST Robotics Competition playing field, including field layouts, element specifications, CAD files, and setup guides.
+[meta og:description] Detailed information about the FIRST Robotics Competition playing field, including field layouts, element specifications, CAD files, and setup guides.
+[meta og:title] Playing Field | FIRST Robotics Competition
+[meta twitter:description] Detailed information about the FIRST Robotics Competition playing field, including field layouts, element specifications, CAD files, and setup guides.
+[meta twitter:title] Playing Field | FIRST Robotics Competition
+[meta og:url] https://www.firstinspires.org/resources/library/frc/playing-field
+FIRST K-8 Programs: 2027 & Beyond
+FIRST K-8 Programs: 2027 & Beyond
+Playing Field
+This page hosts links to a variety of ways FIRST® Robotics Competition community can experience the FIRST Robotics Competition playing field. FIRST® is grateful to the supporters that created these assets.
+[img] https://www.firstinspires.org/hs-fs/hubfs/web/program/frc/resources/2026-playing-field-page.jpg?width=630&height=420&name=2026-playing-field-page.jpg 2026-playing-field-page
+Official Field Assets
+The official field is modeled in Onshape. Thanks to PTC for being our Modeling Solutions Sponsor!
+FIELD Drawings
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-dimension-dwgs.pdf Field Dimension Drawings (updated Feb 27)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-dwg-complete.pdf Full Drawing Package (updated Feb 27)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-dwg-evergreen.pdf Evergreen Elements
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-dwg-game-specific.pdf REBUILT specific drawings
+CAD Models (scroll down to see unofficial models available in other formats)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/FE-2026-rev-rebuilt-playing-field.step STEP File
+SCORING ELEMENTS - for sale: FUEL
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-images.zip Field Photo Album (zip - file automatically downloads)
+[link] https://www.youtube.com/playlist?list=PLZT9pIgNOV6YBi98X1AV4zmnniN_7KS0q Field Tour Video Playlist
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-apriltag-images-user-guide.pdf April Tags (User Guide & Images)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/field-manual.pdf Field Manual (updated Mar 24)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-acceptance-welded.pdf Field Acceptance Checklist - Welded Field
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-acceptance-am.pdf Field Acceptance Checklist - AndyMark Field (updated Mar 10)
+Field Resources
+There are four field related build resources available to teams this year. Teams can review the options to help understand which may be the right fit for their needs and resources.
+CAD & Build Instructions
+[link] /hubfs/web/program/frc/resources/frc-tool-recommendations.pdf?hsLang=en Suggested Tools)
+CAD & Drawing Package
+CAD only
+CAD only
+* Note that a “High Fidelity” item would be a Field Element that is build directly from the official drawings for the parts used on the official playing fields.
+Formerly called “Team Elements” or “Team Versions”, the Team Test Elements are low fidelity versions of field elements designed by FIRST and built by teams. They are typically made from lumber or other materials available at a local hardware store. These can be built with common hand and power tools.
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26100-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26100-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26600-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26600-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26300-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26300-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26000-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26000-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26500-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26500-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26200-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26200-rev.step
+All FIELD Elements
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/team-test-elements.step
+Event Test Elements are low-to-medium fidelity versions of field elements that are manufactured by FIRST and used at official events. Event Test Elements are typically made using a “notch and tab” plywood construction along with other materials. They often employ real field components in areas where it is cost-effective and where the nature of the interaction with robots is very sensitive to variations in materials and construction.
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/event-test-elements.step
+Team Practice Elements are medium fidelity versions of field elements designed by FIRST and built by teams. These elements are made using a more advanced construction style and are intended to serve as a starting point for teams that want to build a higher fidelity practice area.
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/team-practice-elements.step
+The Wood Practice Perimeter is a medium fidelity version of the official field perimeter that is designed by FIRST and built by teams. The perimeter is made using the same construction style as the Team Practice Elements and is intended to be used in combination with those elements.
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/wood-practice-perimeter.step
+Formerly called “Team Elements” or “Team Versions”, the Team Test Elements are low fidelity versions of field elements designed by FIRST and built by teams. They are typically made from lumber or other materials available at a local hardware store. These can be built with common hand and power tools.
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26100-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26100-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26600-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26600-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26300-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26300-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26000-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26000-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26500-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26500-rev.step
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26200-build-instructions.pdf
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/TE-26200-rev.step
+All FIELD Elements
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/team-test-elements.step
+Event Test Elements are low-to-medium fidelity versions of field elements that are manufactured by FIRST and used at official events. Event Test Elements are typically made using a “notch and tab” plywood construction along with other materials. They often employ real field components in areas where it is cost-effective and where the nature of the interaction with robots is very sensitive to variations in materials and construction.
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/event-test-elements.step
+Team Practice Elements are medium fidelity versions of field elements designed by FIRST and built by teams. These elements are made using a more advanced construction style and are intended to serve as a starting point for teams that want to build a higher fidelity practice area.
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/team-practice-elements.step
+The Wood Practice Perimeter is a medium fidelity version of the official field perimeter that is designed by FIRST and built by teams. The perimeter is made using the same construction style as the Team Practice Elements and is intended to be used in combination with those elements.
+CAD (Onshape)
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/wood-practice-perimeter.step
+Additional Unofficial Field Assets
+The assets below were neither developed nor validated by FIRST, and differences between fields represented in these tools and the official field may exist.
+Unofficial FIELD Elements for Sale
+Teams should review all options closely before purchasing any elements. Different vendors are offering different solutions, and FIRST cannot confirm that these elements match the Official FIELD.
+AprilTag Pack for full FIELD - provided by Swyft
+AprilTag Pack for full FIELD - provided by AndyMark
+AndyMark also sells half field packs, AprilTag Plates, and individual AprilTags.
+Design differs from the official FIELD version.
+Sold in full width and half width options. Structure is not exactly the same as official FIELD version.
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-autodesk-fusion-files.zip Autodesk Fusion CAD for Playing Field and Kit of Parts Components (zip - file automatically downloads)
+Playing Field, Kit of Parts Models, and the KitBot CAD is available on this SOLIDWORKS webpage.
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/stratasys-FE-2026-3d-printed.zip desktop 3D printable model (zip - file automatically downloads) of the REBUILT field for use in real-life visualization, strategy sessions, and demonstrations.
+[link] https://www.youtube.com/user/FIRSTWorldTube

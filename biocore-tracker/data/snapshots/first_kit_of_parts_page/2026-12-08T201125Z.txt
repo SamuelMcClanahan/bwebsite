@@ -1,0 +1,50 @@
+[json-ld] { "@context": "https://schema.org", "@type": "Organization", "name": "FIRST (For Inspiration and Recognition of Science and Technology)", "url": "https://www.firstinspires.org", "logo": "https://info.firstinspires.org/hubfs/web/design/first-web/Branding/Primaries/Logo%20Primary.svg", "sameAs": [ "https://instagram.com/first_official_", "https://www.tiktok.com/@first_inspires", "https://www.facebook.com/FIRSTOfficial", "https://www.linkedin.com/company/first_2", "https://www.youtube.com/user/FIRSTWorldTube" ], "description": "FIRST® is a robotics community that prepares young people for the future through a suite of welcoming, team-based youth robotics programs.", "address": { "@type": "PostalAddress", "streetAddress": "200 Bedford Street", "addressLocality": "Manchester", "addressRegion": "NH", "postalCode": "03101", "addressCountry": "US" }, "geo": { "@type": "GeoCoordinates", "latitude": "42.9894752502441", "longitude": "-71.4678039550781" }, "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "customerservice@firstinspires.org" } }
+Kickoff Kit: Drive Base & Black Tote Opt Out Opens
+Kickoff Kit: Kit and Kickoff Registration Opens
+Virtual Kit: Pre-Kickoff Voucher Release
+Kickoff Kit: Drive Base & Black Tote Opt Out Decision Due
+Kickoff Kit: Kit and Kickoff Registration Closes
+Virtual Kit: Kickoff Voucher Release
+Kickoff Kit: Replacement Parts Request Window
+Kickoff Kit
+Kickoff Kit
+The Kickoff Kit consists of items that we pack in totes and distributed to all teams.
+There are a few components of the Kickoff Kit. Veteran teams are able to opt out of some components in exchange for vouchers (See details below). The following items are part of the Kickoff Kit:
+a “Season Specific” box (size and weight tbd) - all teams
+a Black Tote (size and weight tbd) - teams that opted out will not receive this item
+[link] https://firstfrc.blob.core.windows.net/frc2026/KOP/2026-checklist-black-tote.pdf
+a Drive Base Kit (size and weight tbd) - teams that opted out will not receive this item
+a Gray Tote (size and weight tbd) - Only New (“rookie”) teams receive this additional component.
+For information on how to get the Kickoff Kit, please see the Kickoff section of the Game & Season Page. This section includes how to pick a Kickoff, how to get the Kit shipped to you, and information on how to designate someone else to pick up the kit if needed.
+Veteran teams are invited to choose a $450 Voucher from AndyMark instead of receiving a Drive Base Kit with their Kickoff Kit. This option is intended to help teams who may choose to build a custom drive base instead. Teams who do not opt out of this by the deadline and secure payment will not receive the vouchers.
+In order to opt-out of the Drive Base or Black Tote and receive vouchers, your team must select the appropriate registration option and purchase your team registration prior to the payment due date, 5:00 p.m. ET, November 29, 2026. After this date, opt-out vouchers will not be available but teams will still be able to select any option. Vouchers in exchange of the Drive Base and Black Tote will be available with the Virtual Kit Kickoff release.
+In order to opt-out of the Drive Base or Black Tote and receive vouchers, your team must select the appropriate registration option and purchase your team registration prior to the payment due date, 5:00 p.m. ET, November 29, 2026. After this date, opt-out vouchers will not be available but teams will still be able to select any option. Vouchers in exchange of the Drive Base and Black Tote will be available with the Virtual Kit Kickoff release.
+Missing or Damaged Kickoff Kit Items
+One of the first things you do when you receive your Kickoff Kit is to check its contents against the Checklists. If anything is missing or damaged 1) we’re so sorry! and 2) you need to let us know and we’ll make it right.
+The process we use to get information from you is built in to the registration system and available from noon (Eastern) on Jan. 9, 2027 to noon (Eastern) on Jan. 16, 2027. Please know and understand that we will not process requests that don’t use this system for teams who received their Kickoff Kits on or before Jan. 16, 2027. (If you’re a team who receives the Kickoff Kit after Jan. 16, 2027, please email us at frcparts@firstinspires.org within 2 business days of receipt of your Kickoff Kit with any missing/damaged items.)
+[img] https://www.firstinspires.org/hs-fs/hubfs/web/program/frc/resources/missing-kickoff-kit-instructions.png?width=399&height=184&name=missing-kickoff-kit-instructions.png missing-kickoff-kit-instructions
+Once your list is complete, hit “Submit Request.” You can only submit once, and you must submit within five business days of receiving your Kickoff Kit.
+[link] https://www.firstinspires.org/hubfs/web/program/frc/resources/first-choice-process.pdf?hsLang=en this flowchart.
+Kickoff Kit
+The Kickoff Kit consists of items that we pack in totes and distributed to all teams.
+There are a few components of the Kickoff Kit. Veteran teams are able to opt out of some components in exchange for vouchers (See details below). The following items are part of the Kickoff Kit:
+a “Season Specific” box (size and weight tbd) - all teams
+a Black Tote (size and weight tbd) - teams that opted out will not receive this item
+[link] https://firstfrc.blob.core.windows.net/frc2026/KOP/2026-checklist-black-tote.pdf
+a Drive Base Kit (size and weight tbd) - teams that opted out will not receive this item
+a Gray Tote (size and weight tbd) - Only New (“rookie”) teams receive this additional component.
+For information on how to get the Kickoff Kit, please see the Kickoff section of the Game & Season Page. This section includes how to pick a Kickoff, how to get the Kit shipped to you, and information on how to designate someone else to pick up the kit if needed.
+Veteran teams are invited to choose a $450 Voucher from AndyMark instead of receiving a Drive Base Kit with their Kickoff Kit. This option is intended to help teams who may choose to build a custom drive base instead. Teams who do not opt out of this by the deadline and secure payment will not receive the vouchers.
+In order to opt-out of the Drive Base or Black Tote and receive vouchers, your team must select the appropriate registration option and purchase your team registration prior to the payment due date, 5:00 p.m. ET, November 29, 2026. After this date, opt-out vouchers will not be available but teams will still be able to select any option. Vouchers in exchange of the Drive Base and Black Tote will be available with the Virtual Kit Kickoff release.
+In order to opt-out of the Drive Base or Black Tote and receive vouchers, your team must select the appropriate registration option and purchase your team registration prior to the payment due date, 5:00 p.m. ET, November 29, 2026. After this date, opt-out vouchers will not be available but teams will still be able to select any option. Vouchers in exchange of the Drive Base and Black Tote will be available with the Virtual Kit Kickoff release.
+Missing or Damaged Kickoff Kit Items
+One of the first things you do when you receive your Kickoff Kit is to check its contents against the Checklists. If anything is missing or damaged 1) we’re so sorry! and 2) you need to let us know and we’ll make it right.
+The process we use to get information from you is built in to the registration system and available from noon (Eastern) on Jan. 9, 2027 to noon (Eastern) on Jan. 16, 2027. Please know and understand that we will not process requests that don’t use this system for teams who received their Kickoff Kits on or before Jan. 16, 2027. (If you’re a team who receives the Kickoff Kit after Jan. 16, 2027, please email us at frcparts@firstinspires.org within 2 business days of receipt of your Kickoff Kit with any missing/damaged items.)
+[img] https://www.firstinspires.org/hs-fs/hubfs/web/program/frc/resources/missing-kickoff-kit-instructions.png?width=399&height=184&name=missing-kickoff-kit-instructions.png missing-kickoff-kit-instructions
+Once your list is complete, hit “Submit Request.” You can only submit once, and you must submit within five business days of receiving your Kickoff Kit.
+[link] https://www.firstinspires.org/hubfs/web/program/frc/resources/first-choice-process.pdf?hsLang=en this flowchart.
+Additional vouchers will be added on Kickoff.
+[link] https://www.automationdirect.com/static/specs/adpolicy.pdf See website for details.
+MATLAB, Simulink, Stateflow, Simscape, MATLAB Coder, Robotics System Toolbox, Navigation Toolbox, Control System Toolbox, Signal Processing Toolbox, Computer Vision Toolbox, Sensor Fusion and Tracking Toolbox and more.
+monday.com is a work operating system (Work OS) where organizations of any size can create the tools and processes they need to manage every aspect of their work. By combining building blocks, like apps, automations and integrations, teams can build or customize the workflows of their dreams. It’s perfect for managing complex projects (like building robots!)
+[link] https://www.youtube.com/user/FIRSTWorldTube

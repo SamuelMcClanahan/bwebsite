@@ -1,0 +1,197 @@
+FIRST K-8 Programs: 2027 & Beyond
+FIRST K-8 Programs: 2027 & Beyond
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/2026GameManual.pdf
+REBUILT Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/TeamUpdates/REBUILT_TeamUpdate22.pdf
+Past seasons' manuals can be found on the Archived Game Documentation webpage.
+2026 Encryption Code: !BLASTfromthePAST?
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/2026GameManual.pdf?t=&lt;?phptime();?&gt;
+Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/TeamUpdates/REBUILT_TeamUpdate22.pdf
+Playing Field Details - This page hosts links to a variety of ways FIRST Robotics Competition community can experience the FIRST Robotics Competition playing field
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/2026FRCInspectionChecklist.pdf Inspection Checklist - The inspection checklist is used at events by inspectors to ensure teams are compliant with the robot rules. It is strongly encouraged for teams to perform a self-inspection prior to their events using the checklist.
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/playoff-alliance-communication.pdf Playoff Communication Document
+[link] https://firstfrc.blob.core.windows.net/frc2025/Manual/2025-Playoff_Alliance_Communication.pdf - A document given to teams at events to help those competing in Playoffs.
+[link] http://firstfrc.blob.core.windows.net/frc2024/Manual/2024-Playoff_Alliance_Communication-CMP.pdf
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/champs-playoff-alliance-communication.pdf Playoff Communication Document for FIRST Championship
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-fuel-counter-assessment.pdf Fuel Counter Assessment - A document explaining the results from our Week 0 testing of the Hub Fuel Counters.
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/TeamUpdates/REBUILT_TeamUpdate-Combined.pdf Team Updates - Combined
+The Q&A System for the 2026 season is open for questions about the Game Manual, Awards, official Field assets, and/or FIRST Robotics Competition District & Regional Events webpage content.
+Please refer to 2026 Game Manual Section 1 for additional information.
+Translated Manuals
+Translated Manuals
+The translations below will be linked on Kickoff and are of the initial release of the 2026 FIRST Robotics Competition Game Manual for REBUILTSM presented by Haas. They are provided as a reference for teams. Accuracy of the translation is not verified by FIRST. The translated manuals below do not get updated as Team Updates are released.
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/2026GameManual.pdf Game Manual).
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-FR.pdf French Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-HE.pdf Hebrew Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-PO.pdf Portuguese Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-CS.pdf Simplified Chinese Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-SP.pdf Spanish Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-TU.pdf Turkish Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-AD.docx Text-based English (file automatically downloads)
+Playing Field Details - This page hosts links to a variety of ways FIRST Robotics Competition community can experience the FIRST Robotics Competition playing field
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/2026FRCInspectionChecklist.pdf Inspection Checklist - The inspection checklist is used at events by inspectors to ensure teams are compliant with the robot rules. It is strongly encouraged for teams to perform a self-inspection prior to their events using the checklist.
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/playoff-alliance-communication.pdf Playoff Communication Document
+[link] https://firstfrc.blob.core.windows.net/frc2025/Manual/2025-Playoff_Alliance_Communication.pdf - A document given to teams at events to help those competing in Playoffs.
+[link] http://firstfrc.blob.core.windows.net/frc2024/Manual/2024-Playoff_Alliance_Communication-CMP.pdf
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/champs-playoff-alliance-communication.pdf Playoff Communication Document for FIRST Championship
+[link] https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-fuel-counter-assessment.pdf Fuel Counter Assessment - A document explaining the results from our Week 0 testing of the Hub Fuel Counters.
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/TeamUpdates/REBUILT_TeamUpdate-Combined.pdf Team Updates - Combined
+The Q&A System for the 2026 season is open for questions about the Game Manual, Awards, official Field assets, and/or FIRST Robotics Competition District & Regional Events webpage content.
+Please refer to 2026 Game Manual Section 1 for additional information.
+Translated Manuals
+The translations below will be linked on Kickoff and are of the initial release of the 2026 FIRST Robotics Competition Game Manual for REBUILTSM presented by Haas. They are provided as a reference for teams. Accuracy of the translation is not verified by FIRST. The translated manuals below do not get updated as Team Updates are released.
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/2026GameManual.pdf Game Manual).
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-FR.pdf French Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-HE.pdf Hebrew Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-PO.pdf Portuguese Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-CS.pdf Simplified Chinese Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-SP.pdf Spanish Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-TU.pdf Turkish Game Manual
+[link] https://firstfrc.blob.core.windows.net/frc2026/Manual/Translations/2026GameManual-AD.docx Text-based English (file automatically downloads)
+Explore the Game Animation & Field Tour Videos
+Watch this season's field tour videos to learn about each main field element.
+In this video, see additional Field Interactions to help prepare your team for the season
+Safety - Learn about the importance of safety and how to implement safe practices by viewing resources including our safety manual, UL Safety Learning Portal, and more.
+Safety - Learn about the importance of safety and how to implement safe practices by viewing resources including our safety manual, UL Safety Learning Portal, and more.
+2027
+2027 FIRST Robotics Competition Kickoff
+Starts: January 9, 2027 at 12:00 PM
+Ends: January 9, 2027 at 01:30 PM
+Kickoff Kit Replacement Parts System Opens
+Starts: January 9, 2027 at 01:00 PM
+Ends: January 16, 2027 at 12:00 PM
+Starts: January 9, 2027 at 01:00 PM
+Ends: January 18, 2027 at 12:00 PM
+Virtual Kit Kickoff Release
+Starts: January 9, 2027 at 01:00 PM
+Ends: January 9, 2027 at 01:00 PM
+Starts: January 13, 2027 at 12:00 PM
+Ends: April 21, 2027 at 12:00 PM
+Kickoff Kit Replacement Parts System Closes
+Starts: January 9, 2027 at 01:00 PM
+Ends: January 16, 2027 at 12:00 PM
+Starts: January 9, 2027 at 01:00 PM
+Ends: January 18, 2027 at 12:00 PM
+Ends: January 12, 2027 at 11:59 PM
+Starts: January 21, 2027 at 05:00 PM
+Ends: January 21, 2027 at 05:00 PM
+Starts: January 29, 2027 at 12:00 PM
+Ends: April 21, 2027 at 12:00 PM
+Ends: February 4, 2027 at 03:00 PM
+Ends: February 4, 2027 at 03:00 PM
+Ends: February 11, 2027 at 03:00 PM
+Starts: February 20, 2027 at 07:00 AM
+Ends: February 20, 2027 at 06:00 PM
+Starts: March 3, 2027 at 12:00 AM
+Ends: March 7, 2027 at 12:00 AM
+Starts: March 10, 2027 at 12:00 AM
+Ends: March 14, 2027 at 12:00 AM
+Starts: March 17, 2027 at 12:00 AM
+Ends: March 21, 2027 at 12:00 AM
+Starts: March 24, 2027 at 12:00 AM
+Ends: March 28, 2027 at 12:00 AM
+Starts: March 31, 2027 at 12:00 AM
+Ends: April 4, 2027 at 12:00 AM
+Starts: April 7, 2027 at 12:00 AM
+Ends: April 11, 2027 at 12:00 AM
+Starts: April 14, 2027 at 12:00 AM
+Ends: April 18, 2027 at 12:00 AM
+Starts: April 16, 2027 at 05:00 PM
+Ends: April 16, 2027 at 05:00 PM
+Starts: April 21, 2027 at 12:00 PM
+Ends: April 21, 2027 at 12:00 PM
+Starts: January 13, 2027 at 12:00 PM
+Ends: April 21, 2027 at 12:00 PM
+Starts: April 28, 2027 at 07:00 AM
+Ends: May 1, 2027 at 06:00 PM
+Kit and Kickoff Registration Opens
+Teams are able to select if they are attending a Kickoff between September 24 - November 17, 2026.
+Teams attending a Kickoff will have the option to ship their Kit to the chosen Kickoff for no fee or choose to ship to a location for an additional charge. If a team does not check out by the payment due date, their kit ship may have to be changed to be sent to the team directly for additional fees.
+Teams who choose not to attend a Kickoff will have to pay an additional fee to ship their kit and are responsible for any customs fees and/or taxes.
+Selecting a Kickoff Event:
+Lead Coach 1 or 2 or the Team Admin may select if they are attending a Kickoff during the kickoff selection dates by following these steps:
+Select the blue “Kickoff Selection” link.
+As a reminder, Kit direct shipments do not ship until after Kickoff (there is not a guaranteed delivery date) and the team must be secured in order for items to ship. Once a team checks out via the FIRST Storefront, teams will not be able to edit their Kickoff selection or change their shipping location.
+Teams that miss the November 17, 2026 deadline may be able to still select a Kickoff location until December 1st (pending availability) as long as the team has not completed checkout.
+Note: After saving your Kickoff Selection, please allow up to 20 minutes for the free Kickoff shipping option to appear in the FIRST Storefront.
+If you are not familiar with this concept or need a refresher, veteran teams can decide to not get the standard drive base in exchange for a $450 Voucher to AndyMark (available when other Kickoff vouchers are released). The drive base kit is designed to allow a team to execute basic elements of 2027 game play and can be assembled by a small team in about six hours or less. Veteran teams will be able to select the registration option that includes the Drive Base or Black Tote opt-out preferred within the FIRST Storefront with all teams receiving a Season Specific Box regardless of selections. Registration options that include the opt-outs will only be available until the Kit Opt Out Closes, November 17, 2026.
+All rookie and veteran teams are able to select events to preference for their 1st Regional Event or 1st District Event for the 2027 FIRST Robotics Competition Season.
+January 12, 2027 at 11:59 PM
+All rookie and veteran teams are able to select events to preference for their 2nd Regional Event or 2nd District Event for the 2027 FIRST Robotics Competition Season.
+February 11, 2027 at 03:00 PM
+February 4, 2027 at 03:00 PM
+February 4, 2027 at 03:00 PM
+Pre-Kickoff Virtual Kit Release
+Kit and Kickoff Registration Closes
+Teams are able to select if they are attending a Kickoff between September 24 - November 17, 2026.
+Teams attending a Kickoff will have the option to ship their Kit to the chosen Kickoff for no fee or choose to ship to a location for an additional charge. If a team does not check out by the payment due date, their kit ship may have to be changed to be sent to the team directly for additional fees.
+Teams who choose not to attend a Kickoff will have to pay an additional fee to ship their kit and are responsible for any customs fees and/or taxes.
+Selecting a Kickoff Event:
+Lead Coach 1 or 2 or the Team Admin may select if they are attending a Kickoff during the kickoff selection dates by following these steps:
+Select the blue “Kickoff Selection” link.
+As a reminder, Kit direct shipments do not ship until after Kickoff (there is not a guaranteed delivery date) and the team must be secured in order for items to ship. Once a team checks out via the FIRST Storefront, teams will not be able to edit their Kickoff selection or change their shipping location.
+Teams that miss the November 17, 2026 deadline may be able to still select a Kickoff location until December 1st (pending availability) as long as the team has not completed checkout.
+Note: After saving your Kickoff Selection, please allow up to 20 minutes for the free Kickoff shipping option to appear in the FIRST Storefront.
+This registration includes all components of the Kickoff Kit.
+This registration includes all components of the Kickoff Kit except the Drive Base.
+This registration includes all components of the Kickoff Kit except the Black Tote.
+The drive base kit is designed to allow a team to execute basic elements of 2027 game play and can be assembled by a small team in about six hours or less. Veteran teams can decide to not get the standard drive base in exchange for a $450 Voucher to AndyMark
+Important note: Vouchers in exchange for the Kit Components are only available for teams opting out before November 29, 2026. Vouchers will be made available to secured teams with other Kickoff Vouchers.
+All District Events (this includes additional In-District and additional Inter-District) and all Regional Events registration closes for rookie and veteran teams for the 2027 FIRST Robotics Competition Season.
+Payment is due to the FIRST Finance Department for all rookie and veteran teams registered for their initial event for the 2027 FIRST Robotics Competition Season. Acceptable forms of payment are:
+2027 FIRST Robotics Competition Kickoff
+More details will be posted to the FIRST Robotics Competition Kickoff section as the event approaches.
+January 9, 2027 at 12:00 PM
+January 9, 2027 at 01:30 PM
+Kickoff Kit Replacement Parts System Opens
+January 9, 2027 at 01:00 PM
+January 16, 2027 at 12:00 PM
+January 9, 2027 at 01:00 PM
+January 18, 2027 at 12:00 PM
+Virtual Kit Kickoff Release
+January 9, 2027 at 01:00 PM
+January 9, 2027 at 01:00 PM
+January 13, 2027 at 12:00 PM
+April 21, 2027 at 12:00 PM
+Kickoff Kit Replacement Parts System Closes
+January 9, 2027 at 01:00 PM
+January 16, 2027 at 12:00 PM
+January 9, 2027 at 01:00 PM
+January 18, 2027 at 12:00 PM
+January 12, 2027 at 11:59 PM
+Payment is due to the FIRST Finance Department for all rookie and veteran teams registered for additional Regional Event(s) or District Event(s) for the 2027 FIRST Robotics Competition Season.
+January 21, 2027 at 05:00 PM
+January 21, 2027 at 05:00 PM
+January 29, 2027 at 12:00 PM
+April 21, 2027 at 12:00 PM
+February 4, 2027 at 03:00 PM
+February 4, 2027 at 03:00 PM
+February 11, 2027 at 03:00 PM
+Check out the livestream (coming soon) to see robots in action for the first time this season on an official field!
+February 20, 2027 at 07:00 AM
+February 20, 2027 at 06:00 PM
+March 3, 2027 at 12:00 AM
+March 7, 2027 at 12:00 AM
+March 10, 2027 at 12:00 AM
+March 14, 2027 at 12:00 AM
+March 17, 2027 at 12:00 AM
+March 21, 2027 at 12:00 AM
+March 24, 2027 at 12:00 AM
+March 28, 2027 at 12:00 AM
+March 31, 2027 at 12:00 AM
+April 4, 2027 at 12:00 AM
+April 7, 2027 at 12:00 AM
+April 11, 2027 at 12:00 AM
+April 14, 2027 at 12:00 AM
+April 18, 2027 at 12:00 AM
+April 16, 2027 at 05:00 PM
+April 16, 2027 at 05:00 PM
+April 21, 2027 at 12:00 PM
+April 21, 2027 at 12:00 PM
+January 13, 2027 at 12:00 PM
+April 21, 2027 at 12:00 PM
+April 28, 2027 at 07:00 AM
+May 1, 2027 at 06:00 PM
+FIRST Tech Challenge Kickoff
+[link] https://www.youtube.com/user/FIRSTWorldTube

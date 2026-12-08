@@ -1,0 +1,46 @@
+[json-ld] { "@context": "http://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "item": { "@id": "https://andymark.com/collections", "name": "Collections" } }, { "@type": "ListItem", "position": 2, "item": { "@id": "https://andymark.com/collections/2027-first®-robotics-competition-season-biocore™", "name": "2027 FIRST® Robotics Competition season BIOCORE™" } }, { "@type": "ListItem", "position": 3, "item": { "@id": "https://andymark.com/products/biocore-frc-scoring-element-pre-order", "name": "BIOCORE™ FRC Scoring Element Pre-Orders" } } ] }
+[json-ld] { "@context": "http://schema.org/", "@type": "Product", "name": "BIOCORE™ FRC Scoring Element Pre-Orders", "image": "https:\/\/andymark.com\/cdn\/shop\/files\/am-5901_1024x1024.jpg?v=1780496914", "description": "\n\u003c!-- more --\u003e\n\u003cul class=\"tabs\"\u003e\n\t\u003cli\u003eDescription\u003c\/li\u003e\n\t\u003cli id=\"docstab\" style=\"display:none\"\u003eDocumentation\u003c\/li\u003e\n\u003c\/ul\u003e\n\u003cul class=\"tabs-content\"\u003e\n\t\u003cli class=\"active\"\u003e\n\t\t\u003c!-- Description --\u003e\n\t\t\u003cp\u003ePre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th in the order they were received. Orders placed after 11\/30 and through kickoff will not ship until the week of 1\/18\/27.\u003c\/p\u003e\n\u003cp\u003eThe scoring element is a custom item manufactured overseas with properties specific to BIOCORE. While similar items may be available from other sources, the only place to get the official scoring element is in the Kickoff Kit or through AndyMark and their distributors.\u003c\/p\u003e\n\u003cp\u003eBIOCORE scoring element pre-orders are not eligible for return, nor can the order be combined to ship with other AndyMark orders. Payments for the pre-orders cannot be changed after payment has been received.\u003c\/p\u003e\n\u003cp\u003eFor more information, read the FIRST Blog about Pre-Orders for 2027 Scoring Elements.\u003c\/p\u003e\n\u003cp\u003eBIOCORE scoring element pre-orders are not eligible for return or cancellation.\u003c\/p\u003e\n\t\u003c\/li\u003e\n\t\u003cli\u003e\n\t\t\u003c!-- Documentation --\u003e\n\t\u003c\/li\u003e\n\u003c\/ul\u003e\n", "brand": { "@type": "Brand", "name": "AndyMark" }, "sku": "am-5901_kop", "offers": { "@type": "Offer", "priceCurrency": "USD", "price": 70.0, "availability": "http://schema.org/InStock", "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order?variant=46355672137900", "seller": { "@type": "Organization", "name": "AndyMark" }, "priceValidUntil": "2027-12-8" } }
+BIOCORE™ FRC Scoring Element Pre-Orders — AndyMark
+[meta description] Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th in the order they wer
+[img] //andymark.com/cdn/shop/collections/DIY_Field_Sets_400x400.png?v=1788188408 DIY Field Kits
+DIY Field Kits
+Documentation
+Documentation
+Documentation
+Documentation
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_Perimeter_Accessories_400x400.png?v=1717079620 FRC Field Perimeter
+FRC Field Perimeter
+Documentation
+Documentation
+Documentation
+[img] //andymark.com/cdn/shop/collections/FIRST_TECH_CHALLENGE_2014-2015_-_Cascade_Effect_400x400.png?v=1717077813 FIRST® Tech Challenge 2014-2015 - Cascade Effect℠
+FIRST® Tech Challenge 2014-2015 - Cascade Effect℠
+DIY Field Kits
+Documentation
+Documentation
+Documentation
+Documentation
+Documentation
+Documentation
+FRC Field Perimeter
+Documentation
+Documentation
+Documentation
+Documentation
+FIRST® Tech Challenge 2014-2015 - Cascade Effect℠
+BIOCORE™ FRC Scoring Element Pre-Orders
+[img] //andymark.com/cdn/shop/files/am-5901_700x700.jpg?v=1780496914 BIOCORE™ FRC Scoring Element Pre-Orders
+[img] //andymark.com/cdn/shop/files/am-5901_75x75_crop_center.jpg?v=1780496914
+BIOCORE™ FRC Scoring Element Pre-Orders
+# included in the Kit of Parts - $70.00 USD
+1/5 of Full Field - $169.00 USD
+# included in the Kit of Parts
+1/5 of Full Field
+Documentation
+Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th in the order they were received. Orders placed after 11/30 and through kickoff will not ship until the week of 1/18/27.
+The scoring element is a custom item manufactured overseas with properties specific to BIOCORE. While similar items may be available from other sources, the only place to get the official scoring element is in the Kickoff Kit or through AndyMark and their distributors.
+BIOCORE scoring element pre-orders are not eligible for return, nor can the order be combined to ship with other AndyMark orders. Payments for the pre-orders cannot be changed after payment has been received.
+For more information, read the FIRST Blog about Pre-Orders for 2027 Scoring Elements.
+BIOCORE scoring element pre-orders are not eligible for return or cancellation.
+Shipping
+Documentation

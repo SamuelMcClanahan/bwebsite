@@ -1,0 +1,154 @@
+{
+ "andymark_am5901_image": {
+  "manual_steps": "",
+  "name": "AndyMark am-5901 product image file",
+  "note": "143409 bytes",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-5901.jpg"
+ },
+ "andymark_am5901_page": {
+  "manual_steps": "",
+  "name": "AndyMark am-5901 product page (visible text and image links)",
+  "note": "46 lines",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order"
+ },
+ "andymark_am5901_product": {
+  "manual_steps": "",
+  "name": "AndyMark am-5901 product data (weight, images, text, variants)",
+  "note": "83 fields, 0 changed",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order.json"
+ },
+ "andymark_biocore_collection": {
+  "manual_steps": "",
+  "name": "AndyMark BIOCORE collection (product list)",
+  "note": "58 fields, 0 changed",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": "https://andymark.com/collections/2027-first%C2%AE-robotics-competition-season-biocore%E2%84%A2/products.json?limit=250"
+ },
+ "andymark_catalog": {
+  "manual_steps": "",
+  "name": "AndyMark full catalog (new products and changes to 2027 products)",
+  "note": "1976 products, 0 new, 0 watched products changed",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": ""
+ },
+ "andymark_sitemap": {
+  "manual_steps": "",
+  "name": "AndyMark sitemap (new pages and collections)",
+  "note": "260 URLs, 0 new",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": "https://andymark.com/sitemap.xml"
+ },
+ "cd_search": {
+  "manual_steps": "",
+  "name": "Chief Delphi searches",
+  "note": "130 new posts",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": ""
+ },
+ "cd_topic_predictions": {
+  "manual_steps": "",
+  "name": "Chief Delphi: 2027 Game Predictions BIOCORE",
+  "note": "587 new posts read, topic has 587",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": ""
+ },
+ "cd_topic_preorders": {
+  "manual_steps": "",
+  "name": "Chief Delphi: [FRC Blog] Pre-Orders for 2027 Scoring Elements",
+  "note": "100 new posts read, topic has 100",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": ""
+ },
+ "first_blog_rss": {
+  "manual_steps": "",
+  "name": "FIRST community blog (RSS)",
+  "note": "5 items, 5 new",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": "https://www.firstinspires.org/community-blog/rss.xml"
+ },
+ "first_frc_blog_rss": {
+  "manual_steps": "",
+  "name": "FIRST blog, FRC topic (RSS)",
+  "note": "5 items, 5 new",
+  "status": "ok",
+  "ts": "2026-12-08T20:11:25Z",
+  "url": "https://www.firstinspires.org/community-blog/topic/frc/rss.xml"
+ },
+ "first_game_and_season_page": {
+  "manual_steps": "",
+  "name": "FIRST Game and Season page",
+  "note": "76 lines",
+  "status": "ok",
+  "ts": "2026-12-08T20:11:25Z",
+  "url": "https://www.firstinspires.org/programs/frc/game-and-season"
+ },
+ "first_kit_of_parts_page": {
+  "manual_steps": "",
+  "name": "FIRST Kit of Parts page (Season Specific box size and weight)",
+  "note": "50 lines",
+  "status": "ok",
+  "ts": "2026-12-08T20:11:25Z",
+  "url": "https://www.firstinspires.org/resources/library/frc/kit-of-parts"
+ },
+ "first_playing_field_page": {
+  "manual_steps": "",
+  "name": "FIRST Playing Field page (field drawings)",
+  "note": "111 lines",
+  "status": "ok",
+  "ts": "2026-12-08T20:11:25Z",
+  "url": "https://www.firstinspires.org/resources/library/frc/playing-field"
+ },
+ "first_season_materials_page": {
+  "manual_steps": "",
+  "name": "FIRST Season Materials page (game manual and documents)",
+  "note": "197 lines",
+  "status": "ok",
+  "ts": "2026-12-08T20:11:25Z",
+  "url": "https://www.firstinspires.org/resources/library/frc/season-materials"
+ },
+ "first_team_blast_page": {
+  "manual_steps": "",
+  "name": "FIRST Team Blast archive (emails to teams)",
+  "note": "108 lines",
+  "status": "ok",
+  "ts": "2026-12-08T20:11:25Z",
+  "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive"
+ },
+ "youtube_first_channel": {
+  "manual_steps": "",
+  "name": "YouTube: FIRST main channel",
+  "note": "15 items, 15 new",
+  "status": "ok",
+  "ts": "2026-12-08T20:11:25Z",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyJqS0n0h5f3yeYxEADZuvQ"
+ },
+ "youtube_frc_channel": {
+  "manual_steps": "",
+  "name": "YouTube: FIRST Robotics Competition channel",
+  "note": "15 items, 15 new",
+  "status": "ok",
+  "ts": "2026-12-08T20:06:42Z",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHA7zyPRS3VPDvl4ehss-zw"
+ },
+ "youtube_frc_uploads_playlist": {
+  "manual_steps": "",
+  "name": "YouTube: FRC channel, all-uploads playlist",
+  "note": "15 items, 15 new",
+  "status": "ok",
+  "ts": "2026-12-08T20:11:25Z",
+  "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UUHA7zyPRS3VPDvl4ehss-zw"
+ }
+}
