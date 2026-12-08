@@ -162,9 +162,9 @@
  "importkey_companies": {
   "manual_steps": "",
   "name": "ImportKey: import records of AndyMark and its known suppliers",
-  "note": "12 company pages, 11 new shipment records, 0 page errors",
+  "note": "21 company pages, 31 new shipment records, 0 page errors",
   "status": "ok",
-  "ts": "2026-12-08T20:18:52Z",
+  "ts": "2026-12-08T21:31:36Z",
   "url": ""
  },
  "vessel_watch": {

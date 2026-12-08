@@ -1,521 +1,596 @@
 {
- "alert_score": 40,
- "keywords": {
-  "am-5901": 25,
-  "biocore": 6,
-  "scoring element": 8,
-  "game piece": 6,
-  "bill of lading": 30,
-  "importyeti": 30,
-  "panjiva": 30,
-  "import record": 25,
-  "customs": 12,
-  "container": 6,
-  "macrogiant": 30,
-  "macro giant": 30,
-  "manufacturer": 8,
-  "taiwan": 10,
-  "tainan": 20,
-  "kaohsiung": 20,
-  "leak": 20,
-  "leaked": 20,
-  "unlisted": 20,
-  "shipping weight": 25,
-  "shipping cost": 12,
-  "shipping quote": 20,
-  "dimensional weight": 20,
-  "999 lb": 15,
-  "hs code": 20,
-  "hts": 12,
-  "inflatable": 12,
-  "inflate": 12,
-  "pu foam": 20,
-  "polyurethane": 12,
-  "eva foam": 15,
-  "pvc": 6,
-  "vinyl": 8,
-  "tetrahedron": 15,
-  "re:\\b\\d+(\\.\\d+)?\\s?(in|inch|inches|mm|cm)\\b.{0,40}(diameter|piece|element)": 12,
-  "re:\\b\\d+(\\.\\d+)?\\s?(g|grams|oz|ounces|lb|lbs)\\b.{0,40}(piece|element|each)": 12,
-  "kickoff kit": 6,
-  "kit of parts": 4,
-  "distributor": 6,
-  "studica": 8,
-  "pre-order": 4,
-  "tracking": 10,
-  "fedex": 8,
-  "box dimensions": 20,
-  "official scorer": 10,
-  "season specific box": 15,
-  "asf global": 25,
-  "roundball": 25
- },
- "sources": [
-  {
-   "id": "andymark_am5901_product",
-   "name": "AndyMark am-5901 product data (weight, images, text, variants)",
-   "type": "json",
-   "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order.json",
-   "ignore_keys": [
-    "updated_at"
-   ],
-   "weight": 20,
-   "change_bonus": 60
+  "alert_score": 40,
+  "keywords": {
+    "am-5901": 25,
+    "biocore": 6,
+    "scoring element": 8,
+    "game piece": 6,
+    "bill of lading": 30,
+    "importyeti": 30,
+    "panjiva": 30,
+    "import record": 25,
+    "customs": 12,
+    "container": 6,
+    "macrogiant": 30,
+    "macro giant": 30,
+    "manufacturer": 8,
+    "taiwan": 10,
+    "tainan": 20,
+    "kaohsiung": 20,
+    "leak": 20,
+    "leaked": 20,
+    "unlisted": 20,
+    "shipping weight": 25,
+    "shipping cost": 12,
+    "shipping quote": 20,
+    "dimensional weight": 20,
+    "999 lb": 15,
+    "hs code": 20,
+    "hts": 12,
+    "inflatable": 12,
+    "inflate": 12,
+    "pu foam": 20,
+    "polyurethane": 12,
+    "eva foam": 15,
+    "pvc": 6,
+    "vinyl": 8,
+    "tetrahedron": 15,
+    "re:\\b\\d+(\\.\\d+)?\\s?(in|inch|inches|mm|cm)\\b.{0,40}(diameter|piece|element)": 12,
+    "re:\\b\\d+(\\.\\d+)?\\s?(g|grams|oz|ounces|lb|lbs)\\b.{0,40}(piece|element|each)": 12,
+    "kickoff kit": 6,
+    "kit of parts": 4,
+    "distributor": 6,
+    "studica": 8,
+    "pre-order": 4,
+    "tracking": 10,
+    "fedex": 8,
+    "box dimensions": 20,
+    "official scorer": 10,
+    "season specific box": 15,
+    "asf global": 25,
+    "roundball": 25,
+    "am5901": 25,
+    "kk-am": 25,
+    "andymark item": 30,
+    "carton mark": 20,
+    "compressible": 10,
+    "deflated": 12
   },
-  {
-   "id": "andymark_am5901_page",
-   "name": "AndyMark am-5901 product page (visible text and image links)",
-   "type": "page",
-   "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order",
-   "include_regex": "biocore|scoring|am-5901|kickoff|pre-order|weight|dimension|\\[img\\].*(am-59|biocore)|ship|field|kit of parts|documentation|\\.pdf|\\.step|cad",
-   "exclude_regex": "^\\[meta (og|twitter):|cart|newsletter|cookie",
-   "extract": {
-    "og_image": "<meta property=\"og:image\" content=\"([^\"]+)\""
-   },
-   "weight": 10,
-   "change_bonus": 30
-  },
-  {
-   "id": "andymark_am5901_image",
-   "name": "AndyMark am-5901 product image file",
-   "type": "file",
-   "url": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-5901.jpg",
-   "weight": 20
-  },
-  {
-   "id": "andymark_catalog",
-   "name": "AndyMark full catalog (new products, and changes to BIOCORE / game-piece products)",
-   "type": "shopify_catalog",
-   "base": "https://andymark.com",
-   "flag_regex": "biocore|canopy|am-5901|2027 FIRST|scoring element|game piece|pre-?order|kickoff"
-  },
-  {
-   "id": "andymark_sitemap",
-   "name": "AndyMark sitemap (new pages and collections)",
-   "type": "sitemap",
-   "url": "https://andymark.com/sitemap.xml",
-   "child_regex": "pages|collections|blogs|agentic",
-   "flag_regex": "biocore|canopy|2027|scoring|game-piece|field"
-  },
-  {
-   "id": "andymark_biocore_collection",
-   "name": "AndyMark BIOCORE collection (product list)",
-   "type": "json",
-   "url": "https://andymark.com/collections/2027-first%C2%AE-robotics-competition-season-biocore%E2%84%A2/products.json?limit=250",
-   "ignore_keys": [
-    "updated_at",
-    "body_html"
-   ],
-   "weight": 10,
-   "change_bonus": 30
-  },
-  {
-   "id": "first_blog_rss",
-   "name": "FIRST community blog (RSS)",
-   "type": "feed",
-   "url": "https://www.firstinspires.org/community-blog/rss.xml",
-   "item_bonus": 5
-  },
-  {
-   "id": "youtube_frc_channel",
-   "name": "YouTube: FIRST Robotics Competition channel",
-   "type": "feed",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHA7zyPRS3VPDvl4ehss-zw",
-   "item_bonus": 5
-  },
-  {
-   "id": "cd_search",
-   "name": "Chief Delphi searches",
-   "type": "discourse_search",
-   "base": "https://www.chiefdelphi.com",
-   "queries": [
-    "am-5901",
-    "biocore scoring element",
-    "biocore shipped",
-    "biocore fedex tracking",
-    "package details scoring element",
-    "macrogiant",
-    "macro giant",
-    "importyeti",
-    "bill of lading",
-    "official scorer",
-    "season specific box",
-    "game piece leak 2027"
-   ]
-  },
-  {
-   "id": "cd_topic_predictions",
-   "name": "Chief Delphi: 2027 Game Predictions BIOCORE",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 519808,
-   "min_score": 14,
-   "max_posts_per_run": 600
-  },
-  {
-   "id": "cd_topic_preorders",
-   "name": "Chief Delphi: [FRC Blog] Pre-Orders for 2027 Scoring Elements",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 521731,
-   "min_score": 8,
-   "max_posts_per_run": 600
-  },
-  {
-   "id": "first_frc_blog_rss",
-   "name": "FIRST blog, FRC topic (RSS)",
-   "type": "feed",
-   "url": "https://www.firstinspires.org/community-blog/topic/frc/rss.xml",
-   "item_bonus": 8
-  },
-  {
-   "id": "youtube_first_channel",
-   "name": "YouTube: FIRST main channel",
-   "type": "feed",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyJqS0n0h5f3yeYxEADZuvQ",
-   "item_bonus": 3
-  },
-  {
-   "id": "youtube_frc_uploads_playlist",
-   "name": "YouTube: FRC channel, all-uploads playlist",
-   "type": "feed",
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UUHA7zyPRS3VPDvl4ehss-zw",
-   "item_bonus": 5
-  },
-  {
-   "id": "first_kit_of_parts_page",
-   "name": "FIRST Kit of Parts page (Season Specific box size and weight)",
-   "type": "page",
-   "url": "https://www.firstinspires.org/resources/library/frc/kit-of-parts",
-   "include_regex": "season specific|box|weight|size|dimension|scoring|biocore|kickoff|checklist|\\[link\\]|lb|inch|in\\.",
-   "weight": 10,
-   "change_bonus": 35
-  },
-  {
-   "id": "first_season_materials_page",
-   "name": "FIRST Season Materials page (game manual and documents)",
-   "type": "page",
-   "url": "https://www.firstinspires.org/resources/library/frc/season-materials",
-   "include_regex": "biocore|manual|2027|scoring|field|\\[link\\]|kickoff|encrypt",
-   "weight": 10,
-   "change_bonus": 35
-  },
-  {
-   "id": "first_playing_field_page",
-   "name": "FIRST Playing Field page (field drawings)",
-   "type": "page",
-   "url": "https://www.firstinspires.org/resources/library/frc/playing-field",
-   "include_regex": "biocore|2027|scoring|field|\\[link\\]|drawing|cad",
-   "weight": 10,
-   "change_bonus": 35
-  },
-  {
-   "id": "first_game_and_season_page",
-   "name": "FIRST Game and Season page",
-   "type": "page",
-   "url": "https://www.firstinspires.org/programs/frc/game-and-season",
-   "include_regex": "biocore|canopy|scoring|kickoff|\\[link\\]|game|hint|teaser",
-   "weight": 6,
-   "change_bonus": 25
-  },
-  {
-   "id": "first_team_blast_page",
-   "name": "FIRST Team Blast archive (emails to teams)",
-   "type": "page",
-   "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive",
-   "include_regex": "2026|2027|blast|\\[link\\]|biocore|kickoff|scoring",
-   "weight": 4,
-   "change_bonus": 15
-  },
-  {
-   "id": "importkey_companies",
-   "name": "ImportKey: import records of AndyMark and its known suppliers",
-   "type": "importkey",
-   "weight": 10,
-   "companies": [
+  "sources": [
     {
-     "slug": "andymark-inc",
-     "role": "consignee",
-     "note": "AndyMark's own page. Its records stop at Feb 2026. A new record here means the name is public again."
+      "id": "andymark_am5901_product",
+      "name": "AndyMark am-5901 product data (weight, images, text, variants)",
+      "type": "json",
+      "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order.json",
+      "ignore_keys": [
+        "updated_at"
+      ],
+      "weight": 20,
+      "change_bonus": 60
     },
     {
-     "slug": "macro-giant-enterprises-co-ltd",
-     "role": "supplier",
-     "note": "Made the 2026 FUEL ball. A new shipment month here in 2026 is a strong signal."
+      "id": "andymark_am5901_page",
+      "name": "AndyMark am-5901 product page (visible text and image links)",
+      "type": "page",
+      "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order",
+      "include_regex": "biocore|scoring|am-5901|kickoff|pre-order|weight|dimension|\\[img\\].*(am-59|biocore)|ship|field|kit of parts|documentation|\\.pdf|\\.step|cad",
+      "exclude_regex": "^\\[meta (og|twitter):|cart|newsletter|cookie",
+      "extract": {
+        "og_image": "<meta property=\"og:image\" content=\"([^\"]+)\""
+      },
+      "weight": 10,
+      "change_bonus": 30
     },
     {
-     "slug": "k-k-intelligent-technology-inc",
-     "role": "supplier",
-     "note": "Past AndyMark supplier in Taipei."
+      "id": "andymark_am5901_image",
+      "name": "AndyMark am-5901 product image file",
+      "type": "file",
+      "url": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-5901.jpg",
+      "weight": 20
     },
     {
-     "slug": "hubei-dongmei-industry-co-ltd",
-     "role": "supplier",
-     "note": "Past supplier. AndyMark is its only listed US buyer."
+      "id": "andymark_catalog",
+      "name": "AndyMark full catalog (new products, and changes to BIOCORE / game-piece products)",
+      "type": "shopify_catalog",
+      "base": "https://andymark.com",
+      "flag_regex": "biocore|canopy|am-5901|2027 FIRST|scoring element|game piece|pre-?order|kickoff"
     },
     {
-     "slug": "ningbo-gaosheng-mechanical-electri",
-     "role": "supplier",
-     "note": "Past supplier. AndyMark is its only listed US buyer."
+      "id": "andymark_sitemap",
+      "name": "AndyMark sitemap (new pages and collections)",
+      "type": "sitemap",
+      "url": "https://andymark.com/sitemap.xml",
+      "child_regex": "pages|collections|blogs|agentic",
+      "flag_regex": "biocore|canopy|2027|scoring|game-piece|field"
     },
     {
-     "slug": "fu-sheng-optical-industry-co-ltd",
-     "role": "supplier",
-     "note": "Past supplier."
+      "id": "andymark_biocore_collection",
+      "name": "AndyMark BIOCORE collection (product list)",
+      "type": "json",
+      "url": "https://andymark.com/collections/2027-first%C2%AE-robotics-competition-season-biocore%E2%84%A2/products.json?limit=250",
+      "ignore_keys": [
+        "updated_at",
+        "body_html"
+      ],
+      "weight": 10,
+      "change_bonus": 30
     },
     {
-     "slug": "rainbow-hardware-co-ltd",
-     "role": "supplier",
-     "note": "Past supplier."
+      "id": "first_blog_rss",
+      "name": "FIRST community blog (RSS)",
+      "type": "feed",
+      "url": "https://www.firstinspires.org/community-blog/rss.xml",
+      "item_bonus": 5
     },
     {
-     "slug": "seven-shield-ltd",
-     "role": "supplier",
-     "note": "Past supplier."
+      "id": "youtube_frc_channel",
+      "name": "YouTube: FIRST Robotics Competition channel",
+      "type": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHA7zyPRS3VPDvl4ehss-zw",
+      "item_bonus": 5
     },
     {
-     "slug": "for-inspiration-recognition-of-science",
-     "role": "consignee",
-     "note": "FIRST as a buyer."
+      "id": "cd_search",
+      "name": "Chief Delphi searches",
+      "type": "discourse_search",
+      "base": "https://www.chiefdelphi.com",
+      "queries": [
+        "am-5901",
+        "biocore scoring element",
+        "biocore shipped",
+        "biocore fedex tracking",
+        "package details scoring element",
+        "macrogiant",
+        "macro giant",
+        "importyeti",
+        "bill of lading",
+        "official scorer",
+        "season specific box",
+        "game piece leak 2027"
+      ]
     },
     {
-     "slug": "for-inspiration-and-recognition-of",
-     "role": "consignee",
-     "note": "FIRST as a buyer (second spelling)."
+      "id": "cd_topic_predictions",
+      "name": "Chief Delphi: 2027 Game Predictions BIOCORE",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 519808,
+      "min_score": 14,
+      "max_posts_per_run": 600
     },
     {
-     "slug": "gopher-sport",
-     "role": "consignee",
-     "note": "Supplied the 2024 NOTE. A possible middle company."
+      "id": "cd_topic_preorders",
+      "name": "Chief Delphi: [FRC Blog] Pre-Orders for 2027 Scoring Elements",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 521731,
+      "min_score": 8,
+      "max_posts_per_run": 600
     },
     {
-     "slug": "asf-global-llc",
-     "role": "forwarder",
-     "note": "Forwarder on the 2026 FUEL house bills."
+      "id": "first_frc_blog_rss",
+      "name": "FIRST blog, FRC topic (RSS)",
+      "type": "feed",
+      "url": "https://www.firstinspires.org/community-blog/topic/frc/rss.xml",
+      "item_bonus": 8
+    },
+    {
+      "id": "youtube_first_channel",
+      "name": "YouTube: FIRST main channel",
+      "type": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyJqS0n0h5f3yeYxEADZuvQ",
+      "item_bonus": 3
+    },
+    {
+      "id": "youtube_frc_uploads_playlist",
+      "name": "YouTube: FRC channel, all-uploads playlist",
+      "type": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UUHA7zyPRS3VPDvl4ehss-zw",
+      "item_bonus": 5
+    },
+    {
+      "id": "first_kit_of_parts_page",
+      "name": "FIRST Kit of Parts page (Season Specific box size and weight)",
+      "type": "page",
+      "url": "https://www.firstinspires.org/resources/library/frc/kit-of-parts",
+      "include_regex": "season specific|box|weight|size|dimension|scoring|biocore|kickoff|checklist|\\[link\\]|lb|inch|in\\.",
+      "weight": 10,
+      "change_bonus": 35
+    },
+    {
+      "id": "first_season_materials_page",
+      "name": "FIRST Season Materials page (game manual and documents)",
+      "type": "page",
+      "url": "https://www.firstinspires.org/resources/library/frc/season-materials",
+      "include_regex": "biocore|manual|2027|scoring|field|\\[link\\]|kickoff|encrypt",
+      "weight": 10,
+      "change_bonus": 35
+    },
+    {
+      "id": "first_playing_field_page",
+      "name": "FIRST Playing Field page (field drawings)",
+      "type": "page",
+      "url": "https://www.firstinspires.org/resources/library/frc/playing-field",
+      "include_regex": "biocore|2027|scoring|field|\\[link\\]|drawing|cad",
+      "weight": 10,
+      "change_bonus": 35
+    },
+    {
+      "id": "first_game_and_season_page",
+      "name": "FIRST Game and Season page",
+      "type": "page",
+      "url": "https://www.firstinspires.org/programs/frc/game-and-season",
+      "include_regex": "biocore|canopy|scoring|kickoff|\\[link\\]|game|hint|teaser",
+      "weight": 6,
+      "change_bonus": 25
+    },
+    {
+      "id": "first_team_blast_page",
+      "name": "FIRST Team Blast archive (emails to teams)",
+      "type": "page",
+      "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive",
+      "include_regex": "2026|2027|blast|\\[link\\]|biocore|kickoff|scoring",
+      "weight": 4,
+      "change_bonus": 15
+    },
+    {
+      "id": "importkey_companies",
+      "name": "ImportKey: import records of AndyMark and its known suppliers",
+      "type": "importkey",
+      "weight": 10,
+      "companies": [
+        {
+          "slug": "andymark-inc",
+          "role": "consignee",
+          "note": "AndyMark's own page. Its records stop at Feb 2026. A new record here means the name is public again."
+        },
+        {
+          "slug": "macro-giant-enterprises-co-ltd",
+          "role": "supplier",
+          "note": "Made the 2026 FUEL ball. A new shipment month here in 2026 is a strong signal."
+        },
+        {
+          "slug": "k-k-intelligent-technology-inc",
+          "role": "supplier",
+          "note": "Past AndyMark supplier in Taipei."
+        },
+        {
+          "slug": "hubei-dongmei-industry-co-ltd",
+          "role": "supplier",
+          "note": "Past supplier. AndyMark is its only listed US buyer."
+        },
+        {
+          "slug": "ningbo-gaosheng-mechanical-electri",
+          "role": "supplier",
+          "note": "Past supplier. AndyMark is its only listed US buyer."
+        },
+        {
+          "slug": "fu-sheng-optical-industry-co-ltd",
+          "role": "supplier",
+          "note": "Past supplier."
+        },
+        {
+          "slug": "rainbow-hardware-co-ltd",
+          "role": "supplier",
+          "note": "Past supplier."
+        },
+        {
+          "slug": "seven-shield-ltd",
+          "role": "supplier",
+          "note": "Past supplier."
+        },
+        {
+          "slug": "for-inspiration-recognition-of-science",
+          "role": "consignee",
+          "note": "FIRST as a buyer."
+        },
+        {
+          "slug": "for-inspiration-and-recognition-of",
+          "role": "consignee",
+          "note": "FIRST as a buyer (second spelling)."
+        },
+        {
+          "slug": "gopher-sport",
+          "role": "consignee",
+          "note": "Supplied the 2024 NOTE. A possible middle company."
+        },
+        {
+          "slug": "asf-global-llc",
+          "role": "forwarder",
+          "note": "Forwarder on the 2026 FUEL house bills."
+        },
+        {
+          "slug": "international-freight-services",
+          "role": "forwarder",
+          "note": "IFS Taipei, origin agent of AndyMark. Its master bills to ASF GLOBAL LLC stay public and keep AndyMark part numbers (example KK-AM2499). A new row to ASF GLOBAL is the best signal. Look for AM-5901, AM5901, KK-AM59, BIOCORE."
+        },
+        {
+          "slug": "international-freight-services-taiw",
+          "role": "forwarder",
+          "note": "Second IFS page (CXNC and OOCL lane). Low chance. Look for ASF GLOBAL or an AM- number."
+        },
+        {
+          "slug": "macro-giant-enterprises",
+          "role": "supplier",
+          "note": "Second Macro Giant page. It holds the FIRST lot of 2025-11-12. A new row to FIRST or to the Buena Park entity is a strong signal."
+        },
+        {
+          "slug": "first-law",
+          "role": "consignee",
+          "note": "FIRST alias at the Law Logistics address in Merrimack NH. FIRST's name is not hidden."
+        },
+        {
+          "slug": "for-inspiration-recognition-of-db",
+          "role": "consignee",
+          "note": "FIRST alias."
+        },
+        {
+          "slug": "asf-asia-shanghai-limited-ningbo",
+          "role": "forwarder",
+          "note": "ASF origin office in Ningbo (China lane; one FUEL lot came from Ningbo). Low chance."
+        },
+        {
+          "slug": "cosmic-express-corp",
+          "role": "forwarder",
+          "note": "Second US partner of IFS Taipei. Low chance."
+        },
+        {
+          "slug": "build-ray-enterprise-co-ltd",
+          "role": "supplier",
+          "note": "Taiwan maker with a hidden-buyer record of 2026-11-17 (Kaohsiung to Los Angeles)."
+        },
+        {
+          "slug": "kyvas-international-co-ltd",
+          "role": "supplier",
+          "note": "Taiwan sports foam trader (Flaghouse source)."
+        }
+      ]
+    },
+    {
+      "id": "cd_topic_526167",
+      "name": "Chief Delphi: 2027 thread 526167",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 526167,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_523670",
+      "name": "Chief Delphi: Official Scorer role missing from 2027 volunteer roles",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 523670,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_524211",
+      "name": "Chief Delphi: 2027 thread 524211 (AndyMark staff weights)",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 524211,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_526118",
+      "name": "Chief Delphi: 2027 thread 526118",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 526118,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_523645",
+      "name": "Chief Delphi: FIRST Scoring Element Process Reflection",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 523645,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_526822",
+      "name": "Chief Delphi: 2027 thread 526822",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 526822,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_525009",
+      "name": "Chief Delphi: 2027 thread 525009",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 525009,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_526343",
+      "name": "Chief Delphi: 2027 thread 526343",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 526343,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_523601",
+      "name": "Chief Delphi: WCP vendor release thread",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 523601,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_topic_524510",
+      "name": "Chief Delphi: TTB vendor release thread",
+      "type": "discourse_topic",
+      "base": "https://www.chiefdelphi.com",
+      "topic_id": 524510,
+      "min_score": 14,
+      "max_posts_per_run": 300
+    },
+    {
+      "id": "cd_new_topics",
+      "name": "Chief Delphi: new topics and Rumor Mill",
+      "type": "discourse_latest",
+      "base": "https://www.chiefdelphi.com",
+      "paths": [
+        "/latest.json?order=created",
+        "/c/first/rumor-mill/21.json"
+      ]
+    },
+    {
+      "id": "giga_robotics_mx",
+      "name": "Giga Robotics (Mexico distributor) am-5901 listing",
+      "type": "page",
+      "url": "https://www.gigarobotics.mx/product-page/am-5901",
+      "include_regex": "am-5901|biocore|peso|weight|kg|\\[img\\]|MXN|\\$|dimension|descrip",
+      "weight": 10,
+      "change_bonus": 35
+    },
+    {
+      "id": "vessel_watch",
+      "name": "Ships of the Kaohsiung to Los Angeles service that carried the 2026 game piece",
+      "type": "vessels",
+      "url": "https://www.vesselfinder.com/vessels/details/9337468",
+      "weight": 5,
+      "vessels": [
+        {
+          "name": "YM UPWARD",
+          "imo": 9337468,
+          "note": "Carried the 2026-02-03 batch (bill ASFNIFS2601030). Likely vessel of the first 2026 batch (arrival 2025-10-29)."
+        },
+        {
+          "name": "YM UNIFORMITY",
+          "imo": 9462691,
+          "note": "Carried the 2026-01-24 batch (bill ASFNIFS2601007)."
+        },
+        {
+          "name": "YM UTILITY",
+          "imo": 9337470,
+          "note": "Carried the 2026-01-02 batch (bill ASFNIFS2512030)."
+        },
+        {
+          "name": "YM UNIFORM",
+          "imo": 9337482,
+          "note": "Carried the 2025-12-20 batch (bill ASFNIFS2511076)."
+        },
+        {
+          "name": "YM UPSURGENCE",
+          "imo": 9462720,
+          "note": "Carried a November 2025 batch (bill ASFNIFS2511032)."
+        },
+        {
+          "name": "YM UBIQUITY",
+          "imo": 9462706,
+          "note": "Sister ship. Not seen in the 2026 records."
+        },
+        {
+          "name": "YM UNANIMITY",
+          "imo": 9462718,
+          "note": "Sister ship. Not seen in the 2026 records."
+        },
+        {
+          "name": "YM UNICORN",
+          "imo": 9462732,
+          "note": "Sister ship. Not seen in the 2026 records."
+        }
+      ]
+    },
+    {
+      "id": "manual_importinfo_andymark",
+      "name": "ImportInfo page of AndyMark (shows vessel name and both bill numbers)",
+      "manual_url": "https://www.importinfo.com/andymark-inc",
+      "why": "The site shows a captcha to scripts.",
+      "manual_steps": "Open the page. Read the line 'Most Recent Shipment on File' (2026-09-12 at the last read) and the row 'Kaohsiung China (Taiwan)' in 'Top Foreign Ports' (most recent 2026-02-04 at the last read). If the Kaohsiung date is newer, a new Taiwan shipment to AndyMark is on file. Copy the visible table rows into a CSV file in data/manual/. A search snippet says that rows exist up to 2026-09-12 (one ROUNDBALL row with an estimated arrival of 2026-08-04). This is not verified. Read the description and marks of each row from August to December 2026.",
+      "type": "manual"
+    },
+    {
+      "id": "manual_importyeti",
+      "name": "ImportYeti pages of AndyMark and Macro Giant",
+      "manual_url": "https://www.importyeti.com/company/andymark",
+      "why": "The site blocks scripts (HTTP 403).",
+      "manual_steps": "Open https://www.importyeti.com/supplier/international-freight-services in a browser. In the customer list, open ASF Global. Read each bill from July 2026 to today (6 bills are not seen yet: 4 in Q3, 2 in Q4). Record the date, description, master bill number (ONEYTPEG...), weight and container count. Look for AM-5901, AM5901, ANDYMARK ITEM, KK-AM59, BIOCORE, SCORING ELEMENT, FRC, or one product word with a size in mm. Then open https://www.importyeti.com/company/andymark and https://www.importyeti.com/supplier/macro-giant-enterprises and record each row after 2026-02-03.",
+      "type": "manual"
+    },
+    {
+      "id": "manual_importgenius",
+      "name": "ImportGenius search for the product words",
+      "manual_url": "https://www.importgenius.com/importers/andymark-inc",
+      "why": "Search needs a login.",
+      "manual_steps": "With an account, search product text and marks, US imports, 2026-06-01 to today, for each of: AM-5901 ; AM5901 ; \"ANDYMARK ITEM\" ; BIOCORE ; \"SCORING ELEMENT\" ; KK-AM59 ; ROUNDBALL. Then filter: consignee ASF GLOBAL with shipper INTERNATIONAL FREIGHT SERVICES. Also read the 5 newest rows of https://www.importgenius.com/suppliers/international-freight-services and of the name variants that end in -tai and -taiwa.",
+      "type": "manual"
+    },
+    {
+      "id": "manual_taiwan_customs",
+      "name": "Taiwan customs export statistics",
+      "manual_url": "https://portal.sw.nat.gov.tw/APGA/GA30E",
+      "why": "The portal uses a form with a session. A script cannot read it without a browser.",
+      "manual_steps": "Select exports to the United States, codes 9503, 9506.62, 9506.99, 3926.90, months 2026-07 to 2026-12. Compare each month with the same month of 2025 (the 2026 FUEL shipped October 2025 to January 2026, about 9.9 t per shipment).",
+      "type": "manual"
+    },
+    {
+      "id": "manual_studica",
+      "name": "Studica Canada listing of the BIOCORE scoring element",
+      "manual_url": "https://www.studica.ca/",
+      "why": "The site blocks scripts (HTTP 403).",
+      "manual_steps": "Search for am-5901 or BIOCORE. Record the weight, dimensions, pictures and price.",
+      "type": "manual"
+    },
+    {
+      "id": "manual_andymark_cart",
+      "name": "AndyMark cart shipping estimate",
+      "manual_url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order",
+      "why": "The AndyMark agents.md file does not let scripts use the cart.",
+      "manual_steps": "Put 1, 2, 3 and 5 partial field sets in the cart. Record the shipping price of each quantity to your ZIP code. A price step shows the box size and weight.",
+      "type": "manual"
+    },
+    {
+      "id": "manual_cbp_foia",
+      "name": "CBP FOIA request",
+      "manual_url": "https://www.foia.gov/agency-search.html?id=33a1c54c-5548-4917-9575-bbf66fb4b524&type=component",
+      "why": "A person must file the request with their name and email address.",
+      "manual_steps": "Use the ready text in FOIA_REQUEST_DRAFTS.md.",
+      "type": "manual"
+    },
+    {
+      "id": "manual_vessel_manifest",
+      "name": "Import records of the ships in the vessel watch",
+      "manual_url": "https://www.importinfo.com/vessels",
+      "why": "Vessel pages of the record sites show a captcha or need a login.",
+      "manual_steps": "When data/VESSELS.md shows that a ship arrived in Los Angeles, wait 4 to 7 days. Then search the record site for the ship name and the house bill prefix ASFNIFS, origin Kaohsiung. Copy the rows into data/manual/.",
+      "type": "manual"
+    },
+    {
+      "id": "manual_panjiva",
+      "type": "manual",
+      "name": "Panjiva search of marks and notify party",
+      "manual_url": "https://panjiva.com/Buyers-Of?q=am-5901",
+      "why": "Search needs a login.",
+      "manual_steps": "Search shipments with Marks or Description that contain AM-5901, AM5901 or ANDYMARK, date from 2026-06-01. Then filter Notify Party that contains '1900 E NORTH' or 'KOKOMO' with consignee ASF GLOBAL. The hidden house bills can keep the notify party address."
+    },
+    {
+      "id": "manual_seair_volza",
+      "type": "manual",
+      "name": "Seair and Volza product pages (text search of US bills)",
+      "manual_url": "https://www.seair.co.in/us-import/product-ftc-soft-tiles.aspx",
+      "why": "The sites show a Cloudflare check to scripts.",
+      "manual_steps": "First open the control page product-ftc-soft-tiles.aspx. It must show the bill of 2026-11-05 with KK-AM2499. If the control works, open product-am-5901.aspx, product-andymark.aspx and product-biocore.aspx on the same site. On Volza use /p/am-5901/import/import-in-united-states/."
+    },
+    {
+      "id": "manual_usimportdata",
+      "type": "manual",
+      "name": "usimportdata.com and tradedata.pro keyword search",
+      "manual_url": "https://www.usimportdata.com",
+      "why": "The robots.txt of these sites does not let AI agents in. A person can use them.",
+      "manual_steps": "Search for AM-5901, ANDYMARK ITEM and BIOCORE, June to December 2026."
     }
-   ]
-  },
-  {
-   "id": "cd_topic_526167",
-   "name": "Chief Delphi: 2027 thread 526167",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 526167,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_523670",
-   "name": "Chief Delphi: Official Scorer role missing from 2027 volunteer roles",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 523670,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_524211",
-   "name": "Chief Delphi: 2027 thread 524211 (AndyMark staff weights)",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 524211,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_526118",
-   "name": "Chief Delphi: 2027 thread 526118",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 526118,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_523645",
-   "name": "Chief Delphi: FIRST Scoring Element Process Reflection",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 523645,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_526822",
-   "name": "Chief Delphi: 2027 thread 526822",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 526822,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_525009",
-   "name": "Chief Delphi: 2027 thread 525009",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 525009,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_526343",
-   "name": "Chief Delphi: 2027 thread 526343",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 526343,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_523601",
-   "name": "Chief Delphi: WCP vendor release thread",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 523601,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_topic_524510",
-   "name": "Chief Delphi: TTB vendor release thread",
-   "type": "discourse_topic",
-   "base": "https://www.chiefdelphi.com",
-   "topic_id": 524510,
-   "min_score": 14,
-   "max_posts_per_run": 300
-  },
-  {
-   "id": "cd_new_topics",
-   "name": "Chief Delphi: new topics and Rumor Mill",
-   "type": "discourse_latest",
-   "base": "https://www.chiefdelphi.com",
-   "paths": [
-    "/latest.json?order=created",
-    "/c/first/rumor-mill/21.json"
-   ]
-  },
-  {
-   "id": "giga_robotics_mx",
-   "name": "Giga Robotics (Mexico distributor) am-5901 listing",
-   "type": "page",
-   "url": "https://www.gigarobotics.mx/product-page/am-5901",
-   "include_regex": "am-5901|biocore|peso|weight|kg|\\[img\\]|MXN|\\$|dimension|descrip",
-   "weight": 10,
-   "change_bonus": 35
-  },
-  {
-   "id": "vessel_watch",
-   "name": "Ships of the Kaohsiung to Los Angeles service that carried the 2026 game piece",
-   "type": "vessels",
-   "url": "https://www.vesselfinder.com/vessels/details/9337468",
-   "weight": 5,
-   "vessels": [
-    {
-     "name": "YM UPWARD",
-     "imo": 9337468,
-     "note": "Carried the 2026-02-03 batch (bill ASFNIFS2601030). Likely vessel of the first 2026 batch (arrival 2025-10-29)."
-    },
-    {
-     "name": "YM UNIFORMITY",
-     "imo": 9462691,
-     "note": "Carried the 2026-01-24 batch (bill ASFNIFS2601007)."
-    },
-    {
-     "name": "YM UTILITY",
-     "imo": 9337470,
-     "note": "Carried the 2026-01-02 batch (bill ASFNIFS2512030)."
-    },
-    {
-     "name": "YM UNIFORM",
-     "imo": 9337482,
-     "note": "Carried the 2025-12-20 batch (bill ASFNIFS2511076)."
-    },
-    {
-     "name": "YM UPSURGENCE",
-     "imo": 9462720,
-     "note": "Carried a November 2025 batch (bill ASFNIFS2511032)."
-    },
-    {
-     "name": "YM UBIQUITY",
-     "imo": 9462706,
-     "note": "Sister ship. Not seen in the 2026 records."
-    },
-    {
-     "name": "YM UNANIMITY",
-     "imo": 9462718,
-     "note": "Sister ship. Not seen in the 2026 records."
-    },
-    {
-     "name": "YM UNICORN",
-     "imo": 9462732,
-     "note": "Sister ship. Not seen in the 2026 records."
-    }
-   ]
-  },
-  {
-   "id": "manual_importinfo_andymark",
-   "name": "ImportInfo page of AndyMark (shows vessel name and both bill numbers)",
-   "manual_url": "https://www.importinfo.com/andymark-inc",
-   "why": "The site shows a captcha to scripts.",
-   "manual_steps": "Open the page. Read the line 'Most Recent Shipment on File' (2026-09-12 at the last read) and the row 'Kaohsiung China (Taiwan)' in 'Top Foreign Ports' (most recent 2026-02-04 at the last read). If the Kaohsiung date is newer, a new Taiwan shipment to AndyMark is on file. Copy the visible table rows into a CSV file in data/manual/.",
-   "type": "manual"
-  },
-  {
-   "id": "manual_importyeti",
-   "name": "ImportYeti pages of AndyMark and Macro Giant",
-   "manual_url": "https://www.importyeti.com/company/andymark",
-   "why": "The site blocks scripts (HTTP 403).",
-   "manual_steps": "Open https://www.importyeti.com/company/andymark and https://www.importyeti.com/supplier/macro-giant-enterprises. Look for shipments with an arrival date after 2026-06-01. Copy the rows into a CSV file in data/manual/.",
-   "type": "manual"
-  },
-  {
-   "id": "manual_importgenius",
-   "name": "ImportGenius search for the product words",
-   "manual_url": "https://www.importgenius.com/importers/andymark-inc",
-   "why": "Search needs a login.",
-   "manual_steps": "Search the product text for: BIOCORE, am-5901, ROUNDBALL, FOAM BALL, PU FOAM, with Kaohsiung as the origin and Los Angeles as the US port, arrival after 2026-06-01.",
-   "type": "manual"
-  },
-  {
-   "id": "manual_taiwan_customs",
-   "name": "Taiwan customs export statistics",
-   "manual_url": "https://portal.sw.nat.gov.tw/APGA/GA30E",
-   "why": "The portal uses a form with a session. A script cannot read it without a browser.",
-   "manual_steps": "Select exports to the United States, codes 9503, 9506.62, 9506.99, 3926.90, months 2026-07 to 2026-12. Compare each month with the same month of 2025 (the 2026 FUEL shipped October 2025 to January 2026, about 9.9 t per shipment).",
-   "type": "manual"
-  },
-  {
-   "id": "manual_studica",
-   "name": "Studica Canada listing of the BIOCORE scoring element",
-   "manual_url": "https://www.studica.ca/",
-   "why": "The site blocks scripts (HTTP 403).",
-   "manual_steps": "Search for am-5901 or BIOCORE. Record the weight, dimensions, pictures and price.",
-   "type": "manual"
-  },
-  {
-   "id": "manual_andymark_cart",
-   "name": "AndyMark cart shipping estimate",
-   "manual_url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order",
-   "why": "The AndyMark agents.md file does not let scripts use the cart.",
-   "manual_steps": "Put 1, 2, 3 and 5 partial field sets in the cart. Record the shipping price of each quantity to your ZIP code. A price step shows the box size and weight.",
-   "type": "manual"
-  },
-  {
-   "id": "manual_cbp_foia",
-   "name": "CBP FOIA request",
-   "manual_url": "https://www.foia.gov/agency-search.html?id=33a1c54c-5548-4917-9575-bbf66fb4b524&type=component",
-   "why": "A person must file the request with their name and email address.",
-   "manual_steps": "Use the ready text in FOIA_REQUEST_DRAFTS.md.",
-   "type": "manual"
-  },
-  {
-   "id": "manual_vessel_manifest",
-   "name": "Import records of the ships in the vessel watch",
-   "manual_url": "https://www.importinfo.com/vessels",
-   "why": "Vessel pages of the record sites show a captcha or need a login.",
-   "manual_steps": "When data/VESSELS.md shows that a ship arrived in Los Angeles, wait 4 to 7 days. Then search the record site for the ship name and the house bill prefix ASFNIFS, origin Kaohsiung. Copy the rows into data/manual/.",
-   "type": "manual"
-  }
- ]
+  ]
 }

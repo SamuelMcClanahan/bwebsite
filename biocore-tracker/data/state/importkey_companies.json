@@ -78,6 +78,31 @@
     "df639fd11149a503"
    ]
   },
+  "asf-asia-shanghai-limited-ningbo": {
+   "chart": {
+    "Apr 2026": "72",
+    "Aug 2026": "43",
+    "Dec 2025": "132",
+    "Dec 2026": "34",
+    "Feb 2026": "134",
+    "Jan 2026": "150",
+    "Jul 2026": "19",
+    "Jun 2026": "69",
+    "Mar 2026": "119",
+    "May 2026": "139",
+    "Nov 2026": "48",
+    "Oct 2026": "30",
+    "Sep 2026": "80"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "6a3accf033396c8d",
+    "d440f47c25bbb553",
+    "d9728784f8b6c804",
+    "ef120e30028641ab"
+   ]
+  },
   "asf-global-llc": {
    "chart": {
     "Apr 2026": "975",
@@ -104,6 +129,54 @@
     "7d8b21a20efa557b"
    ]
   },
+  "build-ray-enterprise-co-ltd": {
+   "chart": {
+    "Jul 2026": "1",
+    "Nov 2026": "1"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "66aedf35c0c94d18",
+    "dfb8f0585f2e5144"
+   ]
+  },
+  "cosmic-express-corp": {
+   "chart": {
+    "Apr 2026": "60",
+    "Aug 2026": "55",
+    "Dec 2025": "34",
+    "Dec 2026": "21",
+    "Feb 2026": "29",
+    "Jan 2026": "45",
+    "Jul 2026": "55",
+    "Jun 2026": "58",
+    "Mar 2026": "53",
+    "May 2026": "30",
+    "Nov 2026": "44",
+    "Oct 2026": "58",
+    "Sep 2026": "49"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "374b9324b14ea451",
+    "7d99d11bc2240ff2",
+    "921235aaff3428ed",
+    "ac6d97c0449a53ec",
+    "b5c6a8dc9f8c99ec"
+   ]
+  },
+  "first-law": {
+   "chart": {
+    "Oct 2022": "2"
+   },
+   "init": true,
+   "last_month": "Oct 2022",
+   "seen": [
+    "44805249ebbf1092"
+   ]
+  },
   "for-inspiration-and-recognition-of": {
    "chart": {
     "Nov 2026": "1"
@@ -112,6 +185,18 @@
    "last_month": "Nov 2026",
    "seen": [
     "bba6b2bbf4cf5fda"
+   ]
+  },
+  "for-inspiration-recognition-of-db": {
+   "chart": {
+    "Dec 2023": "1",
+    "Nov 2024": "3"
+   },
+   "init": true,
+   "last_month": "Nov 2024",
+   "seen": [
+    "394c060635921ce3",
+    "dbab004a9131e5c9"
    ]
   },
   "for-inspiration-recognition-of-science": {
@@ -186,6 +271,57 @@
     "960846db52fab8f2"
    ]
   },
+  "international-freight-services": {
+   "chart": {
+    "Apr 2026": "4",
+    "Aug 2026": "2",
+    "Dec 2025": "12",
+    "Dec 2026": "2",
+    "Feb 2026": "7",
+    "Jan 2026": "13",
+    "Jul 2026": "4",
+    "Jun 2026": "3",
+    "Mar 2026": "2",
+    "May 2026": "2",
+    "Nov 2026": "4",
+    "Oct 2026": "7",
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "02681150abc0d1d6",
+    "2f87c8999e133c03",
+    "32f11585d32654f4",
+    "53dfa785c4b88b0f",
+    "99c2880ecc497055"
+   ]
+  },
+  "international-freight-services-taiw": {
+   "chart": {
+    "Apr 2026": "48",
+    "Aug 2026": "32",
+    "Dec 2025": "48",
+    "Feb 2026": "41",
+    "Jan 2026": "26",
+    "Jul 2026": "43",
+    "Jun 2026": "32",
+    "Mar 2026": "30",
+    "May 2026": "35",
+    "Nov 2026": "18",
+    "Oct 2026": "39",
+    "Sep 2026": "60"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "172b97533249c336",
+    "1e7921ef5573aca2",
+    "802606c0b03a20c9",
+    "e3ba3eb4eccfd81b",
+    "fa2a30c91fb90b4a"
+   ]
+  },
   "k-k-intelligent-technology-inc": {
    "chart": {
     "Jun 2026": "1",
@@ -196,6 +332,42 @@
    "seen": [
     "0c7830a28067878b",
     "e4f475fbd7c7be68"
+   ]
+  },
+  "kyvas-international-co-ltd": {
+   "chart": {
+    "Apr 2026": "4",
+    "Aug 2026": "2",
+    "Dec 2025": "2",
+    "Feb 2026": "7",
+    "Jan 2026": "6",
+    "Jul 2026": "1",
+    "Jun 2026": "5",
+    "Mar 2026": "10",
+    "May 2026": "3",
+    "Nov 2026": "2",
+    "Oct 2026": "2",
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "468fb400eb7719f2",
+    "96bd13385b351d8e",
+    "9b14716e87e758ce",
+    "a5be07f0abe1502d",
+    "ed23cfefd375a963"
+   ]
+  },
+  "macro-giant-enterprises": {
+   "chart": {
+    "Nov 2025": "4"
+   },
+   "init": true,
+   "last_month": "Nov 2025",
+   "seen": [
+    "4692a7c0a4d4c27b",
+    "4f9ca67f18f55f98"
    ]
   },
   "macro-giant-enterprises-co-ltd": {
@@ -294,5 +466,5 @@
    ]
   }
  },
- "last_ok": "2026-12-08T20:18:52Z"
+ "last_ok": "2026-12-08T21:31:36Z"
 }

@@ -116,6 +116,8 @@ def score(rec: dict, prof: dict) -> dict:
         if hidden:
             am += 10
             why.append("AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)")
+        elif any(f in cons for f in prof["forwarders"]):
+            why.append("AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)")
         elif cons:
             am -= 45
             why.append(f"AM -45: the record names a different buyer ({rec.get('consignee')})")
@@ -125,7 +127,7 @@ def score(rec: dict, prof: dict) -> dict:
                 why.append(f"AM +{info['points']}: supplier is a known AndyMark supplier ({name})")
                 break
         for name, pts in prof["forwarders"].items():
-            if name in notify or name in cons:
+            if name in notify or name in cons or name in ship:
                 am += pts
                 why.append(f"AM +{pts}: forwarder is one that AndyMark used ({name})")
         for w, pts in _find(prof["desc_andymark"], alltext):

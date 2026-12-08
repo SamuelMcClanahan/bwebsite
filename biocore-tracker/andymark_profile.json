@@ -1,253 +1,260 @@
 {
- "_about": "The AndyMark shipping pattern. correlate.py compares each shipment record with this pattern. Edit the lists when you learn a new fact.",
- "window": {
-  "start": "2026-06-01",
-  "end": "2027-02-28"
- },
- "consignee_names": [
-  "andymark",
-  "andy mark"
- ],
- "hidden_markers": [
-  "",
-  "unknown",
-  "unknown customer",
-  "not available",
-  "n/a",
-  "na",
-  "confidential",
-  "undisclosed",
-  "unavailable",
-  "to order",
-  "to the order",
-  "to order of shipper",
-  "order",
-  "no record",
-  "no records",
-  "none",
-  "-",
-  "--",
-  "n a",
-  "no data",
-  "not disclosed",
-  "blank"
- ],
- "suppliers": {
-  "macro giant": {
-   "points": 45,
-   "game_piece": 35,
-   "note": "Tainan, Taiwan. Sent the 2026 FUEL ball to AndyMark (description ROUNDBALL, Kaohsiung to Los Angeles, Nov 2025 to Feb 2026)."
+  "_about": "The AndyMark shipping pattern. correlate.py compares each shipment record with this pattern. Edit the lists when you learn a new fact.",
+  "window": {
+    "start": "2026-06-01",
+    "end": "2027-02-28"
   },
-  "k k intelligent technology": {
-   "points": 15,
-   "game_piece": 0,
-   "note": "Taipei. Past AndyMark supplier (electronics kits)."
-  },
-  "ningbo demy": {
-   "points": 15,
-   "game_piece": -20,
-   "note": "Bearings."
-  },
-  "hubei dongmei": {
-   "points": 25,
-   "game_piece": -10,
-   "note": "Past supplier, AndyMark is its only listed US buyer."
-  },
-  "ningbo gaosheng": {
-   "points": 25,
-   "game_piece": -20,
-   "note": "Mechanical parts, AndyMark is its only listed US buyer."
-  },
-  "ningbo shengguang motor": {
-   "points": 10,
-   "game_piece": -30,
-   "note": "Motors."
-  },
-  "ningbo pace pneumatics": {
-   "points": 10,
-   "game_piece": -30,
-   "note": "Pneumatic fittings."
-  },
-  "fu sheng optical": {
-   "points": 15,
-   "game_piece": 0,
-   "note": "Past supplier."
-  },
-  "rainbow hardware": {
-   "points": 15,
-   "game_piece": -10,
-   "note": "Past supplier."
-  },
-  "seven shield": {
-   "points": 15,
-   "game_piece": 0,
-   "note": "Past supplier."
-  },
-  "chiaphua components": {
-   "points": 10,
-   "game_piece": -30,
-   "note": "Motors."
-  }
- },
- "forwarders": {
-  "ane global logistics": 10,
-  "well trans supply chain": 10,
-  "asf global": 25
- },
- "desc_andymark": {
-  "re:\\bam[- ]?\\d{4}\\b": 55,
-  "andymark": 70,
-  "andy mark": 70,
-  "kokomo": 60,
-  "biocore": 70,
-  "first robotics": 45,
-  "frc": 25,
-  "roundball": 35,
-  "round ball": 25,
-  "game piece": 35,
-  "scoring element": 40,
-  "robotics competition": 35,
-  "asf global": 20
- },
- "desc_game_piece": {
-  "roundball": 40,
-  "round ball": 35,
-  "game piece": 45,
-  "scoring element": 45,
-  "biocore": 50,
-  "foam ball": 35,
-  "pu ball": 35,
-  "pu foam": 35,
-  "polyurethane": 25,
-  "eva foam": 30,
-  "eva": 12,
-  "foam": 20,
-  "inflatable": 30,
-  "pvc": 12,
-  "vinyl": 15,
-  "rubber": 12,
-  "ball": 18,
-  "toy": 12,
-  "sporting goods": 15,
-  "sports goods": 15,
-  "plastic article": 10,
-  "re:\\bhts:? ?(9503|9506|3926|3921|4016)": 20
- },
- "desc_routine": {
-  "bearing": -35,
-  "motor": -35,
-  "gear": -30,
-  "sprocket": -30,
-  "chain": -20,
-  "wheel": -15,
-  "fitting": -30,
-  "screw": -30,
-  "bolt": -30,
-  "cable": -25,
-  "aluminum": -20,
-  "steel": -20,
-  "pcb": -30,
-  "encoder": -30,
-  "battery": -30,
-  "gearbox": -30,
-  "pneumatic": -30,
-  "shaft": -30
- },
- "origin_ports": {
-  "kao hsiung": 14,
-  "kaohsiung": 14,
-  "taichung": 10,
-  "keelung": 8,
-  "chi lung": 8,
-  "taibei": 8,
-  "taipei": 8,
-  "ning bo": 5,
-  "ningbo": 5,
-  "yantian": 4,
-  "shanghai": 3,
-  "xiamen": 4,
-  "shekou": 3,
-  "qingdao": 3
- },
- "taiwan_ports": [
-  "kao hsiung",
-  "kaohsiung",
-  "taichung",
-  "keelung",
-  "chi lung",
-  "taibei",
-  "taipei"
- ],
- "us_ports": {
-  "los angeles": 8,
-  "long beach": 8,
-  "tacoma": 3,
-  "seattle": 3,
-  "chicago": 8,
-  "indianapolis": 14,
-  "norfolk": 2,
-  "new york": 1,
-  "savannah": 1
- },
- "destinations": {
-  "kokomo": 60,
-  "indianapolis": 20,
-  "indiana": 15,
-  "46901": 60,
-  "46902": 40,
-  "chicago": 6
- },
- "bol_prefixes": {
-  "ONEYTPE": 10,
-  "ASFNIFS": 25,
-  "ASFN": 15
- },
- "game_piece_weight_kg": [
-  500,
-  16000
- ],
- "season_months": [
-  8,
-  9,
-  10,
-  11,
-  12,
-  1
- ],
- "fuel_2026_fingerprint": {
-  "shipper": "Macro Giant Enterprises Co Ltd, 482 Sucuo, Anding, Tainan",
-  "forwarder": "ASF Global LLC (house bills ASFNIFS...)",
-  "carrier": "ONE (master bills ONEYTPEF...), Yang Ming vessels",
-  "route": "Kaohsiung > Los Angeles > Chicago (rail) > Kokomo",
-  "description": "( MM) ROUNDBALL",
-  "per_bill": "940 cartons, 9870 kg",
-  "arrivals": [
-   "2025-10-29",
-   "2025-11-06",
-   "2025-11-24",
-   "2025-12-20",
-   "2026-01-02",
-   "2026-01-24",
-   "2026-02-03"
+  "consignee_names": [
+    "andymark",
+    "andy mark"
   ],
-  "first_arrival_weeks_before_kickoff": 10,
-  "vessels_by_arrival": {
-   "2025-11-24 (bill ASFNIFS2511032)": "YM UPSURGENCE voyage 075E (date match is an estimate)",
-   "2025-12-20": "YM UNIFORM voyage 245E",
-   "2026-01-02": "YM UTILITY voyage 098E",
-   "2026-01-24": "YM UNIFORMITY voyage 081E",
-   "2026-02-03": "YM UPWARD voyage 098E (IMO 9337468)"
+  "hidden_markers": [
+    "",
+    "unknown",
+    "unknown customer",
+    "not available",
+    "n/a",
+    "na",
+    "confidential",
+    "undisclosed",
+    "unavailable",
+    "to order",
+    "to the order",
+    "to order of shipper",
+    "order",
+    "no record",
+    "no records",
+    "none",
+    "-",
+    "--",
+    "n a",
+    "no data",
+    "not disclosed",
+    "blank"
+  ],
+  "suppliers": {
+    "macro giant": {
+      "points": 45,
+      "game_piece": 35,
+      "note": "Tainan, Taiwan. Sent the 2026 FUEL ball to AndyMark (description ROUNDBALL, Kaohsiung to Los Angeles, Nov 2025 to Feb 2026)."
+    },
+    "k k intelligent technology": {
+      "points": 15,
+      "game_piece": 0,
+      "note": "Taipei. Past AndyMark supplier (electronics kits)."
+    },
+    "ningbo demy": {
+      "points": 15,
+      "game_piece": -20,
+      "note": "Bearings."
+    },
+    "hubei dongmei": {
+      "points": 25,
+      "game_piece": -10,
+      "note": "Past supplier, AndyMark is its only listed US buyer."
+    },
+    "ningbo gaosheng": {
+      "points": 25,
+      "game_piece": -20,
+      "note": "Mechanical parts, AndyMark is its only listed US buyer."
+    },
+    "ningbo shengguang motor": {
+      "points": 10,
+      "game_piece": -30,
+      "note": "Motors."
+    },
+    "ningbo pace pneumatics": {
+      "points": 10,
+      "game_piece": -30,
+      "note": "Pneumatic fittings."
+    },
+    "fu sheng optical": {
+      "points": 15,
+      "game_piece": 0,
+      "note": "Past supplier."
+    },
+    "rainbow hardware": {
+      "points": 15,
+      "game_piece": -10,
+      "note": "Past supplier."
+    },
+    "seven shield": {
+      "points": 15,
+      "game_piece": 0,
+      "note": "Past supplier."
+    },
+    "chiaphua components": {
+      "points": 10,
+      "game_piece": -30,
+      "note": "Motors."
+    }
   },
-  "vessel_note": "All known vessels are Yang Ming 'YM U...' ships of one weekly service that calls Kaohsiung and then Los Angeles. The vessel of the first batch (arrival 2025-10-29) is not in the records that were read. A 49-day round trip puts YM UPWARD in Los Angeles near 2025-10-28, so YM UPWARD is the likely vessel of the first batch (estimate, not a record)."
- },
- "vessels": {
-  "ym upward": 10,
-  "ym uniformity": 10,
-  "ym utility": 10,
-  "ym uniform": 10,
-  "ym upsurgence": 10,
-  "ym ubiquity": 6,
-  "ym unanimity": 6,
-  "ym unicorn": 6
- }
+  "forwarders": {
+    "ane global logistics": 10,
+    "well trans supply chain": 10,
+    "asf global": 25,
+    "international freight services": 20,
+    "ifs taiwan": 20
+  },
+  "desc_andymark": {
+    "re:\\bam[- ]?\\d{4}\\b": 55,
+    "andymark": 70,
+    "andy mark": 70,
+    "kokomo": 60,
+    "biocore": 70,
+    "first robotics": 45,
+    "frc": 25,
+    "roundball": 35,
+    "round ball": 25,
+    "game piece": 35,
+    "scoring element": 40,
+    "robotics competition": 35,
+    "asf global": 20,
+    "re:\\bam[- ]?59\\d\\d\\b": 70,
+    "re:\\bkk-am": 30,
+    "andymark item": 70,
+    "1900 e north": 60,
+    "2311 n washington": 60
+  },
+  "desc_game_piece": {
+    "roundball": 40,
+    "round ball": 35,
+    "game piece": 45,
+    "scoring element": 45,
+    "biocore": 50,
+    "foam ball": 35,
+    "pu ball": 35,
+    "pu foam": 35,
+    "polyurethane": 25,
+    "eva foam": 30,
+    "eva": 12,
+    "foam": 20,
+    "inflatable": 30,
+    "pvc": 12,
+    "vinyl": 15,
+    "rubber": 12,
+    "ball": 18,
+    "toy": 12,
+    "sporting goods": 15,
+    "sports goods": 15,
+    "plastic article": 10,
+    "re:\\bhts:? ?(9503|9506|3926|3921|4016)": 20
+  },
+  "desc_routine": {
+    "bearing": -35,
+    "motor": -35,
+    "gear": -30,
+    "sprocket": -30,
+    "chain": -20,
+    "wheel": -15,
+    "fitting": -30,
+    "screw": -30,
+    "bolt": -30,
+    "cable": -25,
+    "aluminum": -20,
+    "steel": -20,
+    "pcb": -30,
+    "encoder": -30,
+    "battery": -30,
+    "gearbox": -30,
+    "pneumatic": -30,
+    "shaft": -30
+  },
+  "origin_ports": {
+    "kao hsiung": 14,
+    "kaohsiung": 14,
+    "taichung": 10,
+    "keelung": 8,
+    "chi lung": 8,
+    "taibei": 8,
+    "taipei": 8,
+    "ning bo": 5,
+    "ningbo": 5,
+    "yantian": 4,
+    "shanghai": 3,
+    "xiamen": 4,
+    "shekou": 3,
+    "qingdao": 3
+  },
+  "taiwan_ports": [
+    "kao hsiung",
+    "kaohsiung",
+    "taichung",
+    "keelung",
+    "chi lung",
+    "taibei",
+    "taipei"
+  ],
+  "us_ports": {
+    "los angeles": 8,
+    "long beach": 8,
+    "tacoma": 3,
+    "seattle": 3,
+    "chicago": 8,
+    "indianapolis": 14,
+    "norfolk": 2,
+    "new york": 1,
+    "savannah": 1
+  },
+  "destinations": {
+    "kokomo": 60,
+    "indianapolis": 20,
+    "indiana": 15,
+    "46901": 60,
+    "46902": 40,
+    "chicago": 6
+  },
+  "bol_prefixes": {
+    "ONEYTPE": 10,
+    "ASFNIFS": 25,
+    "ASFN": 15
+  },
+  "game_piece_weight_kg": [
+    500,
+    16000
+  ],
+  "season_months": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    1
+  ],
+  "fuel_2026_fingerprint": {
+    "shipper": "Macro Giant Enterprises Co Ltd, 482 Sucuo, Anding, Tainan",
+    "forwarder": "ASF Global LLC (house bills ASFNIFS...)",
+    "carrier": "ONE (master bills ONEYTPEF...), Yang Ming vessels",
+    "route": "Kaohsiung > Los Angeles > Chicago (rail) > Kokomo",
+    "description": "( MM) ROUNDBALL",
+    "per_bill": "940 cartons, 9870 kg",
+    "arrivals": [
+      "2025-10-29",
+      "2025-11-06",
+      "2025-11-24",
+      "2025-12-20",
+      "2026-01-02",
+      "2026-01-24",
+      "2026-02-03"
+    ],
+    "first_arrival_weeks_before_kickoff": 10,
+    "vessels_by_arrival": {
+      "2025-11-24 (bill ASFNIFS2511032)": "YM UPSURGENCE voyage 075E (date match is an estimate)",
+      "2025-12-20": "YM UNIFORM voyage 245E",
+      "2026-01-02": "YM UTILITY voyage 098E",
+      "2026-01-24": "YM UNIFORMITY voyage 081E",
+      "2026-02-03": "YM UPWARD voyage 098E (IMO 9337468)"
+    },
+    "vessel_note": "All known vessels are Yang Ming 'YM U...' ships of one weekly service that calls Kaohsiung and then Los Angeles. The vessel of the first batch (arrival 2025-10-29) is not in the records that were read. A 49-day round trip puts YM UPWARD in Los Angeles near 2025-10-28, so YM UPWARD is the likely vessel of the first batch (estimate, not a record)."
+  },
+  "vessels": {
+    "ym upward": 10,
+    "ym uniformity": 10,
+    "ym utility": 10,
+    "ym uniform": 10,
+    "ym upsurgence": 10,
+    "ym ubiquity": 6,
+    "ym unanimity": 6,
+    "ym unicorn": 6
+  }
 }
