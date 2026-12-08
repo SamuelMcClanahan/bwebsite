@@ -2,13 +2,48 @@
 
 Status date: 2026-12-08. Kickoff: 2027-01-09.
 
-**The game piece is not determined yet.** No public record shows it. This file gives the facts, the logic, and the places where the record will appear first.
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. My estimate: approximately 80% that this is the BIOCORE piece. (GUESS for the number; the facts below are CONFIRMED.)
 
 Each line has a level:
 
 - **CONFIRMED**: a public page was read and it shows the fact.
 - **LIKELY**: the fact follows from confirmed facts by logic.
 - **GUESS**: an estimate. Do not use it as a fact.
+
+## 0. The lead: rugby-shape ball from Sporting Syndicate International (India)
+
+| # | Evidence | Level | Source |
+|---|---|---|---|
+| 1 | India customs export record, 2025-12-09. Exporter: SPORTING SYNDICATE INTERNATIONAL PRIVATE LIMITED (Jalandhar, Punjab). Buyer: ANDYMARK INC. Text: "SPORTS GOODS-INFLATABLE BALL MADE OF SYNTHETIC RUBBER-RUGBY BALL-RUGBY BALL ANDYMARK/FIRST CUSTOMSIED SIZE: 5-". By air, Delhi to New York. India code 95066940 (rugby ball). Shipping bill 7708508. | CONFIRMED | `https://importkey.com/countries/india/andymark-inc` |
+| 2 | US import record (master bill), arrival Norfolk, Virginia, 2026-11-09. Shipper: Solitaire Logistic Private Limited (freight agent in India). Consignee: ASF GLOBAL, the freight forwarder that AndyMark uses. Text: "681 CARD BOARD CARTONS ... CONTAINING SPORTS GOODS AS PER INVOICE INVOICE NO. SSI/26-27/EX5464 DT.15.09.2026 S/B NO. 6932765 DT. 17.09.2026 HS CODE: 95066940 PO T32636 FSCU8311034 IEC NO. ABDCS2600K SCAC CODE: ASFN FREIGHT COLLECT". Mundra to Norfolk. Master bill CMDUCEI0349988. | CONFIRMED | `https://importkey.com/i/asf-global` |
+| 3 | The exporter number in record 2 (IEC ABDCS2600K) is the tax number (PAN) of Sporting Syndicate International Private Limited. In India the IEC is the PAN. The invoice prefix "SSI" agrees. Thus record 2 is from the same maker as record 1. | CONFIRMED | GST register copy (GSTIN 03ABDCS2600K1ZQ) |
+| 4 | Record 2 has the same India code as record 1: 95066940, rugby ball. | CONFIRMED | records 1 and 2 |
+| 5 | "FREIGHT COLLECT" with SCAC ASFN: the buyer selected the forwarder ASF Global. AndyMark uses ASF Global for its Taiwan freight. The maker's other US buyers use other forwarders and the port Nhava Sheva, not Mundra with ASF. | LIKELY | ImportKey page `sporting-syndicate-international` |
+| 6 | US Census statistics: New Hampshire (FIRST) got inflatable balls from India by air in May 2026 ($11,487). No other month from January 2025 to October 2026 has this line. Pre-orders opened 3 weeks later. Indiana got balls from India by air in June 2026 ($9,300) and by sea in December 2025 (1,954 kg, $9,251). | CONFIRMED (numbers); LIKELY (link to FIRST and AndyMark) | `data/CENSUS.md` |
+| 7 | The BIOCORE logo shows a yellow oval shape with 2 pointed ends ("seed"). A rugby ball has this shape. The season theme speaks of seeds. | CONFIRMED (logo); GUESS (link) | FIRST brand material |
+| 8 | An inflatable ball ships without air. This agrees with the very low shipping prices (section 2.1). Teams made the same guess in June 2026. | LIKELY | shipping quotes |
+| 9 | "Similar items may be available from other sources" agrees with a rugby ball. FIRST used the same sentence for the 2025 ALGAE ball (custom rubber playground ball) and the 2026 FUEL ball. | CONFIRMED | FIRST blog texts |
+| 10 | The time agrees: sample by air in December 2025, more samples to FIRST in May 2026, invoice on 2026-09-15, arrival on 2026-11-09, shipping to teams from 2027-01-11. | LIKELY | records above |
+
+What the lead says about the piece:
+
+- Shape: rugby ball (oval, 2 pointed ends). Inflatable. Material: synthetic rubber. (CONFIRMED from the sample text, if the piece is this ball.)
+- Size: the sample text says "CUSTOMSIED SIZE: 5-". The maker writes "SIZE:5-" for a standard size 5 rugby ball in its other records. A standard size 5 ball is approximately 11 in (280 mm) long, 7.5 in (190 mm) wide, 410 to 460 g. The word "customised" means the AndyMark ball is different from the standard in some property. The text is cut, so the true size is not known. (LIKELY: size 5 class. GUESS: all else.)
+- Colour: possibly yellow, from the logo. (GUESS)
+- A robot can hold more than 1. In 2022 robots held 2 balls of 9.5 in. Thus a limit of 2 is possible with this size. (GUESS)
+- Count estimate from price and shipping weight, if one ball without air is approximately 0.97 lb: kit box 5 to 10 lb gives approximately 5 to 8 balls for $70. A 1/5 field box billed 19 to 20 lb gives approximately 12 to 18 balls for $169. One solution with the same price for each ball: 7 balls in the kit and 17 balls in 1/5 of a field, approximately $10 for each ball, 85 balls for a full field. (GUESS)
+
+What is not proven:
+
+- No record names AndyMark on the container of 2026-11-09. The link is the maker, the product code, the forwarder and the time.
+- The record of 2025-12-09 can be a sample of one of some candidates that FIRST tested. FIRST possibly selected a different one.
+- Only 1 container is found. 681 cartons are possibly not sufficient for all kits and fields. More containers are possibly not public yet.
+
+How to get the proof (manual steps, a person must do them):
+
+1. CMA CGM tracking: container FSCU8311034 or bill CEI0349988. A rail move from Norfolk to Indianapolis, Chicago or Kokomo confirms AndyMark. The site refuses scripts.
+2. India export data sites (Volza, Seair, Eximpedia, Trademo): exporter SPORTING SYNDICATE INTERNATIONAL, buyer ANDYMARK, or shipping bill 6932765 of 2026-09-17. India does not hide names. The full row gives the size, the quantity and the unit price.
+3. The November 2026 Census file (publication 2027-01-07): Indiana or New Hampshire from India, code 950662. `census_watch.py` reads it automatically.
 
 ## 1. Facts about the piece
 
@@ -107,27 +142,28 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 7. Candidates
 
-No record selects a candidate. The list below is logic only. Round 3 of the research (theme, past games, price per piece) will replace it.
-
-| Candidate | For | Against | Level |
+| Candidate | For | Against | Estimate |
 |---|---|---|---|
-| Foam ball or foam shape, 6 to 9 in, made by Macro Giant | Same maker and route as 2026. "Custom" and "similar items from other sources" agree. Light. | A 6 in foam ball carton does not agree with the low shipping price unless the store bills a typed weight. | GUESS |
-| Item that ships flat, nested or without air (ring, disc, cone, hollow or inflatable shape) | Agrees best with the low shipping prices. Teams made the same guess in June 2026. | No record. | GUESS |
-| Dense item (rubber, solid plastic, metal) | none | Does not agree with the shipping prices. | not likely |
+| Custom inflatable rugby-shape ball, synthetic rubber, size 5 class, made by Sporting Syndicate International (India) | Section 0: sample record that names AndyMark and FIRST, container to AndyMark's forwarder, Census air lots to New Hampshire and Indiana, logo shape, shipping prices | No record names AndyMark on the container. The sample can be one of some candidates. | approximately 80% (GUESS) |
+| Foam ball or foam shape made by Macro Giant (Taiwan), as in 2026 | Same maker and route as 2026 | No Taiwan lot in the Census data to October 2026. No bill on the Taiwan lane from 2026-09-12 to 2026-12-01 other than floor tiles. | approximately 8% (GUESS) |
+| Other light item (ring, disc, other inflatable shape) from a different maker | Agrees with the shipping prices | No record | approximately 12% (GUESS) |
 
-## 8. Where the record will appear, and when
+## 8. Where the next record will appear, and when
 
-1. **ImportKey page `international-freight-services`**: a new row to ASF GLOBAL LLC. The tracker reads it 2 times each day. Records become public 4 to 7 days after the ship arrives.
-2. **Ships** (see `data/VESSELS.md`): YM UPSURGENCE to Los Angeles, forecast 2026-12-10. YM UPWARD to Los Angeles, forecast 2026-12-15. YM UNICORN to Los Angeles, forecast 2026-12-22. YM UNIFORMITY arrived at Kaohsiung on 2026-12-08. Stock for the 2027-01-11 ship date must arrive in Los Angeles before approximately 2026-12-25. Thus the record will most likely become public between 2026-12-14 and 2027-01-02. (LIKELY)
-3. **FIRST pages on ImportKey** (`for-inspiration-and-recognition-of`, `first-law`, `for-inspiration-recognition-of-db`): FIRST's name is not hidden.
-4. **AndyMark product page**: in 2026 the specification tab and the count variants came at 12:01 on kickoff day.
-5. **Chief Delphi**: carton photos and tracking data from teams.
+1. **ImportKey pages `asf-global` and `solitaire-logistic-private-limited`**: more containers with `SSI/`, `ABDCS2600K` or `95066940`. The tracker reads them 2 times each day.
+2. **India export pages** (`importkey.com/countries/india/andymark-inc` and the page of the maker): new rows that name AndyMark. The ImportKey India data stops at 2026-02-28 at this time.
+3. **Census file for November 2026** (publication 2027-01-07, 2 days before kickoff): Indiana or New Hampshire from India, code 950662 or 950669. See `data/CENSUS.md`.
+4. **Taiwan lane** (page `international-freight-services`, ships in `data/VESSELS.md`): the tracker continues to read it, in case the lead is wrong.
+5. **AndyMark product page**: in 2026 the specification tab and the count variants came at 12:01 on kickoff day.
+6. **Chief Delphi**: carton photos and tracking data from teams.
 
 ## 9. Manual steps (a person must do these)
 
 The tracker cannot do these with ordinary script access. `data/REPORT.md` has the full list.
 
-1. **ImportYeti**: open `https://www.importyeti.com/supplier/international-freight-services`, open the customer ASF Global, and read each bill from July 2026 to today. This is the most important step.
+The 3 steps in section 0 come first. Then:
+
+1. **ImportYeti**: open `https://www.importyeti.com/supplier/international-freight-services`, open the customer ASF Global, and read each bill from July 2026 to today. The user read ImportYeti on 2026-12-08 and found nothing there.
 2. **ImportGenius** (free account): search the marks for `AM-5901`, `AM5901`, `"ANDYMARK ITEM"`, `BIOCORE`, `KK-AM59`, from 2026-06-01.
 3. **ImportInfo**: open `https://www.importinfo.com/andymark-inc` and look for rows after 2026-02-03.
 4. **Panjiva** (account): notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL.

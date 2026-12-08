@@ -226,10 +226,26 @@
  "importkey_companies": {
   "manual_steps": "",
   "name": "ImportKey: import records of AndyMark and its known suppliers",
-  "note": "21 company pages, 0 new shipment records, 0 page errors",
+  "note": "25 company pages, 20 new shipment records, 0 page errors",
   "status": "ok",
-  "ts": "2026-12-08T22:17:36Z",
+  "ts": "2026-12-08T22:24:37Z",
   "url": ""
+ },
+ "importkey_india_andymark": {
+  "manual_steps": "",
+  "name": "India export records that name AndyMark (India customs data, names are not hidden)",
+  "note": "4 lines",
+  "status": "ok",
+  "ts": "2026-12-08T22:24:37Z",
+  "url": "https://importkey.com/countries/india/andymark-inc"
+ },
+ "importkey_india_ssi": {
+  "manual_steps": "",
+  "name": "India export records of Sporting Syndicate International (maker of the ANDYMARK/FIRST rugby ball)",
+  "note": "0 lines",
+  "status": "ok",
+  "ts": "2026-12-08T22:24:37Z",
+  "url": "https://importkey.com/countries/india/sporting-syndicate-international-private-limited"
  },
  "manual_andymark_cart": {
   "manual_steps": "Put 1, 2, 3 and 5 partial field sets in the cart. Record the shipping price of each quantity to your ZIP code. A price step shows the box size and weight.",

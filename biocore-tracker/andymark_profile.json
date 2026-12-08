@@ -87,6 +87,11 @@
       "points": 10,
       "game_piece": -30,
       "note": "Motors."
+    },
+    "sporting syndicate": {
+      "points": 45,
+      "game_piece": 40,
+      "note": "Jalandhar, India. Sent 'INFLATABLE BALL MADE OF SYNTHETIC RUBBER - RUGBY BALL - ANDYMARK/FIRST CUSTOMISED SIZE: 5' to AndyMark by air on 2025-12-09 (India customs record)."
     }
   },
   "forwarders": {
@@ -94,7 +99,8 @@
     "well trans supply chain": 10,
     "asf global": 25,
     "international freight services": 20,
-    "ifs taiwan": 20
+    "ifs taiwan": 20,
+    "solitaire logistic": 12
   },
   "desc_andymark": {
     "re:\\bam[- ]?\\d{4}\\b": 55,
@@ -114,7 +120,10 @@
     "re:\\bkk-am": 30,
     "andymark item": 70,
     "1900 e north": 60,
-    "2311 n washington": 60
+    "2311 n washington": 60,
+    "abdcs2600k": 70,
+    "re:\\bssi/\\d\\d-\\d\\d/": 60,
+    "95066940": 25
   },
   "desc_game_piece": {
     "roundball": 40,
@@ -138,7 +147,12 @@
     "sporting goods": 15,
     "sports goods": 15,
     "plastic article": 10,
-    "re:\\bhts:? ?(9503|9506|3926|3921|4016)": 20
+    "re:\\bhts:? ?(9503|9506|3926|3921|4016)": 20,
+    "rugby": 45,
+    "95066940": 40,
+    "inflatable ball": 35,
+    "abdcs2600k": 40,
+    "re:\\bssi/\\d\\d-\\d\\d/": 35
   },
   "desc_routine": {
     "bearing": -35,
@@ -174,7 +188,11 @@
     "shanghai": 3,
     "xiamen": 4,
     "shekou": 3,
-    "qingdao": 3
+    "qingdao": 3,
+    "mundra": 10,
+    "jawaharlal": 6,
+    "nhava sheva": 6,
+    "delhi": 6
   },
   "taiwan_ports": [
     "kao hsiung",
@@ -192,7 +210,7 @@
     "seattle": 3,
     "chicago": 8,
     "indianapolis": 14,
-    "norfolk": 2,
+    "norfolk": 8,
     "new york": 1,
     "savannah": 1
   },
@@ -256,5 +274,10 @@
     "ym ubiquity": 6,
     "ym unanimity": 6,
     "ym unicorn": 6
+  },
+  "india_lane_2027": {
+    "maker": "Sporting Syndicate International Private Limited, Kapurthala Road, Jalandhar, Punjab, India (PAN and IEC ABDCS2600K)",
+    "sample": "2025-12-09, air, Delhi to New York, to ANDYMARK INC, India HS 95066940, shipping bill 7708508",
+    "lot_1": "arrival Norfolk 2026-11-09, 681 cartons, invoice SSI/26-27/EX5464 of 2026-09-15, shipping bill 6932765 of 2026-09-17, PO T32636, container FSCU8311034, master bill CMDUCEI0349988, origin agent Solitaire Logistic, consignee ASF GLOBAL (SCAC ASFN), Mundra to Norfolk"
   }
 }

@@ -103,6 +103,32 @@
     "ef120e30028641ab"
    ]
   },
+  "asf-global": {
+   "chart": {
+    "Apr 2026": "10",
+    "Aug 2026": "4",
+    "Dec 2025": "4",
+    "Feb 2026": "1",
+    "Jan 2026": "8",
+    "Jul 2026": "10",
+    "Jun 2026": "6",
+    "Mar 2026": "4",
+    "May 2026": "3",
+    "Nov 2025": "2",
+    "Nov 2026": "4",
+    "Oct 2026": "4",
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "447a28935791b246",
+    "d8f607b9147e9cd7",
+    "df39ca2e5eacf5d7",
+    "e5bbfe07402c2669",
+    "f5ff6c06268347fa"
+   ]
+  },
   "asf-global-llc": {
    "chart": {
     "Apr 2026": "975",
@@ -464,7 +490,89 @@
     "eca976d6ffd46b74",
     "f1e552e91bb7e2c9"
    ]
+  },
+  "solitaire-logistic-private-limited": {
+   "chart": {
+    "Apr 2026": "18",
+    "Aug 2026": "11",
+    "Dec 2025": "17",
+    "Dec 2026": "1",
+    "Feb 2026": "10",
+    "Jan 2026": "19",
+    "Jul 2026": "23",
+    "Jun 2026": "22",
+    "Mar 2026": "15",
+    "May 2026": "23",
+    "Nov 2026": "14",
+    "Oct 2026": "5",
+    "Sep 2026": "17"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "af4d0f998a2a2d55",
+    "d8f607b9147e9cd7",
+    "e4b5cd91f1d2ffd1",
+    "e5bbfe07402c2669",
+    "f5ff6c06268347fa"
+   ]
+  },
+  "solitaire-logistic-pvt-limited": {
+   "chart": {
+    "Apr 2026": "10",
+    "Aug 2026": "17",
+    "Dec 2025": "8",
+    "Feb 2026": "10",
+    "Jan 2026": "7",
+    "Jul 2026": "25",
+    "Jun 2026": "13",
+    "Mar 2026": "14",
+    "May 2026": "15",
+    "Nov 2026": "32",
+    "Oct 2026": "23",
+    "Sep 2026": "24"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "109269778377aadd",
+    "2efb030af0937c96",
+    "4346d3baec3a2203",
+    "ec7df7bd0f93d80b",
+    "f8558a959da51528"
+   ]
+  },
+  "sporting-syndicate-international": {
+   "chart": {
+    "Apr 2022": "1",
+    "Aug 2023": "2",
+    "Dec 2022": "2",
+    "Dec 2025": "1",
+    "Feb 2021": "1",
+    "Feb 2025": "2",
+    "Jul 2021": "1",
+    "Jul 2025": "1",
+    "Jun 2023": "1",
+    "Jun 2025": "1",
+    "Mar 2026": "1",
+    "May 2021": "2",
+    "May 2024": "3",
+    "Nov 2022": "1",
+    "Oct 2023": "2",
+    "Oct 2024": "4",
+    "Oct 2025": "1",
+    "Sep 2024": "2"
+   },
+   "init": true,
+   "last_month": "Mar 2026",
+   "seen": [
+    "2a8a6f5eb540054b",
+    "38f9bdf71c7e841a",
+    "61f24b716ff4fa37",
+    "bd7d15591534226b",
+    "efcdc1502e063a6c"
+   ]
   }
  },
- "last_ok": "2026-12-08T22:17:36Z"
+ "last_ok": "2026-12-08T22:24:37Z"
 }

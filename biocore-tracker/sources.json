@@ -54,7 +54,13 @@
     "andymark item": 30,
     "carton mark": 20,
     "compressible": 10,
-    "deflated": 12
+    "deflated": 12,
+    "rugby": 25,
+    "sporting syndicate": 30,
+    "jalandhar": 20,
+    "football shape": 12,
+    "95066940": 30,
+    "seed": 4
   },
   "sources": [
     {
@@ -343,6 +349,26 @@
           "slug": "kyvas-international-co-ltd",
           "role": "supplier",
           "note": "Taiwan sports foam trader (Flaghouse source)."
+        },
+        {
+          "slug": "asf-global",
+          "role": "forwarder",
+          "note": "ASF Global page that holds the India lane. On 2026-11-09 it showed 681 cartons, HS 95066940 (rugby ball), invoice SSI/26-27/EX5464, IEC ABDCS2600K = Sporting Syndicate International, Mundra to Norfolk. Look for more rows with SSI/, ABDCS2600K or 95066940."
+        },
+        {
+          "slug": "solitaire-logistic-private-limited",
+          "role": "forwarder",
+          "note": "Origin agent in India for ASF Global. Carried the rugby ball container of 2026-11-09. Look for SSI/, ABDCS2600K, 95066940, SPORTS GOODS."
+        },
+        {
+          "slug": "solitaire-logistic-pvt-limited",
+          "role": "forwarder",
+          "note": "Second spelling of the Indian origin agent."
+        },
+        {
+          "slug": "sporting-syndicate-international",
+          "role": "supplier",
+          "note": "Sporting Syndicate International, Jalandhar, India. Sent a rugby ball marked ANDYMARK/FIRST to AndyMark by air on 2025-12-09."
         }
       ]
     },
@@ -591,6 +617,40 @@
       "manual_url": "https://www.usimportdata.com",
       "why": "The robots.txt of these sites does not let AI agents in. A person can use them.",
       "manual_steps": "Search for AM-5901, ANDYMARK ITEM and BIOCORE, June to December 2026."
+    },
+    {
+      "id": "importkey_india_andymark",
+      "type": "page",
+      "name": "India export records that name AndyMark (India customs data, names are not hidden)",
+      "url": "https://importkey.com/countries/india/andymark-inc",
+      "include_regex": "SPORTING SYNDICATE|RUGBY|INFLATABLE|9506|CUSTOMS?I",
+      "weight": 20,
+      "change_bonus": 60
+    },
+    {
+      "id": "importkey_india_ssi",
+      "type": "page",
+      "name": "India export records of Sporting Syndicate International (maker of the ANDYMARK/FIRST rugby ball)",
+      "url": "https://importkey.com/countries/india/sporting-syndicate-international-private-limited",
+      "include_regex": "ANDYMARK|FIRST CUSTOM|CUSTOMS?IED|INDIANA|KOKOMO",
+      "weight": 20,
+      "change_bonus": 60
+    },
+    {
+      "id": "manual_cma_cgm_tracking",
+      "type": "manual",
+      "name": "CMA CGM tracking of the rugby ball container",
+      "manual_url": "https://www.cma-cgm.com/ebusiness/tracking",
+      "why": "The carrier site refuses scripts (HTTP 403).",
+      "manual_steps": "Search container FSCU8311034 or bill of lading CEI0349988 (master bill CMDUCEI0349988, arrival Norfolk 2026-11-09). Record the weight, the container size, and the inland destination after Norfolk. A rail move to Indianapolis, Chicago or Kokomo confirms AndyMark."
+    },
+    {
+      "id": "manual_india_export_data",
+      "type": "manual",
+      "name": "India export data: shipping bill 6932765 of 2026-09-17",
+      "manual_url": "https://www.volza.com/",
+      "why": "India data sites with 2026 rows need a browser or a login.",
+      "manual_steps": "Search India exports for exporter SPORTING SYNDICATE INTERNATIONAL with buyer ANDYMARK, or shipping bill 6932765 dated 17-09-2026, or invoice SSI/26-27/EX5464. Record the full description (size, colour, quantity, unit price, weight). Sites: Volza, Seair, Eximpedia, Zauba, Trademo."
     }
   ]
 }

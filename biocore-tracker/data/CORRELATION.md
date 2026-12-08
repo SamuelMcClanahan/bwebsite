@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-08 22:21
+Made (UTC): 2026-12-08 22:25
 
-Records compared: 886
+Records compared: 897
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -10,6 +10,7 @@ A high score is a correlation. It is not a proof.
 
 | Combined | Label | AM | GP | Date | Supplier | Buyer | Description | Route | BOL | Source |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 100 | VERY LIKELY | 100 | 100 | 2026-11-09 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 681 CARD BOARD CARTONS (SIX HUNDRED EIGHTY ON CARD BOARD CAR | Mundra, India > Norfolk, Virgini | CMDUCEI0349988 | importkey |
 | 66 | LIKELY | 100 | 43 | 2025-11-24 | MACRO GIANT ENTERPRISES CO LTD | ANDYMARK INC | " ( MM) ROUNDBALL . . . . | Kao Hsiung, China > Los Angeles, Cal | ONEYTPEF80732300 | importkey |
 | 66 | LIKELY | 100 | 43 | 2025-12-20 | MACRO GIANT ENTERPRISES CO LTD | ANDYMARK INC | " ( MM) ROUNDBALL . . . . | Kao Hsiung, China > Los Angeles, Cal | ONEYTPEF86531600 | importkey |
 | 66 | LIKELY | 100 | 43 | 2026-01-02 | MACRO GIANT ENTERPRISES CO LTD | ANDYMARK INC | " ( MM) ROUNDBALL . . . . | Kao Hsiung, China > Los Angeles, Cal | ONEYTPEF90145900 | importkey |
@@ -17,14 +18,24 @@ A high score is a correlation. It is not a proof.
 | 66 | LIKELY | 100 | 43 | 2026-02-03 | MACRO GIANT ENTERPRISES CO LTD | ANDYMARK INC | " (MM) ROUNDBALL . . . . | Kao Hsiung, China > Los Angeles, Cal | ONEYTPEF97949700 | importkey |
 | 57 | LIKELY | 100 | 33 | 2025-11-06 | MACRO GIANT ENTERPRISES | ANDYMARK INC | ROUNDBALL | Ning Bo, China > Boston, Massachu | COSU6429710210 | importkey |
 | 51 | POSSIBLE | 60 | 43 | 2025-11-12 | MACRO GIANT ENTERPRISES | FOR INSPIRATION AND RECO | ROUNDBALL | Kao Hsiung, China > New York, New Yo | ONEYTPEF75534700 | importkey |
+| 41 | POSSIBLE | 55 | 30 | 2026-12-03 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL LLC | 49 PKGS (FORTY-NINE PACKAGES ONLY) YARN CONTAINING 85 OR MOR | Mundra, India > Norfolk, Virgini | CMDUEID1008277 | importkey |
 | 39 | POSSIBLE | 31 | 50 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED NINGBO | ASF GLOBAL LLC | PLASTIC TABLEWARE SHOE RACK GARMENT RACK IBD MEMORY FOAM BAT | Ning Bo, China > Savannah, Georgi | CMDUNGP4362099 | importkey |
+| 38 | POSSIBLE | 47 | 30 | 2026-10-26 | SOLITAIRE LOGISTIC PVT LIMITED | ASF GLOBAL | 300 CARTONS OTHER ARTICLES OF FURNITURE ART WARES INVOICE NO | Mundra, India > Charleston, Sout | MEDUAHA27030 | importkey |
 | 38 | POSSIBLE | 37 | 40 | 2026-11-18 | SPORTING KING CO LTD | No Record | 1,331 CARTONS SPORTING GOOD . | Kao Hsiung, China > Tacoma, Washingt | ONEYTPEG87645700 | importkey |
+| 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 95 BOXES (NINETY FIVE BOXES ONLY) CONTAINING PIPE STAND/JACK | Mundra, India > Charleston, Sout | CMDUCAD0911896 | importkey |
+| 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 40 BOXES (FOURTY BOXES ONLY) CONTAINING PIPE STAND/JACK ACCE | Mundra, India > Charleston, Sout | CMDUCAD0910723 | importkey |
+| 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 45 BOXES (FOURTY FIVE ONLY) CONTAINING PIPE STAND/JACK ACCES | Mundra, India > Charleston, Sout | CMDUCAD0913189 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-11-17 | BUILD RAY ENTERPRISE CO LTD | No Record | XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . . | Kao Hsiung, China > Los Angeles, Cal | EGLV003601341738 | importkey |
-| 35 | POSSIBLE | 27 | 45 | 2026-11-09 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 681 CARD BOARD CARTONS (SIX HUNDRED EIGHTY ON CARD BOARD CAR | Mundra, India > Norfolk, Virgini | CMDUCEI0349988 | importkey |
+| 33 | WEAK | 37 | 30 | 2026-11-28 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (CHAIR PARTS) - "HSCD_D ESCRIPTION" (S | Colombo, Sri Lanka > Charleston, Sout | ONEYMAAG39132300 | importkey |
+| 33 | WEAK | 36 | 30 | 2026-12-02 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Shanghai, China > Norfolk, Virgini | CMDUCHN4142742 | importkey |
 | 33 | WEAK | 37 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | OXYGEN CONCENTRATOR+ OXYGEN CONCENTRATOR SPAR E PARTS S/C: 7 | Yantian, China > Long Beach, Cali | ZIMUSHH32393993 | importkey |
 | 33 | WEAK | 37 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | OXYGEN CONCENTRATOR S/C: 7100141208 N/A: USLA XZEXFA | Yantian, China > Long Beach, Cali | ZIMUSHH32393864 | importkey |
 | 33 | WEAK | 37 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | DIA PET BOWL 6.375IN; PLASTIC NON SLIP CAT BOWL; BRILLO UTIL | Yantian, China > Los Angeles, Cal | HLCUSZX2609FTNS3 | importkey |
-| 30 | WEAK | 30 | 30 | 2026-12-02 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Shanghai, China > Norfolk, Virgini | CMDUCHN4142742 | importkey |
+| 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN FURNITURE WOODEN FURNITURE (CHAIR, BENCH, OTTOMAN, CH | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTNU1 | importkey |
+| 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | K/D FURNITURE (CONVERTIBLE CRIB,TODDLER GUARD RAIL,BED RAILS | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPV4 | importkey |
+| 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN FURNITURE TABLE, MEDIA CONSOLE FREIGHT COLLECT HBL AS | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPY7 | importkey |
+| 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | FURNITURE (SOFA CHAIR) FREIGHT COLLECT HBL ASFNVGLX2610506 S | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTOJ6 | importkey |
+| 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN KD - FURNITURE NIGHTSTAND, 2 DRAWER CHEST, 5 DRAWER D | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPS0 | importkey |
 | 30 | WEAK | 30 | 30 | 2026-12-02 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | WOVEN BSKT ASTD RECT 14X10X2.5; STRG BOX W/EMBOSSED LID ASTD | Yantian, China > New York/Newark  | HLCUSZX2608FFEP7 | importkey |
 | 30 | WEAK | 31 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED NINGBO | ASF GLOBAL LLC | OBD 4 PLY HOSE 75FT ROTARY SPRINKLER OBD WTRNG CMBO SET 2PC  | Ning Bo, China > Savannah, Georgi | CMDUNGP4365298 | importkey |
 | 30 | WEAK | 31 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED NINGBO | ASF GLOBAL LLC | OBD 4 PLY HOSE 75FT OBD 4 PLY HOSE 50FT ROTARY SPRINKLER OBD | Ning Bo, China > Savannah, Georgi | CMDUNGP4365277 | importkey |
@@ -32,19 +43,11 @@ A high score is a correlation. It is not a proof.
 | 30 | WEAK | 30 | 30 | 2026-12-04 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (LIGHTING FIXTURES) - " HTSCD_DESCRIPT | Yantian, China > Savannah, Georgi | ONEYCANG66604902 | importkey |
 | 29 | WEAK | 18 | 48 | 2026-07-14 | BUILD RAY ENTERPRISE CO LTD | No Record | FREE STANDING BALLET BAR MULTI-FUNCTIONAL EXERCISE BAR FREE  | Taibei, China > Oakland, Califor | WHLC001GX24232 | importkey |
 | 29 | WEAK | 28 | 30 | 2026-12-04 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | BABY CARE PRODUCTS: 3PC TOOL TTH SET NEU S/C:XXXXXXXXXXXXXXX | Shekou, China > Mobile, Alabama | CMDUSHZ8683117 | importkey |
-| 28 | WEAK | 27 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN FURNITURE WOODEN FURNITURE (CHAIR, BENCH, OTTOMAN, CH | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTNU1 | importkey |
-| 28 | WEAK | 27 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | K/D FURNITURE (CONVERTIBLE CRIB,TODDLER GUARD RAIL,BED RAILS | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPV4 | importkey |
-| 28 | WEAK | 27 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN FURNITURE TABLE, MEDIA CONSOLE FREIGHT COLLECT HBL AS | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPY7 | importkey |
-| 28 | WEAK | 27 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | FURNITURE (SOFA CHAIR) FREIGHT COLLECT HBL ASFNVGLX2610506 S | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTOJ6 | importkey |
-| 28 | WEAK | 27 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN KD - FURNITURE NIGHTSTAND, 2 DRAWER CHEST, 5 DRAWER D | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPS0 | importkey |
-| 27 | WEAK | 25 | 30 | 2026-10-26 | SOLITAIRE LOGISTIC PVT LIMITED | ASF GLOBAL | 300 CARTONS OTHER ARTICLES OF FURNITURE ART WARES INVOICE NO | Mundra, India > Charleston, Sout | MEDUAHA27030 | importkey |
-| 27 | WEAK | 25 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 95 BOXES (NINETY FIVE BOXES ONLY) CONTAINING PIPE STAND/JACK | Mundra, India > Charleston, Sout | CMDUCAD0911896 | importkey |
-| 27 | WEAK | 25 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 40 BOXES (FOURTY BOXES ONLY) CONTAINING PIPE STAND/JACK ACCE | Mundra, India > Charleston, Sout | CMDUCAD0910723 | importkey |
-| 27 | WEAK | 25 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 45 BOXES (FOURTY FIVE ONLY) CONTAINING PIPE STAND/JACK ACCES | Mundra, India > Charleston, Sout | CMDUCAD0913189 | importkey |
 | 27 | WEAK | 18 | 42 | 2026-11-29 | BIGFUN LEISURE TOYS SPORTS VIETNA | No Record | PLASTIC CHILDRENS TOYS : -SPIDEY 36" BOP COMB O -BLUEY 36" B | Hai Phong, Vietnam > Los Angeles, Cal | MEDUABJ83534 | importkey |
 | 27 | WEAK | 25 | 30 | 2026-12-04 | NINGBO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | 2PK 9OZ INS ACT C N 3PK 10OZ CLKT 2H GRL SC XXXXXXX BULLET N | Busan, South Korea > Mobile, Alabama | CMDUNGP4316783 | importkey |
 | 27 | WEAK | 25 | 30 | 2026-12-04 | NINGBO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | PLASTIC CUP SNACK N' SIP CUP SMALL SILVER NIPPLE SHIELDS LAR | Busan, South Korea > Mobile, Alabama | CMDUNGP4316842 | importkey |
 | 27 | WEAK | 25 | 30 | 2026-12-04 | NINGBO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | PLASTIC CUP TEETHER REPLACEMENT SPOUTS SNACK KEEPER SQUEEZE  | Busan, South Korea > Mobile, Alabama | CMDUNGP4316794 | importkey |
+| 25 | WEAK | 32 | 20 | 2025-07-01 | SPORTING SYNDICATE INTERNATIONAL | RHINO SPORT LEISURE LLC | HS CODE 95066940,95069990,42021290 SPORTS GOO DS | Jawaharlal Nehrul, > New York, New Yo | CMDUAMC2391940 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-10-25 | BIGFUN LEISURE TOYS SPORTS VIETNA | No Record | BOP COMBO SHIPPER LOAD AND COUNT | Hai Phong, Vietnam > Los Angeles, Cal | HDMUHANM34593100 | importkey |
 | 21 | WEAK | 29 | 15 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | WHEELCHAIR WHEELCHAIR XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Shanghai, China > Savannah, Georgi | CMDUCHN4113275 | importkey |
 | 14 | WEAK | 37 | 5 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | PLASTIC HINGED PENCIL BOX; EASTER ICON BLOW MOLD 2A; EASTER  | Yantian, China > Los Angeles, Cal | HLCUSZX2609FTNS3 | importkey |
@@ -207,11 +210,24 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2024-05-06 | GEER CO LTD | THAI ARTS AND CRAFTS | PVC BALLS | Kao Hsiung, China > Charleston, Sout | ONEYTPEE13552500 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-05-13 | EL SUNCHIEF INTERNATIONAL CO LTD | SUPER DUPER INC | PLASTIC FISHING POLE W/BAIT HTS: 950300 | Chi Lung, China > Los Angeles, Cal | ONEYTPEE34777300 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-05-13 | KUN HUANG ENTERPRISE CO LTD | BETTERFORM | PU LEATHER FOOTWEAR MATERIAL FOOTWEAR INSERTS EVA POSTED HEE | Chi Lung, China > Los Angeles, Cal | HDMUTPEM86799700 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-05-25 | FORICO INDUSTRIAL CO LTD | LEARNING RESOURCES INC | LER0411-GIANT SOFT CUBES-DOTS LER7022-READING COMPREHENSION  | Tai Chung, China > Los Angeles, Cal | MEDUTW573454 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-05-29 | LA FANTAISIE INTERNATIONAL CORP | HOLO LILO LIMITED C O FB | LILO | Yantian, China > New York/Newark  | CMDUSHZ6186053 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-05-31 | EL SUNCHIEF INTERNATIONAL CO LTD | NOORART INC | TOYS AND PUZZLES | All Other China (T > Los Angeles, Cal | HDMUTPEM78544000 | importkey |
 
 ## Cause of each score (top 25 records)
+
+### 100 VERY LIKELY: 2026-11-09 SOLITAIRE LOGISTIC PRIVATE LIMITED / 681 CARD BOARD CARTONS (SIX HUNDRED EIGHTY ON CARD BOARD CARTONS ONLY)
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +70: text contains 'abdcs2600k'
+- AM +60: text contains '\bssi/\d\d-\d\d/'
+- AM +25: text contains '95066940'
+- AM +10: origin port mundra
+- AM +8: US port norfolk
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- GP +40: description contains '95066940'
+- GP +40: description contains 'abdcs2600k'
+- GP +35: description contains '\bssi/\d\d-\d\d/'
+- Source: <https://importkey.com/i/asf-global>
 
 ### 66 LIKELY: 2025-11-24 MACRO GIANT ENTERPRISES CO LTD / " ( MM) ROUNDBALL . . . .
 - AM +100: the record names AndyMark
@@ -280,6 +296,16 @@ A high score is a correlation. It is not a proof.
 - GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
 - Source: <https://importkey.com/i/macro-giant-enterprises>
 
+### 41 POSSIBLE: 2026-12-03 SOLITAIRE LOGISTIC PRIVATE LIMITED / 49 PKGS (FORTY-NINE PACKAGES ONLY) YARN CONTAINING 85 OR MORE BY WEIGH
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +10: origin port mundra
+- AM +8: US port norfolk
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/solitaire-logistic-private-limited>
+
 ### 39 POSSIBLE: 2026-12-03 ASF ASIA SHANGHAI LIMITED NINGBO / PLASTIC TABLEWARE SHOE RACK GARMENT RACK IBD MEMORY FOAM BATH RUG FOLD
 - AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
 - AM +25: forwarder is one that AndyMark used (asf global)
@@ -289,6 +315,15 @@ A high score is a correlation. It is not a proof.
 - GP +10: arrival month is one in which game pieces arrived in past years
 - GP +20: description contains 'foam'
 - Source: <https://importkey.com/i/asf-asia-shanghai-limited-ningbo>
+
+### 38 POSSIBLE: 2026-10-26 SOLITAIRE LOGISTIC PVT LIMITED / 300 CARTONS OTHER ARTICLES OF FURNITURE ART WARES INVOICE NO. : AO/615
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +10: origin port mundra
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/asf-global>
 
 ### 38 POSSIBLE: 2026-11-18 SPORTING KING CO LTD / 1,331 CARTONS SPORTING GOOD .
 - AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
@@ -300,6 +335,33 @@ A high score is a correlation. It is not a proof.
 - GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
 - Source: <https://importkey.com/i/sporting-king-co-ltd>
 
+### 38 POSSIBLE: 2026-11-22 SOLITAIRE LOGISTIC PRIVATE LIMITED / 95 BOXES (NINETY FIVE BOXES ONLY) CONTAINING PIPE STAND/JACK ACCESSORI
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +10: origin port mundra
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/asf-global>
+
+### 38 POSSIBLE: 2026-11-22 SOLITAIRE LOGISTIC PRIVATE LIMITED / 40 BOXES (FOURTY BOXES ONLY) CONTAINING PIPE STAND/JACK ACCESSORIES IN
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +10: origin port mundra
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/asf-global>
+
+### 38 POSSIBLE: 2026-11-22 SOLITAIRE LOGISTIC PRIVATE LIMITED / 45 BOXES (FOURTY FIVE ONLY) CONTAINING PIPE STAND/JACK ACCESSORIES INV
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +10: origin port mundra
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/asf-global>
+
 ### 36 POSSIBLE: 2026-11-17 BUILD RAY ENTERPRISE CO LTD / XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . .
 - AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
 - AM +14: origin port kao hsiung
@@ -309,14 +371,22 @@ A high score is a correlation. It is not a proof.
 - GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
 - Source: <https://importkey.com/i/build-ray-enterprise-co-ltd>
 
-### 35 POSSIBLE: 2026-11-09 SOLITAIRE LOGISTIC PRIVATE LIMITED / 681 CARD BOARD CARTONS (SIX HUNDRED EIGHTY ON CARD BOARD CARTONS ONLY)
+### 33 WEAK: 2026-11-28 SOLITAIRE LOGISTIC PRIVATE LIMITED / "SHIPPER_DESCRIPTION" (CHAIR PARTS) - "HSCD_D ESCRIPTION" (SEATS (OTHE
 - AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
 - AM +25: forwarder is one that AndyMark used (asf global)
-- AM +2: US port norfolk
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
 - GP +20: arrival date is in the 2027-season window
 - GP +10: arrival month is one in which game pieces arrived in past years
-- GP +15: description contains 'sports goods'
-- Source: <https://importkey.com/i/asf-global>
+- Source: <https://importkey.com/i/solitaire-logistic-private-limited>
+
+### 33 WEAK: 2026-12-02 ASF ASIA SHANGHAI LIMITED / XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +3: origin port shanghai
+- AM +8: US port norfolk
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/asf-asia-shanghai-limited>
 
 ### 33 WEAK: 2026-12-03 ASF ASIA SHANGHAI LIMITED / OXYGEN CONCENTRATOR+ OXYGEN CONCENTRATOR SPAR E PARTS S/C: 7100141208 
 - AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
@@ -345,96 +415,34 @@ A high score is a correlation. It is not a proof.
 - GP +10: arrival month is one in which game pieces arrived in past years
 - Source: <https://importkey.com/i/asf-asia-shanghai-limited-shenzhen>
 
-### 30 WEAK: 2026-12-02 ASF ASIA SHANGHAI LIMITED / XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+### 31 WEAK: 2026-12-03 ASF GLOBAL VIETNAM COMPANY LIMITED / WOODEN FURNITURE WOODEN FURNITURE (CHAIR, BENCH, OTTOMAN, CHEST, DESK,
 - AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
 - AM +25: forwarder is one that AndyMark used (asf global)
-- AM +3: origin port shanghai
-- AM +2: US port norfolk
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- Source: <https://importkey.com/i/asf-asia-shanghai-limited>
-
-### 30 WEAK: 2026-12-02 ASF ASIA SHANGHAI LIMITED SHENZHEN / WOVEN BSKT ASTD RECT 14X10X2.5; STRG BOX W/EMBOSSED LID ASTD; HB ROOM 
-- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
-- AM +25: forwarder is one that AndyMark used (asf global)
-- AM +4: origin port yantian
-- AM +1: US port new york
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- Source: <https://importkey.com/i/asf-asia-shanghai-limited-shenzhen>
-
-### 30 WEAK: 2026-12-03 ASF ASIA SHANGHAI LIMITED NINGBO / OBD 4 PLY HOSE 75FT ROTARY SPRINKLER OBD WTRNG CMBO SET 2PC SELF COILI
-- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
-- AM +25: forwarder is one that AndyMark used (asf global)
-- AM +5: origin port ning bo
-- AM +1: US port savannah
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- Source: <https://importkey.com/i/asf-asia-shanghai-limited-ningbo>
-
-### 30 WEAK: 2026-12-03 ASF ASIA SHANGHAI LIMITED NINGBO / OBD 4 PLY HOSE 75FT OBD 4 PLY HOSE 50FT ROTARY SPRINKLER OBD HOSE REEL
-- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
-- AM +25: forwarder is one that AndyMark used (asf global)
-- AM +5: origin port ning bo
-- AM +1: US port savannah
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- Source: <https://importkey.com/i/asf-asia-shanghai-limited-ningbo>
-
-### 30 WEAK: 2026-12-03 ASF ASIA SHANGHAI LIMITED NINGBO / INFANT SOCKS PLUNGER PLASTIC TABLEWARE BABY BIBS BOTTLE NIPPLE FEEDING
-- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
-- AM +25: forwarder is one that AndyMark used (asf global)
-- AM +5: origin port ning bo
-- AM +1: US port savannah
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- Source: <https://importkey.com/i/asf-asia-shanghai-limited-ningbo>
-
-### 30 WEAK: 2026-12-04 ASF ASIA SHANGHAI LIMITED SHENZHEN / "SHIPPER_DESCRIPTION" (LIGHTING FIXTURES) - " HTSCD_DESCRIPTION" (LUMI
-- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
-- AM +25: forwarder is one that AndyMark used (asf global)
-- AM +4: origin port yantian
-- AM +1: US port savannah
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- Source: <https://importkey.com/i/asf-asia-shanghai-limited-shenzhen>
-
-### 29 WEAK: 2026-07-14 BUILD RAY ENTERPRISE CO LTD / FREE STANDING BALLET BAR MULTI-FUNCTIONAL EXERCISE BAR FREE STANDING D
-- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
-- AM +8: origin port taibei
-- GP +20: arrival date is in the 2027-season window
-- GP +18: description contains 'ball'
-- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
-- Source: <https://importkey.com/i/build-ray-enterprise-co-ltd>
-
-### 29 WEAK: 2026-12-04 ASF ASIA SHANGHAI LIMITED SHENZHEN / BABY CARE PRODUCTS: 3PC TOOL TTH SET NEU S/C:XXXXXXXXXXXXXXXXXXXXXXXXX
-- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
-- AM +25: forwarder is one that AndyMark used (asf global)
-- AM +3: origin port shekou
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- Source: <https://importkey.com/i/asf-global-llc>
-
-### 28 WEAK: 2026-12-03 ASF GLOBAL VIETNAM COMPANY LIMITED / WOODEN FURNITURE WOODEN FURNITURE (CHAIR, BENCH, OTTOMAN, CHEST, DESK,
-- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
-- AM +25: forwarder is one that AndyMark used (asf global)
-- AM +2: US port norfolk
+- AM +8: US port norfolk
 - GP +20: arrival date is in the 2027-season window
 - GP +10: arrival month is one in which game pieces arrived in past years
 - Source: <https://importkey.com/i/asf-global-vietnam-company-limited>
 
-### 28 WEAK: 2026-12-03 ASF GLOBAL VIETNAM COMPANY LIMITED / K/D FURNITURE (CONVERTIBLE CRIB,TODDLER GUARD RAIL,BED RAILS) FREIGHT 
+### 31 WEAK: 2026-12-03 ASF GLOBAL VIETNAM COMPANY LIMITED / K/D FURNITURE (CONVERTIBLE CRIB,TODDLER GUARD RAIL,BED RAILS) FREIGHT 
 - AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
 - AM +25: forwarder is one that AndyMark used (asf global)
-- AM +2: US port norfolk
+- AM +8: US port norfolk
 - GP +20: arrival date is in the 2027-season window
 - GP +10: arrival month is one in which game pieces arrived in past years
 - Source: <https://importkey.com/i/asf-global-vietnam-company-limited>
 
-### 28 WEAK: 2026-12-03 ASF GLOBAL VIETNAM COMPANY LIMITED / WOODEN FURNITURE TABLE, MEDIA CONSOLE FREIGHT COLLECT HBL ASFNVGIB2610
+### 31 WEAK: 2026-12-03 ASF GLOBAL VIETNAM COMPANY LIMITED / WOODEN FURNITURE TABLE, MEDIA CONSOLE FREIGHT COLLECT HBL ASFNVGIB2610
 - AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
 - AM +25: forwarder is one that AndyMark used (asf global)
-- AM +2: US port norfolk
+- AM +8: US port norfolk
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/asf-global-vietnam-company-limited>
+
+### 31 WEAK: 2026-12-03 ASF GLOBAL VIETNAM COMPANY LIMITED / FURNITURE (SOFA CHAIR) FREIGHT COLLECT HBL ASFNVGLX2610506 SCAC CODE A
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +8: US port norfolk
 - GP +20: arrival date is in the 2027-season window
 - GP +10: arrival month is one in which game pieces arrived in past years
 - Source: <https://importkey.com/i/asf-global-vietnam-company-limited>

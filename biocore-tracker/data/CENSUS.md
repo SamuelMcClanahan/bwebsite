@@ -1,6 +1,6 @@
 # Census watch: hidden imports in US trade statistics
 
-Made (UTC): 2026-12-08 22:21
+Made (UTC): 2026-12-08 22:25
 
 Data: US Census Bureau, State Imports by HS6, months 202501 to 202610. The next file (202611) comes approximately 5 weeks after the end of that month.
 
@@ -17,6 +17,21 @@ The 2026 FUEL ball used this code. A new weight of some thousand kg here is a ne
 | New Hampshire (FIRST), sea kg | 0 | 0 | 19,308 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | New Hampshire (FIRST), air USD | 0 | 0 | 4,630 | 0 | 0 | 0 | 8,501 | 0 | 0 | 0 | 0 | 0 | 7,568 | 2,508 |
 
+## 1b. Lead lines: balls from India (codes 950662 inflatable balls, 950669 other balls)
+
+An Indian maker (Sporting Syndicate International) sent a rugby ball marked ANDYMARK/FIRST to AndyMark by air on 2025-12-09. A container of its rugby balls (681 cartons) came to AndyMark's forwarder at Norfolk on 2026-11-09. That container must show here in the November or December 2026 month, for Indiana or New Hampshire.
+
+| Line | 25-09 | 25-10 | 25-11 | 25-12 | 26-01 | 26-02 | 26-03 | 26-04 | 26-05 | 26-06 | 26-07 | 26-08 | 26-09 | 26-10 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| IN from India 950662, sea kg | 0 | 0 | 0 | 1,954 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| IN from India 950662, all modes USD | 0 | 0 | 0 | 9,251 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| IN from India 950669, sea kg | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| IN from India 950669, all modes USD | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9,300 | 0 | 0 | 0 | 0 |
+| NH from India 950662, sea kg | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| NH from India 950662, all modes USD | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 11,487 | 0 | 0 | 0 | 0 | 0 |
+| NH from India 950669, sea kg | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| NH from India 950669, all modes USD | 0 | 0 | 0 | 0 | 0 | 0 | 7,240 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
 ## 2. Lines that are new from 2026-07
 
 Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlier month or more. Rule for air freight: 2,000 USD or more, 4 times the best earlier month, and a product code that agrees with a game piece. The score is a correlation. It is not a proof. Other importers in the same state can cause a line.
@@ -26,8 +41,9 @@ Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlie
 | 80 | NH | Taiwan | 630640 | tents and pneumatic (air) mattresses | 2026-10 | sea | 7,535 | 186,919 | 0 | origin Taiwan, as in 2026; product code agrees with a light game piece; New Hampshire is a small state: few other importers; value 24.8 USD per kg (FUEL: 8.7) |
 | 80 | NH | Taiwan | 950699 | sport and game equipment, balls | 2026-07 | sea | 2,588 | 19,350 | 164 | origin Taiwan, as in 2026; product code agrees with a light game piece; New Hampshire is a small state: few other importers; value 7.5 USD per kg (FUEL: 8.7) |
 | 80 | NH | Taiwan | 940399 | furniture | 2026-08 | air | 21 | 2,037 | 0 | origin Taiwan, as in 2026; product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
-| 70 | NH | South Korea | 950300 | toys (the 2026 FUEL ball used 9503.00) | 2026-08 | air | 175 | 2,299 | 0 | product code agrees with a light game piece; same product code as the 2026 FUEL ball; New Hampshire is a small state: few other importers; the line did not exist before |
+| 75 | IN | India | 950619 | sport and game equipment, balls | 2026-08 | sea | 15,955 | 16,436 | 0 | origin India and a ball or sport code: the 2027 lead is a rugby ball from India; product code agrees with a light game piece; the line did not exist before |
 | 70 | NH | Taiwan | 940389 | furniture | 2026-07 | air | 60 | 4,950 | 0 | origin Taiwan, as in 2026; product code agrees with a light game piece; New Hampshire is a small state: few other importers |
+| 70 | NH | South Korea | 950300 | toys (the 2026 FUEL ball used 9503.00) | 2026-08 | air | 175 | 2,299 | 0 | product code agrees with a light game piece; same product code as the 2026 FUEL ball; New Hampshire is a small state: few other importers; the line did not exist before |
 | 65 | IN | Taiwan | 630790 | other textile articles | 2026-10 | sea | 87,771 | 422,129 | 21,343 | origin Taiwan, as in 2026; product code agrees with a light game piece; value 4.8 USD per kg (FUEL: 8.7) |
 | 65 | IN | Taiwan | 630493 | textile furnishing articles | 2026-10 | sea | 56,502 | 1,021,806 | 0 | origin Taiwan, as in 2026; product code agrees with a light game piece; value 18.1 USD per kg (FUEL: 8.7) |
 | 65 | IN | Taiwan | 940389 | furniture | 2026-10 | sea | 20,804 | 221,476 | 101 | origin Taiwan, as in 2026; product code agrees with a light game piece; value 10.6 USD per kg (FUEL: 8.7) |
@@ -58,10 +74,10 @@ Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlie
 | 50 | NH | India | 482369 | other paper articles | 2026-10 | sea | 4,672 | 9,078 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | IN | Taiwan | 843691 |  | 2026-10 | sea | 3,891 | 43,616 | 0 | origin Taiwan, as in 2026; the line did not exist before; value 11.2 USD per kg (FUEL: 8.7) |
 | 50 | NH | Hong Kong | 392620 | other plastic articles (includes inflatable articles) | 2026-10 | air | 57 | 3,835 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
+| 50 | NH | Japan | 392390 | plastic packing articles | 2026-07 | air | 1 | 8,500 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
+| 50 | NH | Thailand | 950440 | game articles | 2026-10 | air | 1,328 | 5,854 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | NH | Cambodia | 420221 | bags and cases | 2026-07 | air | 249 | 9,740 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | NH | Sri Lanka | 611691 | gloves | 2026-10 | air | 915 | 17,863 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
-| 50 | NH | Thailand | 950440 | game articles | 2026-10 | air | 1,328 | 5,854 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
-| 50 | NH | Japan | 392390 | plastic packing articles | 2026-07 | air | 1 | 8,500 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 47 | NH | China | 840290 |  | 2026-08 | sea | 81,998 | 555,606 | 0 | origin China; New Hampshire is a small state: few other importers; the line did not exist before; value 6.8 USD per kg (FUEL: 8.7) |
 | 47 | NH | China | 853922 |  | 2026-09 | sea | 9,900 | 50,709 | 0 | origin China; New Hampshire is a small state: few other importers; value 5.1 USD per kg (FUEL: 8.7); weight is near a multiple of one FUEL container (4,935 kg) |
 | 47 | NH | China | 620899 |  | 2026-08 | sea | 9,742 | 193,106 | 0 | origin China; New Hampshire is a small state: few other importers; value 19.8 USD per kg (FUEL: 8.7); weight is near a multiple of one FUEL container (4,935 kg) |
@@ -82,7 +98,6 @@ Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlie
 | 42 | IN | China | 851440 |  | 2026-08 | sea | 9,785 | 156,491 | 0 | origin China; the line did not exist before; value 16.0 USD per kg (FUEL: 8.7); weight is near a multiple of one FUEL container (4,935 kg) |
 | 42 | IN | China | 820830 |  | 2026-07 | sea | 4,748 | 38,168 | 0 | origin China; the line did not exist before; value 8.0 USD per kg (FUEL: 8.7); weight is near a multiple of one FUEL container (4,935 kg) |
 | 40 | IN | Taiwan | 850440 |  | 2026-10 | sea | 126,186 | 2,119,575 | 28,370 | origin Taiwan, as in 2026; value 16.8 USD per kg (FUEL: 8.7) |
-| 40 | IN | Taiwan | 960910 |  | 2026-07 | sea | 42,846 | 135,855 | 9,312 | origin Taiwan, as in 2026; value 3.2 USD per kg (FUEL: 8.7) |
 
 Lines found: 607. The table shows the 60 with the highest score.
 

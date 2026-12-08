@@ -147,6 +147,8 @@ def find_new_lines(d: dict, months: list[str]) -> list[dict]:
                 score += 30; why.append("origin Taiwan, as in 2026")
             elif c == "5700":
                 score += 12; why.append("origin China")
+            elif c == "5330" and h[:4] == "9506":
+                score += 40; why.append("origin India and a ball or sport code: the 2027 lead is a rugby ball from India")
             if h[:4] in PIECE_CODES:
                 score += 25; why.append("product code agrees with a light game piece")
             if h == "950300":
@@ -183,6 +185,16 @@ def write_report(d: dict) -> list[dict]:
     for s in STATES:
         L.append(f"| {STATE_NAME[s]}, sea kg | " + " | ".join(f"{d.get((s, '5830', '950300', m), {}).get('ves_kg', 0):,}" for m in last12) + " |")
         L.append(f"| {STATE_NAME[s]}, air USD | " + " | ".join(f"{d.get((s, '5830', '950300', m), {}).get('air_val', 0):,}" for m in last12) + " |")
+    L += ["", "## 1b. Lead lines: balls from India (codes 950662 inflatable balls, 950669 other balls)", "",
+          "An Indian maker (Sporting Syndicate International) sent a rugby ball marked ANDYMARK/FIRST to AndyMark by air on 2025-12-09. "
+          "A container of its rugby balls (681 cartons) came to AndyMark's forwarder at Norfolk on 2026-11-09. "
+          "That container must show here in the November or December 2026 month, for Indiana or New Hampshire.", "",
+          "| Line | " + " | ".join(m[2:4] + "-" + m[4:] for m in last12) + " |", "|---|" + "---|" * len(last12)]
+    for s in STATES:
+        for h in ("950662", "950669"):
+            g = lambda m, f: d.get((s, "5330", h, m), {}).get(f, 0)
+            L.append(f"| {s} from India {h}, sea kg | " + " | ".join(f"{g(m, 'ves_kg'):,}" for m in last12) + " |")
+            L.append(f"| {s} from India {h}, all modes USD | " + " | ".join(f"{g(m, 'val'):,}" for m in last12) + " |")
     new = find_new_lines(d, months)
     L += ["", f"## 2. Lines that are new from {FIRST_NEW_MONTH[:4]}-{FIRST_NEW_MONTH[4:]}", "",
           "Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlier month or more. "
