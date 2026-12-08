@@ -1,6 +1,6 @@
 # Supplier scan
 
-Made (UTC): 2026-12-08T21:16:12Z
+Made (UTC): 2026-12-08T22:21:07Z
 
 Companies in the list: 241. Companies with a public import-record page: 217.
 

@@ -74,7 +74,7 @@
       "type": "page",
       "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order",
       "include_regex": "biocore|scoring|am-5901|kickoff|pre-order|weight|dimension|\\[img\\].*(am-59|biocore)|ship|field|kit of parts|documentation|\\.pdf|\\.step|cad",
-      "exclude_regex": "^\\[meta (og|twitter):|cart|newsletter|cookie",
+      "exclude_regex": "^\\[meta (og|twitter):|cart|newsletter|cookie|pinterest\\.com|facebook\\.com/sharer|twitter\\.com/(share|intent)|Copy Product Link",
       "extract": {
         "og_image": "<meta property=\"og:image\" content=\"([^\"]+)\""
       },
