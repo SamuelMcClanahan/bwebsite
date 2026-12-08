@@ -105,3 +105,11 @@ piece shipments. The result is in `data/VESSELS.md` and `data/vessel_log.jsonl`.
 ```bash
 python3 census_watch.py
 ```
+
+## Census detail watch
+
+`census_detail.py` reads the 10-digit US Census import file (one file each month, free, no key). Each line gives the number of customs entries, the pieces, the value and the weight for one code, one country and one pair of districts. The control is correct: each AndyMark FUEL lot of 2025 is one line with 39,480 balls. The script looks for the India rugby ball lot (unlading district Norfolk). It writes `data/CENSUS_DETAIL.md`. The November 2026 file comes on 2027-01-07.
+
+```bash
+python3 census_detail.py
+```

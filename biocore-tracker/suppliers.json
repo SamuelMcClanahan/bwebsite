@@ -1649,6 +1649,895 @@
    "country": "Taiwan (plants in mainland China)",
    "role": "maker",
    "products": "PU foam"
+  },
+  {
+   "name": "Sportime (School Specialty)",
+   "country": "US",
+   "role": "2019 CARGO maker/brand (PN 1623139E)",
+   "products": "playground balls Past FRC piece source; newest rows show nothing FRC",
+   "importkey_slug": "sportime"
+  },
+  {
+   "name": "Baden Sports",
+   "country": "US",
+   "role": "2025 ALGAE custom maker (factory in China)",
+   "products": "rubber playground balls Earlier user of the same pre-order sentence",
+   "importkey_slug": "baden-sports-inc"
+  },
+  {
+   "name": "C.H. Robinson Freight Services (Taiwan) (SCAC CHSL, likely)",
+   "country": "Taiwan",
+   "role": "NVOCC that issued house bills for FUEL lots to FIRST (CHSL529358295TPE) and to AndyMark via Ningbo > Boston (CHSL527647896TPE)",
+   "products": "A second forwarder lane for game pieces, beside IFS/ASF. Its volume is too large for the 5-row view.",
+   "importkey_slug": "c-h-robinson-freight-services-taiw"
+  },
+  {
+   "name": "Law Logistics",
+   "country": "USA",
+   "role": "3PL in Merrimack NH; care-of consignee for AndyMark's Boston FUEL lot",
+   "products": "A possible East Coast receiving point for a BIOCORE lot. Its 2026 rows show nothing relevant yet.",
+   "importkey_slug": "law-logistics"
+  },
+  {
+   "name": "Sporting Syndicate International Private Limited (also Sporting Syndicate Pvt Ltd)",
+   "country": "India (Kapurthala Road, Jalandhar, Punjab)",
+   "role": "Probable custom game-piece maker or prototype supplier",
+   "products": "Inflatable synthetic-rubber rugby balls (HS 95066940), other sports goods Shipped a 'RUGBY BALL ANDYMARK/FIRST CUSTOMSIED SIZE: 5' to AndyMark by air on 2025-12-09. Large rugby-ball exporter (about 15k India export records). Not in the 241 scanned Taiwan/China suppliers.",
+   "importkey_slug": "countries/india/sporting-syndicate-international-private-limited ; US: i/sporting-syndicate-international and i/sporting-syndicate-pvt-ltd"
+  },
+  {
+   "name": "AIMS EVA FOAM FACTORY",
+   "country": "Taiwan (ships from Ningbo/Xiamen)",
+   "role": "maker",
+   "products": "EVA foam educational toys Active in season (196 rows Jun-Dec 2026). Taiwan EVA maker on Ningbo>LA. Buyer is Lakeshore.",
+   "importkey_slug": "aims-eva-foam-factory"
+  },
+  {
+   "name": "HONYAO NEWTECH CO LTD",
+   "country": "Taiwan (Tainan)",
+   "role": "maker",
+   "products": "EVA foam tiles Kaohsiung>LA in season. Buyer Incstores.",
+   "importkey_slug": "honyao-newtech-co-ltd"
+  },
+  {
+   "name": "WELL FOAM INDUSTRY CO LTD",
+   "country": "Taiwan (Kaohsiung)",
+   "role": "maker",
+   "products": "EVA puzzle mats Kaohsiung>LA in season. Buyer Toddlekind.",
+   "importkey_slug": "well-foam-industry-co-ltd"
+  },
+  {
+   "name": "JEN YAU ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA soft floor mats Kaohsiung/Taipei>LA in season.",
+   "importkey_slug": "jen-yau-enterprise-co-ltd"
+  },
+  {
+   "name": "RUEY LUNG RUBBER CO LTD",
+   "country": "Taiwan (New Taipei)",
+   "role": "maker",
+   "products": "EVA foam sheet/products Taipei>LA, Nov 2026.",
+   "importkey_slug": "ruey-lung-rubber-co-ltd"
+  },
+  {
+   "name": "SHEENG HSING ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "NBR foam grips, yoga wheels Kaohsiung>LA in season.",
+   "importkey_slug": "sheeng-hsing-enterprise-co-ltd"
+  },
+  {
+   "name": "YIH JI PLASTIC CO LTD",
+   "country": "Taiwan (Chiayi)",
+   "role": "maker",
+   "products": "Inflatable/plastic water items (Airhead mats), rubber-tec Keelung/Kaohsiung>LA in season on ONE TPEG bills.",
+   "importkey_slug": "yih-ji-plastic-co-ltd"
+  },
+  {
+   "name": "LIEN SHENG PLASTIC INDUSTRY CO",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Plastic balls (airsoft BB) Plastic balls to LA in season. Airsoft buyers.",
+   "importkey_slug": "lien-sheng-plastic-industry-co"
+  },
+  {
+   "name": "KAI CHENG INDUSTRIES CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Plastic/biodegradable balls Taiwan plastic ball maker. No 2026 rows.",
+   "importkey_slug": "kai-cheng-industries-co-ltd"
+  },
+  {
+   "name": "XING FONG PLASTIC CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Plastic balls, toy accessories Taiwan plastic ball maker. Newest row 2026-05-29.",
+   "importkey_slug": "xing-fong-plastic-co-ltd"
+  },
+  {
+   "name": "TJ AIRSOFT CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Plastic balls Taiwan plastic balls. Newest row 2023.",
+   "importkey_slug": "tj-airsoft-co-ltd"
+  },
+  {
+   "name": "CREATIVE PRODUCTS MANUFACTURING LTD",
+   "country": "Taiwan (Taipei)",
+   "role": "trader",
+   "products": "Plastic balls, plastic toys Ningbo>Long Beach Jul-Aug 2026. Buyer Big Kahuna Fundraising.",
+   "importkey_slug": "creative-products-manufacturing-ltd"
+  },
+  {
+   "name": "SHEN BO CO LTD",
+   "country": "Taiwan (Taichung)",
+   "role": "maker",
+   "products": "Plastic BB balls, foam sheets Kaohsiung>Long Beach Aug 2026.",
+   "importkey_slug": "shen-bo-co-ltd"
+  },
+  {
+   "name": "HOLD ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Bubble toys Kaohsiung>Long Beach Jun-Sep 2026.",
+   "importkey_slug": "hold-enterprise-co-ltd"
+  },
+  {
+   "name": "ARMANDO INTERNATIONAL INC",
+   "country": "Taiwan (Kaohsiung)",
+   "role": "maker",
+   "products": "Exercise and fitness equipment (HS 9506.91) Taiwan fitness and ball maker. Last row Feb 2025.",
+   "importkey_slug": "armando-international-inc"
+  },
+  {
+   "name": "ACUFIT ENTERPRISE CO LTD",
+   "country": "Taiwan (Taichung)",
+   "role": "maker",
+   "products": "Fitness equipment Taichung fitness maker. Jun 2026 row.",
+   "importkey_slug": "acufit-enterprise-co-ltd"
+  },
+  {
+   "name": "PLOMA ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PVC cutting mats, EVA foam toys, craft goods Kaohsiung>LA in season.",
+   "importkey_slug": "ploma-enterprise-co-ltd"
+  },
+  {
+   "name": "YOUNG MING TRADING CO LTD",
+   "country": "Taiwan (Changhua)",
+   "role": "trader",
+   "products": "Foam letters, bath foam, EVA flooring (from Vietnam and Taiwan) Foam toys for Verdes Toys in Jun 2026. Flooring for Parallax.",
+   "importkey_slug": "young-ming-trading-co-ltd"
+  },
+  {
+   "name": "TAIWAN SPORTS AND TRADING LIMITED",
+   "country": "Taiwan (Taipei)",
+   "role": "trading agent",
+   "products": "School/PE sporting goods Hidden buyer Jul-Nov 2026. Champion Sports-type goods.",
+   "importkey_slug": "taiwan-sports-and-trading-limited"
+  },
+  {
+   "name": "GTS SPORTING TAIWAN CO LTD",
+   "country": "Taiwan",
+   "role": "trading agent",
+   "products": "Golf/sport balls Taiwan ball trader.",
+   "importkey_slug": "gts-sporting-taiwan-co-ltd"
+  },
+  {
+   "name": "MONTANA TAIWAN INT L CO LTD",
+   "country": "Taiwan (Taichung)",
+   "role": "trading agent",
+   "products": "Skateboards Taichung trader active in 2026.",
+   "importkey_slug": "montana-taiwan-int-l-co-ltd"
+  },
+  {
+   "name": "MEDAL SPORTS TAIWAN CORP",
+   "country": "Taiwan",
+   "role": "trading agent",
+   "products": "Table game parts Taiwan sport trader.",
+   "importkey_slug": "medal-sports-taiwan-corp"
+  },
+  {
+   "name": "SPORTSLINK TAIWAN LIMITED",
+   "country": "Taiwan",
+   "role": "trading agent",
+   "products": "Mixed Taiwan trader.",
+   "importkey_slug": "sportslink-taiwan-limited"
+  },
+  {
+   "name": "LEADINGLIFE TAIWAN TRADING CO LTD",
+   "country": "Taiwan",
+   "role": "trading agent",
+   "products": "Foam protectors, mixed Kaohsiung>LA foam items (2023).",
+   "importkey_slug": "leadinglife-taiwan-trading-co-ltd"
+  },
+  {
+   "name": "TWI INTERNATIONAL TAIWAN INC",
+   "country": "Taiwan (Taichung)",
+   "role": "trading agent",
+   "products": "Plumbing, mixed Large Taiwan trader. Checked: no foam.",
+   "importkey_slug": "twi-international-taiwan-inc"
+  },
+  {
+   "name": "USPTI TAIWAN INC",
+   "country": "Taiwan",
+   "role": "trading agent",
+   "products": "Auto parts Checked: not relevant.",
+   "importkey_slug": "uspti-taiwan-inc"
+  },
+  {
+   "name": "UNION GRAND ENT LTD",
+   "country": "Taiwan",
+   "role": "trading agent",
+   "products": "Plastic toys Taiwan toy trader. Last row 2020.",
+   "importkey_slug": "union-grand-ent-ltd"
+  },
+  {
+   "name": "CHANG HSIN TOYS CO LTD",
+   "country": "Taiwan (Taipei)",
+   "role": "maker",
+   "products": "Plastic toys Taiwan toy maker.",
+   "importkey_slug": "chang-hsin-toys-co-ltd"
+  },
+  {
+   "name": "WELLSON TOYS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Plastic toys Active in season (14 rows).",
+   "importkey_slug": "wellson-toys-co-ltd"
+  },
+  {
+   "name": "HAW SAN PLAYTHING CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Toy models Taiwan toy maker. Last row 2016.",
+   "importkey_slug": "haw-san-plaything-co-ltd"
+  },
+  {
+   "name": "LI HSEN PLASTICS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Crush-proof ball pit balls Hollow plastic balls maker. Last row 2021.",
+   "importkey_slug": "li-hsen-plastics-co-ltd"
+  },
+  {
+   "name": "TREE TOYS CORPORATION",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Wooden toys Active in 2026. Not foam.",
+   "importkey_slug": "tree-toys-corporation"
+  },
+  {
+   "name": "CHARLIE KAO INDUSTRY",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Toys Taiwan toys.",
+   "importkey_slug": "charlie-kao-industry"
+  },
+  {
+   "name": "ABL INNOVATION CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Pet ball/weasel ball toys Taiwan pet ball toy maker.",
+   "importkey_slug": "abl-innovation-co-ltd"
+  },
+  {
+   "name": "FBTG CO",
+   "country": "Taiwan (Taoyuan)",
+   "role": "trader",
+   "products": "Food preparations, mixed Checked.",
+   "importkey_slug": "fbtg-co"
+  },
+  {
+   "name": "GREAT ELEPHANT INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "NBR/EVA foam Taiwan EVA toy maker. Last row 2016.",
+   "importkey_slug": "great-elephant-industrial-co-ltd"
+  },
+  {
+   "name": "COLOR FOREST CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Pet toys (TPR, latex, plush) Dog toy class.",
+   "importkey_slug": "color-forest-co-ltd"
+  },
+  {
+   "name": "PEUDAR ENTERPRISES CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Pet products Dog toy class.",
+   "importkey_slug": "peudar-enterprises-co-ltd"
+  },
+  {
+   "name": "HUEI TYNG ENTERPRISE CO LTD",
+   "country": "Taiwan (Taichung)",
+   "role": "maker",
+   "products": "Plastic household items Kaohsiung>LA in season. Not the piece.",
+   "importkey_slug": "huei-tyng-enterprise-co-ltd"
+  },
+  {
+   "name": "CHUING CHENG PLASTIC CO LTD",
+   "country": "Taiwan (Chiayi)",
+   "role": "maker",
+   "products": "LLDPE bags Checked.",
+   "importkey_slug": "chuing-cheng-plastic-co-ltd"
+  },
+  {
+   "name": "SHUN GIN RUBBER INDUSTRY CO LTD",
+   "country": "Taiwan (Hsinchu)",
+   "role": "maker",
+   "products": "Solid rubber tires Checked.",
+   "importkey_slug": "shun-gin-rubber-industry-co-ltd"
+  },
+  {
+   "name": "GRAND WORLD INTERNATIONAL LOGISTICS",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "PU skin foam dodgeball (2023) Taiwan foam dodgeball lot in 2023.",
+   "importkey_slug": "grand-world-international-logistics"
+  },
+  {
+   "name": "YOSEM SIXTY NINE INTERNATIONAL CO",
+   "country": "Taiwan (Kaohsiung)",
+   "role": "trader",
+   "products": "Pool noodles/swim woggles, PE foam Kaohsiung foam noodles. Last row May 2026.",
+   "importkey_slug": "yosem-sixty-nine-international-co"
+  },
+  {
+   "name": "YUMARK ENTERPRISES",
+   "country": "Taiwan (Taipei)",
+   "role": "trading agent",
+   "products": "Squishy ball, accessories Last row 2020.",
+   "importkey_slug": "yumark-enterprises"
+  },
+  {
+   "name": "BALLOONS PARTY TAIPEI TRADING CO",
+   "country": "Taiwan",
+   "role": "trader",
+   "products": "Balloons/plastic Inflatable class.",
+   "importkey_slug": "balloons-party-taipei-trading-co"
+  },
+  {
+   "name": "JIA DYI ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Toy parts Taiwan toy parts.",
+   "importkey_slug": "jia-dyi-enterprise-co-ltd"
+  },
+  {
+   "name": "TOPBALL TRADING CO LTD",
+   "country": "Taiwan",
+   "role": "trader",
+   "products": "Mikasa balls Ball trader. Last row 2022.",
+   "importkey_slug": "topball-trading-co-ltd"
+  },
+  {
+   "name": "FORMOSA GOLF INC",
+   "country": "Taiwan (Kaohsiung)",
+   "role": "maker",
+   "products": "Golf clubs Kaohsiung sport. Checked.",
+   "importkey_slug": "formosa-golf-inc"
+  },
+  {
+   "name": "NINGBO KEYUN LOGISTICS CO LTD",
+   "country": "China (Ningbo)",
+   "role": "forwarder",
+   "products": "Agent cargo to ASF Global LLC Only ASF-consignee shipper found. Baby goods to Mobile AL.",
+   "importkey_slug": "ningbo-keyun-logistics-co-ltd"
+  },
+  {
+   "name": "NINGBO BEILUN HAPPYFOAM CRAFT CO LT",
+   "country": "China (Ningbo)",
+   "role": "maker",
+   "products": "PU squishy and stress toys PU stress-shape maker. Last row Dec 2024.",
+   "importkey_slug": "ningbo-beilun-happyfoam-craft-co-lt"
+  },
+  {
+   "name": "JINHUA SEATOWN ARTS AND CRAFTS CO",
+   "country": "China",
+   "role": "maker",
+   "products": "PU stress toys Ningbo exports in 2026 (Sep 13).",
+   "importkey_slug": "jinhua-seatown-arts-and-crafts-co"
+  },
+  {
+   "name": "NANTONG ACE AMUSEMENTS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "PVC balls, PU stress balls Jun 2026 row.",
+   "importkey_slug": "nantong-ace-amusements-co-ltd"
+  },
+  {
+   "name": "NINGBO H W SPORTING GOODS CO LTD",
+   "country": "China (Yiwu)",
+   "role": "maker",
+   "products": "Squishy toys Sep 2026 row.",
+   "importkey_slug": "ningbo-h-w-sporting-goods-co-ltd"
+  },
+  {
+   "name": "NINGBO SUMMER IMP EXP CO LTD",
+   "country": "China (Ningbo)",
+   "role": "trader",
+   "products": "Stress busters Ningbo>Long Beach Sep 2026.",
+   "importkey_slug": "ningbo-summer-imp-exp-co-ltd"
+  },
+  {
+   "name": "NINGBO ATOZ IMPORT EXPORT CO LTD",
+   "country": "China (Ningbo)",
+   "role": "trader",
+   "products": "Foam balls Foam balls in 2026.",
+   "importkey_slug": "ningbo-atoz-import-export-co-ltd"
+  },
+  {
+   "name": "NINGBO ACME CRAFTS CO LTD",
+   "country": "China (Ningbo)",
+   "role": "maker",
+   "products": "PU toys PU stress-shape maker. Last row 2018.",
+   "importkey_slug": "ningbo-acme-crafts-co-ltd"
+  },
+  {
+   "name": "NINGBO ORIENT CRAFT CO LTD",
+   "country": "China (Ningbo)",
+   "role": "maker",
+   "products": "PU stress balls, PU frisbees PU stress maker. Last row 2017.",
+   "importkey_slug": "ningbo-orient-craft-co-ltd"
+  },
+  {
+   "name": "YIWU HOUDIAN TRADING INC",
+   "country": "China (Yiwu)",
+   "role": "trader",
+   "products": "Squishy/twiddle toys 70 rows in season. Buyer Zorbitz.",
+   "importkey_slug": "yiwu-houdian-trading-inc"
+  },
+  {
+   "name": "YIWU QINBO IMPORT AND EXPORT",
+   "country": "China (Yiwu)",
+   "role": "trader",
+   "products": "Squishy toys Active in 2026.",
+   "importkey_slug": "yiwu-qinbo-import-and-export"
+  },
+  {
+   "name": "YIWU ZJJIE E COMMERCE FIRM",
+   "country": "China (Yiwu)",
+   "role": "trader",
+   "products": "Squishy decompression toys Sep 2026.",
+   "importkey_slug": "yiwu-zjjie-e-commerce-firm"
+  },
+  {
+   "name": "YIWU XINSHENG TOY CO LTD",
+   "country": "China (Yiwu)",
+   "role": "maker",
+   "products": "TPR squeeze/sticky toys TPR class.",
+   "importkey_slug": "yiwu-xinsheng-toy-co-ltd"
+  },
+  {
+   "name": "YIWU HUAXUAN TRADING CO LTD",
+   "country": "China (Yiwu)",
+   "role": "trader",
+   "products": "Foam EVA/PU balls, party goods Active in 2026.",
+   "importkey_slug": "yiwu-huaxuan-trading-co-ltd"
+  },
+  {
+   "name": "YIWU ZHENWEI IMPORT EXPORT COMPANY",
+   "country": "China (Yiwu)",
+   "role": "trader",
+   "products": "Foam balls, bean bag toss, party goods Ningbo>LA foam balls Nov 2026.",
+   "importkey_slug": "yiwu-zhenwei-import-export-company"
+  },
+  {
+   "name": "YIWU ZHENWEI IMPORT EXPORT CO LTD",
+   "country": "China (Yiwu)",
+   "role": "trader",
+   "products": "Party goods, bean bag toss Active Nov-Dec 2026.",
+   "importkey_slug": "yiwu-zhenwei-import-export-co-ltd"
+  },
+  {
+   "name": "YIWU FINDTOYS TRADING CO LTD",
+   "country": "China (Yiwu)",
+   "role": "trader",
+   "products": "Foam toy shields, party goods Nov 2026.",
+   "importkey_slug": "yiwu-findtoys-trading-co-ltd"
+  },
+  {
+   "name": "HONG YOU TOYS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Puffer balls, toy programs 10 rows in season.",
+   "importkey_slug": "hong-you-toys-co-ltd"
+  },
+  {
+   "name": "ITCH GIFTS MANUFACTURING CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Squishy balls Squishy class.",
+   "importkey_slug": "itch-gifts-manufacturing-co-ltd"
+  },
+  {
+   "name": "NINGBO YINZHOU HINES RUBBER PLASTIC",
+   "country": "China (Ningbo)",
+   "role": "maker",
+   "products": "Toy PU balls PU ball maker. Last row 2025.",
+   "importkey_slug": "ningbo-yinzhou-hines-rubber-plastic"
+  },
+  {
+   "name": "NINGBO GOLDENBALL INDUSTRY CO LTD",
+   "country": "China (Ningbo)",
+   "role": "maker",
+   "products": "Plastic BB balls Ningbo>LA/LB Sep and Nov 2026. Buyer Daisy.",
+   "importkey_slug": "ningbo-goldenball-industry-co-ltd"
+  },
+  {
+   "name": "NINGBO FABO SPORTS TECHNOLOGY CO",
+   "country": "China (Ningbo)",
+   "role": "maker",
+   "products": "Foam rollers, kettlebells 38 rows in season.",
+   "importkey_slug": "ningbo-fabo-sports-technology-co"
+  },
+  {
+   "name": "NANTONG GOLDEN YUELAI GYM EQUIPMENT",
+   "country": "China",
+   "role": "maker",
+   "products": "Sports balls, EPP foam rollers 51 rows in season.",
+   "importkey_slug": "nantong-golden-yuelai-gym-equipment"
+  },
+  {
+   "name": "TIANYI INDUSTRY CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "EPP foam rollers, balls EPP class. Last row 2021.",
+   "importkey_slug": "tianyi-industry-co-ltd"
+  },
+  {
+   "name": "PMPF HK CO LTD",
+   "country": "Hong Kong/China",
+   "role": "maker",
+   "products": "EPP foam packaging EPP class.",
+   "importkey_slug": "pmpf-hk-co-ltd"
+  },
+  {
+   "name": "THAI EPP FOAM CO LTD",
+   "country": "Thailand",
+   "role": "maker",
+   "products": "EPP foam EPP class. Last row Jul 2025.",
+   "importkey_slug": "thai-epp-foam-co-ltd"
+  },
+  {
+   "name": "JIAXING VISCO FOAM CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Foam 88 rows in season.",
+   "importkey_slug": "jiaxing-visco-foam-co-ltd"
+  },
+  {
+   "name": "SHENZHEN IFOAMING TECHNOLOGY",
+   "country": "China",
+   "role": "maker",
+   "products": "EVA foam mats/sheets EVA class.",
+   "importkey_slug": "shenzhen-ifoaming-technology"
+  },
+  {
+   "name": "TAIZHOU FOAM FUN TECHNOLOGY CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Foam knee pads Foam class.",
+   "importkey_slug": "taizhou-foam-fun-technology-co-ltd"
+  },
+  {
+   "name": "XIAMEN SHEEP ANTI FATIGUE MAT CO",
+   "country": "China (Xiamen)",
+   "role": "maker",
+   "products": "PU foam mats Nov 2026.",
+   "importkey_slug": "xiamen-sheep-anti-fatigue-mat-co"
+  },
+  {
+   "name": "QUANZHOU MOR RUBBER PLASTIC CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "EVA flooring EVA class.",
+   "importkey_slug": "quanzhou-mor-rubber-plastic-co-ltd"
+  },
+  {
+   "name": "FUJIAN SHENGZHI TRADE CO LTD",
+   "country": "China",
+   "role": "trader",
+   "products": "XPE foam sheet Foam class.",
+   "importkey_slug": "fujian-shengzhi-trade-co-ltd"
+  },
+  {
+   "name": "JIANGSU HONGWO POLYMER MATERIALS",
+   "country": "China",
+   "role": "maker",
+   "products": "Pool noodles (Costco) Foam noodle class. Jul 2026.",
+   "importkey_slug": "jiangsu-hongwo-polymer-materials"
+  },
+  {
+   "name": "QINGDAO ENHE SPORTS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Pool noodles Foam noodle class.",
+   "importkey_slug": "qingdao-enhe-sports-co-ltd"
+  },
+  {
+   "name": "NINGBO ZHONGRUI IMPORT EXPORT",
+   "country": "China (Ningbo)",
+   "role": "trader",
+   "products": "Pool noodles, fittings Active Nov 2026.",
+   "importkey_slug": "ningbo-zhongrui-import-export"
+  },
+  {
+   "name": "H K INTERNATIONAL TRADE LTD",
+   "country": "China (Jinhua)",
+   "role": "trader",
+   "products": "Pool noodles, sunshades Foam noodle class.",
+   "importkey_slug": "h-k-international-trade-ltd"
+  },
+  {
+   "name": "AOQI INFLATABLES LIMITED",
+   "country": "China (Guangzhou)",
+   "role": "maker",
+   "products": "Inflatables, plastic balls Inflatable class. Aug 2026.",
+   "importkey_slug": "aoqi-inflatables-limited"
+  },
+  {
+   "name": "QINGDAO AERO INFLATABLE CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Inflatable models Inflatable class.",
+   "importkey_slug": "qingdao-aero-inflatable-co-ltd"
+  },
+  {
+   "name": "ACE INFLATABLES LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Inflatable water parks Inflatable class.",
+   "importkey_slug": "ace-inflatables-ltd"
+  },
+  {
+   "name": "DG RONG WANG DA PLASTIC PRODUCTS CO",
+   "country": "China (Dongguan)",
+   "role": "maker",
+   "products": "Inflatable PVC products Inflatable class.",
+   "importkey_slug": "dg-rong-wang-da-plastic-products-co"
+  },
+  {
+   "name": "BESTWAY INFLATABLES MATERIAL CORP",
+   "country": "China (Shanghai)",
+   "role": "maker",
+   "products": "Inflatables Inflatable class.",
+   "importkey_slug": "bestway-inflatables-material-corp"
+  },
+  {
+   "name": "POLYGROUP TRADING LIMITED",
+   "country": "Hong Kong",
+   "role": "maker",
+   "products": "PVC decorations, inflatables Inflatable class.",
+   "importkey_slug": "polygroup-trading-limited"
+  },
+  {
+   "name": "ZHONGSHAN SMART PLASTIC MANUFACTURI",
+   "country": "China (Taiwan-owned)",
+   "role": "maker",
+   "products": "PVC inflatables, air mattresses Taiwan-owned inflatable maker. Oct 2026.",
+   "importkey_slug": "zhongshan-smart-plastic-manufacturi"
+  },
+  {
+   "name": "YINGDE BESTOY CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Inflatable holiday decorations 28 rows in season.",
+   "importkey_slug": "yingde-bestoy-co-ltd"
+  },
+  {
+   "name": "DONGGUAN VTOP MANUFACTURING SOLUTIO",
+   "country": "China (Dongguan)",
+   "role": "maker",
+   "products": "Silicone sensory/DIY toys Silicone class. Aug 2026.",
+   "importkey_slug": "dongguan-vtop-manufacturing-solutio"
+  },
+  {
+   "name": "DONGGUAN WELLFINE SILICONE PRODUCTS",
+   "country": "China",
+   "role": "maker",
+   "products": "Silicone goods Silicone class.",
+   "importkey_slug": "dongguan-wellfine-silicone-products"
+  },
+  {
+   "name": "DONG GUAN SHISHENG SILICONE PRODUCT",
+   "country": "China",
+   "role": "maker",
+   "products": "Silicone goods Silicone class.",
+   "importkey_slug": "dong-guan-shisheng-silicone-product"
+  },
+  {
+   "name": "DONGGUAN LIANGCAI SILICONE",
+   "country": "China",
+   "role": "maker",
+   "products": "Silicone/TPE Silicone class.",
+   "importkey_slug": "dongguan-liangcai-silicone"
+  },
+  {
+   "name": "DONGGUAN RUICHI PLASTIC PRODUCTS CO",
+   "country": "China",
+   "role": "maker",
+   "products": "Plastic Easter eggs, seasonal goods Hollow egg class. Nov 2026.",
+   "importkey_slug": "dongguan-ruichi-plastic-products-co"
+  },
+  {
+   "name": "CHUNG HOP PLASTIC PRODUCTS FACTORY",
+   "country": "China",
+   "role": "maker",
+   "products": "Plastic toys (HS 9503) 30 rows in season. One hidden-buyer row to Newark (not the piece).",
+   "importkey_slug": "chung-hop-plastic-products-factory"
+  },
+  {
+   "name": "SHANTOU CHENGHAI RUITENG TOYS FIRM",
+   "country": "China (Shantou)",
+   "role": "maker",
+   "products": "Dart/ball blasters Foam dart class.",
+   "importkey_slug": "shantou-chenghai-ruiteng-toys-firm"
+  },
+  {
+   "name": "SHANTOU XINGZHIRUN PLASTIC FACTORY",
+   "country": "China (Shantou)",
+   "role": "maker",
+   "products": "PU foam toys, costume props PU foam toy class.",
+   "importkey_slug": "shantou-xingzhirun-plastic-factory"
+  },
+  {
+   "name": "WINPEX MANAGEMENT CONSULTING",
+   "country": "China/Vietnam",
+   "role": "trader",
+   "products": "Pet toys, candles Dog toy class.",
+   "importkey_slug": "winpex-management-consulting"
+  },
+  {
+   "name": "NINGBO YIHUANG INTERNATIONAL",
+   "country": "China (Ningbo)",
+   "role": "trader",
+   "products": "Pet toys Dog toy class.",
+   "importkey_slug": "ningbo-yihuang-international"
+  },
+  {
+   "name": "HANGZHOU RENA PET PRODUCTS CO",
+   "country": "China",
+   "role": "maker",
+   "products": "Pet toys Dog toy class.",
+   "importkey_slug": "hangzhou-rena-pet-products-co"
+  },
+  {
+   "name": "YIDA TOYS COMPANY LIMITED",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Plush dog toys Dog toy class. Jul 2026.",
+   "importkey_slug": "yida-toys-company-limited"
+  },
+  {
+   "name": "JY HA NAM CO LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Plush toys 171 rows in season. Hidden-buyer plush to Oakland (not the piece).",
+   "importkey_slug": "jy-ha-nam-co-ltd"
+  },
+  {
+   "name": "DANU INTERNATIONAL LIMITED",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Plush toys Hidden buyers in season. Disney goods.",
+   "importkey_slug": "danu-international-limited"
+  },
+  {
+   "name": "SEMO VINA CO LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Plush toys Plush class.",
+   "importkey_slug": "semo-vina-co-ltd"
+  },
+  {
+   "name": "DAIN TOYS VINA CO LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Plush Plush class.",
+   "importkey_slug": "dain-toys-vina-co-ltd"
+  },
+  {
+   "name": "CHEE WAH VIETNAM TOYS LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Toys (promo) 363 rows in season.",
+   "importkey_slug": "chee-wah-vietnam-toys-ltd"
+  },
+  {
+   "name": "KAP 7 INTERNATIONAL",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Rubber water polo balls Ball class.",
+   "importkey_slug": "kap-7-international"
+  },
+  {
+   "name": "SEO KWANG VINA E V A CO LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "EVA EVA class.",
+   "importkey_slug": "seo-kwang-vina-e-v-a-co-ltd"
+  },
+  {
+   "name": "DINH PHAT INDUSTRIAL PLASTIC CO LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "EVA foam EVA class.",
+   "importkey_slug": "dinh-phat-industrial-plastic-co-ltd"
+  },
+  {
+   "name": "VINALINK",
+   "country": "Vietnam",
+   "role": "trader",
+   "products": "Foam can coolers Foam class.",
+   "importkey_slug": "vinalink"
+  },
+  {
+   "name": "PT GFT INDONESIA INVESTMENT",
+   "country": "Indonesia",
+   "role": "maker",
+   "products": "Plastic toys 251 rows in season.",
+   "importkey_slug": "pt-gft-indonesia-investment"
+  },
+  {
+   "name": "PT ROYAL REGENT INDONESIA",
+   "country": "Indonesia",
+   "role": "maker",
+   "products": "Plastic toys 183 rows in season.",
+   "importkey_slug": "pt-royal-regent-indonesia"
+  },
+  {
+   "name": "MONILEX SPORTS LIMITED",
+   "country": "Pakistan",
+   "role": "maker",
+   "products": "Inflatable rugby balls Bladder ball class.",
+   "importkey_slug": "monilex-sports-limited"
+  },
+  {
+   "name": "REMO SPORTS",
+   "country": "Pakistan (Sialkot)",
+   "role": "maker",
+   "products": "Sports goods Sialkot class.",
+   "importkey_slug": "remo-sports"
+  },
+  {
+   "name": "ALAVI SPORTS",
+   "country": "Pakistan (Sialkot)",
+   "role": "maker",
+   "products": "Cricket goods Sialkot class.",
+   "importkey_slug": "alavi-sports"
+  },
+  {
+   "name": "UNIVERSAL SPORTS INDUSTRIES",
+   "country": "India (Jalandhar)",
+   "role": "maker",
+   "products": "Protective sports gear India class.",
+   "importkey_slug": "universal-sports-industries"
+  },
+  {
+   "name": "KOSSAN RUBBER INDUSTRIES BHD",
+   "country": "Malaysia",
+   "role": "maker",
+   "products": "Rubber goods Malaysia class.",
+   "importkey_slug": "kossan-rubber-industries-bhd"
+  },
+  {
+   "name": "SPORTING SYNDICATE INTERNATIONAL PRIVATE LIMITED",
+   "country": "India (Jalandhar)",
+   "role": "maker (lead)",
+   "products": "Inflatable rugby balls of synthetic rubber. India export record 2025-12-09 names ANDYMARK/FIRST.",
+   "importkey_slug": "sporting-syndicate-international"
+  },
+  {
+   "name": "SOLITAIRE LOGISTIC PRIVATE LIMITED",
+   "country": "India (New Delhi)",
+   "role": "origin forwarder",
+   "products": "Agent of ASF Global in India. Master bill CMDUCEI0349988.",
+   "importkey_slug": "solitaire-logistic-private-limited"
   }
  ]
 }

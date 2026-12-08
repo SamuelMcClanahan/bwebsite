@@ -2,7 +2,7 @@
 
 Status date: 2026-12-08. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. My estimate: approximately 80% that this is the BIOCORE piece. (GUESS for the number; the facts below are CONFIRMED.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after the skeptic checks of 2026-12-08: approximately 55% that this is the BIOCORE piece. My first estimate (80%) was too high: 3 of the 10 evidence items were weaker than I wrote (items 6, 9 and 10, see the notes in the table). (GUESS for the number.)
 
 Each line has a level:
 
@@ -18,12 +18,13 @@ Each line has a level:
 | 2 | US import record (master bill), arrival Norfolk, Virginia, 2026-11-09. Shipper: Solitaire Logistic Private Limited (freight agent in India). Consignee: ASF GLOBAL, the freight forwarder that AndyMark uses. Text: "681 CARD BOARD CARTONS ... CONTAINING SPORTS GOODS AS PER INVOICE INVOICE NO. SSI/26-27/EX5464 DT.15.09.2026 S/B NO. 6932765 DT. 17.09.2026 HS CODE: 95066940 PO T32636 FSCU8311034 IEC NO. ABDCS2600K SCAC CODE: ASFN FREIGHT COLLECT". Mundra to Norfolk. Master bill CMDUCEI0349988. | CONFIRMED | `https://importkey.com/i/asf-global` |
 | 3 | The exporter number in record 2 (IEC ABDCS2600K) is the tax number (PAN) of Sporting Syndicate International Private Limited. In India the IEC is the PAN. The invoice prefix "SSI" agrees. Thus record 2 is from the same maker as record 1. | CONFIRMED | GST register copy (GSTIN 03ABDCS2600K1ZQ) |
 | 4 | Record 2 has the same India code as record 1: 95066940, rugby ball. | CONFIRMED | records 1 and 2 |
-| 5 | "FREIGHT COLLECT" with SCAC ASFN: the buyer selected the forwarder ASF Global. AndyMark uses ASF Global for its Taiwan freight. The maker's other US buyers use other forwarders and the port Nhava Sheva, not Mundra with ASF. | LIKELY | ImportKey page `sporting-syndicate-international` |
-| 6 | US Census statistics: New Hampshire (FIRST) got inflatable balls from India by air in May 2026 ($11,487). No other month from January 2025 to October 2026 has this line. Pre-orders opened 3 weeks later. Indiana got balls from India by air in June 2026 ($9,300) and by sea in December 2025 (1,954 kg, $9,251). | CONFIRMED (numbers); LIKELY (link to FIRST and AndyMark) | `data/CENSUS.md` |
+| 5 | "FREIGHT COLLECT" with SCAC ASFN: the buyer selected the forwarder ASF Global. AndyMark uses ASF Global for its Taiwan and Ningbo freight. The ImportKey page of ASF GLOBAL LLC (874 Walt Miller Street, Mount Pleasant, South Carolina) lists ASF ASIA SHANGHAI LIMITED NINGBO as its supplier, the agent on AndyMark's 2025 Ningbo lot. Thus it is the same forwarder group. The maker's other US buyers use other forwarders and the port Nhava Sheva. Limit: ASF Global has many other clients in India (candles, furniture, pipe stands, yarn). The forwarder alone is not a proof. | LIKELY | ImportKey pages `asf-global`, `solitaire-logistic-private-limited`, `sporting-syndicate-international` (read 2026-12-08) |
+| 6 | US Census statistics, corrected 2026-12-08 with the 10-digit file. The Indiana sea lot of December 2025 (1,954 kg, $9,251) is 4,224 volleyballs. It is not related. The Indiana air lot of June 2026 ($9,300) is in a line that has lots each month. It is not special. The New Hampshire air lot of May 2026 ($11,487, inflatable balls from India, the only month in 22) stays possible, but the 10-digit file cannot isolate it. | WEAK | `data/CENSUS.md`, Census IMDB files |
 | 7 | The BIOCORE logo shows a yellow oval shape with 2 pointed ends ("seed"). A rugby ball has this shape. The season theme speaks of seeds. | CONFIRMED (logo); GUESS (link) | FIRST brand material |
 | 8 | An inflatable ball ships without air. This agrees with the very low shipping prices (section 2.1). Teams made the same guess in June 2026. | LIKELY | shipping quotes |
-| 9 | "Similar items may be available from other sources" agrees with a rugby ball. FIRST used the same sentence for the 2025 ALGAE ball (custom rubber playground ball) and the 2026 FUEL ball. | CONFIRMED | FIRST blog texts |
-| 10 | The time agrees: sample by air in December 2025, more samples to FIRST in May 2026, invoice on 2026-09-15, arrival on 2026-11-09, shipping to teams from 2027-01-11. | LIKELY | records above |
+| 9 | "Similar items may be available from other sources": FIRST used the same sentence in 2025 and 2026. It is standard text. It gives no support for a rugby ball. It only does not disagree. | NO SUPPORT | FIRST blog texts |
+| 10 | The time agrees: record by air in December 2025, invoice on 2026-09-15, arrival on 2026-11-09, shipping to teams from 2027-01-11. FIRST gets samples 6 to 12 months before pre-orders. Limit: this maker sends many lots by air, so the air record is not by itself a sample. The text "ANDYMARK/FIRST CUSTOMSIED" is the reason to read it as a sample. | LIKELY | records above |
+| 11 | 10-digit Census file, control: each AndyMark FUEL lot of 2025 shows as 1 entry line (Taiwan, code 9503.00.00.71, entry Chicago, unlading Los Angeles, 39,480 balls, $78,960, 9,870 kg). Thus the Norfolk lot must show in the November or December 2026 file as a line from India, code 9506.62, unlading district Norfolk (14), with the number of balls and the value. The November file comes on 2027-01-07. | CONFIRMED (control); the 2026 line is not published yet | Census IMDB files |
 
 What the lead says about the piece:
 
@@ -36,7 +37,8 @@ What the lead says about the piece:
 What is not proven:
 
 - No record names AndyMark on the container of 2026-11-09. The link is the maker, the product code, the forwarder and the time.
-- The record of 2025-12-09 can be a sample of one of some candidates that FIRST tested. FIRST possibly selected a different one.
+- The record of 2025-12-09 can be a sample of one of some candidates that FIRST tested. FIRST possibly selected a different one. The size of the production ball can be different from the sample.
+- The rugby ball can be for a different program (FIRST Tech Challenge, an AndyMark product). Round 4 checks this.
 - Only 1 container is found. 681 cartons are possibly not sufficient for all kits and fields. More containers are possibly not public yet.
 
 How to get the proof (manual steps, a person must do them):
@@ -142,11 +144,21 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 7. Candidates
 
-| Candidate | For | Against | Estimate |
-|---|---|---|---|
-| Custom inflatable rugby-shape ball, synthetic rubber, size 5 class, made by Sporting Syndicate International (India) | Section 0: sample record that names AndyMark and FIRST, container to AndyMark's forwarder, Census air lots to New Hampshire and Indiana, logo shape, shipping prices | No record names AndyMark on the container. The sample can be one of some candidates. | approximately 80% (GUESS) |
-| Foam ball or foam shape made by Macro Giant (Taiwan), as in 2026 | Same maker and route as 2026 | No Taiwan lot in the Census data to October 2026. No bill on the Taiwan lane from 2026-09-12 to 2026-12-01 other than floor tiles. | approximately 8% (GUESS) |
-| Other light item (ring, disc, other inflatable shape) from a different maker | Agrees with the shipping prices | No record | approximately 12% (GUESS) |
+Ranking of the independent critic (round 3, 2026-12-08). All numbers are GUESS.
+
+| # | Candidate | For | Against | Estimate |
+|---|---|---|---|---|
+| 1 | Custom inflatable rugby-shape or football-shape "seed" ball, synthetic rubber, size 5 class, made by Sporting Syndicate International (India) | Section 0: record that names AndyMark and FIRST, container to AndyMark's forwarder with the same maker and code, logo shape, shipping prices | No record names AndyMark on the container. The sample can be one of some candidates. | 55% |
+| 2 | Inflatable round ball | Same type of maker; ships without air | The record says rugby ball | 8% |
+| 3 | Molded foam seed shape | Logo; Taiwan foam makers | No Taiwan lot in the Census data to October 2026 | 7% |
+| 4 | Foam sphere (as FUEL in 2026, Macro Giant) | Same maker and route as 2026 | No bill on the Taiwan lane from 2026-09-12 to 2026-12-01 other than floor tiles | 5% |
+| 5 | Torus (ring) | Past games | No record | 4% |
+| 6 | Hollow blow-molded seed or egg | Logo | No record | 4% |
+| 7 | Bean bag | Light; agrees with shipping prices | No record | 3% |
+| 8 | Cube or block | Logo corner blocks | No record | 3% |
+| 9 | Other | | | 11% |
+
+Census candidates that are now excluded (10-digit file): New Hampshire code 950699 July 2026 = lacrosse sticks. New Hampshire code 630640 October 2026 = air mattresses that entered at Nogales. Open Census line: Indiana from Taiwan, code 6304.93 (furnishing articles of synthetic fibres), September and October 2026, 280,158 pieces, $1.22 million, entry Chicago and unlading Los Angeles. It was never there before. The value is too large for AndyMark, so it is probably a home textile importer (estimate 7 to 12% that it is related).
 
 ## 8. Where the next record will appear, and when
 
