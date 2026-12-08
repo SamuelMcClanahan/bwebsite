@@ -2,7 +2,7 @@
 
 Status date: 2026-12-08. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after the skeptic checks of 2026-12-08: approximately 55% that this is the BIOCORE piece. My first estimate (80%) was too high: 3 of the 10 evidence items were weaker than I wrote (items 6, 9 and 10, see the notes in the table). (GUESS for the number.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 4 search rounds with skeptic checks: approximately 60% that this is the BIOCORE piece, and approximately 60% that the container of 2026-11-09 is for AndyMark. My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -26,26 +26,56 @@ Each line has a level:
 | 10 | The time agrees: record by air in December 2025, invoice on 2026-09-15, arrival on 2026-11-09, shipping to teams from 2027-01-11. FIRST gets samples 6 to 12 months before pre-orders. Limit: this maker sends many lots by air, so the air record is not by itself a sample. The text "ANDYMARK/FIRST CUSTOMSIED" is the reason to read it as a sample. | LIKELY | records above |
 | 11 | 10-digit Census file, control: each AndyMark FUEL lot of 2025 shows as 1 entry line (Taiwan, code 9503.00.00.71, entry Chicago, unlading Los Angeles, 39,480 balls, $78,960, 9,870 kg). Thus the Norfolk lot must show in the November or December 2026 file as a line from India, code 9506.62, unlading district Norfolk (14), with the number of balls and the value. The November file comes on 2027-01-07. | CONFIRMED (control); the 2026 line is not published yet | Census IMDB files |
 
+### 0.1 Results of round 4 (2026-12-08, 8 search agents, each with a skeptic)
+
+Facts that make the lead stronger:
+
+| Fact | Level | Source |
+|---|---|---|
+| The record of 2025-12-09 is for FRC BIOCORE and not for a different program. FIRST Tech Challenge 2026-27 uses small plastic balls. The FIRST Global 2026 event was in October 2026. The AndyMark catalog (1,829 products) has no rugby ball and no football. Estimate: 85%. | LIKELY | AndyMark product data, FIRST pages |
+| India code 95066940 is the tariff line "Rugby ball". It is the only code on the Norfolk bill. Thus the container is declared as rugby balls. | CONFIRMED | India tariff lists, ImportKey page `asf-global` |
+| ASF Global LLC (SCAC ASFN) is the freight company of the AndyMark FUEL lots: house bill ASFNIFS2511032 on master bill ONEYTPEF80732300. The Norfolk bill has "SCAC CODE : ASFN". | CONFIRMED | Panjiva AndyMark page, ImportKey |
+| The other US buyers of the maker show with their names on their own bills in 2026, on other routes (Indesco Rhino 2026-09-30 Nhava Sheva to New York, DMC Licensing to Los Angeles, The Soccer Wall). No other lot of the maker goes through Solitaire and ASF in the visible records from 2022 to 2026. | LIKELY (few rows are public) | ImportKey company pages |
+| The Norfolk lot is the only sports goods row in the visible Solitaire to ASF rows. | CONFIRMED (visible rows only) | ImportKey pages |
+| The maker's own audit reports (on its web shop) print IEC ABDCS2600K. They say: balls are deflated, put in poly bags and then in master cartons; US freight goes by sea in full containers from Mundra with a forwarder that the client selects. | CONFIRMED | SMETA and Intertek reports on sportsgoodsindia.com |
+| The container FSCU8311034 is a 40 ft high cube. It was empty and in a new export cycle on 2026-12-04 (Omaha). Thus the goods were delivered in the USA before that date. | CONFIRMED | public tracker findteu.com |
+| Rail from Norfolk to Indianapolis exists (CSX, 5 days, from August 2026) and to Chicago (Norfolk Southern, 3 days). | CONFIRMED | Port of Virginia news |
+| No person posted a leak. Chief Delphi users guess "football" or "seed" from the logo and the low shipping price. | CONFIRMED | Chief Delphi threads to 2026-12-08 |
+
+Facts that make the lead weaker:
+
+| Fact | Level |
+|---|---|
+| ASF Global is a large freight company: 2,137 buyers. Solitaire collects lots of many exporters in India for ASF. The freight company alone does not identify AndyMark. | CONFIRMED |
+| "FREIGHT COLLECT" is on all Solitaire to ASF bills. It does not show who selected ASF. | CONFIRMED |
+| The order number "PO T32636" agrees with no known format of AndyMark or of other buyers. No public AndyMark record shows an order number. | CONFIRMED |
+| The maker is large (rugby ball capacity 7.8 million each year, many buyers). The code and the maker together do not prove the buyer. | CONFIRMED |
+| The public pages show only 5 of 61 rows of ASF Global. A lot of a different buyer through ASF is possible. | CONFIRMED |
+| No public page shows the India export row of September 2026, the weight, the count or the buyer. The India data sites refuse scripts. | CONFIRMED |
+
 What the lead says about the piece:
 
-- Shape: rugby ball (oval, 2 pointed ends). Inflatable. Material: synthetic rubber. (CONFIRMED from the sample text, if the piece is this ball.)
-- Size: the sample text says "CUSTOMSIED SIZE: 5-". The maker writes "SIZE:5-" for a standard size 5 rugby ball in its other records. A standard size 5 ball is approximately 11 in (280 mm) long, 7.5 in (190 mm) wide, 410 to 460 g. The word "customised" means the AndyMark ball is different from the standard in some property. The text is cut, so the true size is not known. (LIKELY: size 5 class. GUESS: all else.)
-- Colour: possibly yellow, from the logo. (GUESS)
-- A robot can hold more than 1. In 2022 robots held 2 balls of 9.5 in. Thus a limit of 2 is possible with this size. (GUESS)
-- Count estimate from price and shipping weight, if one ball without air is approximately 0.97 lb: kit box 5 to 10 lb gives approximately 5 to 8 balls for $70. A 1/5 field box billed 19 to 20 lb gives approximately 12 to 18 balls for $169. One solution with the same price for each ball: 7 balls in the kit and 17 balls in 1/5 of a field, approximately $10 for each ball, 85 balls for a full field. (GUESS)
+- Shape: rugby ball (oval, 2 pointed ends). Inflatable. (CONFIRMED from the sample text, if the piece is this ball.)
+- Construction: for this maker, a "synthetic rubber" rugby ball has 4 stitched panels. Each panel is a rubber sheet with a pimple grip surface on layers of fabric. Inside is a rubber bladder. It is not a one-piece molded ball. The buyer can select the grip pattern and the colour. (CONFIRMED for the maker's catalog; LIKELY for the piece.)
+- Size: the sample text says "CUSTOMSIED SIZE: 5-". The text is complete: the maker ends each record with "SIZE:5-". A standard size 5 ball is 280 to 300 mm long (approximately 11 to 12 in), 185 to 197 mm wide (approximately 7.5 in), 400 to 450 g. "Customised" means that a property is different from the standard (colour, print, grip, weight or pressure). The production ball can be different from the sample. (LIKELY: size 5 class.)
+- Colour: possibly yellow (logo colour HEX F7E326). (GUESS)
+- Count in the container: 681 cartons. The usual export pack in Jalandhar is 50 balls without air in one carton; 25 to 100 also occur. 681 cartons of 50 balls fill one 40 ft high cube container. Estimate: 17,000 to 34,000 balls. (GUESS)
+- Kit and field count from the prices, if the price for each ball is equal in the two packs ($169 / $70 = 2.41$). Solutions: 5 in the kit and 12 in 1/5 field ($14 each, field 60); or 7 and 17 ($10 each, field 85); or 12 and 29 ($5.83 each, field 145). Approximately 3,700 teams with 5 balls each need 18,500 balls. That agrees with one container of 17,000 to 34,000 balls. (GUESS)
+- Holding limit: 2 or 3. In 2022 robots held 2 balls of 9.5 in. (GUESS)
+- A robot of the 2026 size can hold 3 to 8 balls of this size. Thus "more than 1" is possible. (LIKELY)
 
 What is not proven:
 
-- No record names AndyMark on the container of 2026-11-09. The link is the maker, the product code, the forwarder and the time.
+- No record names AndyMark on the container of 2026-11-09. The link is the maker, the product code, the freight company and the time. Estimate: 60%.
 - The record of 2025-12-09 can be a sample of one of some candidates that FIRST tested. FIRST possibly selected a different one. The size of the production ball can be different from the sample.
-- The rugby ball can be for a different program (FIRST Tech Challenge, an AndyMark product). Round 4 checks this.
-- Only 1 container is found. 681 cartons are possibly not sufficient for all kits and fields. More containers are possibly not public yet.
+- Only 1 container is found. More containers are possibly not public.
 
-How to get the proof (manual steps, a person must do them):
+How to get the proof:
 
-1. CMA CGM tracking: container FSCU8311034 or bill CEI0349988. A rail move from Norfolk to Indianapolis, Chicago or Kokomo confirms AndyMark. The site refuses scripts.
-2. India export data sites (Volza, Seair, Eximpedia, Trademo): exporter SPORTING SYNDICATE INTERNATIONAL, buyer ANDYMARK, or shipping bill 6932765 of 2026-09-17. India does not hide names. The full row gives the size, the quantity and the unit price.
-3. The November 2026 Census file (publication 2027-01-07): Indiana or New Hampshire from India, code 950662. `census_watch.py` reads it automatically.
+1. India export data (the best step, a person must do it): a site such as Volza, Seair or Eximpedia, query exporter SPORTING SYNDICATE INTERNATIONAL, shipping bill 6932765 of 2026-09-17, or buyer ANDYMARK. India does not hide names. The row gives the buyer, the count and the unit price. These sites refuse scripts.
+2. ImportKey India pages (automatic, in the poll): the data ends 2026-02-28 now. When it passes September 2026, the row of shipping bill 6932765 will show the buyer.
+3. The November 2026 Census files (publication 2027-01-07): `census_detail.py` reads the 10-digit file and looks for the line from India with unlading at Norfolk. It gives the count and the value for each ball. `census_watch.py` reads the state file.
+4. CMA CGM tracking is no longer useful: the container is in a new cycle, and the site shows only the current cycle.
 
 ## 1. Facts about the piece
 
@@ -144,11 +174,11 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 7. Candidates
 
-Ranking of the independent critic (round 3, 2026-12-08). All numbers are GUESS.
+Ranking of the independent critic (round 3, 2026-12-08), with candidate 1 updated after round 4. Round 4 critic: 50 to 60% rugby-shape ball; 25% a different seed-shape or pod-shape item on a route that is not visible; 12% round ball; 13% other. All numbers are GUESS.
 
 | # | Candidate | For | Against | Estimate |
 |---|---|---|---|---|
-| 1 | Custom inflatable rugby-shape or football-shape "seed" ball, synthetic rubber, size 5 class, made by Sporting Syndicate International (India) | Section 0: record that names AndyMark and FIRST, container to AndyMark's forwarder with the same maker and code, logo shape, shipping prices | No record names AndyMark on the container. The sample can be one of some candidates. | 55% |
+| 1 | Custom inflatable rugby-shape or football-shape "seed" ball, synthetic rubber, size 5 class, made by Sporting Syndicate International (India) | Section 0: record that names AndyMark and FIRST, container to AndyMark's forwarder with the same maker and code, logo shape, shipping prices | No record names AndyMark on the container. The sample can be one of some candidates. | 60% (round 4) |
 | 2 | Inflatable round ball | Same type of maker; ships without air | The record says rugby ball | 8% |
 | 3 | Molded foam seed shape | Logo; Taiwan foam makers | No Taiwan lot in the Census data to October 2026 | 7% |
 | 4 | Foam sphere (as FUEL in 2026, Macro Giant) | Same maker and route as 2026 | No bill on the Taiwan lane from 2026-09-12 to 2026-12-01 other than floor tiles | 5% |

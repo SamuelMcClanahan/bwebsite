@@ -25,3 +25,29 @@ Page: https://importkey.com/countries/india/sporting-syndicate-international-pri
 A public copy of the India GST register gives GSTIN 03ABDCS2600K1ZQ and PAN ABDCS2600K for Sporting Syndicate International Private Limited (Punjab). In India the IEC number is the PAN. Record 2 has "IEC NO. ABDCS2600K".
 
 Page: https://my.gstzen.in/m/taxpayers/sporting-syndicate-international-private-limited/03ABDCS2600K1ZQ
+
+## 5. Round 4 copies (read 2026-12-08)
+
+AndyMark's freight company for the 2026 game piece. Page: https://panjiva.com/Andymark-Inc/6728243
+
+> Carrier Name ASF GLOBAL LLC ... Bill of Lading Number ASFNIFS2511032 Master Bill of Lading Number ONEYTPEF80732300
+
+A different buyer of the same maker, with its name on its own bill. Page: https://importkey.com/i/indesco-rhino
+
+> 2026-09-30 SPORTING SYNDICATE INTERNATIONAL PV INDESCO RHINO INFLATABLE BALL MADE OF SYNTHETIC RUBBER RUG BY BALL 53313 Jawaharlal Nehrul, India 1001 New York, New York Unavailable CMDUAMC2595499
+
+Maker's audit report (SMETA, 2026-01-09). File on the maker's web shop: https://cdn.shopify.com/s/files/1/0728/9582/4153/files/SMETA_ZAA600179469.pdf?v=1768977245
+
+> 5. GST: 03ABDCS2600K1ZQ 6. IEC: ABDCS2600K
+> ... air retention test ... deflation - packing in poly bags & then in master carton - dispatch ...
+
+Maker's catalog text for a rubber rugby ball. Page: https://sportsgoodsindia.com/collections/rugby/products.json?limit=250
+
+> Classic Trainer Rugby Ball: Upper Surface is made with a Blend of Natural and Synthetic Rubber (60% Synthetic and 40% Natural). ... Max pimple grip pattern (or any decided by you). Laminated with 2 layers - 1x Cotton canvas and 1x Polyester Viscose.
+
+Container type and state. Public tracker findteu.com, container FSCU8311034: 40 ft high cube; on 2026-12-04 at BNSF Omaha in a new export booking.
+
+FIRST text on the piece. Page: https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements
+
+> BIOCORE has one type of scoring element ... The scoring element is a custom item manufactured overseas with properties specific to BIOCORE.
+> We are intentionally not specifying the number of scoring elements included in each quantity.
