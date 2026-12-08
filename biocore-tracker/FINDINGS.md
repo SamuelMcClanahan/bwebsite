@@ -158,7 +158,9 @@ Ranking of the independent critic (round 3, 2026-12-08). All numbers are GUESS.
 | 8 | Cube or block | Logo corner blocks | No record | 3% |
 | 9 | Other | | | 11% |
 
-Census candidates that are now excluded (10-digit file): New Hampshire code 950699 July 2026 = lacrosse sticks. New Hampshire code 630640 October 2026 = air mattresses that entered at Nogales. Open Census line: Indiana from Taiwan, code 6304.93 (furnishing articles of synthetic fibres), September and October 2026, 280,158 pieces, $1.22 million, entry Chicago and unlading Los Angeles. It was never there before. The value is too large for AndyMark, so it is probably a home textile importer (estimate 7 to 12% that it is related).
+Census candidates that are now excluded (10-digit file): New Hampshire code 950699 July 2026 = lacrosse sticks. New Hampshire code 630640 October 2026 = air mattresses that entered at Nogales. Open Census line: Indiana from Taiwan, code 6304.93 (furnishing articles of synthetic fibres), September and October 2026, 280,158 pieces, $1.22 million, entry Chicago and unlading Los Angeles. A skeptic refuted it: the same line came from Taiwan in November 2024 and from Vietnam each autumn of 2024 and 2025, with the same weight for each piece. It is one Indiana importer of furnishing articles (estimate 1%).
+
+Result of the Census work to October 2026: no line of the game piece is in the published data. Estimate: 90% that the lot is not in the data yet, because the data shows the month of the customs entry and the Norfolk lot arrived on 2026-11-09.
 
 ## 8. Where the next record will appear, and when
 

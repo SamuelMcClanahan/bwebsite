@@ -140,9 +140,15 @@ def find_new_lines(d: dict, months: list[str]) -> list[dict]:
             kg, val, air_val, air_kg = get(m, "ves_kg"), get(m, "val"), get(m, "air_val"), get(m, "air_kg")
             sea_new = kg >= 1500 and kg >= 4 * max(best_old_kg, 1)
             air_new = air_val >= 2000 and val >= 4 * max(best_old_val, 1) and h[:4] in PIECE_CODES
-            if not (sea_new or air_new):
+            # "other mode" = truck or rail from Canada or Mexico, or a lot with no weight in the file
+            other = val - air_val - get(m, "ves_val")
+            best_old_other = max([get(x, "val") - get(x, "air_val") - get(x, "ves_val") for x in old] or [0])
+            other_new = other >= 50000 and other >= 4 * max(best_old_other, 1) and h[:4] in PIECE_CODES
+            if not (sea_new or air_new or other_new):
                 continue
             score, why = 0, []
+            if other_new and not sea_new:
+                why.append(f"value by other mode (not sea, not air): {other:,} USD")
             if c == "5830":
                 score += 30; why.append("origin Taiwan, as in 2026")
             elif c == "5700":
@@ -163,7 +169,7 @@ def find_new_lines(d: dict, months: list[str]) -> list[dict]:
             if sea_new and kg and min(kg % FUEL_KG_PER_CONTAINER, FUEL_KG_PER_CONTAINER - kg % FUEL_KG_PER_CONTAINER) < 250 and kg > 4000:
                 score += 10; why.append("weight is near a multiple of one FUEL container (4,935 kg)")
             out.append(dict(state=s, country=c, hs6=h, month=m, kg=kg, val=val, air_val=air_val, air_kg=air_kg,
-                            best_old_kg=best_old_kg, score=min(score, 100), why=why, mode="sea" if sea_new else "air"))
+                            best_old_kg=best_old_kg, score=min(score, 100), why=why, mode="sea" if sea_new else ("air" if air_new else "other")))
     out.sort(key=lambda r: (-r["score"], -r["kg"]))
     return out
 
