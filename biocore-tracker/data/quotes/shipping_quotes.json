@@ -1,0 +1,17 @@
+{
+ "note": "Shipping prices shown by the AndyMark store for the BIOCORE pre-order (am-5901). No personal data is stored here. Origin: Kokomo, Indiana.",
+ "quotes": [
+  {"read_on": "2026-12-08", "source": "checkout page, read by a person", "destination": "US West Coast, residential, more than 1800 miles (zone 8)",
+   "cart": "1 x am-5901_partial (1/5 of full field, $169)",
+   "prices_usd": {"FedEx Ground Home Delivery": 33.51, "USPS Ground Advantage": 42.11, "FedEx Express Saver": 123.37, "FedEx 2 Day": 145.50, "FedEx Standard Overnight": 296.57, "FedEx Priority Overnight": 325.62}},
+  {"read_on": "2026-12-08", "source": "cart estimate, collected by a script (method stopped: not permitted by the site's agent rules)", "destination": "New York NY, ZIP prefix 100 (zone 5)",
+   "cart": "1 x am-5901_kop (kit quantity, $70)",
+   "prices_usd": {"FedEx Ground": 25.40, "USPS Ground Advantage": 17.33, "FedEx 2 Day": 59.15, "FedEx Standard Overnight": 164.64, "FedEx Priority Overnight": 174.63}},
+  {"read_on": "2026-12-08", "source": "same as above", "destination": "New York NY, ZIP prefix 100 (zone 5)",
+   "cart": "2 x am-5901_kop",
+   "prices_usd": {"FedEx Ground": 25.40, "FedEx 2 Day": 90.26, "FedEx Standard Overnight": 250.80, "FedEx Priority Overnight": 295.94}},
+  {"read_on": "2026-12-08", "source": "same as above", "destination": "New York NY, ZIP prefix 100 (zone 5)",
+   "cart": "5 x am-5901_kop",
+   "prices_usd": {"FedEx Ground": 35.91, "FedEx 2 Day": 251.14, "FedEx Standard Overnight": 690.40, "FedEx Priority Overnight": 728.57}}
+ ]
+}
