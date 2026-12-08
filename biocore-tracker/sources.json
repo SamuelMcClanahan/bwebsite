@@ -1,0 +1,220 @@
+{
+ "alert_score": 40,
+ "keywords": {
+  "am-5901": 25,
+  "biocore": 6,
+  "scoring element": 8,
+  "game piece": 6,
+  "bill of lading": 30,
+  "importyeti": 30,
+  "panjiva": 30,
+  "import record": 25,
+  "customs": 12,
+  "container": 6,
+  "macrogiant": 30,
+  "macro giant": 30,
+  "manufacturer": 8,
+  "taiwan": 10,
+  "tainan": 20,
+  "kaohsiung": 20,
+  "leak": 20,
+  "leaked": 20,
+  "unlisted": 20,
+  "shipping weight": 25,
+  "shipping cost": 12,
+  "shipping quote": 20,
+  "dimensional weight": 20,
+  "999 lb": 15,
+  "hs code": 20,
+  "hts": 12,
+  "inflatable": 12,
+  "inflate": 12,
+  "pu foam": 20,
+  "polyurethane": 12,
+  "eva foam": 15,
+  "pvc": 6,
+  "vinyl": 8,
+  "tetrahedron": 15,
+  "re:\\b\\d+(\\.\\d+)?\\s?(in|inch|inches|mm|cm)\\b.{0,40}(diameter|piece|element)": 12,
+  "re:\\b\\d+(\\.\\d+)?\\s?(g|grams|oz|ounces|lb|lbs)\\b.{0,40}(piece|element|each)": 12,
+  "kickoff kit": 6,
+  "kit of parts": 4,
+  "distributor": 6,
+  "studica": 8,
+  "pre-order": 4
+ },
+ "sources": [
+  {
+   "id": "andymark_am5901_product",
+   "name": "AndyMark am-5901 product data (weight, images, text, variants)",
+   "type": "json",
+   "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order.json",
+   "ignore_keys": [
+    "updated_at"
+   ],
+   "weight": 20,
+   "change_bonus": 60
+  },
+  {
+   "id": "andymark_am5901_page",
+   "name": "AndyMark am-5901 product page (visible text and image links)",
+   "type": "page",
+   "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order",
+   "include_regex": "biocore|scoring|am-5901|kickoff|pre-order|weight|dimension|\\[img\\].*(am-59|biocore)|ship|field|kit of parts|documentation|\\.pdf|\\.step|cad",
+   "exclude_regex": "^\\[meta (og|twitter):|cart|newsletter|cookie",
+   "extract": {
+    "og_image": "<meta property=\"og:image\" content=\"([^\"]+)\""
+   },
+   "weight": 10,
+   "change_bonus": 30
+  },
+  {
+   "id": "andymark_am5901_image",
+   "name": "AndyMark am-5901 product image file",
+   "type": "file",
+   "url": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-5901.jpg",
+   "weight": 20
+  },
+  {
+   "id": "andymark_catalog",
+   "name": "AndyMark full catalog (new products, and changes to BIOCORE / game-piece products)",
+   "type": "shopify_catalog",
+   "base": "https://andymark.com",
+   "flag_regex": "biocore|canopy|am-5901|2027 FIRST|scoring element|game piece|pre-?order|kickoff"
+  },
+  {
+   "id": "andymark_sitemap",
+   "name": "AndyMark sitemap (new pages and collections)",
+   "type": "sitemap",
+   "url": "https://andymark.com/sitemap.xml",
+   "child_regex": "pages|collections|blogs|agentic",
+   "flag_regex": "biocore|canopy|2027|scoring|game-piece|field"
+  },
+  {
+   "id": "andymark_biocore_collection",
+   "name": "AndyMark BIOCORE collection (product list)",
+   "type": "json",
+   "url": "https://andymark.com/collections/2027-first%C2%AE-robotics-competition-season-biocore%E2%84%A2/products.json?limit=250",
+   "ignore_keys": [
+    "updated_at",
+    "body_html"
+   ],
+   "weight": 10,
+   "change_bonus": 30
+  },
+  {
+   "id": "first_blog_rss",
+   "name": "FIRST community blog (RSS)",
+   "type": "feed",
+   "url": "https://www.firstinspires.org/community-blog/rss.xml",
+   "item_bonus": 5
+  },
+  {
+   "id": "youtube_frc_channel",
+   "name": "YouTube: FIRST Robotics Competition channel",
+   "type": "feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHA7zyPRS3VPDvl4ehss-zw",
+   "item_bonus": 5
+  },
+  {
+   "id": "cd_search",
+   "name": "Chief Delphi searches",
+   "type": "discourse_search",
+   "base": "https://www.chiefdelphi.com",
+   "queries": [
+    "am-5901",
+    "BIOCORE scoring element",
+    "BIOCORE game piece",
+    "bill of lading",
+    "importyeti",
+    "MacroGiant",
+    "scoring element shipping",
+    "game piece leak 2027"
+   ]
+  },
+  {
+   "id": "cd_topic_predictions",
+   "name": "Chief Delphi: 2027 Game Predictions BIOCORE",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 519808,
+   "min_score": 14,
+   "max_posts_per_run": 600
+  },
+  {
+   "id": "cd_topic_preorders",
+   "name": "Chief Delphi: [FRC Blog] Pre-Orders for 2027 Scoring Elements",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 521731,
+   "min_score": 8,
+   "max_posts_per_run": 600
+  },
+  {
+   "id": "first_frc_blog_rss",
+   "name": "FIRST blog, FRC topic (RSS)",
+   "type": "feed",
+   "url": "https://www.firstinspires.org/community-blog/topic/frc/rss.xml",
+   "item_bonus": 8
+  },
+  {
+   "id": "youtube_first_channel",
+   "name": "YouTube: FIRST main channel",
+   "type": "feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyJqS0n0h5f3yeYxEADZuvQ",
+   "item_bonus": 3
+  },
+  {
+   "id": "youtube_frc_uploads_playlist",
+   "name": "YouTube: FRC channel, all-uploads playlist",
+   "type": "feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UUHA7zyPRS3VPDvl4ehss-zw",
+   "item_bonus": 5
+  },
+  {
+   "id": "first_kit_of_parts_page",
+   "name": "FIRST Kit of Parts page (Season Specific box size and weight)",
+   "type": "page",
+   "url": "https://www.firstinspires.org/resources/library/frc/kit-of-parts",
+   "include_regex": "season specific|box|weight|size|dimension|scoring|biocore|kickoff|checklist|\\[link\\]|lb|inch|in\\.",
+   "weight": 10,
+   "change_bonus": 35
+  },
+  {
+   "id": "first_season_materials_page",
+   "name": "FIRST Season Materials page (game manual and documents)",
+   "type": "page",
+   "url": "https://www.firstinspires.org/resources/library/frc/season-materials",
+   "include_regex": "biocore|manual|2027|scoring|field|\\[link\\]|kickoff|encrypt",
+   "weight": 10,
+   "change_bonus": 35
+  },
+  {
+   "id": "first_playing_field_page",
+   "name": "FIRST Playing Field page (field drawings)",
+   "type": "page",
+   "url": "https://www.firstinspires.org/resources/library/frc/playing-field",
+   "include_regex": "biocore|2027|scoring|field|\\[link\\]|drawing|cad",
+   "weight": 10,
+   "change_bonus": 35
+  },
+  {
+   "id": "first_game_and_season_page",
+   "name": "FIRST Game and Season page",
+   "type": "page",
+   "url": "https://www.firstinspires.org/programs/frc/game-and-season",
+   "include_regex": "biocore|canopy|scoring|kickoff|\\[link\\]|game|hint|teaser",
+   "weight": 6,
+   "change_bonus": 25
+  },
+  {
+   "id": "first_team_blast_page",
+   "name": "FIRST Team Blast archive (emails to teams)",
+   "type": "page",
+   "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive",
+   "include_regex": "2026|2027|blast|\\[link\\]|biocore|kickoff|scoring",
+   "weight": 4,
+   "change_bonus": 15
+  }
+ ]
+}

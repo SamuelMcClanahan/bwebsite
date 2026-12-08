@@ -1,0 +1,734 @@
+#!/usr/bin/env python3
+"""BIOCORE game-piece tracker.
+
+Polls public sources, stores what it sees, and reports what changed.
+Uses only the Python standard library and the `curl` program.
+
+Usage:
+    python3 tracker.py                 # poll all sources, write data/REPORT.md
+    python3 tracker.py --only id1,id2  # poll some sources only
+    python3 tracker.py --list          # list the configured sources
+    python3 tracker.py --report-only   # rebuild data/REPORT.md, no polling
+
+Rules the tracker obeys:
+  * It makes ordinary requests only. If a site answers with a bot challenge or
+    a login wall, the tracker marks the source "blocked" and puts it in the
+    manual checklist. It does not try to get around the block.
+  * It waits between requests to the same host.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.parse
+import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+STATE_DIR = DATA / "state"
+SNAP_DIR = DATA / "snapshots"
+EVENTS = DATA / "events.jsonl"
+REPORT = DATA / "REPORT.md"
+HEALTH = DATA / "health.json"
+CONFIG = ROOT / "sources.json"
+
+# The tracker tells each site that it is a script. It does not pretend to be a browser.
+UA = "biocore-tracker/1.0 (automated hobby script; one poll per day)"
+HOST_DELAY_S = 1.5          # minimum wait between two requests to one host
+BLOCK_MARKERS = (
+    "just a moment...", "verifying your connection", "cf-mitigated",
+    "attention required! | cloudflare", "enable javascript and cookies to continue",
+    "captcha", "access denied",
+)
+
+_last_hit: dict[str, float] = {}
+
+
+def now() -> str:
+    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+# --------------------------------------------------------------------------
+# HTTP
+# --------------------------------------------------------------------------
+class Fetched:
+    def __init__(self, status: int, body: bytes, err: str = ""):
+        self.status = status
+        self.body = body
+        self.err = err
+
+    @property
+    def text(self) -> str:
+        return self.body.decode("utf-8", errors="replace")
+
+    @property
+    def blocked(self) -> bool:
+        if self.status in (401, 403, 429, 503):
+            head = self.text[:6000].lower()
+            if self.status in (401, 403, 429) or any(m in head for m in BLOCK_MARKERS):
+                return True
+        return False
+
+    @property
+    def ok(self) -> bool:
+        return 200 <= self.status < 300 and bool(self.body)
+
+
+def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = None) -> Fetched:
+    """Ordinary GET with curl. curl obeys the proxy settings of the machine."""
+    host = urllib.parse.urlsplit(url).netloc
+    last = Fetched(0, b"", "not tried")
+    for attempt in range(tries):
+        wait = HOST_DELAY_S - (time.time() - _last_hit.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+        cmd = ["curl", "-sS", "-L", "--compressed", "-m", str(timeout), "-A", UA,
+               "-H", "Accept-Language: en-US,en;q=0.9",
+               "-w", "\n%{http_code}", url]
+        for k, v in (headers or {}).items():
+            cmd[1:1] = ["-H", f"{k}: {v}"]
+        try:
+            p = subprocess.run(cmd, capture_output=True, timeout=timeout + 15)
+            _last_hit[host] = time.time()
+            out = p.stdout
+            idx = out.rfind(b"\n")
+            code = int(out[idx + 1:] or b"0") if idx >= 0 else 0
+            last = Fetched(code, out[:idx] if idx >= 0 else b"",
+                           p.stderr.decode(errors="replace").strip()[:300])
+        except Exception as e:  # timeout or curl missing
+            _last_hit[host] = time.time()
+            last = Fetched(0, b"", f"{type(e).__name__}: {e}"[:300])
+        if last.ok or last.blocked or last.status == 404:
+            return last
+        time.sleep(3 * (attempt + 1))
+    return last
+
+
+# --------------------------------------------------------------------------
+# Text helpers
+# --------------------------------------------------------------------------
+class _TextExtractor(HTMLParser):
+    SKIP = {"script", "style", "noscript", "svg", "template"}
+    BLOCK = {"p", "div", "br", "li", "tr", "h1", "h2", "h3", "h4", "h5", "h6",
+             "section", "article", "td", "th", "option", "dd", "dt", "title"}
+
+    def __init__(self, keep_attrs: bool):
+        super().__init__(convert_charrefs=True)
+        self.out: list[str] = []
+        self.skip = 0
+        self.keep_attrs = keep_attrs
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.skip += 1
+        if tag in self.BLOCK:
+            self.out.append("\n")
+        if self.keep_attrs and not self.skip:
+            a = dict(attrs)
+            if tag == "img" and (a.get("src") or a.get("data-src")):
+                self.out.append(f"\n[img] {a.get('src') or a.get('data-src')} {a.get('alt') or ''}\n")
+            if tag == "a" and re.search(r"\.(pdf|zip|step|stp|dwg|dxf|xlsx|docx|png|jpg)(\?|$)|blob\.core\.windows\.net|youtu\.?be",
+                                        a.get("href") or "", re.I):
+                self.out.append(f"\n[link] {a['href']} ")
+            if tag == "meta" and a.get("content") and (a.get("property") or a.get("name") or a.get("itemprop")):
+                key = a.get("property") or a.get("name") or a.get("itemprop")
+                self.out.append(f"\n[meta {key}] {a['content']}\n")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self.skip:
+            self.skip -= 1
+        if tag in self.BLOCK:
+            self.out.append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.out.append(data)
+
+
+def html_to_lines(doc: str, keep_attrs: bool = True) -> list[str]:
+    """Visible text of a page as clean lines. Also keeps JSON-LD blocks."""
+    lines: list[str] = []
+    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', doc, re.S | re.I):
+        lines.append("[json-ld] " + re.sub(r"\s+", " ", m.group(1)).strip())
+    p = _TextExtractor(keep_attrs)
+    try:
+        p.feed(doc)
+    except Exception:
+        pass
+    for raw in "".join(p.out).split("\n"):
+        s = re.sub(r"\s+", " ", raw).strip()
+        if s:
+            lines.append(s)
+    return lines
+
+
+def strip_tags(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def sha(s: str) -> str:
+    return hashlib.sha256(s.encode("utf-8", "replace")).hexdigest()[:16]
+
+
+def score_text(text: str, cfg: dict) -> tuple[int, list[str]]:
+    """Sum the weights of the watch words found in the text."""
+    low = text.lower()
+    total, hits = 0, []
+    for word, weight in cfg.get("keywords", {}).items():
+        w = word.lower()
+        found = re.search(w[3:], low) if w.startswith("re:") else (w in low)
+        if found:
+            total += weight
+            hits.append(word)
+    return total, hits
+
+
+# --------------------------------------------------------------------------
+# State and events
+# --------------------------------------------------------------------------
+def load_state(sid: str) -> dict:
+    f = STATE_DIR / f"{sid}.json"
+    if f.exists():
+        try:
+            return json.loads(f.read_text())
+        except Exception:
+            return {}
+    return {}
+
+
+def save_state(sid: str, st: dict) -> None:
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    (STATE_DIR / f"{sid}.json").write_text(json.dumps(st, indent=1, sort_keys=True))
+
+
+class Run:
+    def __init__(self, cfg: dict):
+        self.cfg = cfg
+        self.ts = now()
+        self.events: list[dict] = []
+        self.health: dict[str, dict] = {}
+
+    def emit(self, src: dict, kind: str, title: str, url: str = "", detail: str = "",
+             baseline: bool = False, bonus: int = 0) -> None:
+        score, hits = score_text(f"{title}\n{detail}\n{url}", self.cfg)
+        score += bonus + int(src.get("weight", 0))
+        self.events.append({
+            "ts": self.ts, "source": src["id"], "kind": kind, "title": title[:300],
+            "url": url, "detail": detail[:1500], "score": score, "hits": hits,
+            "baseline": baseline,
+        })
+
+    def set_health(self, src: dict, status: str, note: str = "") -> None:
+        self.health[src["id"]] = {"status": status, "note": note[:300], "ts": self.ts,
+                                  "url": src.get("url") or src.get("manual_url", ""),
+                                  "name": src.get("name", src["id"]),
+                                  "manual_steps": src.get("manual_steps", "")}
+
+
+# --------------------------------------------------------------------------
+# Source handlers. Each one returns nothing and reports through `run`.
+# --------------------------------------------------------------------------
+def h_page(src: dict, run: Run) -> None:
+    """A web page. Reports the lines that are new since the last poll."""
+    r = fetch(src["url"])
+    if r.blocked:
+        return run.set_health(src, "blocked", f"HTTP {r.status} (bot check or login wall)")
+    if not r.ok:
+        return run.set_health(src, "error", f"HTTP {r.status} {r.err}")
+    lines = html_to_lines(r.text) if "<" in r.text[:2000] else r.text.splitlines()
+    inc, exc = src.get("include_regex"), src.get("exclude_regex")
+    if inc:
+        lines = [l for l in lines if re.search(inc, l, re.I)]
+    if exc:
+        lines = [l for l in lines if not re.search(exc, l, re.I)]
+    st = load_state(src["id"])
+    old = set(st.get("line_hashes", []))
+    hashes = [sha(l) for l in lines]
+    first = "line_hashes" not in st
+    new_lines = [l for l, h in zip(lines, hashes) if h not in old]
+    gone = len(old - set(hashes))
+    if first or new_lines or gone:
+        d = SNAP_DIR / src["id"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / (run.ts.replace(":", "") + ".txt")).write_text("\n".join(lines))
+    if first:
+        run.emit(src, "baseline", f"First snapshot of {src.get('name', src['id'])} ({len(lines)} lines)",
+                 src["url"], "\n".join(l for l in lines if score_text(l, run.cfg)[0] > 0)[:1500],
+                 baseline=True)
+    elif new_lines or gone:
+        run.emit(src, "page_changed",
+                 f"{src.get('name', src['id'])}: {len(new_lines)} new lines, {gone} removed",
+                 src["url"], "\n".join(new_lines[:40]), bonus=int(src.get("change_bonus", 5)))
+    # Named fields (for example the listing weight) are tracked one by one.
+    fields = st.get("fields", {})
+    for name, rx in (src.get("extract") or {}).items():
+        m = re.search(rx, r.text, re.I | re.S)
+        val = strip_tags(m.group(1) if m and m.groups() else (m.group(0) if m else ""))[:300]
+        if name in fields and fields[name] != val:
+            run.emit(src, "field_changed", f"{src.get('name', src['id'])}: field '{name}' changed",
+                     src["url"], f"old: {fields[name]}\nnew: {val}", bonus=40)
+        fields[name] = val
+    st.update({"line_hashes": hashes, "fields": fields, "last_ok": run.ts})
+    save_state(src["id"], st)
+    run.set_health(src, "ok", f"{len(lines)} lines")
+
+
+def h_discourse_search(src: dict, run: Run) -> None:
+    """A search on a Discourse forum (Chief Delphi). Reports posts not seen before."""
+    base = src["base"].rstrip("/")
+    st = load_state(src["id"])
+    seen = set(st.get("seen", []))
+    first = "seen" not in st
+    total_new = 0
+    for q in src["queries"]:
+        url = f"{base}/search.json?q=" + urllib.parse.quote(q + " order:latest")
+        r = fetch(url)
+        if r.blocked:
+            return run.set_health(src, "blocked", f"HTTP {r.status}")
+        if not r.ok:
+            run.set_health(src, "error", f"HTTP {r.status} on query {q!r}")
+            continue
+        try:
+            d = json.loads(r.text)
+        except Exception:
+            run.set_health(src, "error", f"bad JSON on query {q!r}")
+            continue
+        topics = {t["id"]: t for t in d.get("topics", [])}
+        for p in d.get("posts", []):
+            if p["id"] in seen:
+                continue
+            seen.add(p["id"])
+            total_new += 1
+            t = topics.get(p.get("topic_id"), {})
+            link = f"{base}/t/{p.get('topic_id')}/{p.get('post_number', 1)}"
+            run.emit(src, "forum_post",
+                     f"[{q}] {t.get('title', '?')} (by {p.get('username')}, {p.get('created_at', '')[:10]})",
+                     link, strip_tags(p.get("blurb", "")), baseline=first)
+    st.update({"seen": sorted(seen)[-20000:], "last_ok": run.ts})
+    save_state(src["id"], st)
+    run.health.setdefault(src["id"], {})
+    if run.health[src["id"]].get("status") != "error":
+        run.set_health(src, "ok", f"{total_new} new posts")
+
+
+def h_discourse_topic(src: dict, run: Run) -> None:
+    """One Discourse topic. Reads each new post in full and scores it."""
+    base = src["base"].rstrip("/")
+    tid = src["topic_id"]
+    r = fetch(f"{base}/t/{tid}.json")
+    if r.blocked:
+        return run.set_health(src, "blocked", f"HTTP {r.status}")
+    if not r.ok:
+        return run.set_health(src, "error", f"HTTP {r.status} {r.err}")
+    d = json.loads(r.text)
+    stream = d.get("post_stream", {}).get("stream", [])
+    st = load_state(src["id"])
+    first = "seen" not in st
+    seen = set(st.get("seen", []))
+    todo = [i for i in stream if i not in seen]
+    max_fetch = int(src.get("max_posts_per_run", 400))
+    todo = todo[-max_fetch:] if first else todo[:max_fetch]
+    min_score = int(src.get("min_score", 8))
+    title = d.get("title", str(tid))
+    got = 0
+    for i in range(0, len(todo), 20):
+        chunk = todo[i:i + 20]
+        q = "&".join(f"post_ids[]={x}" for x in chunk)
+        rr = fetch(f"{base}/t/{tid}/posts.json?{q}")
+        if not rr.ok:
+            break
+        for p in json.loads(rr.text).get("post_stream", {}).get("posts", []):
+            seen.add(p["id"])
+            got += 1
+            body = strip_tags(p.get("cooked", ""))
+            links = " ".join(re.findall(r'href="([^"]+)"', p.get("cooked", "")))
+            sc, _ = score_text(body + " " + links, run.cfg)
+            if sc >= min_score:
+                run.emit(src, "forum_post",
+                         f"{title} #{p.get('post_number')} (by {p.get('username')}, {p.get('created_at', '')[:10]})",
+                         f"{base}/t/{tid}/{p.get('post_number')}", body + (" LINKS: " + links if links else ""),
+                         baseline=first)
+    if first:
+        seen.update(stream)   # older posts than max_fetch are not read on the first run
+    if got and not first:
+        run.emit(src, "topic_activity", f"{title}: {got} new posts", f"{base}/t/{tid}", "", bonus=0)
+    st.update({"seen": sorted(seen), "posts_count": d.get("posts_count"), "last_ok": run.ts})
+    save_state(src["id"], st)
+    run.set_health(src, "ok", f"{got} new posts read, topic has {d.get('posts_count')}")
+
+
+def _feed_items(xml_text: str) -> list[dict]:
+    items = []
+    root = ET.fromstring(xml_text)
+    for el in root.iter():
+        tag = el.tag.split("}")[-1]
+        if tag not in ("item", "entry"):
+            continue
+        rec = {"id": "", "title": "", "link": "", "date": "", "summary": ""}
+        for c in el:
+            ct = c.tag.split("}")[-1]
+            if ct in ("guid", "id", "videoId") and not rec["id"]:
+                rec["id"] = (c.text or "").strip()
+            elif ct == "title":
+                rec["title"] = (c.text or "").strip()
+            elif ct == "link":
+                rec["link"] = c.attrib.get("href") or (c.text or "").strip() or rec["link"]
+            elif ct in ("pubDate", "published", "updated", "date") and not rec["date"]:
+                rec["date"] = (c.text or "").strip()
+            elif ct in ("description", "summary", "content", "encoded"):
+                rec["summary"] = strip_tags(c.text or "")[:1200]
+            elif ct == "group":      # YouTube media:group
+                for g in c:
+                    if g.tag.split("}")[-1] == "description":
+                        rec["summary"] = (g.text or "")[:1200]
+        rec["id"] = rec["id"] or rec["link"] or sha(rec["title"])
+        items.append(rec)
+    return items
+
+
+def h_feed(src: dict, run: Run) -> None:
+    """An RSS or Atom feed (blogs, YouTube channels and playlists)."""
+    r = fetch(src["url"])
+    if r.blocked:
+        return run.set_health(src, "blocked", f"HTTP {r.status}")
+    if not r.ok:
+        return run.set_health(src, "error", f"HTTP {r.status} {r.err}")
+    try:
+        items = _feed_items(r.text)
+    except ET.ParseError as e:
+        return run.set_health(src, "error", f"feed parse error: {e}")
+    st = load_state(src["id"])
+    first = "seen" not in st
+    seen = set(st.get("seen", []))
+    n = 0
+    for it in items:
+        if it["id"] in seen:
+            continue
+        seen.add(it["id"])
+        n += 1
+        run.emit(src, "feed_item", f"{src.get('name', src['id'])}: {it['title']} ({it['date'][:16]})",
+                 it["link"], it["summary"], baseline=first, bonus=int(src.get("item_bonus", 3)))
+    st.update({"seen": sorted(seen)[-5000:], "last_ok": run.ts})
+    save_state(src["id"], st)
+    run.set_health(src, "ok", f"{len(items)} items, {n} new")
+
+
+def h_sitemap(src: dict, run: Run) -> None:
+    """A sitemap. Reports URLs that are new. Follows a sitemap index one level down."""
+    todo, urls, pages = [src["url"]], set(), 0
+    limit = int(src.get("max_sitemaps", 60))
+    child_rx = src.get("child_regex")
+    while todo and pages < limit:
+        u = todo.pop(0)
+        r = fetch(u)
+        if r.blocked:
+            return run.set_health(src, "blocked", f"HTTP {r.status} on {u}")
+        if not r.ok:
+            if u == src["url"]:
+                return run.set_health(src, "error", f"HTTP {r.status} {r.err}")
+            continue
+        pages += 1
+        locs = [html.unescape(x.strip()) for x in re.findall(r"<loc>\s*(.*?)\s*</loc>", r.text, re.S)]
+        if "<sitemapindex" in r.text:
+            todo += [l for l in locs if not child_rx or re.search(child_rx, l, re.I)]
+        else:
+            urls.update(locs)
+    st = load_state(src["id"])
+    first = "urls" not in st
+    old = set(st.get("urls", []))
+    new = sorted(urls - old)
+    flag = src.get("flag_regex")
+    if first:
+        hot = [u for u in sorted(urls) if flag and re.search(flag, u, re.I)]
+        run.emit(src, "baseline", f"First read of {src.get('name', src['id'])}: {len(urls)} URLs, {len(hot)} match the watch pattern",
+                 src["url"], "\n".join(hot[:60]), baseline=True)
+    else:
+        for u in new[:200]:
+            hot = bool(flag and re.search(flag, u, re.I))
+            run.emit(src, "new_url", f"New URL in {src.get('name', src['id'])}: {u}", u, "",
+                     bonus=30 if hot else 4)
+    if urls:
+        st.update({"urls": sorted(urls | old), "last_ok": run.ts})
+        save_state(src["id"], st)
+    run.set_health(src, "ok", f"{len(urls)} URLs, {0 if first else len(new)} new")
+
+
+def _flatten(obj, ignore: set, path: str = "") -> dict:
+    """{"a": {"b": [1, 2]}} becomes {"a.b[0]": 1, "a.b[1]": 2}. Keys in `ignore` are dropped."""
+    out = {}
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k not in ignore:
+                out.update(_flatten(v, ignore, f"{path}.{k}" if path else k))
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            out.update(_flatten(v, ignore, f"{path}[{i}]"))
+    else:
+        out[path] = obj
+    return out
+
+
+def _diff_flat(old: dict, new: dict) -> list[str]:
+    lines = []
+    for k in sorted(set(old) | set(new)):
+        if old.get(k) != new.get(k):
+            if k not in old:
+                lines.append(f"+ {k} = {str(new[k])[:300]}")
+            elif k not in new:
+                lines.append(f"- {k} (was {str(old[k])[:300]})")
+            else:
+                lines.append(f"~ {k}: {str(old[k])[:300]}  ->  {str(new[k])[:300]}")
+    return lines
+
+
+def h_json(src: dict, run: Run) -> None:
+    """A JSON endpoint. Reports each field that changed. Keeps each new answer."""
+    url = src["url"]
+    for k, v in (src.get("env_params") or {}).items():   # e.g. an API key from the environment
+        if os.environ.get(v):
+            url += ("&" if "?" in url else "?") + f"{k}={urllib.parse.quote(os.environ[v])}"
+        elif src.get("env_required"):
+            return run.set_health(src, "manual", f"set the environment variable {v} to turn this source on")
+    r = fetch(url)
+    if r.blocked:
+        return run.set_health(src, "blocked", f"HTTP {r.status}")
+    if not r.ok:
+        return run.set_health(src, "error", f"HTTP {r.status} {r.err}")
+    try:
+        flat = _flatten(json.loads(r.text), set(src.get("ignore_keys", [])))
+    except Exception:
+        return run.set_health(src, "error", "answer is not JSON: " + r.text[:120].replace("\n", " "))
+    flat = {k: (strip_tags(v) if isinstance(v, str) and "<" in v else v) for k, v in flat.items()}
+    st = load_state(src["id"])
+    first = "flat" not in st
+    changes = [] if first else _diff_flat(st["flat"], flat)
+    if first or changes:
+        d = SNAP_DIR / src["id"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / (run.ts.replace(":", "") + ".json")).write_text(json.dumps(flat, indent=1, sort_keys=True, ensure_ascii=False))
+    if first:
+        run.emit(src, "baseline", f"First read of {src.get('name', src['id'])} ({len(flat)} fields)",
+                 src["url"], "\n".join(f"{k} = {str(v)[:160]}" for k, v in sorted(flat.items()))[:1500], baseline=True)
+    elif changes:
+        run.emit(src, "json_changed", f"{src.get('name', src['id'])}: {len(changes)} fields changed",
+                 src["url"], "\n".join(changes[:60]), bonus=int(src.get("change_bonus", 30)))
+    st.update({"flat": flat, "last_ok": run.ts})
+    save_state(src["id"], st)
+    run.set_health(src, "ok", f"{len(flat)} fields, {len(changes)} changed")
+
+
+def h_shopify_catalog(src: dict, run: Run) -> None:
+    """All products of a Shopify store (public /products.json). Reports new products,
+    and reports changes (weight, images, text, variants) of products that match `flag_regex`."""
+    base = src["base"].rstrip("/")
+    prods, page = {}, 1
+    while page <= int(src.get("max_pages", 20)):
+        r = fetch(f"{base}/products.json?limit=250&page={page}")
+        if r.blocked:
+            return run.set_health(src, "blocked", f"HTTP {r.status}")
+        if not r.ok:
+            return run.set_health(src, "error", f"HTTP {r.status} on page {page} {r.err}")
+        batch = json.loads(r.text).get("products", [])
+        if not batch:
+            break
+        for p in batch:
+            prods[p["handle"]] = p
+        page += 1
+    st = load_state(src["id"])
+    first = "known" not in st
+    known = st.get("known", {})
+    watched = st.get("watched", {})
+    flag = src.get("flag_regex", "")
+    n_new = n_chg = 0
+    for handle, p in prods.items():
+        skus = ", ".join(v.get("sku") or "?" for v in p.get("variants", []))
+        blob = f"{handle} {p.get('title')} {skus} {p.get('product_type')} {' '.join(p.get('tags', []))}"
+        url = f"{base}/products/{handle}"
+        hot = bool(flag and re.search(flag, blob, re.I))
+        if handle not in known:
+            n_new += 1
+            grams = sorted({v.get("grams") for v in p.get("variants", [])} - {None})
+            imgs = " ".join(i.get("src", "") for i in p.get("images", [])[:4])
+            if not first or hot:
+                run.emit(src, "new_product", f"{'Watched' if first else 'New'} AndyMark product: {p.get('title')} [{skus[:120]}]",
+                         url, f"type: {p.get('product_type')}\ncreated: {p.get('created_at')}\nweight (g): {grams}\n"
+                              f"images: {imgs}\n{strip_tags(p.get('body_html') or '')[:600]}",
+                         baseline=first, bonus=35 if hot else 6)
+        known[handle] = p.get("created_at", "")
+        if hot:
+            flat = _flatten(p, {"updated_at"})
+            flat = {k: (strip_tags(v) if isinstance(v, str) and "<" in v else v) for k, v in flat.items()}
+            if handle in watched:
+                ch = _diff_flat(watched[handle], flat)
+                if ch:
+                    n_chg += 1
+                    run.emit(src, "product_changed", f"Watched AndyMark product changed: {p.get('title')} ({len(ch)} fields)",
+                             url, "\n".join(ch[:60]), bonus=45)
+            watched[handle] = flat
+    gone = [h for h in known if h not in prods]
+    for h in gone[:50]:
+        if not first:
+            run.emit(src, "product_removed", f"AndyMark product removed or hidden: {h}", f"{base}/products/{h}", "",
+                     bonus=25 if flag and re.search(flag, h, re.I) else 2)
+        known.pop(h, None)
+        watched.pop(h, None)
+    if prods:
+        st.update({"known": known, "watched": watched, "last_ok": run.ts})
+        save_state(src["id"], st)
+    run.set_health(src, "ok", f"{len(prods)} products, {0 if first else n_new} new, {n_chg} watched products changed")
+
+
+def h_file(src: dict, run: Run) -> None:
+    """A binary file (for example the product image). Reports when the bytes change."""
+    r = fetch(src["url"])
+    if r.blocked:
+        return run.set_health(src, "blocked", f"HTTP {r.status}")
+    if not r.ok:
+        return run.set_health(src, "error", f"HTTP {r.status} {r.err}")
+    h = hashlib.sha256(r.body).hexdigest()
+    st = load_state(src["id"])
+    if st.get("sha256") != h:
+        d = SNAP_DIR / src["id"]
+        d.mkdir(parents=True, exist_ok=True)
+        ext = os.path.splitext(urllib.parse.urlsplit(src["url"]).path)[1] or ".bin"
+        (d / (run.ts.replace(":", "") + ext)).write_bytes(r.body)
+        first = "sha256" not in st
+        run.emit(src, "baseline" if first else "file_changed",
+                 f"{src.get('name', src['id'])}: {'first copy saved' if first else 'FILE CHANGED'} ({len(r.body)} bytes)",
+                 src["url"], f"sha256 {h}", baseline=first, bonus=0 if first else 60)
+    st.update({"sha256": h, "bytes": len(r.body), "last_ok": run.ts})
+    save_state(src["id"], st)
+    run.set_health(src, "ok", f"{len(r.body)} bytes")
+
+
+def h_manual(src: dict, run: Run) -> None:
+    """A source that a script may not read. It goes in the manual checklist."""
+    run.set_health(src, "manual", src.get("why", "needs a person with a browser"))
+
+
+HANDLERS = {
+    "page": h_page, "discourse_search": h_discourse_search, "discourse_topic": h_discourse_topic,
+    "feed": h_feed, "sitemap": h_sitemap, "json": h_json, "manual": h_manual,
+    "shopify_catalog": h_shopify_catalog, "file": h_file,
+}
+
+
+# --------------------------------------------------------------------------
+# Report
+# --------------------------------------------------------------------------
+def read_events() -> list[dict]:
+    if not EVENTS.exists():
+        return []
+    out = []
+    for line in EVENTS.read_text().splitlines():
+        try:
+            out.append(json.loads(line))
+        except Exception:
+            pass
+    return out
+
+
+def fmt_event(e: dict) -> str:
+    s = f"- **[{e['score']}]** `{e['source']}` {e['title']}"
+    if e.get("url"):
+        s += f"  \n  <{e['url']}>"
+    if e.get("hits"):
+        s += f"  \n  watch words: {', '.join(e['hits'])}"
+    if e.get("detail"):
+        d = e["detail"].strip().replace("\n", "\n  > ")
+        s += f"\n  > {d[:700]}"
+    return s
+
+
+def write_report(cfg: dict, run_ts: str, health: dict) -> None:
+    evs = read_events()
+    this_run = [e for e in evs if e["ts"] == run_ts and not e.get("baseline")]
+    base_run = [e for e in evs if e["ts"] == run_ts and e.get("baseline")]
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=14)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    recent = [e for e in evs if e["ts"] >= cutoff and e["ts"] != run_ts and not e.get("baseline")]
+    alert = int(cfg.get("alert_score", 40))
+    L = [f"# BIOCORE tracker report", "", f"Run time (UTC): {run_ts}", ""]
+    hot = sorted([e for e in this_run if e["score"] >= alert], key=lambda e: -e["score"])
+    L += [f"## 1. Alerts from this run (score {alert} or more): {len(hot)}", ""]
+    L += [fmt_event(e) for e in hot] or ["None."]
+    rest = sorted([e for e in this_run if e["score"] < alert], key=lambda e: -e["score"])
+    L += ["", f"## 2. Other changes from this run: {len(rest)}", ""]
+    L += [fmt_event(e) for e in rest[:60]] or ["None."]
+    if base_run:
+        top = sorted(base_run, key=lambda e: -e["score"])[:40]
+        L += ["", f"## 3. First-read items (a source was read for the first time): {len(base_run)}",
+              "", "These items are not changes. The 40 with the highest score follow.", ""]
+        L += [fmt_event(e) for e in top]
+    L += ["", f"## 4. Alerts from the last 14 days", ""]
+    old_hot = sorted([e for e in recent if e["score"] >= alert], key=lambda e: (e["ts"], e["score"]), reverse=True)
+    L += [f"- {e['ts'][:10]} **[{e['score']}]** `{e['source']}` {e['title']} <{e.get('url', '')}>" for e in old_hot[:80]] or ["None."]
+    L += ["", "## 5. Source health", "", "| Source | Status | Note |", "|---|---|---|"]
+    for sid, h in sorted(health.items(), key=lambda kv: (kv[1].get("status") == "ok", kv[0])):
+        L.append(f"| {h.get('name', sid)} | {h.get('status')} | {h.get('note', '').replace('|', '/')} |")
+    man = {k: v for k, v in health.items() if v.get("status") in ("manual", "blocked")}
+    L += ["", "## 6. Manual checklist", "",
+          "A script may not read these sources. Open each one in your browser.", ""]
+    for sid, h in sorted(man.items()):
+        L.append(f"- [ ] **{h.get('name', sid)}**: <{h.get('url', '')}>" +
+                 (f"  \n  {h['manual_steps']}" if h.get("manual_steps") else "") +
+                 f"  \n  Cause: {h.get('note', '')}")
+    if not man:
+        L.append("None.")
+    REPORT.write_text("\n".join(L) + "\n")
+
+
+# --------------------------------------------------------------------------
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--only", help="comma-separated source ids")
+    ap.add_argument("--list", action="store_true")
+    ap.add_argument("--report-only", action="store_true")
+    a = ap.parse_args()
+    cfg = json.loads(CONFIG.read_text())
+    sources = [s for s in cfg["sources"] if not s.get("disabled")]
+    if a.list:
+        for s in sources:
+            print(f"{s['id']:34} {s['type']:18} {s.get('url') or s.get('manual_url') or s.get('base', '')}")
+        return 0
+    DATA.mkdir(exist_ok=True)
+    health = json.loads(HEALTH.read_text()) if HEALTH.exists() else {}
+    if a.report_only:
+        evs = read_events()
+        write_report(cfg, max((e["ts"] for e in evs), default=now()), health)
+        return 0
+    only = set(a.only.split(",")) if a.only else None
+    run = Run(cfg)
+    for s in sources:
+        if only and s["id"] not in only:
+            continue
+        try:
+            HANDLERS[s["type"]](s, run)
+        except Exception as e:
+            run.set_health(s, "error", f"{type(e).__name__}: {e}")
+        h = run.health.get(s["id"], {})
+        print(f"{h.get('status', '?'):8} {s['id']:34} {h.get('note', '')}", flush=True)
+    with EVENTS.open("a") as f:
+        for e in run.events:
+            f.write(json.dumps(e, ensure_ascii=False) + "\n")
+    health.update(run.health)
+    live = {s["id"] for s in sources}
+    health = {k: v for k, v in health.items() if k in live}
+    HEALTH.write_text(json.dumps(health, indent=1, sort_keys=True))
+    write_report(cfg, run.ts, health)
+    alerts = [e for e in run.events if not e.get("baseline") and e["score"] >= int(cfg.get("alert_score", 40))]
+    print(f"\n{len(run.events)} events, {len(alerts)} alerts. Report: {REPORT}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
