@@ -1,0 +1,94 @@
+# BIOCORE game-piece tracker
+
+This folder holds a script that polls public sources each day. Its job is to find
+the game piece ("scoring element", AndyMark SKU am-5901) of the 2027 FIRST
+Robotics Competition game BIOCORE before the kickoff on 2027-01-09.
+
+## Files
+
+| File | Function |
+|---|---|
+| `tracker.py` | Polls each source in `sources.json`. Saves what it sees. Writes `data/REPORT.md`. |
+| `sources.json` | The list of sources and the watch words with their points. |
+| `correlate.py` | Gives each import record a score for "is this AndyMark?" and "is this a game piece?". Writes `data/CORRELATION.md`. |
+| `andymark_profile.json` | AndyMark's known shipping pattern (suppliers, forwarder, ports, bill of lading series, words). |
+| `scan_suppliers.py` | Checks a list of candidate makers on ImportKey for 2026 shipments. Writes `data/SUPPLIER_SCAN.md`. |
+| `suppliers.json` | The list of candidate makers, importers and forwarders. |
+| `FINDINGS.md` | The current analysis: facts, logic, candidates, manual checks. |
+| `data/` | Saved state, snapshots, events and reports. |
+
+## How to run
+
+```bash
+python3 tracker.py
+```
+
+```bash
+python3 correlate.py
+```
+
+```bash
+python3 scan_suppliers.py
+```
+
+The scripts use only Python 3 and `curl`. No packages are necessary.
+
+## What the tracker watches
+
+1. **AndyMark store data.** The product file
+   `andymark.com/products/biocore-frc-scoring-element-pre-order.json` gives the
+   weight, images, text and variants of am-5901. The tracker reports each field
+   that changes. It also reads the full catalog (`/products.json`) and reports
+   each new product. In 2026 the real product page became public at kickoff, and
+   in 2015 a listing became public one month early.
+2. **FIRST pages and feeds.** Blog feeds, the Kit of Parts page (the box size
+   and weight are "tbd" now), the Season Materials page, the Playing Field page,
+   and the YouTube channels.
+3. **Chief Delphi.** Searches, the 2027 threads, new topics, and the Rumor Mill.
+4. **Import records.** ImportKey company pages of AndyMark, its known
+   suppliers, its forwarder, and FIRST. Each new record gets a correlation score.
+5. **Distributors.** The Mexico distributor page for am-5901.
+
+## How the scores work
+
+`tracker.py` gives each change a score. The score is the sum of the points of
+the watch words in the text, plus points for the type of change. A score of 40
+or more is an alert. Alerts are at the top of `data/REPORT.md`.
+
+`correlate.py` is for the case where AndyMark's name is hidden in the record.
+It adds points for each part of the record that agrees with AndyMark's pattern
+(known supplier, known forwarder, bill of lading series, ports, words in the
+description). It gives a second score for "game piece" (foam, ball, toy words,
+Taiwan origin, weight, date). The combined score is the geometric mean. The
+report gives the cause of each point.
+
+## How to add records by hand
+
+Some sites do not let a script read them (ImportYeti, ImportGenius, Panjiva
+search). You can read them in your browser. To give those records to the
+correlation engine:
+
+1. Copy the table rows into a file in `data/manual/`, for example
+   `data/manual/importyeti_2026-12-09.csv`.
+2. Make the first line the column names. These names are known:
+   `date, shipper, consignee, notify, description, origin, port of unlading, destination, weight, quantity, bol, container, vessel, hs`.
+3. Run `python3 correlate.py`.
+
+## Rules the scripts obey
+
+- Ordinary requests only. The user agent says that the client is a script.
+- If a site gives a bot check or a login wall, the source goes into the manual
+  checklist in `data/REPORT.md`. The scripts do not try to get around the block.
+- The scripts wait between requests to the same host.
+- The scripts do not guess the addresses of files that the owner has not published.
+
+## Vessel watch
+
+`sources.json` has a source `vessel_watch` (type `vessels`). It reads the public
+vesselfinder.com pages of the 8 Yang Ming "YM U..." ships. These ships are in the
+one weekly service (Kaohsiung to Los Angeles) that carried all known 2026 game
+piece shipments. The result is in `data/VESSELS.md` and `data/vessel_log.jsonl`.
+
+- An arrival in Los Angeles gives an event. US import records become public
+  about 4 to 7 days after the arrival. Look for new records then.
+- A record that names one of these ships gets 10 more points in `correlate.py`.

@@ -403,6 +403,119 @@
    "include_regex": "am-5901|biocore|peso|weight|kg|\\[img\\]|MXN|\\$|dimension|descrip",
    "weight": 10,
    "change_bonus": 35
+  },
+  {
+   "id": "vessel_watch",
+   "name": "Ships of the Kaohsiung to Los Angeles service that carried the 2026 game piece",
+   "type": "vessels",
+   "url": "https://www.vesselfinder.com/vessels/details/9337468",
+   "weight": 5,
+   "vessels": [
+    {
+     "name": "YM UPWARD",
+     "imo": 9337468,
+     "note": "Carried the 2026-02-03 batch (bill ASFNIFS2601030). Likely vessel of the first 2026 batch (arrival 2025-10-29)."
+    },
+    {
+     "name": "YM UNIFORMITY",
+     "imo": 9462691,
+     "note": "Carried the 2026-01-24 batch (bill ASFNIFS2601007)."
+    },
+    {
+     "name": "YM UTILITY",
+     "imo": 9337470,
+     "note": "Carried the 2026-01-02 batch (bill ASFNIFS2512030)."
+    },
+    {
+     "name": "YM UNIFORM",
+     "imo": 9337482,
+     "note": "Carried the 2025-12-20 batch (bill ASFNIFS2511076)."
+    },
+    {
+     "name": "YM UPSURGENCE",
+     "imo": 9462720,
+     "note": "Carried a November 2025 batch (bill ASFNIFS2511032)."
+    },
+    {
+     "name": "YM UBIQUITY",
+     "imo": 9462706,
+     "note": "Sister ship. Not seen in the 2026 records."
+    },
+    {
+     "name": "YM UNANIMITY",
+     "imo": 9462718,
+     "note": "Sister ship. Not seen in the 2026 records."
+    },
+    {
+     "name": "YM UNICORN",
+     "imo": 9462732,
+     "note": "Sister ship. Not seen in the 2026 records."
+    }
+   ]
+  },
+  {
+   "id": "manual_importinfo_andymark",
+   "name": "ImportInfo page of AndyMark (shows vessel name and both bill numbers)",
+   "manual_url": "https://www.importinfo.com/andymark-inc",
+   "why": "The site shows a captcha to scripts.",
+   "manual_steps": "Open the page. Read the line 'Most Recent Shipment on File' (2026-09-12 at the last read) and the row 'Kaohsiung China (Taiwan)' in 'Top Foreign Ports' (most recent 2026-02-04 at the last read). If the Kaohsiung date is newer, a new Taiwan shipment to AndyMark is on file. Copy the visible table rows into a CSV file in data/manual/.",
+   "type": "manual"
+  },
+  {
+   "id": "manual_importyeti",
+   "name": "ImportYeti pages of AndyMark and Macro Giant",
+   "manual_url": "https://www.importyeti.com/company/andymark",
+   "why": "The site blocks scripts (HTTP 403).",
+   "manual_steps": "Open https://www.importyeti.com/company/andymark and https://www.importyeti.com/supplier/macro-giant-enterprises. Look for shipments with an arrival date after 2026-06-01. Copy the rows into a CSV file in data/manual/.",
+   "type": "manual"
+  },
+  {
+   "id": "manual_importgenius",
+   "name": "ImportGenius search for the product words",
+   "manual_url": "https://www.importgenius.com/importers/andymark-inc",
+   "why": "Search needs a login.",
+   "manual_steps": "Search the product text for: BIOCORE, am-5901, ROUNDBALL, FOAM BALL, PU FOAM, with Kaohsiung as the origin and Los Angeles as the US port, arrival after 2026-06-01.",
+   "type": "manual"
+  },
+  {
+   "id": "manual_taiwan_customs",
+   "name": "Taiwan customs export statistics",
+   "manual_url": "https://portal.sw.nat.gov.tw/APGA/GA30E",
+   "why": "The portal uses a form with a session. A script cannot read it without a browser.",
+   "manual_steps": "Select exports to the United States, codes 9503, 9506.62, 9506.99, 3926.90, months 2026-07 to 2026-12. Compare each month with the same month of 2025 (the 2026 FUEL shipped October 2025 to January 2026, about 9.9 t per shipment).",
+   "type": "manual"
+  },
+  {
+   "id": "manual_studica",
+   "name": "Studica Canada listing of the BIOCORE scoring element",
+   "manual_url": "https://www.studica.ca/",
+   "why": "The site blocks scripts (HTTP 403).",
+   "manual_steps": "Search for am-5901 or BIOCORE. Record the weight, dimensions, pictures and price.",
+   "type": "manual"
+  },
+  {
+   "id": "manual_andymark_cart",
+   "name": "AndyMark cart shipping estimate",
+   "manual_url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order",
+   "why": "The AndyMark agents.md file does not let scripts use the cart.",
+   "manual_steps": "Put 1, 2, 3 and 5 partial field sets in the cart. Record the shipping price of each quantity to your ZIP code. A price step shows the box size and weight.",
+   "type": "manual"
+  },
+  {
+   "id": "manual_cbp_foia",
+   "name": "CBP FOIA request",
+   "manual_url": "https://www.foia.gov/agency-search.html?id=33a1c54c-5548-4917-9575-bbf66fb4b524&type=component",
+   "why": "A person must file the request with their name and email address.",
+   "manual_steps": "Use the ready text in FOIA_REQUEST_DRAFTS.md.",
+   "type": "manual"
+  },
+  {
+   "id": "manual_vessel_manifest",
+   "name": "Import records of the ships in the vessel watch",
+   "manual_url": "https://www.importinfo.com/vessels",
+   "why": "Vessel pages of the record sites show a captcha or need a login.",
+   "manual_steps": "When data/VESSELS.md shows that a ship arrived in Los Angeles, wait 4 to 7 days. Then search the record site for the ship name and the house bill prefix ASFNIFS, origin Kaohsiung. Copy the rows into data/manual/.",
+   "type": "manual"
   }
  ]
 }

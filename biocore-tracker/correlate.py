@@ -146,6 +146,11 @@ def score(rec: dict, prof: dict) -> dict:
             if bol.startswith(pre):
                 am += pts
                 why.append(f"AM +{pts}: bill of lading series {pre} (same carrier office as the 2026 FUEL shipments)")
+        vessel = str(rec.get("vessel") or "").lower()
+        for w, pts in _find(prof.get("vessels", {}), vessel):
+            am += pts
+            why.append(f"AM +{pts}: vessel {w.upper()} is in the service that carried the 2026 FUEL shipments")
+            break
 
     d = _date(rec.get("arrival_date"))
     in_window = False

@@ -221,6 +221,24 @@
    "2026-01-24",
    "2026-02-03"
   ],
-  "first_arrival_weeks_before_kickoff": 10
+  "first_arrival_weeks_before_kickoff": 10,
+  "vessels_by_arrival": {
+   "2025-11-24 (bill ASFNIFS2511032)": "YM UPSURGENCE voyage 075E (date match is an estimate)",
+   "2025-12-20": "YM UNIFORM voyage 245E",
+   "2026-01-02": "YM UTILITY voyage 098E",
+   "2026-01-24": "YM UNIFORMITY voyage 081E",
+   "2026-02-03": "YM UPWARD voyage 098E (IMO 9337468)"
+  },
+  "vessel_note": "All known vessels are Yang Ming 'YM U...' ships of one weekly service that calls Kaohsiung and then Los Angeles. The vessel of the first batch (arrival 2025-10-29) is not in the records that were read. A 49-day round trip puts YM UPWARD in Los Angeles near 2025-10-28, so YM UPWARD is the likely vessel of the first batch (estimate, not a record)."
+ },
+ "vessels": {
+  "ym upward": 10,
+  "ym uniformity": 10,
+  "ym utility": 10,
+  "ym uniform": 10,
+  "ym upsurgence": 10,
+  "ym ubiquity": 6,
+  "ym unanimity": 6,
+  "ym unicorn": 6
  }
 }

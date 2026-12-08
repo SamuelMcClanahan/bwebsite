@@ -1,0 +1,13 @@
+{"companies": [
+ {"name": "MACRO GIANT ENTERPRISES CO LTD", "country": "Taiwan", "role": "maker", "products": "PU foam balls and toys. Made the 2026 FUEL."},
+ {"name": "FLAGHOUSE INC", "country": "USA", "role": "us_importer", "products": "School-PE distributor. Supplied the 2020, 2022 and 2023 pieces."},
+ {"name": "FLAGHOUSE", "country": "USA", "role": "us_importer", "products": "School-PE distributor (second spelling)."},
+ {"name": "GOPHER SPORT", "country": "USA", "role": "us_importer", "products": "School-PE distributor. Reported source of the 2024 NOTE."},
+ {"name": "BADEN SPORTS INC", "country": "USA", "role": "us_importer", "products": "Ball maker. Made the 2025 ALGAE."},
+ {"name": "S&S WORLDWIDE INC", "country": "USA", "role": "us_importer", "products": "School-PE distributor."},
+ {"name": "BSN SPORTS LLC", "country": "USA", "role": "us_importer", "products": "School-PE distributor."},
+ {"name": "CHAMPION SPORTS", "country": "USA", "role": "us_importer", "products": "PE equipment brand."},
+ {"name": "ASF GLOBAL LLC", "country": "USA", "role": "forwarder", "products": "Forwarder on the 2026 FUEL house bills."},
+ {"name": "STUDICA LIMITED", "country": "Canada", "role": "distributor", "products": "AndyMark distributor in Canada."},
+ {"name": "STUDICA INC", "country": "USA", "role": "distributor", "products": "AndyMark distributor."}
+]}

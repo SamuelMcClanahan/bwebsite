@@ -1,0 +1,2093 @@
+[
+ {
+  "name": "MACRO GIANT ENTERPRISES CO LTD",
+  "role": "maker",
+  "country": "Taiwan",
+  "products": "PU foam balls and toys. Made the 2026 FUEL.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "macro-giant-enterprises-co-ltd",
+  "url": "https://importkey.com/i/macro-giant-enterprises-co-ltd",
+  "chart": {
+   "Oct 2017": "1",
+   "Jan 2018": "1",
+   "Jul 2018": "1",
+   "Nov 2018": "1",
+   "May 2019": "2",
+   "Oct 2019": "1",
+   "Apr 2020": "1",
+   "Jul 2020": "1",
+   "Aug 2020": "1",
+   "Jul 2022": "2",
+   "Feb 2024": "2",
+   "Aug 2025": "1",
+   "Oct 2025": "2",
+   "Nov 2025": "2",
+   "Dec 2025": "2",
+   "Jan 2026": "4",
+   "Feb 2026": "2"
+  },
+  "season_2026": 0,
+  "season_2025": 11,
+  "months_2026": {
+   "Jan 2026": "4",
+   "Feb 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-02-03",
+     "shipper": "MACRO GIANT ENTERPRISES CO LTD",
+     "consignee": "ANDYMARK INC",
+     "description": "\" (MM) ROUNDBALL . . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEF97949700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/macro-giant-enterprises-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 100,
+     "game_piece": 43,
+     "combined": 66,
+     "label": "LIKELY",
+     "direct": true,
+     "in_window": false,
+     "why": [
+      "AM +100: the record names AndyMark",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +35: supplier macro giant (Tainan, Taiwan. Sent the 2026 FUEL ball to AndyMark (descrip)",
+      "GP +40: description contains 'roundball'",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-24",
+     "shipper": "MACRO GIANT ENTERPRISES CO LTD",
+     "consignee": "ANDYMARK INC",
+     "description": "ROUNDBALL . . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEF95780500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/macro-giant-enterprises-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 100,
+     "game_piece": 43,
+     "combined": 66,
+     "label": "LIKELY",
+     "direct": true,
+     "in_window": false,
+     "why": [
+      "AM +100: the record names AndyMark",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +35: supplier macro giant (Tainan, Taiwan. Sent the 2026 FUEL ball to AndyMark (descrip)",
+      "GP +40: description contains 'roundball'",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-02",
+     "shipper": "MACRO GIANT ENTERPRISES CO LTD",
+     "consignee": "ANDYMARK INC",
+     "description": "\" ( MM) ROUNDBALL . . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEF90145900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/macro-giant-enterprises-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 100,
+     "game_piece": 43,
+     "combined": 66,
+     "label": "LIKELY",
+     "direct": true,
+     "in_window": false,
+     "why": [
+      "AM +100: the record names AndyMark",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +35: supplier macro giant (Tainan, Taiwan. Sent the 2026 FUEL ball to AndyMark (descrip)",
+      "GP +40: description contains 'roundball'",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-12-20",
+     "shipper": "MACRO GIANT ENTERPRISES CO LTD",
+     "consignee": "ANDYMARK INC",
+     "description": "\" ( MM) ROUNDBALL . . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEF86531600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/macro-giant-enterprises-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 100,
+     "game_piece": 43,
+     "combined": 66,
+     "label": "LIKELY",
+     "direct": true,
+     "in_window": false,
+     "why": [
+      "AM +100: the record names AndyMark",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +35: supplier macro giant (Tainan, Taiwan. Sent the 2026 FUEL ball to AndyMark (descrip)",
+      "GP +40: description contains 'roundball'",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-11-24",
+     "shipper": "MACRO GIANT ENTERPRISES CO LTD",
+     "consignee": "ANDYMARK INC",
+     "description": "\" ( MM) ROUNDBALL . . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEF80732300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/macro-giant-enterprises-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 100,
+     "game_piece": 43,
+     "combined": 66,
+     "label": "LIKELY",
+     "direct": true,
+     "in_window": false,
+     "why": [
+      "AM +100: the record names AndyMark",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +35: supplier macro giant (Tainan, Taiwan. Sent the 2026 FUEL ball to AndyMark (descrip)",
+      "GP +40: description contains 'roundball'",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "FLAGHOUSE INC",
+  "role": "us_importer",
+  "country": "USA",
+  "products": "School-PE distributor. Supplied the 2020, 2022 and 2023 pieces.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "flaghouse-inc",
+  "url": "https://importkey.com/i/flaghouse-inc",
+  "chart": {
+   "Dec 2015": "1",
+   "Jan 2016": "10",
+   "Feb 2016": "14",
+   "Mar 2016": "4",
+   "Apr 2016": "9",
+   "May 2016": "8",
+   "Jun 2016": "18",
+   "Jul 2016": "13",
+   "Aug 2016": "13",
+   "Sep 2016": "14",
+   "Oct 2016": "14",
+   "Nov 2016": "8",
+   "Dec 2016": "9",
+   "Jan 2017": "18",
+   "Feb 2017": "12",
+   "Mar 2017": "3",
+   "Apr 2017": "7",
+   "May 2017": "16",
+   "Jun 2017": "10",
+   "Jul 2017": "10",
+   "Aug 2017": "11",
+   "Sep 2017": "6",
+   "Oct 2017": "13",
+   "Nov 2017": "6",
+   "Dec 2017": "5",
+   "Jan 2018": "16",
+   "Feb 2018": "6",
+   "Mar 2018": "11",
+   "Apr 2018": "14",
+   "May 2018": "9",
+   "Jun 2018": "8",
+   "Jul 2018": "15",
+   "Aug 2018": "12",
+   "Sep 2018": "5",
+   "Oct 2018": "7",
+   "Nov 2018": "7",
+   "Dec 2018": "3",
+   "Jan 2019": "24",
+   "Feb 2019": "4",
+   "Mar 2019": "4",
+   "Apr 2019": "7",
+   "May 2019": "15",
+   "Jun 2019": "14",
+   "Jul 2019": "6",
+   "Aug 2019": "8",
+   "Sep 2019": "10",
+   "Oct 2019": "3",
+   "Nov 2019": "9",
+   "Dec 2019": "13",
+   "Jan 2020": "3",
+   "Feb 2020": "10",
+   "Mar 2020": "4",
+   "Apr 2020": "7",
+   "May 2020": "4",
+   "Jun 2020": "15",
+   "Jul 2020": "15",
+   "Aug 2020": "7",
+   "Sep 2020": "8",
+   "Oct 2020": "14",
+   "Nov 2020": "11",
+   "Dec 2020": "11",
+   "Jan 2021": "27",
+   "Feb 2021": "12",
+   "Mar 2021": "24",
+   "Apr 2021": "6",
+   "May 2021": "22",
+   "Jun 2021": "24",
+   "Jul 2021": "28",
+   "Aug 2021": "12",
+   "Sep 2021": "13",
+   "Oct 2021": "27",
+   "Nov 2021": "26",
+   "Dec 2021": "37",
+   "Jan 2022": "25",
+   "Feb 2022": "25",
+   "Mar 2022": "18",
+   "Apr 2022": "8",
+   "May 2022": "16",
+   "Jun 2022": "15",
+   "Jul 2022": "16",
+   "Aug 2022": "44",
+   "Sep 2022": "27",
+   "Oct 2022": "29",
+   "Nov 2022": "34",
+   "Dec 2022": "22",
+   "Jan 2023": "14",
+   "Feb 2023": "13",
+   "Mar 2023": "2",
+   "Apr 2023": "3"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-04-13",
+     "shipper": "KYVAS INT L CO LTD",
+     "consignee": "FLAGHOUSE INC",
+     "description": "SPORTING GOODS ORDER NO. 116505 HS CODE:9506919000 THIS SHIPMENT CONTAINS NO SOLID WOOD PACKING MATERIALS",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:9506919000",
+     "bol": "COSU8030086700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE INC)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-04-04",
+     "shipper": "KYVAS INTERNATIONAL CO LTD",
+     "consignee": "FLAGHOUSE INC",
+     "description": "HS CODE:950699,4819.10 SPORTING GOODS (40\" JOGGING TRAMPOLINE)",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:950699",
+     "bol": "CMDUTWN0759397",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-03-29",
+     "shipper": "SMIRTHWAITE LTD",
+     "consignee": "FLAGHOUSE INC",
+     "description": "EDUCATIONAL AND THERAPUETIC FURNITU",
+     "origin_port": "Liverpool, United Kingdom",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ACLUSA00908759",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-03-23",
+     "shipper": "ROMPA LTD",
+     "consignee": "FLAGHOUSE INC",
+     "description": "EDUCATION FURNITURE (4 SKIDS & 18 LOOSE)",
+     "origin_port": "Liverpool, United Kingdom",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ACLUSA00909287",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-02-28",
+     "shipper": "KYVAS INTERNATIONAL CO LTD",
+     "consignee": "FLAGHOUSE INC",
+     "description": "SPORTING GOODS (SOFT HOCKEY STICK;FOAM BALL) HS CODE:950699",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:950699",
+     "bol": "ONEYTPECA0859300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 23,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +35: description contains 'foam ball'",
+      "GP +20: description contains 'foam'",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "FLAGHOUSE",
+  "role": "us_importer",
+  "country": "USA",
+  "products": "School-PE distributor (second spelling).",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "flaghouse",
+  "url": "https://importkey.com/i/flaghouse",
+  "chart": {
+   "Feb 2016": "2",
+   "Mar 2016": "1",
+   "Apr 2016": "3",
+   "Jun 2016": "2",
+   "Jul 2016": "1",
+   "Aug 2016": "3",
+   "Sep 2016": "2",
+   "Oct 2016": "2",
+   "Nov 2016": "3",
+   "Dec 2016": "1",
+   "Jan 2017": "2",
+   "Feb 2017": "2",
+   "Mar 2017": "1",
+   "Jul 2017": "1",
+   "Aug 2017": "1",
+   "Sep 2017": "3",
+   "Oct 2017": "1",
+   "Nov 2017": "3",
+   "Jan 2018": "3",
+   "Mar 2018": "5",
+   "May 2018": "2",
+   "Jun 2018": "1",
+   "Jul 2018": "3",
+   "Aug 2018": "1",
+   "Sep 2018": "2",
+   "Oct 2018": "2",
+   "Nov 2018": "2",
+   "Dec 2018": "3",
+   "Jan 2019": "1",
+   "Mar 2019": "1",
+   "Apr 2019": "2",
+   "May 2019": "1",
+   "Jun 2019": "1",
+   "Jul 2019": "1",
+   "Sep 2019": "2",
+   "Oct 2019": "3",
+   "Nov 2019": "3",
+   "Dec 2019": "2",
+   "Jan 2020": "2",
+   "Feb 2020": "2",
+   "Apr 2020": "2",
+   "May 2020": "2",
+   "Jul 2020": "2",
+   "Sep 2020": "4",
+   "Jan 2021": "9",
+   "Feb 2021": "2",
+   "May 2021": "2",
+   "Jun 2021": "1",
+   "Jul 2021": "1",
+   "Oct 2021": "6",
+   "Nov 2021": "2",
+   "Dec 2021": "2",
+   "Jan 2022": "7",
+   "Feb 2022": "8",
+   "Mar 2022": "6",
+   "Apr 2022": "4",
+   "May 2022": "1",
+   "Aug 2022": "6",
+   "Nov 2022": "6",
+   "Jan 2023": "1",
+   "Feb 2023": "14"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-02-28",
+     "shipper": "L T K SPORTING GOODS CO LTD",
+     "consignee": "FLAGHOUSE",
+     "description": "SPORTING GOODS OF FLAGHOUSE (PU FOOTBALL,SOFT GOLF BALL) H.S. CODE:9506.99",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "H.S. CODE:9506.99",
+     "bol": "HDMUTPEM70734700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-02-17",
+     "shipper": "VALENTINE INTERNATIONAL LTD",
+     "consignee": "FLAGHOUSE",
+     "description": "HS CODE:950699 TARGET STAND, WHEELED TARGET STAND ASSEMBLY, CORKSCREW AUGUR, CHROME BOWLING BALL RAMP, FIXED HEIGHT MOBIL STOOL, PEDAL EXERCISER, JOGGING HANDRAIL, METAL TRAFFIC CONE",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:950699",
+     "bol": "YMPRE216048342",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP -30: description contains routine part word 'screw'",
+      "GP -15: description contains routine part word 'wheel'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-02-12",
+     "shipper": "VALENTINE INTERNATIONAL LTD",
+     "consignee": "FLAGHOUSE",
+     "description": "HS CODE:950699 TARGET STAND, WHEELED TARGET STAND ASSEMBLY, CORKSCREW AUGUR, CHROME BOWLING BALL RAMP, FIXED HEIGHT MOBIL STOOL, PEDAL EXERCISER, JOGGING HANDRAIL, METAL TRAFFIC CONE",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:950699",
+     "bol": "YMPRE216048342",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP -30: description contains routine part word 'screw'",
+      "GP -15: description contains routine part word 'wheel'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-01-28",
+     "shipper": "NATIONAL SPORTS",
+     "consignee": "FLAGHOUSE",
+     "description": "SPORTS GOODS",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUCAD0672909",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sports goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-11-30",
+     "shipper": "L T K SPORTING GOODS CO LTD",
+     "consignee": "FLAGHOUSE",
+     "description": "SPORTING GOODS OF FLAGHOUSE(PU FOOTBALL SET,SOFT GOLF BALL SET) H.S. CODE:9506.99",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "H.S. CODE:9506.99",
+     "bol": "CMDUTWN0729515",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/flaghouse",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLAGHOUSE)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GOPHER SPORT",
+  "role": "us_importer",
+  "country": "USA",
+  "products": "School-PE distributor. Reported source of the 2024 NOTE.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "gopher-sport",
+  "url": "https://importkey.com/i/gopher-sport",
+  "chart": {
+   "Oct 2025": "2",
+   "Nov 2025": "64",
+   "Dec 2025": "74",
+   "Jan 2026": "81",
+   "Feb 2026": "121",
+   "Mar 2026": "60",
+   "Apr 2026": "79",
+   "May 2026": "98",
+   "Jun 2026": "36",
+   "Jul 2026": "15",
+   "Aug 2026": "96",
+   "Sep 2026": "176",
+   "Oct 2026": "22"
+  },
+  "season_2026": 294,
+  "season_2025": 221,
+  "months_2026": {
+   "Jan 2026": "81",
+   "Feb 2026": "121",
+   "Mar 2026": "60",
+   "Apr 2026": "79",
+   "May 2026": "98",
+   "Jun 2026": "36",
+   "Jul 2026": "15",
+   "Aug 2026": "96",
+   "Sep 2026": "176",
+   "Oct 2026": "22"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-14",
+     "shipper": "JX ASIA LIMITED",
+     "consignee": "GOPHER SPORT",
+     "description": "PROSTRETCH REV - TUBING PLASTIC HANDLES - HEAVY, B",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6465720500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/gopher-sport",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GOPHER SPORT)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-14",
+     "shipper": "JX ASIA LIMITED",
+     "consignee": "GOPHER SPORT",
+     "description": "PROSTRETCH REV - LATEX-FREE TUBING PLASTIC HANDLES",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6465720500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/gopher-sport",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GOPHER SPORT)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-14",
+     "shipper": "JX ASIA LIMITED",
+     "consignee": "GOPHER SPORT",
+     "description": "PROSTRETCH REV - TUBING PLASTIC HANDLES - XHEAVY,",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6465720500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/gopher-sport",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GOPHER SPORT)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-14",
+     "shipper": "JX ASIA LIMITED",
+     "consignee": "GOPHER SPORT",
+     "description": "PROSTRETCH REV - TUBING FOAM HANDLES - MEDIUM, RED",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6465720500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/gopher-sport",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GOPHER SPORT)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains 'foam'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-14",
+     "shipper": "JX ASIA LIMITED",
+     "consignee": "GOPHER SPORT",
+     "description": "PROSTRETCH REV - TUBING PLASTIC HANDLES - XLIGHT,",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6465720500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/gopher-sport",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GOPHER SPORT)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "BADEN SPORTS INC",
+  "role": "us_importer",
+  "country": "USA",
+  "products": "Ball maker. Made the 2025 ALGAE.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "baden-sports-inc",
+  "url": "https://importkey.com/i/baden-sports-inc",
+  "chart": {
+   "Dec 2025": "9",
+   "Jan 2026": "11",
+   "Feb 2026": "16",
+   "Mar 2026": "23",
+   "Apr 2026": "13",
+   "May 2026": "16",
+   "Jun 2026": "24",
+   "Jul 2026": "12",
+   "Aug 2026": "11",
+   "Sep 2026": "14",
+   "Oct 2026": "12",
+   "Nov 2026": "15"
+  },
+  "season_2026": 52,
+  "season_2025": 20,
+  "months_2026": {
+   "Jan 2026": "11",
+   "Feb 2026": "16",
+   "Mar 2026": "23",
+   "Apr 2026": "13",
+   "May 2026": "16",
+   "Jun 2026": "24",
+   "Jul 2026": "12",
+   "Aug 2026": "11",
+   "Sep 2026": "14",
+   "Oct 2026": "12",
+   "Nov 2026": "15"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "TIANCHANG ZHENGMU TECHNOLOGY",
+     "consignee": "BADEN SPORTS INC",
+     "description": "BALLS OTHER THAN GOLF TENNIS AND INFLATABLE BASEBALL 95066900 BAG 4202129000 BASEBALL BAT 9506919000 SOCCER 9506621000 843CTNS 8982.43KGS 40.19CBM FOOTBALL;BASKETBALL; PLAYGROUND BALL HSCODE 950662 212CTNS 2712KGS 12.06CBM BASKETBALL 950662 91CTNS 1520KGS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HSCODE 950662",
+     "bol": "YMJAW237389848",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/baden-sports-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 100,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BADEN SPORTS INC)",
+      "AM +25: text contains 'round ball'",
+      "AM +3: origin port shanghai",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +35: description contains 'round ball'",
+      "GP +30: description contains 'inflatable'",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "WUXI CIDSEN SPORTING GOODS CO LTD",
+     "consignee": "BADEN SPORTS INC",
+     "description": "INFLATABLE BALLS BASKETBALL RUBBER BALL VOLLEYBALL SOFTBALL BASEBALL XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXX EXT. 14437",
+     "origin_port": "Shanghai, China",
+     "us_port": "Charleston, South Carolina",
+     "hs_code": "",
+     "bol": "YMJAE237084996",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/baden-sports-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 90,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BADEN SPORTS INC)",
+      "AM +3: origin port shanghai",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +30: description contains 'inflatable'",
+      "GP +18: description contains 'ball'",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "TIANCHANG ZHENGMU TECHNOLOGY",
+     "consignee": "BADEN SPORTS INC",
+     "description": "TRUNKS SUITCASES ETC SURFACE PLASTIC TEXT BAG 4202129000 NOTBK 48201000 BASKETBALL 9506621000 VOLLEYBALL PUMP 9506621000 VOLLEYBALL 9506621000 SOCCER 9506621000 BASEBALL 95066900 649CTNS 9196KGS 51.4CBM VOLLEYBALL;PLAYGROUND BALL; FOOTBALL;",
+     "origin_port": "Shanghai, China",
+     "us_port": "Charleston, South Carolina",
+     "hs_code": "",
+     "bol": "YMJAE237083357",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/baden-sports-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 83,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BADEN SPORTS INC)",
+      "AM +25: text contains 'round ball'",
+      "AM +3: origin port shanghai",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +35: description contains 'round ball'",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-29",
+     "shipper": "GARMY SPORTS PRODUCTS LLC",
+     "consignee": "BADEN SPORTS INC",
+     "description": "VOLLEY BALLS AND BASKET BALLS VOLLEY BALLS AND BASKET BALLS 966 CTNS / 6,390 PCS THE INFORMATION APPEARING ON THE DECLARATION RELATING TO THE QUANTITY AND DESCRIPTION OF THE CARGO IS IN EACH INSTANCE BASED ON THE SHIPPER'S LOAD EITU9462744 001 AND COUNT. I HAVE NO KNOWLEDGE OR INFORMATION WHICH WOULD LEAD ME TO BELIEVE OR TO SUSPECT THAT THE INFORMATION FURNISHED BY THE SHIPPER IS INCOMPLETE, INACCURATE, OR FALSE IN ANY WAY.",
+     "origin_port": "Caucedo, Dominican Republic",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "",
+     "bol": "EGLV479600009000",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/baden-sports-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 48,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BADEN SPORTS INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-24",
+     "shipper": "GARMY SPORTS PRODUCTS LLC",
+     "consignee": "BADEN SPORTS INC",
+     "description": "VOLLEY BALLS AND BASKET BALLS VOLLEY BALLS AND BASKET BALLS 615 CTNS / 5,646 PCS",
+     "origin_port": "Colon, Panama Panama Canal Caribbean, Panama",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "EGLV479600008691",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/baden-sports-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 48,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BADEN SPORTS INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "S&S WORLDWIDE INC",
+  "role": "us_importer",
+  "country": "USA",
+  "products": "School-PE distributor.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "s-s-worldwide-inc",
+  "url": "https://importkey.com/i/s-s-worldwide-inc",
+  "chart": {
+   "Feb 2026": "1",
+   "Mar 2026": "3",
+   "Sep 2026": "2",
+   "Oct 2026": "2",
+   "Nov 2026": "3"
+  },
+  "season_2026": 7,
+  "season_2025": 0,
+  "months_2026": {
+   "Feb 2026": "1",
+   "Mar 2026": "3",
+   "Sep 2026": "2",
+   "Oct 2026": "2",
+   "Nov 2026": "3"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-27",
+     "shipper": "SANSEI TECHNOLOGIES INC",
+     "consignee": "S S WORLDWIDE INC",
+     "description": "\"SANSEI\" AMUSEMENT RIDE EQUIPMENT FORSAINT LO UIS ZOO WILDCARE PARK. PART OF THE OBSERVATI ON TOWERHTS NO. 9508.29.0000COUNTRY OF ORIGIN : XXXXX",
+     "origin_port": "Kobe, Japan",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HTS NO. 9508.29",
+     "bol": "ONEYTYOGM0883800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/s-s-worldwide-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (S S WORLDWIDE INC)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-12",
+     "shipper": "No Record",
+     "consignee": "S S WORLDWIDE INC",
+     "description": "XXXXXX AMUSEMENT RIDE EQUIPMENT FOR SAINT LOUIS ZOO WILDCARE PARK.PART OF THE OBSERVATION TOWER PARTS OF THE OBSERVATION TOWER HTS NO.9508.29.0000",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HTS NO.9508.29",
+     "bol": "ZIMUHCM80689463",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/s-s-worldwide-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (S S WORLDWIDE INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-12",
+     "shipper": "No Record",
+     "consignee": "S S WORLDWIDE INC",
+     "description": "XXXXXX AMUSEMENT RIDE EQUIPMENT FOR SAINT LOUIS ZOO WILDCARE PARK.PART OF THE OBSERVATION TOWER PARTS OF THE OBSERVATION TOWER HTS NO.9508.29.0000",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HTS NO.9508.29",
+     "bol": "ZIMUHCM80689463",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/s-s-worldwide-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (S S WORLDWIDE INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-22",
+     "shipper": "SANSEI TECHNOLOGIES INC",
+     "consignee": "S S WORLDWIDE INC",
+     "description": "''SANSEI'' AMUSEMENT RIDE EQUIPMENT FOR SAINT LOUIS ZOO WILDCARE PARK.",
+     "origin_port": "Kobe, Japan",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTYOGJ9197500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/s-s-worldwide-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (S S WORLDWIDE INC)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-22",
+     "shipper": "SANSEI TECHNOLOGIES INC",
+     "consignee": "S S WORLDWIDE INC",
+     "description": "''SANSEI'' AMUSEMENT RIDE EQUIPMENT FOR SAINT LOUIS ZOO WILDCARE PARK.",
+     "origin_port": "Kobe, Japan",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTYOGJ9197500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/s-s-worldwide-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (S S WORLDWIDE INC)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "BSN SPORTS LLC",
+  "role": "us_importer",
+  "country": "USA",
+  "products": "School-PE distributor.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "bsn-sports-llc",
+  "url": "https://importkey.com/i/bsn-sports-llc",
+  "chart": {
+   "Nov 2026": "1"
+  },
+  "season_2026": 1,
+  "season_2025": 0,
+  "months_2026": {
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-14",
+     "shipper": "BALL R US CO LTD",
+     "consignee": "BSN SPORTS LLC",
+     "description": "SPORTING GOODS",
+     "origin_port": "Sri Racha, Thailand",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYBKKGY5603400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bsn-sports-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BSN SPORTS LLC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "CHAMPION SPORTS",
+  "role": "us_importer",
+  "country": "USA",
+  "products": "PE equipment brand.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "champion-sports",
+  "url": "https://importkey.com/i/champion-sports",
+  "chart": {
+   "Nov 2025": "2",
+   "Feb 2026": "1",
+   "Mar 2026": "1",
+   "Apr 2026": "1",
+   "May 2026": "1",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "2",
+   "Oct 2026": "4",
+   "Nov 2026": "1"
+  },
+  "season_2026": 8,
+  "season_2025": 2,
+  "months_2026": {
+   "Feb 2026": "1",
+   "Mar 2026": "1",
+   "Apr 2026": "1",
+   "May 2026": "1",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "2",
+   "Oct 2026": "4",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-15",
+     "shipper": "CHAMPION SPORTS",
+     "consignee": "TITLE BOXING",
+     "description": "BOXINGA EQUIPMENTS",
+     "origin_port": "Mina Raysut, Oman",
+     "us_port": "New York, New York",
+     "hs_code": "",
+     "bol": "HLCUKHI260973530",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/champion-sports",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TITLE BOXING)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-21",
+     "shipper": "CHAMPION SPORTS",
+     "consignee": "TIGEAR CARE OF DROPP LOGISTICS",
+     "description": "BOXING EQUIPMENT",
+     "origin_port": "Mina Raysut, Oman",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MAEU274339518",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/champion-sports",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TIGEAR CARE OF DROPP LOGISTICS)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-15",
+     "shipper": "MAXWEL EXPORTERS",
+     "consignee": "CHAMPION SPORTS",
+     "description": "01X40 CONTAINER1201 PACKAGES (ONE THOUSAND TW O HUNDRED AND ONE PACKAGES ONLY) SPORTS GOODS , ATHELETIC EQUIPMENTINVOICE NO: 2026-27/037 DATE: 10-07-2026IEC NO :0588007692SB NO :5310 007 DATE:24-07-2026HS CODE:950699, 950691GROS S WT:18650.980 KGSNET WT: 17480.380 KGSFREIGH T COLLECT",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:950699",
+     "bol": "MEDUXW870927",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/champion-sports",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (CHAMPION SPORTS)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sports goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-14",
+     "shipper": "NATSPO INDUSTRIES PRIVATE LIMITED",
+     "consignee": "CHAMPION SPORTS",
+     "description": "READYMADE GARMENTS, SPORTSS GOODS, ARTICLE & EQUIPMENTS FOR GENERAL PHYSICAL H.S CODE6109 90, 420212, 950691, 950669, 950699",
+     "origin_port": "Mundra, India",
+     "us_port": "New York, New York",
+     "hs_code": "H.S CODE6109",
+     "bol": "CMDUCAD0902232",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/champion-sports",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (CHAMPION SPORTS)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-01",
+     "shipper": "MAXWEL EXPORTERS",
+     "consignee": "CHAMPION SPORTS",
+     "description": "01X40 CONTAINER1201 PACKAGES (ONE THOUSAND TW O HUNDRED AND ONE PACKAGES ONLY) SPORTS GOODS , ATHELETIC EQUIPMENTINVOICE NO: 2026-27/037 DATE: 10-07-2026IEC NO :0588007692SB NO :5310 007 DATE:24-07-2026HS CODE:950699, 950691GROS S WT:18650.980 KGSNET WT: 17480.380 KGSFREIGH T COLLECT",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:950699",
+     "bol": "MEDUXW870927",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/champion-sports",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (CHAMPION SPORTS)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sports goods'"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "ASF GLOBAL LLC",
+  "role": "forwarder",
+  "country": "USA",
+  "products": "Forwarder on the 2026 FUEL house bills.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "asf-global-llc",
+  "url": "https://importkey.com/i/asf-global-llc",
+  "chart": {
+   "Dec 2025": "1045",
+   "Jan 2026": "1607",
+   "Feb 2026": "1234",
+   "Mar 2026": "1387",
+   "Apr 2026": "975",
+   "May 2026": "1097",
+   "Jun 2026": "1061",
+   "Jul 2026": "944",
+   "Aug 2026": "1213",
+   "Sep 2026": "890",
+   "Oct 2026": "1052",
+   "Nov 2026": "925",
+   "Dec 2026": "223"
+  },
+  "season_2026": 4303,
+  "season_2025": 2652,
+  "months_2026": {
+   "Jan 2026": "1607",
+   "Feb 2026": "1234",
+   "Mar 2026": "1387",
+   "Apr 2026": "975",
+   "May 2026": "1097",
+   "Jun 2026": "1061",
+   "Jul 2026": "944",
+   "Aug 2026": "1213",
+   "Sep 2026": "890",
+   "Oct 2026": "1052",
+   "Nov 2026": "925",
+   "Dec 2026": "223"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "2PK 9OZ INS ACT C N 3PK 10OZ CLKT 2H GRL SC XXXXXXX BULLET NO:GCFL FREIGHT COLLECT -ACTING AS AN AGENT ON BEHALF OF XXXXXXXXXXXXXXX TCNU4017310 001 XXXXXXXXXXXXXXXX AVENUE -MOBILE, AL 36608",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Mobile, Alabama",
+     "hs_code": "",
+     "bol": "CMDUNGP4316783",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asf-global-llc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASF GLOBAL LLC)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PLASTIC CUP SNACK N' SIP CUP SMALL SILVER NIPPLE SHIELDS LARGE SILVER NIPPLE SHIELDS SQUEEZE FEEDER TEETHER SET SC XXXXXXX",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Mobile, Alabama",
+     "hs_code": "",
+     "bol": "CMDUNGP4316842",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asf-global-llc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASF GLOBAL LLC)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PLASTIC CUP TEETHER REPLACEMENT SPOUTS SNACK KEEPER SQUEEZE FEEDER SC XXXXXXX BULLET NO:GCFL",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Mobile, Alabama",
+     "hs_code": "",
+     "bol": "CMDUNGP4316794",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asf-global-llc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASF GLOBAL LLC)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PLASTIC CUP TEETHER REPLACEMENT SPOUTS SNACK KEEPER SQUEEZE FEEDER SC XXXXXXX BULLET NO:GCFL TEMU6481700 001 FREIGHT COLLECT -ACTING AS AN AGENT ON BEHALF OF XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX CAAU9822363 001 FREIGHT COLLECT -ACTING AS AN AGENT ON BEHALF OF XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX CMAU4235939 001 FREIGHT COLLECT -ACTING AS AN AGENT ON BEHALF OF XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Mobile, Alabama",
+     "hs_code": "",
+     "bol": "CMDUNGP4316794",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asf-global-llc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASF GLOBAL LLC)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "ASF ASIA SHANGHAI LIMITED SHENZHEN",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "BABY CARE PRODUCTS: 3PC TOOL TTH SET NEU S/C:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX FREIGHT COLLECT",
+     "origin_port": "Shekou, China",
+     "us_port": "Mobile, Alabama",
+     "hs_code": "",
+     "bol": "CMDUSHZ8683117",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asf-global-llc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASF GLOBAL LLC)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +3: origin port shekou",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "STUDICA LIMITED",
+  "role": "distributor",
+  "country": "Canada",
+  "products": "AndyMark distributor in Canada.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "studica-limited",
+  "url": "https://importkey.com/i/studica-limited",
+  "chart": {
+   "Sep 2019": "1",
+   "Sep 2021": "1",
+   "Jun 2022": "1",
+   "Jul 2023": "1",
+   "Aug 2023": "1",
+   "Mar 2024": "1",
+   "Sep 2024": "1",
+   "Nov 2024": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-11-27",
+     "shipper": "YIWU EMDEE IMPORT AND EXPORT CO",
+     "consignee": "STUDICA LIMITED",
+     "description": "#25H CHAIN WITH 4 MASTER LINKS, 5 FEET(152CM)",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HDMUNBOZ70474900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-limited",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA LIMITED)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'chain'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-09-08",
+     "shipper": "ZHEJIANG IWISS ELECTRIC CO LTD",
+     "consignee": "STUDICA LIMITED",
+     "description": "CRIMPING PLIERS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "COSU6393102010",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-limited",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA LIMITED)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-03-08",
+     "shipper": "HONGDA HARDWARE CO LTD",
+     "consignee": "STUDICA LIMITED",
+     "description": "U-CHANNEL HS CODE:7616999000 WHEEL HS CODE:9503009000",
+     "origin_port": "All Other Peoples Republic of China Ports 57069 Amoy 57003, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "HS CODE:7616999000,HS CODE:9503009000",
+     "bol": "EGLV010400100213",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-limited",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA LIMITED)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-07-26",
+     "shipper": "XIAMEN HYM METAL PRODUCTS CO LTD",
+     "consignee": "STUDICA LIMITED",
+     "description": "U CHANNEL",
+     "origin_port": "Amoy, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "COSU6358153540",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-limited",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA LIMITED)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-06-14",
+     "shipper": "HONGDA HARDWARE CO LIMITED",
+     "consignee": "STUDICA LIMITED",
+     "description": "U-CHANNELFLAT BRACKETSMOUNTING PLATESBUSHI NGS,BEARINGS,COUPLING,COLLARS AND SPACERSGEA RS,SPROCKETS,PULLEYS,BELTSHS CODE:7616999000",
+     "origin_port": "Yantian, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HS CODE:7616999000",
+     "bol": "ONEYSZPCE2437600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-limited",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA LIMITED)",
+      "AM +4: origin port yantian",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -35: description contains routine part word 'bearing'",
+      "GP -30: description contains routine part word 'sprocket'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "STUDICA INC",
+  "role": "distributor",
+  "country": "USA",
+  "products": "AndyMark distributor.",
+  "scanned": "2026-12-08T20:24:02Z",
+  "found": true,
+  "slug": "studica-inc",
+  "url": "https://importkey.com/i/studica-inc",
+  "chart": {
+   "Jan 2016": "1",
+   "Aug 2016": "1",
+   "May 2020": "2",
+   "Jun 2020": "1",
+   "Apr 2021": "2",
+   "Sep 2024": "1",
+   "Oct 2024": "1",
+   "Nov 2024": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-11-01",
+     "shipper": "SHENZHEN TMK POWER INDUSTRIES LTD",
+     "consignee": "STUDICA INC",
+     "description": "BATTERY",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "COSU6391715862",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-inc",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -30: description contains routine part word 'battery'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-10-12",
+     "shipper": "HONGKONG GUDY ELECTRONICS LIMITED",
+     "consignee": "STUDICA INC",
+     "description": "S.T.C.CHARGERSHS CODE: 850440",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE: 850440",
+     "bol": "EGLV149406768502",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-inc",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA INC)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-09-19",
+     "shipper": "SHENZHEN TMK POWER INDUSTRIES LTD",
+     "consignee": "STUDICA INC",
+     "description": "BATTERY",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "COSU6391715862",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-inc",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -30: description contains routine part word 'battery'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-04-11",
+     "shipper": "FISCHERTECHNIK GMBH",
+     "consignee": "STUDICA INC",
+     "description": "FISCHERTECHNIK CONSTRUCION KITS",
+     "origin_port": "Hamburg, Federal Republic of Germany",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "YMLUT670068380",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-inc",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-06-03",
+     "shipper": "FISCHERTECHNIK GMBH",
+     "consignee": "STUDICA INC",
+     "description": "EDUCATIONAL CONSTRUCTION KITS AND MODELS FOR TRAINING PURPOSES",
+     "origin_port": "Hamburg, Federal Republic of Germany",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "YMLUT670063634",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/studica-inc",
+     "page_role": "distributor",
+     "first_seen": "2026-12-08T20:24:02Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STUDICA INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ }
+]

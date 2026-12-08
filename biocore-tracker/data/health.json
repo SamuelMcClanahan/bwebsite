@@ -167,6 +167,14 @@
   "ts": "2026-12-08T20:18:52Z",
   "url": ""
  },
+ "vessel_watch": {
+  "manual_steps": "",
+  "name": "Ships of the Kaohsiung to Los Angeles service that carried the 2026 game piece",
+  "note": "8 vessel pages read, 0 page errors",
+  "status": "ok",
+  "ts": "2026-12-08T20:29:42Z",
+  "url": "https://www.vesselfinder.com/vessels/details/9337468"
+ },
  "youtube_first_channel": {
   "manual_steps": "",
   "name": "YouTube: FIRST main channel",

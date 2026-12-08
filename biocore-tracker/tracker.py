@@ -716,6 +716,89 @@ def h_importkey(src: dict, run: Run) -> None:
                    f"{len(src['companies'])} company pages, {n_new} new shipment records, {n_err} page errors")
 
 
+def _vessel_parse(doc: str) -> dict:
+    """Voyage facts from one public vesselfinder.com vessel page."""
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", doc, flags=re.S)
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
+    out = {"destination": "", "eta": "", "arrived": "", "last_port": "", "last_port_atd": "", "area": ""}
+    m = re.search(r"en route to the port of (.+?) , (?:sailing|and expected)", t)
+    if m:
+        out["destination"] = m.group(1).strip()
+    m = re.search(r"expected to arrive there on ([A-Z][a-z]{2} \d{1,2}, \d\d:\d\d)", t)
+    if m:
+        out["eta"] = m.group(1)
+    m = re.search(r"arrived at the port of (.+?) on ([A-Z][a-z]{2} \d{1,2}, \d\d:\d\d)", t)
+    if m:
+        out["arrived"] = f"{m.group(1).strip()} on {m.group(2)}"
+    m = re.search(r"Last Port (.+?) ATD: ([A-Z][a-z]{2} \d{1,2}, \d\d:\d\d)", t)
+    if m:
+        out["last_port"], out["last_port_atd"] = m.group(1).strip(), m.group(2)
+    m = re.search(r" is at (.+?) reported ", t)
+    if m:
+        out["area"] = m.group(1).strip()
+    return out
+
+
+def h_vessels(src: dict, run: Run) -> None:
+    """Public vessel pages of vesselfinder.com for the ships of the service that carried the
+    2026 game piece (Kaohsiung to Los Angeles). A new destination, port call or arrival makes
+    an event. An arrival in Los Angeles tells you when to look for new import records
+    (they become public about 4 to 7 days after the arrival)."""
+    st = load_state(src["id"])
+    vs = st.get("vessels", {})
+    us_rx = re.compile(src.get("us_port_regex", r"los angeles|long beach"), re.I)
+    load_rx = re.compile(src.get("load_port_regex", r"kaohsiung"), re.I)
+    n_err, table = 0, []
+    for v in src["vessels"]:
+        imo, name = str(v["imo"]), v["name"]
+        url = f"https://www.vesselfinder.com/vessels/details/{imo}"
+        r = fetch(url)
+        if r.blocked:
+            return run.set_health(src, "blocked", f"HTTP {r.status} on {name}")
+        if not r.ok:
+            n_err += 1
+            continue
+        cur = _vessel_parse(r.text)
+        old = vs.get(imo)
+        table.append((name, imo, cur, url))
+        changed = [k for k in ("destination", "arrived", "last_port") if old and old.get(k) != cur[k]]
+        eta_day = lambda d: (d.get("eta") or "").split(",")[0]
+        if old and not changed and eta_day(old) != eta_day(cur):
+            changed.append("eta")
+        if old is None or changed:
+            where = cur["arrived"] and f"arrived at {cur['arrived']}" or \
+                (cur["destination"] and f"sails to {cur['destination']}, forecast arrival {cur['eta']}") or \
+                f"position area {cur['area']}"
+            text = f"{cur['destination']} {cur['arrived']}"
+            bonus = 0
+            hint = ""
+            if us_rx.search(text):
+                bonus = 45
+                hint = ("This ship lands containers in the US port that received the 2026 game piece. "
+                        "Look for new import records 4 to 7 days after the arrival.")
+            elif load_rx.search(f"{text} {cur['last_port']}"):
+                bonus = 30
+                hint = "This ship is at or was at the port that loaded the 2026 game piece (Kaohsiung)."
+            run.emit(src, "vessel", f"Vessel {name}: {where}", url,
+                     f"last port: {cur['last_port']} (left {cur['last_port_atd']})\n"
+                     f"changed: {', '.join(changed) or 'first read'}\n{hint}\n{v.get('note', '')}",
+                     baseline=old is None, bonus=bonus)
+            with (DATA / "vessel_log.jsonl").open("a") as f:
+                f.write(json.dumps(dict(cur, ts=run.ts, name=name, imo=imo), ensure_ascii=False) + "\n")
+        vs[imo] = cur
+    lines = ["# Vessel watch", "",
+             f"Read at {run.ts}. Source: public pages of vesselfinder.com. Dates are UTC and come from the ship's radio signal (AIS).",
+             "These ships are in the one weekly service that carried all known 2026 game piece shipments (Kaohsiung to Los Angeles).", "",
+             "| Ship | IMO | Destination | Forecast arrival | Arrived at | Last port (left) |", "|---|---|---|---|---|---|"]
+    for name, imo, cur, url in table:
+        lines.append(f"| [{name}]({url}) | {imo} | {cur['destination'] or '-'} | {cur['eta'] or '-'} | "
+                     f"{cur['arrived'] or '-'} | {cur['last_port'] or '-'} ({cur['last_port_atd'] or '-'}) |")
+    (DATA / "VESSELS.md").write_text("\n".join(lines) + "\n")
+    st.update({"vessels": vs, "last_ok": run.ts})
+    save_state(src["id"], st)
+    run.set_health(src, "ok" if not n_err else "error", f"{len(table)} vessel pages read, {n_err} page errors")
+
+
 def h_manual(src: dict, run: Run) -> None:
     """A source that a script may not read. It goes in the manual checklist."""
     run.set_health(src, "manual", src.get("why", "needs a person with a browser"))
@@ -725,6 +808,7 @@ HANDLERS = {
     "page": h_page, "discourse_search": h_discourse_search, "discourse_topic": h_discourse_topic,
     "feed": h_feed, "sitemap": h_sitemap, "json": h_json, "manual": h_manual,
     "shopify_catalog": h_shopify_catalog, "file": h_file, "importkey": h_importkey, "discourse_latest": h_discourse_latest,
+    "vessels": h_vessels,
 }
 
 
