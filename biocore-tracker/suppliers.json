@@ -1,13 +1,1059 @@
-{"companies": [
- {"name": "MACRO GIANT ENTERPRISES CO LTD", "country": "Taiwan", "role": "maker", "products": "PU foam balls and toys. Made the 2026 FUEL."},
- {"name": "FLAGHOUSE INC", "country": "USA", "role": "us_importer", "products": "School-PE distributor. Supplied the 2020, 2022 and 2023 pieces."},
- {"name": "FLAGHOUSE", "country": "USA", "role": "us_importer", "products": "School-PE distributor (second spelling)."},
- {"name": "GOPHER SPORT", "country": "USA", "role": "us_importer", "products": "School-PE distributor. Reported source of the 2024 NOTE."},
- {"name": "BADEN SPORTS INC", "country": "USA", "role": "us_importer", "products": "Ball maker. Made the 2025 ALGAE."},
- {"name": "S&S WORLDWIDE INC", "country": "USA", "role": "us_importer", "products": "School-PE distributor."},
- {"name": "BSN SPORTS LLC", "country": "USA", "role": "us_importer", "products": "School-PE distributor."},
- {"name": "CHAMPION SPORTS", "country": "USA", "role": "us_importer", "products": "PE equipment brand."},
- {"name": "ASF GLOBAL LLC", "country": "USA", "role": "forwarder", "products": "Forwarder on the 2026 FUEL house bills."},
- {"name": "STUDICA LIMITED", "country": "Canada", "role": "distributor", "products": "AndyMark distributor in Canada."},
- {"name": "STUDICA INC", "country": "USA", "role": "distributor", "products": "AndyMark distributor."}
-]}
+{
+ "companies": [
+  {
+   "name": "MACRO GIANT ENTERPRISES CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU foam balls and toys. Made the 2026 FUEL."
+  },
+  {
+   "name": "FLAGHOUSE INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "School-PE distributor. Supplied the 2020, 2022 and 2023 pieces."
+  },
+  {
+   "name": "FLAGHOUSE",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "School-PE distributor (second spelling)."
+  },
+  {
+   "name": "GOPHER SPORT",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "School-PE distributor. Reported source of the 2024 NOTE."
+  },
+  {
+   "name": "BADEN SPORTS INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Ball maker. Made the 2025 ALGAE."
+  },
+  {
+   "name": "S&S WORLDWIDE INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "School-PE distributor."
+  },
+  {
+   "name": "BSN SPORTS LLC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "School-PE distributor."
+  },
+  {
+   "name": "CHAMPION SPORTS",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "PE equipment brand."
+  },
+  {
+   "name": "ASF GLOBAL LLC",
+   "country": "USA",
+   "role": "forwarder",
+   "products": "Forwarder on the 2026 FUEL house bills."
+  },
+  {
+   "name": "STUDICA LIMITED",
+   "country": "Canada",
+   "role": "distributor",
+   "products": "AndyMark distributor in Canada."
+  },
+  {
+   "name": "STUDICA INC",
+   "country": "USA",
+   "role": "distributor",
+   "products": "AndyMark distributor."
+  },
+  {
+   "name": "L T K SPORTING GOODS CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "PU foam dodgeballs, foam balls, PE/school sporting goods",
+   "importkey_slug": "l-t-k-sporting-goods-co-ltd"
+  },
+  {
+   "name": "KYVAS INTERNATIONAL CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "PE/school sporting goods: flag belts, cones, bowling sets, paddles",
+   "importkey_slug": "kyvas-international-co-ltd"
+  },
+  {
+   "name": "YELLOWTAILS ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "PE equipment for Gopher Sport (blindfolds, scoops, flag belts and similar)",
+   "importkey_slug": "yellowtails-enterprise-co-ltd"
+  },
+  {
+   "name": "HARSON GLOBAL CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Sporting balls, playground balls, kickballs",
+   "importkey_slug": "harson-global-co-ltd"
+  },
+  {
+   "name": "KYUYUU SPORTS EQUIPMENT CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Foam balls, giant tennis balls, rubber balls, massage balls",
+   "importkey_slug": "kyuyuu-sports-equipment-co-ltd"
+  },
+  {
+   "name": "SPARKLING INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Foam balls (custom density, logo printed)",
+   "importkey_slug": "sparkling-industrial-co-ltd"
+  },
+  {
+   "name": "BUILD RAY ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Massage ball/trigger-point sets, ballet bars, dance mats",
+   "importkey_slug": "build-ray-enterprise-co-ltd"
+  },
+  {
+   "name": "JONSON BROS ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "PE supplies: rubber foam deck rings, molded foam frisbees, juggling balls, exercise balls, cones, bean bags",
+   "importkey_slug": "jonson-bros-enterprise-co-ltd"
+  },
+  {
+   "name": "HWA NAN PLASTICS MFG IND LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PVC inflatables (slides, bouncers, water toys)",
+   "importkey_slug": "hwa-nan-plastics-mfg-ind-ltd"
+  },
+  {
+   "name": "FOLUCK INTERNATIONAL CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "TPR squishy novelty toys (NeeDoh fuzz balls, Wonder Egg)",
+   "importkey_slug": "foluck-international-co-ltd"
+  },
+  {
+   "name": "HAPPY STAR TOYS INDUSTRY CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Inflatable toys, punching ball sets",
+   "importkey_slug": "happy-star-toys-industry-co-ltd"
+  },
+  {
+   "name": "A STRIKER ENTERPRISE CO LTD (also ASTRIKER ENTERPRISE CO LTD)",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Inflatable sports balls (rubber, laminated, machine-sewn); factories in Vietnam",
+   "importkey_slug": "a-striker-enterprise-co-ltd"
+  },
+  {
+   "name": "TUNG SHRIM ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Sporting goods, nets, pickleball systems",
+   "importkey_slug": "tung-shrim-enterprise-co-ltd"
+  },
+  {
+   "name": "JEOU LUH ENTERPRISE CO LTD (JoyLight)",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU skin foam balls, PU foam dodgeballs, PU foam flying discs and dice",
+   "importkey_slug": "jeou-luh-enterprise-co-ltd"
+  },
+  {
+   "name": "CHA YAU SPONGE ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA foam mats, EVA foam toys and puzzles",
+   "importkey_slug": "cha-yau-sponge-enterprise-co-ltd"
+  },
+  {
+   "name": "CHIN LI PLASTIC INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA sheets and EVA foam products",
+   "importkey_slug": "chin-li-plastic-industrial-co-ltd"
+  },
+  {
+   "name": "EL SUNCHIEF INTERNATIONAL CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "EVA foam toys, foam dice, foam fish, puzzle mats",
+   "importkey_slug": "el-sunchief-international-co-ltd"
+  },
+  {
+   "name": "KIDDYGARDEN PRODUCTS CORP",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Inflatable Pilates balls, weighted balls, pummel balls, mini medicine balls",
+   "importkey_slug": "kiddygarden-products-corp"
+  },
+  {
+   "name": "GOOD BALL SPORTING GOODS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Sports balls, Monkey Jump",
+   "importkey_slug": "good-ball-sporting-goods-co-ltd"
+  },
+  {
+   "name": "EVER YOUNG SPORTS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Sporting goods, ball inflators / air compressors (Sportime)",
+   "importkey_slug": "ever-young-sports-co-ltd"
+  },
+  {
+   "name": "CONTINENTAL CHEMICAL INDUSTRIES CO",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Sporting balls (rubber/inflatable), production in China",
+   "importkey_slug": "continental-chemical-industries-co"
+  },
+  {
+   "name": "DUNG QUN INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "TPR/PE disc cones, marker cones, pumps, flying discs",
+   "importkey_slug": "dung-qun-industrial-co-ltd"
+  },
+  {
+   "name": "YUNG LIIEN ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Silicone/rubber toys, massage balls, lacrosse balls, dog toys",
+   "importkey_slug": "yung-liien-enterprise-co-ltd"
+  },
+  {
+   "name": "TAILLOON BALLOONS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Latex balloons, punch balls, balloon pumps",
+   "importkey_slug": "tailloon-balloons-co-ltd"
+  },
+  {
+   "name": "ZIYU ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "High-frequency welded PVC/TPU inflatable air pouches, waterproof cases, pumps",
+   "importkey_slug": "ziyu-enterprise-co-ltd"
+  },
+  {
+   "name": "GEER CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PVC balls, hockey balls, massage balls",
+   "importkey_slug": "geer-co-ltd"
+  },
+  {
+   "name": "FORICO INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA/PU foam educational cubes, foam dice",
+   "importkey_slug": "forico-industrial-co-ltd"
+  },
+  {
+   "name": "DA YEH SPONGE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA foam toys, educational and sports foam products, EVA wheels",
+   "importkey_slug": "da-yeh-sponge-co-ltd"
+  },
+  {
+   "name": "GREAT BALL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA and sponge foam products, puzzle mats, educational toys",
+   "importkey_slug": "great-ball-co-ltd"
+  },
+  {
+   "name": "EVA FOAM INDUSTRY CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA foam, EVA foam balls/products",
+   "importkey_slug": "eva-foam-industry-co-ltd"
+  },
+  {
+   "name": "LONG FUTURE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA foam sheet",
+   "importkey_slug": "long-future-co-ltd"
+  },
+  {
+   "name": "IENCO ENTERPRISE CORP",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Stress relief balls (PU/TPR)",
+   "importkey_slug": "ienco-enterprise-corp"
+  },
+  {
+   "name": "LEE CHYUN ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA foam products, playmats",
+   "importkey_slug": "lee-chyun-enterprise-co-ltd"
+  },
+  {
+   "name": "MAINWIN CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PVC inflatables (floats, armrings, kayaks), frisbees",
+   "importkey_slug": "mainwin-co-ltd"
+  },
+  {
+   "name": "GENERAL SILICONES CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Silicone molded parts (keypads, rollers); China affiliate makes silicone baby toys",
+   "importkey_slug": "general-silicones-co-ltd"
+  },
+  {
+   "name": "UNION PLASTIC PRODUCTS LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Inflatable toys, beach balls, toy balls"
+  },
+  {
+   "name": "KANATEX INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Inflatable PVC globes and balls"
+  },
+  {
+   "name": "HO TONG RUBBER BALL WORKS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Rubber balls"
+  },
+  {
+   "name": "KEN YO INTERNATIONAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA foam products, interlocking mats, foam balls"
+  },
+  {
+   "name": "TOYO INDUSTRY CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Foam balls"
+  },
+  {
+   "name": "TAI KAI ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Toys and gifts by injection, blow and rotational molding; PVC toys"
+  },
+  {
+   "name": "EVERRICH INDUSTRIES",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PE products: fleece beanbags and other school-PE equipment"
+  },
+  {
+   "name": "DRAGON SHING ROTOCASTING CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Rotationally molded PVC/vinyl parts (PWC fenders, tube holders)",
+   "importkey_slug": "dragon-shing-rotocasting-co-ltd"
+  },
+  {
+   "name": "MACRO GIANT ENTERPRISES (name variant without 'CO LTD')",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU foam toy balls (2026 Fuel maker)",
+   "importkey_slug": "macro-giant-enterprises"
+  },
+  {
+   "name": "MING GHIANG ENTERPRISES",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Promotional PU sports balls, stress balls, PU dice, yoyo balls, frisbees"
+  },
+  {
+   "name": "DYNAMICS GLOBAL INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Importer of Macro Giant goods (among others)",
+   "importkey_slug": "dynamics-global-inc"
+  },
+  {
+   "name": "JEOU LUH ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU skin foam balls and dodgeballs 70 to 210 mm, PU foam frisbees and dice (JoyLight brand, about 1M balls/yr)",
+   "importkey_slug": "jeou-luh-enterprise-co-ltd"
+  },
+  {
+   "name": "LE BONHEUR INDUSTRIAL CORP",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "PU foam squeeze/stress balls, PU foam return balls, slow-rise PU toys, inflatable and bouncing balls, novelty toys",
+   "importkey_slug": "le-bonheur-industrial-corp"
+  },
+  {
+   "name": "CHIEF-LING ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "PU foam stress toys with custom logo, rubber sponge balls, promotional golf balls, markers",
+   "importkey_slug": "chief-ling-enterprise-co-ltd"
+  },
+  {
+   "name": "MING HONG PLASTIC INDUSTRY CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU foam ball"
+  },
+  {
+   "name": "BIG UNITED CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU toy balls, sporting handles",
+   "importkey_slug": "big-united-co-ltd"
+  },
+  {
+   "name": "BP-TOYS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Toy balls"
+  },
+  {
+   "name": "ITADA INTERNATIONAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU foam balls, sports balls (factories in Taiwan, Vietnam, China)",
+   "importkey_slug": "itada-international-co-ltd"
+  },
+  {
+   "name": "A STRIKER ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Inflatable sports balls: rubber/laminated basketballs, machine-sewn footballs, soccer and volleyballs",
+   "importkey_slug": "a-striker-enterprise-co-ltd"
+  },
+  {
+   "name": "REN-E SPORT GOODS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Cellular foam dodgeballs/volleyballs/basketballs, medicine balls",
+   "importkey_slug": "ren-e-sport-goods-co-ltd"
+  },
+  {
+   "name": "NAN YUN SPORTING GOODS CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Super-soft volleyballs, massage balls, reaction balls, catch-ball sets",
+   "importkey_slug": "nan-yun-sporting-goods-co-ltd"
+  },
+  {
+   "name": "GD TSENG ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA air-flow/hole balls, soft squeeze balls, kids soccer balls, educational toys",
+   "importkey_slug": "gd-tseng-enterprise-co-ltd"
+  },
+  {
+   "name": "MILDSTAR INTERNATIONAL INC",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Basketballs, soccer balls, volleyballs, dodgeballs",
+   "importkey_slug": "mildstar-international-inc"
+  },
+  {
+   "name": "YUAN CHI RUBBER SPORTING GOODS",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Rubber playground balls, volleyballs, basketballs (Vega)",
+   "importkey_slug": "yuan-chi-rubber-sporting-goods"
+  },
+  {
+   "name": "GOOD GREEN PRODUCTS CORP",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Rubber basketballs, volleyballs"
+  },
+  {
+   "name": "SPORTEX INDUSTRIES CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Volleyballs",
+   "importkey_slug": "sportex-industries-co-ltd"
+  },
+  {
+   "name": "ACRON INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PVC beach balls, pool toys"
+  },
+  {
+   "name": "SHINE SPORT FACILITY CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Inflatable animal balls, giant balls, bowling sets, PE vests",
+   "importkey_slug": "shine-sport-facility-co-ltd"
+  },
+  {
+   "name": "TAIWAN JOCA CORP",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Outdoor toys, play tents and balls, bean bag/target games",
+   "importkey_slug": "taiwan-joca-corp"
+  },
+  {
+   "name": "GREAT HILL INTERNATIONAL",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Rubber/soft balls: playground balls, Softex footballs, volleyballs",
+   "importkey_slug": "great-hill-international"
+  },
+  {
+   "name": "K K INTELLIGENT TECHNOLOGY INC",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "MATRIX robotics kits (MissionGO, Mini Essential Kit)",
+   "importkey_slug": "k-k-intelligent-technology-inc"
+  },
+  {
+   "name": "BALLS R US CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Sports balls and ball sets (Franklin Sports), made in Thailand",
+   "importkey_slug": "balls-r-us-co-ltd"
+  },
+  {
+   "name": "TOPBALL SPORTS INC",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Sporting balls (Adidas, Wilson OEM)",
+   "importkey_slug": "topball-sports-inc"
+  },
+  {
+   "name": "JIAO HSIUNG INDUSTRY CORP",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Ball carts, basketball nets, coaching boards, scoreboards",
+   "importkey_slug": "jiao-hsiung-industry-corp"
+  },
+  {
+   "name": "SUN OWN INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA/PE/TPE foam: massage balls, foam rollers, kickboards",
+   "importkey_slug": "sun-own-industrial-co-ltd"
+  },
+  {
+   "name": "EVA GLORY INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "EVA foam sheets, biobased foam massage balls",
+   "importkey_slug": "eva-glory-industrial-co-ltd"
+  },
+  {
+   "name": "GYMWELL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Massage/posture balls, gel squeeze balls, aqua toys",
+   "importkey_slug": "gymwell-co-ltd"
+  },
+  {
+   "name": "KUN HUANG ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU foam materials (OEM/ODM), footwear inserts",
+   "importkey_slug": "kun-huang-enterprise-co-ltd"
+  },
+  {
+   "name": "JIN SHEU ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Custom PU foam stress toys (since 1984), pins, promo items",
+   "importkey_slug": "jin-sheu-enterprise-co-ltd"
+  },
+  {
+   "name": "PRO JOINER CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Foam balls, foam stamps, pucks, glide foam",
+   "importkey_slug": "pro-joiner-co-ltd"
+  },
+  {
+   "name": "GOLD SAR TRADING CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Egg-style stress balls, hose fittings",
+   "importkey_slug": "gold-sar-trading-co-ltd"
+  },
+  {
+   "name": "POWERMAKE INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Sponge ball toy, tools",
+   "importkey_slug": "powermake-industrial-co-ltd"
+  },
+  {
+   "name": "SARA CHEN INTERNATIONAL CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Super sponge balls, EVA foam blocks, practice golf balls",
+   "importkey_slug": "sara-chen-international-co-ltd"
+  },
+  {
+   "name": "UNISOUL INC",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Toy balls, yoga mats",
+   "importkey_slug": "unisoul-inc"
+  },
+  {
+   "name": "SKC ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Hi-bounce balls"
+  },
+  {
+   "name": "SPORTSTAR ENTERPRISE CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Rubber volleyballs and balls"
+  },
+  {
+   "name": "PAO WANG ENTERPRISE CO",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Rubber soccer balls"
+  },
+  {
+   "name": "KING FOAM INDUSTRY CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Foam massage balls"
+  },
+  {
+   "name": "YU TAI CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU foaming products (since 1990)"
+  },
+  {
+   "name": "CHIUN-HAN",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PE/athletics/recreation products, foam solutions"
+  },
+  {
+   "name": "FOR INSPIRATION AND RECOGNITION OF (FIRST)",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Field management system (FMS) equipment, robot game accessories and field parts, medals",
+   "importkey_slug": "for-inspiration-and-recognition-of"
+  },
+  {
+   "name": "ANDYMARK INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "FRC robot parts; 2026 Fuel ROUNDBALL from Macro Giant",
+   "importkey_slug": "andymark-inc"
+  },
+  {
+   "name": "PROPHET CORPORATION DBA GOPHER SPORT",
+   "country": "USA",
+   "role": "distributor",
+   "products": "School PE equipment: foam balls, rubber balls, beanbags, Omnikin bladders",
+   "importkey_slug": "prophet-corporation-dba-gopher-spor"
+  },
+  {
+   "name": "SCHOOL SPECIALTY LLC (owner of FLAGHOUSE)",
+   "country": "USA",
+   "role": "distributor",
+   "products": "School supplies, PE and sensory goods; Flaghouse and Sportime brands",
+   "importkey_slug": "school-specialty-llc"
+  },
+  {
+   "name": "PRO SPORTS INC DBA CHAMPION SPORTS",
+   "country": "USA",
+   "role": "distributor",
+   "products": "PE and sporting goods: tetherballs, soccer balls, nets, foam rollers, balls",
+   "importkey_slug": "pro-sports-inc-dba-champion-sports"
+  },
+  {
+   "name": "B S N SPORTS LLC / BSN SPORTS INC",
+   "country": "USA",
+   "role": "distributor",
+   "products": "Team and PE sporting goods (US Games brand)",
+   "importkey_slug": "b-s-n-sports-llc"
+  },
+  {
+   "name": "S S WORLDWIDE INC",
+   "country": "USA",
+   "role": "distributor",
+   "products": "Crafts, PE and recreation goods",
+   "importkey_slug": "s-s-worldwide-inc"
+  },
+  {
+   "name": "TAIWAN SPORTS TRADING LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Sporting goods trading, lacrosse balls, playground balls",
+   "importkey_slug": "taiwan-sports-trading-ltd"
+  },
+  {
+   "name": "UNIQUE POINT INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Rubber and sponge rubber balls, rubber critters, referee accessories",
+   "importkey_slug": "unique-point-industrial-co-ltd"
+  },
+  {
+   "name": "STUDICA INC / STUDICA LIMITED",
+   "country": "USA / Canada",
+   "role": "distributor",
+   "products": "Robotics parts; AndyMark distributor in Canada",
+   "importkey_slug": "studica-inc"
+  },
+  {
+   "name": "REV ROBOTICS LLC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "FRC/FTC robot parts, competition field components",
+   "importkey_slug": "rev-robotics-llc"
+  },
+  {
+   "name": "GIGA ROBOTICS",
+   "country": "Mexico",
+   "role": "distributor",
+   "products": "Robotics parts reseller"
+  },
+  {
+   "name": "XIAMEN ZAIFENG SPORTING EQUIPMENT C",
+   "country": "China",
+   "role": "maker",
+   "products": "foam balls (Franklin ProBrite foam 6.5in, Nerf 8.5in), baseball gloves, sporting goods",
+   "importkey_slug": "xiamen-zaifeng-sporting-equipment-c"
+  },
+  {
+   "name": "LUCKY BELL PLASTIC FACTORY LTD",
+   "country": "China (HK office, Guangdong factory)",
+   "role": "maker",
+   "products": "molded foam and plastic toy sports balls (Nerf Vortex, Nerf Turbo Football)",
+   "importkey_slug": "lucky-bell-plastic-factory-ltd"
+  },
+  {
+   "name": "POWER CHAIN TRANSPORTATION LIMITED",
+   "country": "China",
+   "role": "trading_company",
+   "products": "Softi foam balls, children's plastic educational toys, elastic cord, balloons",
+   "importkey_slug": "power-chain-transportation-limited"
+  },
+  {
+   "name": "QUAFTY INC",
+   "country": "Taiwan (ships from China)",
+   "role": "trading_company",
+   "products": "physical education products, soft foam balls (Soft-Safe Comet Balls)",
+   "importkey_slug": "quafty-inc"
+  },
+  {
+   "name": "TIANCHANG ZHENGMU TECHNOLOGY",
+   "country": "China",
+   "role": "maker",
+   "products": "inflatable balls: basketball, football, soccer, volleyball, playground balls, bags",
+   "importkey_slug": "tianchang-zhengmu-technology"
+  },
+  {
+   "name": "WUXI CIDSEN SPORTING GOODS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "inflatable balls, rubber balls, basketball, volleyball, softball",
+   "importkey_slug": "wuxi-cidsen-sporting-goods-co-ltd"
+  },
+  {
+   "name": "NANJING HANDAS SPORTING GOODS CO",
+   "country": "China",
+   "role": "maker",
+   "products": "inflatable footballs and soccer balls",
+   "importkey_slug": "nanjing-handas-sporting-goods-co"
+  },
+  {
+   "name": "NANJING KINGBO SPORTS MANUFACTURE CO",
+   "country": "China",
+   "role": "maker",
+   "products": "inflatable balls: football, volleyball, soccer, basketball, soccer sets",
+   "importkey_slug": "nanjing-kingbo-sports-manufacture"
+  },
+  {
+   "name": "QUANZHOU PAN SPORTS INDUSTRIAL CO",
+   "country": "China",
+   "role": "maker",
+   "products": "bocce sets, pickleball paddle and ball sets, sporting goods",
+   "importkey_slug": "quanzhou-pan-sports-industrial-co"
+  },
+  {
+   "name": "NANTONG LAIXIN SPORTING GOODS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "sporting and fitness equipment (HTS 950691)",
+   "importkey_slug": "nantong-laixin-sporting-goods-co"
+  },
+  {
+   "name": "ZHANGJIAGANG HUABO RIGHTFIT TRADING",
+   "country": "China",
+   "role": "trading_company",
+   "products": "foam rollers, reaction trainers, fitness items",
+   "importkey_slug": "zhangjiagang-huabo-rightfit-trading"
+  },
+  {
+   "name": "GUANGZHOU DONGXING GIANTDRAGON STATIONERY AND SPORTING GOODS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "table tennis tables and equipment",
+   "importkey_slug": "guangzhou-dongxing-giantdragon"
+  },
+  {
+   "name": "JX ASIA LIMITED",
+   "country": "China",
+   "role": "trading_company",
+   "products": "resistance tubing with foam and plastic handles",
+   "importkey_slug": "jx-asia-limited"
+  },
+  {
+   "name": "ZHEJIANG TELOON TENNIS BALL CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "tennis balls, rubber pressurised balls",
+   "importkey_slug": "zhejiang-teloon-tennis-ball-co-ltd"
+  },
+  {
+   "name": "SHENGZHOU TAIYA SPORTING GOODS CO",
+   "country": "China",
+   "role": "maker",
+   "products": "baseball training goods, trainer balls, accessories",
+   "importkey_slug": "shengzhou-taiya-sporting-goods-co"
+  },
+  {
+   "name": "NANTONG YUEDA SPORTING GOODS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "kettlebells, plates, fitness equipment",
+   "importkey_slug": "nantong-yueda-sporting-goods-co-ltd"
+  },
+  {
+   "name": "SHANDONG SANMING INTERNATIONAL MACH",
+   "country": "China",
+   "role": "maker",
+   "products": "sporting goods / equipment",
+   "importkey_slug": "shandong-sanming-international-mach"
+  },
+  {
+   "name": "TAIZHOU MOUNTAIN AND RIVER CRAFTS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "plastic beads, EVA sheet, plastic baskets, hula hoops, craft items",
+   "importkey_slug": "taizhou-mountain-and-river-crafts"
+  },
+  {
+   "name": "KYVAS INTERNATIONAL CO LTD (Foshan address)",
+   "country": "China / Taiwan",
+   "role": "trading_company",
+   "products": "PE sporting goods: flag belts, sideline markers, cone covers, foam balls, inflatables",
+   "importkey_slug": "kyvas-international-co-ltd"
+  },
+  {
+   "name": "GERU STAR SPORT JSC",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "sporting balls",
+   "importkey_slug": "geru-star-sport-jsc"
+  },
+  {
+   "name": "VISTARR SPORTS CO LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "softballs, baseballs",
+   "importkey_slug": "vistarr-sports-co-ltd"
+  },
+  {
+   "name": "FEDERAL BAY INDUSTRY JOINT STOCK CO",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "soft goods, soft coolers, bags",
+   "importkey_slug": "federal-bay-industry-joint-stock-co"
+  },
+  {
+   "name": "SHANGHAI SHENGMING IMP EXP CORP",
+   "country": "China",
+   "role": "trading_company",
+   "products": "sporting goods for Franklin, Academy; custom fit parts",
+   "importkey_slug": "shanghai-shengming-imp-exp-corp"
+  },
+  {
+   "name": "WIDE BALL INTERNATIONAL CO LTD",
+   "country": "China / Vietnam (ships from Shanghai and Haiphong)",
+   "role": "trading_company",
+   "products": "baseball gloves, sporting goods series",
+   "importkey_slug": "wide-ball-international-co-ltd"
+  },
+  {
+   "name": "HOARDER INTERNATIONAL LTD",
+   "country": "China",
+   "role": "trading_company",
+   "products": "pickleballs (plastic balls), craft goods",
+   "importkey_slug": "hoarder-international-ltd"
+  },
+  {
+   "name": "BOYANG SPORTS GOODS CO LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "molded rubber bases, pitcher rubbers",
+   "importkey_slug": "boyang-sports-goods-co-ltd"
+  },
+  {
+   "name": "GUANGDONG PODIYEEN SPORTS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "nets, rebounders, target rods, portable sports equipment",
+   "importkey_slug": "guangdong-podiyeen-sports-co-ltd"
+  },
+  {
+   "name": "BEIJING SPORTS DIRECT CO LTD",
+   "country": "China",
+   "role": "trading_company",
+   "products": "track and field gear, throwing balls, hurdles",
+   "importkey_slug": "beijing-sports-direct-co-ltd"
+  },
+  {
+   "name": "NANTONG TOP ASIA COMPANY LIMITED",
+   "country": "China",
+   "role": "trading_company",
+   "products": "balls, sandbags, plyo boxes, fitness gear",
+   "importkey_slug": "nantong-top-asia-company-limited"
+  },
+  {
+   "name": "HAIYANG LIBENLI BODY BUILDING APPARATUS",
+   "country": "China",
+   "role": "maker",
+   "products": "latex and rubber tubing exercisers, resistance tubes",
+   "importkey_slug": "haiyang-libenli-body-building-appar"
+  },
+  {
+   "name": "WUXI LEEQIAN INT L CORPORATION LTD",
+   "country": "China",
+   "role": "trading_company",
+   "products": "PE assortments: rubber playground balls, basketballs, soccer balls, pumps, balance benches, whistles",
+   "importkey_slug": "wuxi-leeqian-int-l-corporation-ltd"
+  },
+  {
+   "name": "NINGBO VICBALL SPORTING GOODS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "soccer balls, baseballs",
+   "importkey_slug": "ningbo-vicball-sporting-goods-co-l"
+  },
+  {
+   "name": "SHANGHAI WELLBALL INDUSTRIAL CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "rubber balls",
+   "importkey_slug": "shanghai-wellball-industrial"
+  },
+  {
+   "name": "HEFEI MERRYBODY SPORTS CO LTD",
+   "country": "China",
+   "role": "trading_company",
+   "products": "foam rollers, massage balls, weatherstrip, rubber goods",
+   "importkey_slug": "hefei-merrybody-sports-co-ltd"
+  },
+  {
+   "name": "XIAMEN EVERE SPORTS GOODS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "home gym and fitness equipment",
+   "importkey_slug": "xiamen-evere-sports-goods-co-ltd"
+  },
+  {
+   "name": "RIZHAO LAND SEA FITNESS GOODS CO",
+   "country": "China",
+   "role": "maker",
+   "products": "dumbbells, gym plates, rubber-coated weights",
+   "importkey_slug": "rizhao-land-sea-fitness-goods-co"
+  },
+  {
+   "name": "DINGZHOU TOPTONS SPORT EQUIPMENT CO",
+   "country": "China",
+   "role": "maker",
+   "products": "dumbbell racks, barbells, weight plates",
+   "importkey_slug": "dingzhou-toptons-sport-equipment-co"
+  },
+  {
+   "name": "GUANGDONG FUHAI CULTURE",
+   "country": "China",
+   "role": "maker",
+   "products": "PP plastic folders and dividers",
+   "importkey_slug": "guangdong-fuhai-culture"
+  },
+  {
+   "name": "LIAN SHENG XIAMEN OFFSET PRINTING CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "color retail boxes / packaging",
+   "importkey_slug": "lian-sheng-xiamen-offset-printing"
+  },
+  {
+   "name": "QUANZHOU / ZHEJIANG etc. - CHANGZHOU YAOHONG METRIC MANUFACTURING CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "rollers (BSN sporting goods)",
+   "importkey_slug": "changzhou-yaohong-metric"
+  },
+  {
+   "name": "NINGBO PIDEGREE RUBBER PLASTIC INDUSTRY",
+   "country": "China",
+   "role": "maker",
+   "products": "rubber and plastic yoga mats",
+   "importkey_slug": "ningbo-pidegree-rubber-plastic-in"
+  },
+  {
+   "name": "ELAND ENTERPRISE CO LTD",
+   "country": "Taiwan (ships from China)",
+   "role": "trading_company",
+   "products": "air compressors and hoses (ball inflation), exercise meters",
+   "importkey_slug": "eland-enterprise-co-ltd"
+  },
+  {
+   "name": "SINCERE INDUSTRIAL COMPANY",
+   "country": "China",
+   "role": "maker",
+   "products": "plastic game packs (BigHitter bat)",
+   "importkey_slug": "sincere-industrial-company"
+  },
+  {
+   "name": "CONTINENTAL CHEMICAL IND CO LTD",
+   "country": "China (ships from Yantian)",
+   "role": "maker",
+   "products": "rubber sporting balls",
+   "importkey_slug": "continental-chemical-ind-co-ltd"
+  },
+  {
+   "name": "NINGBO JIA YING SPORTS PRODUCTS CO",
+   "country": "China",
+   "role": "maker",
+   "products": "EPS/EPE foam bodyboards, foam ball pits, foam play products",
+   "importkey_slug": "ningbo-jia-ying-sports-products-co"
+  },
+  {
+   "name": "DONGGUAN XINGHAN PACKAGING",
+   "country": "China",
+   "role": "maker",
+   "products": "PU foam balls, foam sheet, foam packaging",
+   "importkey_slug": "dongguan-xinghan-packaging"
+  },
+  {
+   "name": "YIXING GREAT PLASTIC PRODUCT CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "PVC balls, PU foam balls",
+   "importkey_slug": "yixing-great-plastic-product-co-ltd"
+  }
+ ]
+}
