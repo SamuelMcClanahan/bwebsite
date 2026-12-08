@@ -92,3 +92,16 @@ piece shipments. The result is in `data/VESSELS.md` and `data/vessel_log.jsonl`.
 - An arrival in Los Angeles gives an event. US import records become public
   about 4 to 7 days after the arrival. Look for new records then.
 - A record that names one of these ships gets 10 more points in `correlate.py`.
+
+## Census watch (correlation when the names are hidden)
+
+`census_watch.py` reads free US Census Bureau files: import totals for each month by product code, country of origin and state of destination. Manifest confidentiality does not hide these totals.
+
+- Control: the 2026 FUEL ball shows as code 950300 (toys) from Taiwan. New Hampshire (FIRST): 0 kg in each month of 2025, then 19,308 kg in November 2025. Indiana (AndyMark): 23,517 kg in November 2025.
+- The script keeps the rows for Indiana and New Hampshire in `data/census/state_in_nh.csv.gz`.
+- It writes `data/CENSUS.md`: the control lines, and each product line that is new in the last months.
+- The data is approximately 5 weeks behind. The November 2026 file comes in the first half of January 2027.
+
+```bash
+python3 census_watch.py
+```
