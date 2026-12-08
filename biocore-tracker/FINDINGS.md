@@ -53,6 +53,22 @@ Facts that make the lead weaker:
 | The public pages show only 5 of 61 rows of ASF Global. A lot of a different buyer through ASF is possible. | CONFIRMED |
 | No public page shows the India export row of September 2026, the weight, the count or the buyer. The India data sites refuse scripts. | CONFIRMED |
 
+### 0.2 New data point (2026-12-08): typed shipping weights on AndyMark's Sydney listing
+
+AndyMark has a second BIOCORE listing for Australia ("Ships from Sydney", made 2026-10-27; it is in the public product feed `https://andymark.com/products.json`). Its variants have typed weights. All other BIOCORE variants have the placeholder 999 lb.
+
+| Variant | Price | Weight in the feed |
+|---|---|---|
+| am-5901_kopAUS (kit quantity) | AUD 93 | 6,804 g = 15.0 lb |
+| am-5901_partialAUS (1/5 field) | AUD 220 | 31,751 g = 70.0 lb |
+
+- For 171 of 175 Sydney variants the weight is a copy of the US weight. For BIOCORE a person typed these 2 values on 2026-10-28. That is 6 weeks after the maker's invoice of 2026-09-15. (CONFIRMED)
+- The 2 values are round numbers in pounds. They can be true shipping weights or safe estimates for the Australian freight calculation. (GUESS)
+- Contradiction 1: the US checkout bills a 1/5 field box as approximately 20 lb (section 2.1). The Sydney listing says 70 lb.
+- Contradiction 2: the weight ratio is $70 / 15 = 4.67$. The price ratio is $169 / 70 = 2.41$. With an equal price for each ball the 2 ratios must be equal.
+- If the weights are true and one ball with packing is approximately 1 lb: approximately 14 balls in the kit and approximately 66 in 1/5 field (330 on a field, $2.56 each). That does not agree with a custom stitched rugby ball at this price, and one container is then too small for the kits. Thus the Sydney weights and the rugby ball estimate of 5 and 12 do not agree. One of them is wrong, or the weights are estimates only.
+- Level for the use of these weights: WEAK. The catalog poll watches the listing. A change of the weights gives an alert.
+
 What the lead says about the piece:
 
 - Shape: rugby ball (oval, 2 pointed ends). Inflatable. (CONFIRMED from the sample text, if the piece is this ball.)

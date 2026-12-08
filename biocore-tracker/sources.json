@@ -655,6 +655,15 @@
    "manual_url": "https://www.volza.com/",
    "why": "India data sites with 2026 rows need a browser or a login.",
    "manual_steps": "Search India exports for exporter SPORTING SYNDICATE INTERNATIONAL with buyer ANDYMARK, or shipping bill 6932765 dated 17-09-2026, or invoice SSI/26-27/EX5464. Record the full description (size, colour, quantity, unit price, weight). Sites: Volza, Seair, Eximpedia, Zauba, Trademo."
+  },
+  {
+   "id": "first_kickoff_blog",
+   "name": "FIRST blog, topic kickoff (the post 'Just a few days until Kickoff' gives the size and weight of the Season Specific box, expected near 2027-01-05)",
+   "type": "page",
+   "url": "https://www.firstinspires.org/community-blog/topic/kickoff",
+   "include_regex": "kickoff|season specific|box|weight|lb|inch|scoring element|biocore",
+   "weight": 20,
+   "change_bonus": 60
   }
  ]
 }

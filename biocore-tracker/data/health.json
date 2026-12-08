@@ -23,6 +23,14 @@
   "ts": "2026-12-08T22:17:36Z",
   "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order.json"
  },
+ "andymark_am5901_sydney": {
+  "manual_steps": "",
+  "name": "AndyMark am-5901 Sydney listing (has typed shipping weights: kit 6804 g, 1/5 field 31751 g)",
+  "note": "HTTP 404 ",
+  "status": "error",
+  "ts": "2026-12-08T23:45:44Z",
+  "url": "https://andymark.com/products/sydney-biocore-frc-scoring-element-pre-order.js"
+ },
  "andymark_biocore_collection": {
   "manual_steps": "",
   "name": "AndyMark BIOCORE collection (product list)",
@@ -182,6 +190,14 @@
   "status": "ok",
   "ts": "2026-12-08T22:17:36Z",
   "url": "https://www.firstinspires.org/programs/frc/game-and-season"
+ },
+ "first_kickoff_blog": {
+  "manual_steps": "",
+  "name": "FIRST blog, topic kickoff (the post 'Just a few days until Kickoff' gives the size and weight of the Season Specific box, expected near 2027-01-05)",
+  "note": "14 lines",
+  "status": "ok",
+  "ts": "2026-12-08T23:45:37Z",
+  "url": "https://www.firstinspires.org/community-blog/topic/kickoff"
  },
  "first_kit_of_parts_page": {
   "manual_steps": "",
