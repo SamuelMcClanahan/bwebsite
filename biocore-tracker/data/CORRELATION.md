@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-08 21:01
+Made (UTC): 2026-12-08 21:15
 
-Records compared: 569
+Records compared: 883
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -21,10 +21,14 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2016-01-06 | UNION PLASTIC PRODUCTS | AGIO GROUP INC | PLASTIC CONTAINER | Ning Bo, China > Oakland, Califor | UASUCNNBO813450 | importkey |
 | 0 | WEAK | 0 | 0 | 2016-08-09 | LEE CHYUN ENTERPRISE CO LTD | PLAYWELL ENTERPRISES LTD | E.V.A FOAM PRODUCTS | Kao Hsiung, China > Tacoma, Washingt | HLCUTPE160704820 | importkey |
 | 0 | WEAK | 0 | 0 | 2016-08-11 | LEE CHYUN ENTERPRISE CO LTD | PLAYWELL ENTERPRISES LTD | E.V.A FOAM PRODUCTS | Kao Hsiung, China > Tacoma, Washingt | HLCUTPE160704820 | importkey |
+| 0 | WEAK | 0 | 0 | 2016-09-02 | YIWU JITENG TOYS CO LTD | DOLLAR GENERAL CORPORATI | PLASTIC TOYS(PLASTICZOMBIE) PLASTIC TOYS(PLASTICGLASSES) PO  | Ning Bo, China > Los Angeles, Cal | SUDUN6465A1X9369 | importkey |
+| 0 | WEAK | 0 | 0 | 2016-09-29 | YIWU JITENG TOYS CO LTD | DOLLAR GENERAL CORPORATI | PLASTIC TOYS (PLASTIC SHARK) PO#10Q3Q9 AMS & FREIGHT COL LEC | Ning Bo, China > Long Beach, Cali | MAEU578482113 | importkey |
+| 0 | WEAK | 0 | 0 | 2016-11-18 | YIWU JITENG TOYS CO LTD | DOLLAR GENERAL CORPORATI | PLASTIC TOYS(PLASTICZOMBIE) PLASTIC TOYS(PLASTICGLASSES) HS: | Ning Bo, China > Los Angeles, Cal | SUDUN6465A2S6818 | importkey |
 | 0 | WEAK | 0 | 0 | 2016-12-08 | YIXING GREAT PLASTIC PRODUCT CO LT | DIGITAL PRINTS USA CORP | PVC ANIMAL;PUMP | Shanghai, China > New York/Newark  | MOLU11042675181 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-01-26 | KING FOAM INDUSTRY CO LTD | YOGA HUSTLE INC | DOT PRINT YOGA BLOCK ITEM NO.:AC05111 MULTI-PRINT YOGA BLOCK | Kao Hsiung, China > Long Beach, Cali | OOLU2581981371 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-02-15 | KING FOAM INDUSTRY CO LTD | YOGARAT | REF.K-PI160043 --------------- PHATHALATE FR AP D-RING BUCKL | Kao Hsiung, China > Long Beach, Cali | APLU436770838 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-05-03 | KING FOAM INDUSTRY CO LTD | YOGARAT C O TTC | REF.:K-PI170002 --------------- EVA RECTANGUL AR RA T PAD EV | Kao Hsiung, China > Los Angeles, Cal | EGLV003701003477 | importkey |
+| 0 | WEAK | 0 | 0 | 2017-08-16 | YIWU JITENG TOYS CO LTD | TM INTERNATIONAL | PLASTIC BOX | Ning Bo, China > Long Beach, Cali | KKLUNB2701284 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-12-24 | NANTONG KEAI INTERNATIONAL TRADING | DYNAMICS GLOBAL INC | GIRL'S TOPSGIRL'S DRESS | Shanghai, China > Long Beach, Cali | MATS6273177000 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-12-30 | NANTONG KEAI INTERNATIONAL TRADING | DYNAMICS GLOBAL INC | GIRL'S TOPSGIRL'S DRESS | Shanghai, China > Long Beach, Cali | MATS2335794000 | importkey |
 | 0 | WEAK | 0 | 0 | 2018-01-24 | NANTONG KEAI INTERNATIONAL TRADING | DYNAMICS GLOBAL INC | GIRL'S JUMPSUITGIRL'S TOPSGIRL'S DRESS | Shanghai, China > Long Beach, Cali | MATS7063060000 | importkey |
@@ -32,8 +36,12 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2018-02-06 | LEE CHYUN ENTERPRISE CO LTD | PREMIUM JOY | FOAM PLAYMAT | Kao Hsiung, China > Los Angeles, Cal | HDMUTAWB0570708 | importkey |
 | 0 | WEAK | 0 | 0 | 2018-07-01 | YIXING GREAT PLASTIC PRODUCT CO LT | ACACIA SPORTS INC | PVC SOCCER BALL | Shanghai, China > Los Angeles, Cal | WHLC0278584628 | importkey |
 | 0 | WEAK | 0 | 0 | 2018-08-21 | KING FOAM INDUSTRY CO LTD | YOGARAT LLC | REF. NO.KB2180015ITEM NO.DD01181EVA RATPAD, . | Kao Hsiung, China > Los Angeles, Cal | EGLV003801996222 | importkey |
+| 0 | WEAK | 0 | 0 | 2018-12-21 | ASF ASIA LIMITED | ASF GLOBAL LLC | PATIO FURNITURE | Hong Kong, Hong Ko > Long Beach, Cali | COSU6194709570 | importkey |
+| 0 | WEAK | 0 | 0 | 2018-12-22 | ASF ASIA LIMITED | ASF GLOBAL LLC | PATIO FURNITURE | Yantian, China > Mobile, Alabama | COSU6194686450 | importkey |
+| 0 | WEAK | 0 | 0 | 2019-01-04 | ASF ASIA LIMITED | ASF GLOBAL LLC | PATIO FURNITURE THIS SHIPMENT CONTAINERS NO WOOD PACKAGING M | Shekou, China > Mobile, Alabama | CMDUHKA1741905 | importkey |
 | 0 | WEAK | 0 | 0 | 2019-07-26 | MILDSTAR INTERNATIONAL INC | JUSTIN TYMESPORTS LLC | SPORTING GOODS AS PER PURCHASE ORDER NO.:3615 . . . . . | Shanghai, China > Los Angeles, Cal | ONEYSH9KJ1926500 | importkey |
 | 0 | WEAK | 0 | 0 | 2019-09-19 | MILDSTAR INTERNATIONAL INC | PENNY ARCADE INC | SPORTING GOOD | Ning Bo, China > Seattle, Washing | ONEYNB9BM4731300 | importkey |
+| 0 | WEAK | 0 | 0 | 2019-11-11 | NINGBO HANGZHOU BAY BEST CENTURY C | ENSIGN GROUP INTERNATION | PLASTIC TOYS (PU GURU DOLL SHAPE) | Shanghai, China > Long Beach, Cali | PABVSHPL90340400 | importkey |
 | 0 | WEAK | 0 | 0 | 2020-02-05 | BIG UNITED CO LTD | RX SMART GEAR | SPORTING GOODS HANDLE | Taibei, China > Los Angeles, Cal | EGLV003000170326 | importkey |
 | 0 | WEAK | 0 | 0 | 2020-04-29 | MAINWIN CO LTD | J D INFLATABLE ADVERTISI | INFLATABLE BLUNT BAT | Hong Kong, Hong Ko > Long Beach, Cali | OOLU2029286591 | importkey |
 | 0 | WEAK | 0 | 0 | 2020-05-28 | SARA CHEN INTERNATIONAL CO LTD | PILIX | DOOR DECORATION, LADYBUGWINDOW PACKAGE WITH CLEAR CARDWINDOW | Kao Hsiung, China > New York/Newark  | ONEYTPEA28233300 | importkey |
@@ -43,7 +51,10 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2020-07-19 | JIN SHEU ENTERPRISE CO LTD | JIN SHEU ENTERPRISE CO L | IMITATION JEWELRY NECKLACE | Yantian, China > Los Angeles, Cal | EGLV149002313455 | importkey |
 | 0 | WEAK | 0 | 0 | 2020-07-22 | DA YEH SPONGE CO LTD | EVERYDAY VENTURES LLC | PRODUCT OF EVA WHEEL HS CODE: 392690 3 PALL ETS = 60 CTNS | Kao Hsiung, China > Los Angeles, Cal | EGLV003091140654 | importkey |
 | 0 | WEAK | 100 | 0 | 2020-08-17 | NINGBO GAOSHENG MECHANICAL ELECTRI | ANDYMARK INC | MOTOR | Ning Bo, China > Los Angeles, Cal | EGLV143079126022 | importkey |
+| 0 | WEAK | 0 | 0 | 2020-08-22 | YIWU JITENG TOYS CO LTD | TMI ACQUISITION LLC | PLASTIC TOYS | Ning Bo, China > Los Angeles, Cal | YMLUW232394726 | importkey |
+| 0 | WEAK | 0 | 0 | 2020-09-01 | GRATNELLS LTD | PITSCO INC | PLASTIC TRAYS | Coryton, United Ki > New York/Newark  | ONEYLIVA41529900 | importkey |
 | 0 | WEAK | 0 | 0 | 2020-09-13 | JIN SHEU ENTERPRISE CO LTD | HERBALIFE INTERNATIONAL  | HLN I LOVE HERBALIFE MAGNETIC BUTTO | Hong Kong, Hong Ko > Long Beach, Cali | COSU6268807904 | importkey |
+| 0 | WEAK | 0 | 0 | 2020-09-19 | GRATNELLS LTD | PITSCO INC | PLASTIC TRAYS | Coryton, United Ki > New York/Newark  | ONEYLIVA41529900 | importkey |
 | 0 | WEAK | 0 | 0 | 2020-11-24 | BIG UNITED CO LTD | RX SMART GEAR | SPORTING GOODS HANDLE | Taibei, China > Los Angeles, Cal | EGLV003092479035 | importkey |
 | 0 | WEAK | 0 | 0 | 2020-11-24 | SARA CHEN INTERNATIONAL CO LTD | PILIX | DOOR DECORATION | Kao Hsiung, China > New York/Newark  | ONEYTPEA82252400 | importkey |
 | 0 | WEAK | 0 | 2 | 2020-11-27 | DONGGUAN XINGHAN PACKAGING | ANTIGRAVITY BATTERIES | EVA FOAM SHEET HS 3921199000 | Yantian, China > Los Angeles, Cal | MEDUZ7329770 | importkey |
@@ -68,26 +79,36 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2021-08-21 | EVER YOUNG SPORTS CO LTD | SCHOOL SPECIALTY INC | SPORTING GOODS | Chi Lung, China > Los Angeles, Cal | ONEYTPEB69436700 | importkey |
 | 0 | WEAK | 100 | 0 | 2021-08-25 | NINGBO GAOSHENG MECHANICAL ELECTRI | ANDYMARK INC | MOTOR | Ning Bo, China > Long Beach, Cali | OOLU2125118570 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-08-26 | TAILLOON BALLOONS CO LTD | WINNER INTERNATIONAL INC | PLASTIC PUMP HS CODE8414.20 | Kao Hsiung, China > Long Beach, Cali | OOLU2675378930 | importkey |
+| 0 | WEAK | 0 | 0 | 2021-09-07 | KUBO ROBOTICS APS | PITSCO INC | ROBOT PARTS HS 9023 00 80 | Hamburg, Federal R > Savannah, Georgi | ONEYHAMB94982900 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-09-11 | GREAT HILL INTERNATIONAL | GOPHER SPORT | VOLLEYBALL FOOTBALL | Shanghai, China > Long Beach, Cali | COSU6881127640 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-09-13 | GREAT HILL INTERNATIONAL | GOPHER SPORT | VOLLEYBALL FOOTBALL | Shanghai, China > Long Beach, Cali | COSU6881127640 | importkey |
+| 0 | WEAK | 0 | 0 | 2021-09-13 | DONGGUAN HUIHENG PLASTIC PRODUCT C | HOG WILD LLC | ATOMIC POWER POPPER 12X | Yantian, China > Seattle, Washing | CMDUSHZ3968669 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-09-23 | DA YEH SPONGE CO LTD | EVERYDAY VENTURES LLC | PRODUCT OF EVA WHEEL HS CODE: 392690 2 PALL ETS = 42 CTNS | Taibei, China > Los Angeles, Cal | EGLV003102860518 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-09-23 | GREAT BALL CO LTD | AMAZON COM KYDC | EVA PUZZLE MAT | Taibei, China > Los Angeles, Cal | EGLV003102857258 | importkey |
+| 0 | WEAK | 0 | 0 | 2021-09-23 | DONGGUAN HUIHENG PLASTIC PRODUCT C | SCS DIRECT INC | AIR STRIKE CATAPULT FLAMINGO POPPER MOO MIXER SUPREME POP PU | Shekou, China > New York/Newark  | WHLC025B666282 | importkey |
+| 0 | WEAK | 0 | 0 | 2021-10-02 | DONGGUAN HUIHENG PLASTIC PRODUCT C | HOG WILD LLC | CHOCOLATE BUNNY POPPER/CORGI POPPER MOO MIXER SUPREME POP/BE | Yantian, China > Portland, Oregon | MEDUCZ702266 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-11-03 | GREAT BALL CO LTD | ERIC ARMIN INC | EDUCATIONAL TOYS | Kao Hsiung, China > New York/Newark  | ONEYTPEB84695400 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-11-05 | TOPBALL SPORTS INC | BADEN SPORTS INC | ATHLETIC BALLS | Shanghai, China > Seattle, Washing | HLCUNG12109VVNG1 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-11-12 | MAINWIN CO LTD | J D INFLATABLE ADVERTISI | INFLATABLE ISLAND SHAPE DRINKING FLOAT 36X24X12, 0.20 MM 3P  | Hong Kong, Hong Ko > Long Beach, Cali | OOLU2682582482 | importkey |
+| 0 | WEAK | 0 | 0 | 2021-11-17 | DONGGUAN HUIHENG PLASTIC PRODUCT C | HOG WILD LLC | BIG FOOT POPPER/HEDGEHOG POPPER | Yantian, China > Portland, Oregon | MEDUZO146977 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-11-29 | CHANGZHOU YAOHONG METRIC | B S N SPORTS INC | SPORTING GOODS, ORDER NO. 7000437465, 7000724 482, 700103115 | Shanghai, China > New York/Newark  | CMDUCNDN037885 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-11-30 | EVER YOUNG SPORTS CO LTD | I LEX INTERNATIONAL INC | SPORTING GOODS WHITE PLASTIC BASKET BALL HOOP . | Taibei, China > Los Angeles, Cal | EGLV003103765578 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-11-30 | TOPBALL SPORTS INC | ADIDAS INTERNATIONAL TRA | SPORTING BALL HS CODE:950662 | Yangshan, China > Los Angeles, Cal | MAEU213387393 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-12-06 | CHANGZHOU YAOHONG METRIC | B S N SPORTS INC | SPORTING GOODS, MASTER REPL ROLLER SEAMLESSREPL ROLLER MASTE | Shanghai, China > New York/Newark  | MEDUTC457750 | importkey |
+| 0 | WEAK | 0 | 0 | 2021-12-10 | SHAPE ROBOTICS A S | PITSCO INC | FABLE EXPLORE | Bremerhaven, Feder > Norfolk, Virgini | MEDUD1470464 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-12-23 | TOPBALL SPORTS INC | ADIDAS INTERNATIONAL TRA | SPORTING BALL HS: 950662 | Yangshan, China > Los Angeles, Cal | MAEU608729425 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-12-23 | TOPBALL SPORTS INC | ADIDAS INTERNATIONAL TRA | SPORTING BALL HS: 950662 | Yangshan, China > Los Angeles, Cal | MAEU608729424 | importkey |
 | 0 | WEAK | 0 | 0 | 2021-12-28 | TOPBALL SPORTS INC | ADIDAS INTERNATIONAL TRA | SPORTING BALL HS CODE:950662 | Yangshan, China > Long Beach, Cali | MAEU213655036 | importkey |
+| 0 | WEAK | 0 | 0 | 2021-12-28 | DONGGUAN HUIHENG PLASTIC PRODUCT C | HOG WILD LLC | PIG POPPER/NARWHAL POPPER | Yantian, China > Tacoma, Washingt | ZIMUHKG83289393 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-01-08 | KING FOAM INDUSTRY CO LTD | YOGA HUSTLE INC | 6-SIDE PRINTING YOGA BLOCK PRINTED YOGA STRAP | Kao Hsiung, China > Long Beach, Cali | OOLU2687005824 | importkey |
 | 0 | WEAK | 100 | 0 | 2022-01-11 | NINGBO GAOSHENG MECHANICAL ELECTRI | ANDYMARK INC | MOTOR | Ning Bo, China > Long Beach, Cali | OOLU2127949220 | importkey |
 | 0 | WEAK | 0 | 2 | 2022-01-17 | DONGGUAN XINGHAN PACKAGING | RSRACECRAFT INC | EVA FOAM ROLLS . . . | Hong Kong, Hong Ko > Tacoma, Washingt | COSU6320766580 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-01-21 | GREAT BALL CO LTD | ERIC ARMIN INC | EDUCATIONAL TOYS | Kao Hsiung, China > New York/Newark  | ONEYTPEBA9707300 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-02-08 | MAINWIN CO LTD | J D INFLATABLE ADVERTISI | INFLATABLE KAYAK, 120X24 0.40 MM 3P HTS#9503.00.0011 | Hong Kong, Hong Ko > Los Angeles, Cal | EGLV010102731125 | importkey |
+| 0 | WEAK | 0 | 0 | 2022-03-06 | NINGBO WINJOY INTERNATIONAL TRADIN | NEWTON BUYING CORP T J M | P 12-0028-2F TRI PATRIOTIC BEAN BAG SET | Ning Bo, China > New York, New Yo | ONEYNB1IVP699400 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-03-10 | GEER CO LTD | THAI ARTS AND CRAFTS | PVC BALL | Taibei, China > Los Angeles, Cal | EGLV003200283770 | importkey |
+| 0 | WEAK | 0 | 0 | 2022-03-15 | NINGBO WINJOY INTERNATIONAL TRADIN | NEWTON BUYING CORP T J M | P 12-0028-2F TRI PATRIOTIC BEAN BAG SET | Ning Bo, China > New York/Newark  | ONEYNB1IVP699400 | importkey |
+| 0 | WEAK | 0 | 0 | 2022-04-21 | SHAPE ROBOTICS A S | PITSCO INC | FABLE EXPLORE | Bremerhaven, Feder > Norfolk, Virgini | MEDUD3502454 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-06-05 | MAINWIN CO LTD | STARK SUPPLY LLC | INFLATABLE ARMRING WITH FOAM | Yantian, China > Los Angeles, Cal | HLCUSZX2205CXPB1 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-06-14 | HONGDA HARDWARE CO LIMITED | STUDICA LIMITED | U-CHANNELFLAT BRACKETSMOUNTING PLATESBUSHI NGS,BEARINGS,COUP | Yantian, China > Tacoma, Washingt | ONEYSZPCE2437600 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-07-06 | YUAN CHI RUBBER SPORTING GOODS | No Record | SPORTING GOODS BASKETBALL | Amoy, China > Savannah, Georgi | ZIMUXIA8265929 | importkey |
@@ -112,6 +133,11 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2023-04-04 | KYVAS INTERNATIONAL CO LTD | FLAGHOUSE INC | HS CODE:950699,4819.10 SPORTING GOODS (40" JOGGING TRAMPOLIN | Kao Hsiung, China > New York/Newark  | CMDUTWN0759397 | importkey |
 | 0 | WEAK | 0 | 0 | 2023-04-13 | KYVAS INT L CO LTD | FLAGHOUSE INC | SPORTING GOODS ORDER NO. 116505 HS CODE:9506919000 THIS SHIP | Yantian, China > New York/Newark  | COSU8030086700 | importkey |
 | 0 | WEAK | 0 | 0 | 2023-04-28 | MILDSTAR INTERNATIONAL INC | CMS SPORTS INC | SPORTING GOOD | Ching Tao, China > Los Angeles, Cal | OOLU2715667970 | importkey |
+| 0 | WEAK | 0 | 0 | 2023-05-20 | SHENZHEN FUTONGYIN TECHNOLOGY | INNOVATION FIRST INTERNA | 106-7566RACKSOLUTIONS CAGE NUT TOOL HTS: | Yantian, China > Los Angeles, Cal | MEDURX088871 | importkey |
+| 0 | WEAK | 0 | 0 | 2023-05-20 | DONGGUAN SHIBO HARDWARE PRODUCTS C | INNOVATION FIRST INTERNA | PORTABLE COMPETITION FIELD EXTRUSIONS HTS: | Yantian, China > Los Angeles, Cal | MEDUDX910596 | importkey |
+| 0 | WEAK | 0 | 0 | 2023-05-23 | TOTEN HK CO LIMITED | INNOVATION FIRST INTERNA | SERVER RACK AND ACCESSORY HTS: 940370 | Ning Bo, China > Long Beach, Cali | COSU6356012900 | importkey |
+| 0 | WEAK | 0 | 0 | 2023-05-26 | KIN KEUNG ELECTRICAL MFG LTD | INNOVATION FIRST INTERNA | OWER CABLE ASSORTMENT HTS: 854442 | Yantian, China > Los Angeles, Cal | EGLV149301939128 | importkey |
+| 0 | WEAK | 0 | 0 | 2023-05-31 | KING SLIDE WORKS CO LTD | INNOVATION FIRST INTERNA | RAIL HTS: 847330 | Chi Lung, China > Los Angeles, Cal | ONEYTPED30713900 | importkey |
 | 0 | WEAK | 0 | 0 | 2023-06-02 | GD TSENG ENTERPRISE CO LTD | WEISSER DISTRIBUTING INC | AQUA FITNESS BELT HS CODE: 950629 | Yantian, China > Long Beach, Cali | ONEYHKGD34575706 | importkey |
 | 0 | WEAK | 0 | 0 | 2023-06-13 | DONGGUAN XINGHAN PACKAGING | CLEVERPET INC | FOAM SHEET HS CODE:3921.19 6 PLTS = 93 CTNS | Yantian, China > Los Angeles, Cal | EGLV010300358952 | importkey |
 | 0 | WEAK | 100 | 0 | 2023-07-20 | HUBEI DONGMEI INDUSTRY CO LTD | ANDYMARK INC | ROLLER CHAIN ALUMINIUM TUBE HEXAGON CONNECTING CYLINDER 53PK | Shanghai, China > Los Angeles, Cal | ONEYSH3EW0249300 | importkey |
@@ -126,6 +152,8 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2023-09-21 | TAILLOON BALLOONS CO LTD | WINNER INTERNATIONAL INC | PLASTIC PUMP HS CODE8414.20 | Kao Hsiung, China > Los Angeles, Cal | EGLV003301830172 | importkey |
 | 0 | WEAK | 0 | 0 | 2023-10-06 | GD TSENG ENTERPRISE CO LTD | WEISS DISTILLING CO | AQUA FITNESS BELT | Yantian, China > Long Beach, Cali | ONEYHKGDA3381601 | importkey |
 | 0 | WEAK | 0 | 0 | 2023-10-12 | IENCO ENTERPRISE CORP | TO THE ORDER OF MERCHSOU | GAME HOOK TOSS 2 PLAYER PO R ELEASE NO.(MSL1): RL-438291- 14 | Ning Bo, China > Long Beach, Cali | MAEU273477385 | importkey |
+| 0 | WEAK | 100 | 0 | 2023-11-10 | RAINBOW HARDWARE CO LTD | ANDY MARK INC | 70CTNS 2PLTS SCREWS HS CODE 7318 15 . | Kao Hsiung, China > Long Beach, Cali | OOLU2727277040 | importkey |
+| 0 | WEAK | 0 | 0 | 2023-11-20 | LA FANTAISIE INTERNATIONAL CORP | INDIGO WORLDWIDE LIMITED | FRIDGE MAGIC MAGNETIC MY FIRST LEARNING CALEN DAR FRIDGE MAG | Yantian, China > Los Angeles, Cal | EGLV149306431122 | importkey |
 | 0 | WEAK | 0 | 0 | 2023-11-21 | NANTONG YUEDA SPORTING GOODS CO LT | BSN SPORTS INC | SPORTING GOODS | Shanghai, China > Los Angeles, Cal | ONEYNK2GE2176300 | importkey |
 | 0 | WEAK | 100 | 0 | 2023-12-19 | HUBEI DONGMEI INDUSTRY CO LTD | ANDYMARK INC | SPROCKET BRACKET TUBE BEARING BASE PLASTIC BUSHING CHAIN PAR | Shanghai, China > Long Beach, Cali | COSU6370506380 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-02-15 | GD TSENG ENTERPRISE CO LTD | BEDTIME MATH FOUNDATION | ALL OF EDUCATIONAL TOYSHS CODE:9503.00 | Kao Hsiung, China > New York/Newark  | ONEYTPED95473900 | importkey |
@@ -135,6 +163,11 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2024-02-26 | NINGBO PIDEGREE RUBBER PLASTIC IN | GOPHER SPORT | YOGA MAT HTS: 401691 | Ning Bo, China > Seattle, Washing | SMLMNJBC3B111400 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-03-02 | NANTONG YUEDA SPORTING GOODS CO LT | BSN SPORTS INC | SPORTING GOODSBARDUMBELLPLATEKETTLEBELL | Shanghai, China > Los Angeles, Cal | ONEYNK3GE0536900 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-03-08 | HONGDA HARDWARE CO LTD | STUDICA LIMITED | U-CHANNEL HS CODE:7616999000 WHEEL HS CODE:9503009000 | All Other Peoples  > Seattle, Washing | EGLV010400100213 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-03-10 | HANGZHOU WELL TRANS SUPPLY CHAIN M | ANDY | BATHTUB | Shanghai, China > Long Beach, Cali | MATS4171535000 | importkey |
+| 0 | WEAK | 100 | 0 | 2024-03-15 | RAINBOW HARDWARE CO LTD | ANDY MARK INC | SCREWS 45 CTNS = 1 PALLET | Kao Hsiung, China > Long Beach, Cali | OOLU2733934480 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-03-17 | HANGZHOU WELL TRANS SUPPLY CHAIN M | MARK | BED | Shanghai, China > Long Beach, Cali | MATS5910546000 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-03-20 | HANGZHOU WELL TRANS SUPPLY CHAIN M | MARK | STORAGE BOX | Shanghai, China > Long Beach, Cali | MATS2505339000 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-04-02 | LA FANTAISIE INTERNATIONAL CORP | HOLO LILO LIMITED C O FB | LILO | Yantian, China > Los Angeles, Cal | EGLV149401156192 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-04-21 | FORICO INDUSTRIAL CO LTD | LEARNING RESOURCES INC | FOAM DICE HTS: | Kao Hsiung, China > Tacoma, Washingt | HDMUTPEM68597000 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-04-28 | NINGBO PIDEGREE RUBBER PLASTIC IN | GOPHER SPORT | YOGA MAT HTS: 401691 | Ning Bo, China > Seattle, Washing | COSU6380602370 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-05-02 | NANTONG YUEDA SPORTING GOODS CO LT | BSN SPORTS INC | SPORTING GOODS | Shanghai, China > Long Beach, Cali | ONEYNK3GE0937700 | importkey |
@@ -142,14 +175,23 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2024-05-13 | EL SUNCHIEF INTERNATIONAL CO LTD | SUPER DUPER INC | PLASTIC FISHING POLE W/BAIT HTS: 950300 | Chi Lung, China > Los Angeles, Cal | ONEYTPEE34777300 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-05-13 | KUN HUANG ENTERPRISE CO LTD | BETTERFORM | PU LEATHER FOOTWEAR MATERIAL FOOTWEAR INSERTS EVA POSTED HEE | Chi Lung, China > Los Angeles, Cal | HDMUTPEM86799700 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-05-25 | FORICO INDUSTRIAL CO LTD | LEARNING RESOURCES INC | LER0411-GIANT SOFT CUBES-DOTS LER7022-READING COMPREHENSION  | Tai Chung, China > Los Angeles, Cal | MEDUTW573454 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-05-29 | LA FANTAISIE INTERNATIONAL CORP | HOLO LILO LIMITED C O FB | LILO | Yantian, China > New York/Newark  | CMDUSHZ6186053 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-05-31 | EL SUNCHIEF INTERNATIONAL CO LTD | NOORART INC | TOYS AND PUZZLES | All Other China (T > Los Angeles, Cal | HDMUTPEM78544000 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-06-20 | NINGBO PIDEGREE RUBBER PLASTIC IN | GOPHER SPORT | YOGA MAT HTS: 401691 | Ning Bo, China > Tacoma, Washingt | COSU6385987050 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-07-06 | NANTONG YUEDA SPORTING GOODS CO LT | BSN SPORTS INC | SPORTING GOODS | Busan, South Korea > Los Angeles, Cal | ONEYNK4GE0465400 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-07-06 | SHANDONG SANMING INTERNATIONAL MAC | BSN SPORTS INC | SPORTING GOODS | Busan, South Korea > Los Angeles, Cal | ONEYTA4PF0441600 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-07-08 | NINGBO WINJOY INTERNATIONAL TRADIN | INDIAN INDUSTRIES INC DB | P 12-0040-3 TRI BEAN BAG SET RD/BL12.5OZ 6 | Ning Bo, China > Los Angeles, Cal | HDMUNBOZ47708806 | importkey |
 | 0 | WEAK | 100 | 0 | 2024-07-11 | HUBEI DONGMEI INDUSTRY CO LTD | ANDYMARK INC | BRACKET TUBE SPROCKET BEARING BASE COLLAR CLAMP HEXAGON CONN | Shanghai, China > Long Beach, Cali | COSU6388384690 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-07-12 | FORICO INDUSTRIAL CO LTD | LEARNING RESOURCES INC | PRISM ACRYLIC HTS: | Kao Hsiung, China > Tacoma, Washingt | HDMUTPEM46729900 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-07-31 | TAILLOON BALLOONS CO LTD | BALLOON INNOVATIONS | PLASTIC PUMP | Kao Hsiung, China > Los Angeles, Cal | EGLV003400994394 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-07-31 | KESAI CO LTD | TOP PRODUCT SOLUTIONS LL | MASSAGE BALL SET | Yantian, China > Los Angeles, Cal | EGLV149405383762 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-08-05 | NINGBO WINJOY INTERNATIONAL TRADIN | INDIAN INDUSTRIES INC | P 12-0028-3 TRI PATRIOTIC BEAN BAG SET P 12-0040-3 TRI BEAN  | Ning Bo, China > Los Angeles, Cal | HDMUNBOZ61624200 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-08-12 | SEAMASTER GLOBAL FORWARDING LIMITE | ASF GLOBAL LOGISTICS | COMMODITY A1: MATTRESS COVER SCAC: ASFN S C:24353 HBL: SHA24 | Shanghai, China > Long Beach, Cali | MATS5450749000 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-08-17 | SEAMASTER GLOBAL FORWARDING LIMITE | ASF GLOBAL LOGISTICS | A1: MATTRESS COVER S C: 24353 HBL: SHA240719838 SCAC: ASFN T | Shanghai, China > Long Beach, Cali | MATS3908386000 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-08-20 | SEAMASTER GLOBAL FORWARDING LIMITE | ASF GLOBAL LOGISTICS | A1: MATTRESS COVER S C: 24353 HBL: SHA240719840 SCAC: ASFN T | Shanghai, China > Long Beach, Cali | MATS6973148000 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-08-26 | SEAMASTER GLOBAL FORWARDING LIMITE | ASF GLOBAL LOGISTICS | A1: FABRIC INV#ZT2410068-1 S C: 24353 HBL: SHA240820004 SCAC | Shanghai, China > Long Beach, Cali | MATS5788440000 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-08-28 | SHANDONG SANMING INTERNATIONAL MAC | BSN SPORTS INC | SPORTING GOODS | Ching Tao, China > Long Beach, Cali | MEDUYT658109 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-08-28 | NINGBO WINJOY INTERNATIONAL TRADIN | INDIAN INDUSTRIES INC | P 12-0028-3 TRI PATRIOTIC BEAN BAG SET P 35-7307-3 TRI LADDE | Ning Bo, China > Los Angeles, Cal | HDMUNBOZ72565200 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-08-29 | FORICO INDUSTRIAL CO LTD | HAND2MIND | CUBES COACHING LITERACY FOAM SET OF 6 HTS: | Kao Hsiung, China > Tacoma, Washingt | HDMUTPEM47500100 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-09-08 | ZHEJIANG IWISS ELECTRIC CO LTD | STUDICA LIMITED | CRIMPING PLIERS | Ning Bo, China > Seattle, Washing | COSU6393102010 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-09-13 | IENCO ENTERPRISE CORP | TO THE ORDER OF Merchsou | STRESS RELIEF BALL PO RELEASE= (MSL1) RL-4435 78-1,RL-443578 | Taibei, China > Savannah, Georgi | WHLC001EX27600 | importkey |
@@ -158,58 +200,16 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 12 | 2024-09-19 | EL SUNCHIEF INTERNATIONAL CO LTD | KOPLOW GAMES INC | EVA FOAM DICES HS CODE 950300 | Kao Hsiung, China > New York/Newark  | ONEYTPEE75311600 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-09-23 | EVER YOUNG SPORTS CO LTD | SCHOOL SPECIALTY | COUNTRY OF ORIGIN: TAIWANSPORTING GOODSP.O.83 26424ITEM NO.  | Chi Lung, China > Los Angeles, Cal | YMJAW202183550 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-09-30 | FORICO INDUSTRIAL CO LTD | LEARNING RESOURCES INC | GIANT SOFT CUBES-DOTS HTS: | Chi Lung, China > Los Angeles, Cal | YMJAW202183968 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-10-01 | GUANGZHOU CHUANGKAO IMPORT AND EXP | ANE GLOBAL LOGISTICS | CHRISTMAS TREE TOP/DOOR KNOB | Yantian, China > Long Beach, Cali | COSU6395567935 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-10-08 | KESAI CO LTD | TOP PRODUCT SOLUTIONS LL | MASSAGE BALL SET | Yantian, China > Los Angeles, Cal | EGLV149407717455 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-10-12 | HONGKONG GUDY ELECTRONICS LIMITED | STUDICA INC | S.T.C.CHARGERSHS CODE: 850440 | Yantian, China > New York/Newark  | EGLV149406768502 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-10-16 | SHANDONG SANMING INTERNATIONAL MAC | BSN SPORTS INC | 1026610 VOLLEYBALL BASE FOR ST240PCS1033540 S TBMNSTD 24' BA | Ching Tao, China > Los Angeles, Cal | HLCUTA12408DTXQ4 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-10-25 | WEIHAI RUITAI IMPORT AND EXPORT TR | SHANDONG | SOFA | Shanghai, China > Long Beach, Cali | SJHHSLSUAW00398 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-10-25 | NINGBO PIDEGREE RUBBER PLASTIC IN | GOPHER SPORT | YOGA MAT HTS: 401691 | Ning Bo, China > Seattle, Washing | COSU6397180250 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-10-28 | KESAI CO LTD | DBA KIEBA | MASSAGE BALL HS CODE:9506690000 THIS | Yantian, China > Long Beach, Cali | COSU6397522924 | importkey |
+| 0 | WEAK | 0 | 0 | 2024-10-30 | GUANGZHOU ISSYZONE TECHNOLOGY CO L | ANE GLOBAL LOGISTICS | BAGUETTE PAN/CAR SEAT GAP FILLER ORGANIZER | Shanghai, China > Long Beach, Cali | COSU6397923000 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-11-01 | SHENZHEN TMK POWER INDUSTRIES LTD | STUDICA INC | BATTERY | Hong Kong, Hong Ko > New York/Newark  | COSU6391715862 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-11-03 | SHANDONG SANMING INTERNATIONAL MAC | BSN SPORTS INC | SPORTING GOODS | Ching Tao, China > Long Beach, Cali | MEDUQW768293 | importkey |
-| 0 | WEAK | 0 | 23 | 2024-11-24 | JEOU LUH ENTERPRISE CO LTD | BUOY SPORTS LLC | PU SKIN FOAM BALL HS CODE 950669 | Kao Hsiung, China > New York/Newark  | ONEYTPEE92799400 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-11-27 | YIWU EMDEE IMPORT AND EXPORT CO | STUDICA LIMITED | #25H CHAIN WITH 4 MASTER LINKS, 5 FEET(152CM) | Ning Bo, China > Tacoma, Washingt | HDMUNBOZ70474900 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-12-27 | GD TSENG ENTERPRISE CO LTD | KIDS KORNER | EDUCATION FOR SCHOOL S-5619-LC-48 6 SETS OF N UTS AND BOLTS  | Taibei, China > Los Angeles, Cal | EGLV003401716797 | importkey |
-| 0 | WEAK | 100 | 0 | 2025-02-14 | NINGBO GAOSHENG MECHANICAL ELECTRI | ANDYMARK INC | MOTOR | Ning Bo, China > Long Beach, Cali | OOLU8811048600 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-03-02 | SINCERE INDUSTRIAL COMPANY | GOPHER SPORT | ACTION STURTEE BALL HOLDER - BLUE | Yantian, China > Tacoma, Washingt | YMJAW226637396 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-03-03 | EVER YOUNG SPORTS CO LTD | SCHOOL SPECIALTY LLC | COUNTRY OF ORIGIN: TAIWANSPORTING GOODSP.O.84 89261ITEM NO.  | Kao Hsiung, China > Tacoma, Washingt | YMJAW202189888 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-03-11 | TAIZHOU MOUNTAIN AND RIVER CRAFTS | SS WORLDWIDE | MESH BAG EVA SHEET PLASTIC TOY PVC FLOOR MATS PAPER PRODUCT  | Busan, South Korea > New York/Newark  | ZIMUNGB20572088 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-03-14 | JEOU LUH ENTERPRISE CO LTD | DODGEBALL SEATTLE | PU SKIN FOAM DODGEBALL ORDER NO.: PI20241230 01 THE FINAL DE | Kao Hsiung, China > Seattle, Washing | OOLU2755882460 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-03-27 | YUAN CHI RUBBER SPORTING GOODS | TACHIKARA | SPORTING GOODS (VOLLEYBALL) | Amoy, China > Oakland, Califor | WHLC026F505337 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-03-29 | TAIZHOU MOUNTAIN AND RIVER CRAFTS | SS WORLDWIDE | HULA HOOP EVA SHEET PAPER PRODUCT CHENILLE STEMS MESH BAG ME | Ning Bo, China > New York/Newark  | OOLU2156428500 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-04-17 | TAIZHOU MOUNTAIN AND RIVER CRAFTS | SS WORLDWIDE | PAPER PRODUCT HULA HOOP PLASTIC BEADS . . . . | Ning Bo, China > New York/Newark  | OOLU2156684610 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-04-21 | YUAN CHI RUBBER SPORTING GOODS | TACHIKARA | SPORTING GOODS(VOLLEYBALL) | Amoy, China > Oakland, Califor | MEDUYY870030 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-04-24 | TAIZHOU MOUNTAIN AND RIVER CRAFTS | SS WORLDWIDE | WOOD CRAFT ITEM HULA HOOP PLASTIC BEADS PAPER PRODUCT MASSAG | Ning Bo, China > New York/Newark  | OOLU2156699320 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-04-25 | YUAN CHI RUBBER SPORTING GOODS | TACHIKARA | SPORTING GOODS(VOLLEYBALL) | Amoy, China > Oakland, Califor | WHLC026F509503 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-05-01 | CONTINENTAL | NU IRON UNLIMITED | ------------ CMAU4977537 DESCRIPTION--------- PACKAGE(S) FOO | Saint John, NB, Ca > New York, New Yo | CMDUCAN9065311 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-05-05 | YUAN CHI RUBBER SPORTING GOODS | TACHIKARA | SPORTING GOODS(VOLLEYBALL) | Amoy, China > Oakland, Califor | MEDUYY919951 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-05-13 | TAIZHOU MOUNTAIN AND RIVER CRAFTS | SS WORLDWIDE | PLASTIC BEADS CHENILLE STEMS PAPER PRODUCT EVA SHEET PLASTIC | Ning Bo, China > New York/Newark  | OOLU2157433490 | importkey |
-| 0 | WEAK | 0 | 5 | 2025-05-19 | KUN HUANG ENTERPRISE CO LTD | BETTERFORM INC | FOOTWEAR INSERTS PU FOAM HS CODE6406.90/3921 .19 | Kao Hsiung, China > Los Angeles, Cal | EGLV003500498861 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-06-13 | DUNG QUN INDUSTRIAL CO LTD | PROTIME SPORTS INC | SPORTS EQUIPMENT (HS CODE:9506.99) | Kao Hsiung, China > Tacoma, Washingt | CMDUTWN0953097 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-06-21 | CONTINENTAL CHEMICAL INDUSTRIES CO | PROPHET CORPORATION | SPORTING BALLS HTS: 950662 | All Other Peoples  > Los Angeles, Cal | HLCUCA42504ASKX8 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-06-23 | CONTINENTAL | NU IRON UNLIMITED | ------------ CMAU7733067 DESCRIPTION--------- PACKAGE(S) FOO | Saint John, NB, Ca > New York, New Yo | CMDUCAN9065635 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-06-25 | DA YEH SPONGE CO LTD | WHOLE IN ONE INTERNATION | PRODUCT OF EVA WHEEL HS CODE392690 . | Kao Hsiung, China > New York/Newark  | ONEYTPEF32379700 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-08-20 | JEOU LUH ENTERPRISE CO LTD | BIG AIR CHANDLER | PU SKIN FOAM DODGEBALL | Kao Hsiung, China > Los Angeles, Cal | EGLV003500986997 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-08-24 | IENCO ENTERPRISE CORP | TO THE ORDER OF MERCHSOU | STRESS RELIEF BALL PO RELEASE: (MSL ) RL | Chi Lung, China > Los Angeles, Cal | ONEYTPEF56753900 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-09-04 | UNISOUL INC | No Record | AVIRON ROWER MAT CTNS( PLTS) | Kao Hsiung, China > New York/Newark  | ONEYTPEF55690800 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-09-09 | JEOU LUH ENTERPRISE CO LTD | PRIDE SPORTS USA | PU SKIN FOAM DODGEBALL | Ning Bo, China > Coral Bay, Virgi | ZIMUTPE8261182 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-09-09 | CONTINENTAL CHEMICAL INDUSTRIES CO | PROPHET CORPORATION | SPORTING BALLS HTS: | Yantian, China > Seattle, Washing | CMDUGGZ2649060 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-09-14 | SINCERE INDUSTRIAL COMPANY | GOPHER SPORT | BOWLING SCORE CARD | Yantian, China > Long Beach, Cali | COSU6426942540 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-09-30 | GOLD SAR TRADING CO LTD | BEAR TRADING COMPANY | GARDEN HOSE FITTING PLT S.T.C. CTNS | Kao Hsiung, China > Long Beach, Cali | OOLU2765008430 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-10-03 | ITADA INTERNATIONAL CO LTD | ATACLETE | WATERSPORTS PRODUCTS | Kao Hsiung, China > Los Angeles, Cal | EGLV003501149380 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-10-20 | GUANGZHOU DONGXING GIANTDRAGON | PROPHET CORPORATION | TABLE TENNIS EQUIPMENT HTS: | Yantian, China > Seattle, Washing | CMDUGGZ2708602 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-10-29 | EL SUNCHIEF INTERNATIONAL CO LTD | SUPER DUPER INC | FOAM FISH HTS: | Chi Lung, China > Los Angeles, Cal | ONEYTPEF77795400 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-11-16 | SINCERE INDUSTRIAL COMPANY | GOPHER SPORT | S C COMMODITY GROUP FP BOWLING SCORE CARD HS CODE | Yantian, China > Tacoma, Washingt | YMJAW226733756 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-11-17 | RAINBOW HARDWARE CO LTD | GRADUATE PLASTICS INC | WHEEL & BEARING MA- P'KGS S.T.C. PLTS(= CTNS) HS CODE: | Kingston, Jamaica > Charlotte Amalie | ZIMUSNH7785386 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-11-25 | NAN YUN SPORTING GOODS CO LTD | LITANIA SPORTS GROUP | JAVELIN | Busan, South Korea > Seattle, Washing | OOLU2038113040 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-11-29 | ZHEJIANG TELOON TENNIS BALL CO LTD | GAMMA SPORTS C O CXL WAR | TENNIS BALL | Ning Bo, China > New York/Newark  | COSU6432271040 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-06 | GENERAL SILICONES CO LTD | SUR SEAL LLC | SILICONE ROLLER | Kao Hsiung, China > Los Angeles, Cal | EGLV003501436061 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-11 | KUN HUANG ENTERPRISE CO LTD | L P ROYER INC | POLYURETHANE FOAM FOOTWEAR | Kao Hsiung, China > Tacoma, Washingt | CMDUTWN0995114 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-11 | POWERMAKE INDUSTRIAL CO LTD | 1760631 ALBERTA LTD C O  | " OLSATOOLS BRAND " PC EXTRACTOR WRENCH SETS . . | Kao Hsiung, China > Los Angeles, Cal | EGLV003501467136 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-11 | UNISOUL INC | AVIRON INTERACTIVE INC C | AVIRON TREADMILL MAT HS CODE: . CTN S = PLTS | Kao Hsiung, China > Los Angeles, Cal | EGLV003501410631 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-16 | ZHEJIANG TELOON TENNIS BALL CO LTD | GOPHER SPORT | PO TENNIS BALLS | Ning Bo, China > Los Angeles, Cal | CMDUNGP3068375 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-20 | POWERMAKE INDUSTRIAL CO LTD | 1760631 ALBERTA LTD C O  | HAND TOOLS . | Kao Hsiung, China > Los Angeles, Cal | EGLV003501499802 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-24 | JIAO HSIUNG INDUSTRY CORP | PROFESSIONAL CONSULTANTS | HAND-OPERATED OR FOOT-OPERATED AIR PUMPS | Kingston, Jamaica > San Juan, Puerto | CMDUHKA2585271 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-30 | PRO JOINER CO LTD | ADVANCED CARD TECHNOLOGI | CLEANING MARKERS | Taibei, China > Los Angeles, Cal | EGLV003501568277 | importkey |
-| 0 | WEAK | 0 | 0 | 2025-12-30 | GERU STAR SPORT JSC | SCHOOL SPECIALTY | SPORTING BALLS | Ho Chi Minh City,  > Long Beach, Cali | ZIMUHCM80587978 | importkey |
-| 0 | WEAK | 0 | 0 | 2026-01-01 | JEOU LUH ENTERPRISE CO LTD | No Record | PO I QZH O ITEM B K MGOSPORTS SOFT SKI N FOAM PLAYGROUND DOD | Ning Bo, China > Savannah, Georgi | MAEU261049574 | importkey |
 
 ## Cause of each score (top 25 records)
 
@@ -315,6 +315,30 @@ A high score is a correlation. It is not a proof.
 - GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
 - Source: <https://importkey.com/i/lee-chyun-enterprise-co-ltd>
 
+### 0 WEAK: 2016-09-02 YIWU JITENG TOYS CO LTD / PLASTIC TOYS(PLASTICZOMBIE) PLASTIC TOYS(PLASTICGLASSES) PO 10MBW3 HS 
+- AM -45: the record names a different buyer (DOLLAR GENERAL CORPORATION)
+- AM +5: origin port ning bo
+- AM +8: US port los angeles
+- GP -60: arrival date is outside the 2027-season window
+- GP +12: description contains 'toy'
+- Source: <https://importkey.com/i/yiwu-jiteng-toys-co-ltd>
+
+### 0 WEAK: 2016-09-29 YIWU JITENG TOYS CO LTD / PLASTIC TOYS (PLASTIC SHARK) PO#10Q3Q9 AMS & FREIGHT COL LECT ---206-4
+- AM -45: the record names a different buyer (DOLLAR GENERAL CORPORATION)
+- AM +5: origin port ning bo
+- AM +8: US port long beach
+- GP -60: arrival date is outside the 2027-season window
+- GP +12: description contains 'toy'
+- Source: <https://importkey.com/i/yiwu-jiteng-toys-co-ltd>
+
+### 0 WEAK: 2016-11-18 YIWU JITENG TOYS CO LTD / PLASTIC TOYS(PLASTICZOMBIE) PLASTIC TOYS(PLASTICGLASSES) HS:9503008900
+- AM -45: the record names a different buyer (DOLLAR GENERAL CORPORATION)
+- AM +5: origin port ning bo
+- AM +8: US port los angeles
+- GP -60: arrival date is outside the 2027-season window
+- GP +12: description contains 'toy'
+- Source: <https://importkey.com/i/yiwu-jiteng-toys-co-ltd>
+
 ### 0 WEAK: 2016-12-08 YIXING GREAT PLASTIC PRODUCT CO LTD / PVC ANIMAL;PUMP
 - AM -45: the record names a different buyer (DIGITAL PRINTS USA CORP)
 - AM +3: origin port shanghai
@@ -348,6 +372,13 @@ A high score is a correlation. It is not a proof.
 - GP +12: description contains 'eva'
 - GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
 - Source: <https://importkey.com/i/king-foam-industry-co-ltd>
+
+### 0 WEAK: 2017-08-16 YIWU JITENG TOYS CO LTD / PLASTIC BOX
+- AM -45: the record names a different buyer (TM INTERNATIONAL)
+- AM +5: origin port ning bo
+- AM +8: US port long beach
+- GP -60: arrival date is outside the 2027-season window
+- Source: <https://importkey.com/i/yiwu-jiteng-toys-co-ltd>
 
 ### 0 WEAK: 2017-12-24 NANTONG KEAI INTERNATIONAL TRADING / GIRL'S TOPSGIRL'S DRESS
 - AM -45: the record names a different buyer (DYNAMICS GLOBAL INC)
@@ -394,37 +425,4 @@ A high score is a correlation. It is not a proof.
 - GP +18: description contains 'ball'
 - GP +12: description contains 'pvc'
 - Source: <https://importkey.com/i/yixing-great-plastic-product-co-ltd>
-
-### 0 WEAK: 2018-08-21 KING FOAM INDUSTRY CO LTD / REF. NO.KB2180015ITEM NO.DD01181EVA RATPAD, .
-- AM -45: the record names a different buyer (YOGARAT LLC)
-- AM +14: origin port kao hsiung
-- AM +8: US port los angeles
-- GP -60: arrival date is outside the 2027-season window
-- GP +12: description contains 'eva'
-- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
-- Source: <https://importkey.com/i/king-foam-industry-co-ltd>
-
-### 0 WEAK: 2019-07-26 MILDSTAR INTERNATIONAL INC / SPORTING GOODS AS PER PURCHASE ORDER NO.:3615 . . . . .
-- AM -45: the record names a different buyer (JUSTIN TYMESPORTS LLC)
-- AM +3: origin port shanghai
-- AM +8: US port los angeles
-- GP -60: arrival date is outside the 2027-season window
-- GP +15: description contains 'sporting goods'
-- Source: <https://importkey.com/i/mildstar-international-inc>
-
-### 0 WEAK: 2019-09-19 MILDSTAR INTERNATIONAL INC / SPORTING GOOD
-- AM -45: the record names a different buyer (PENNY ARCADE INC)
-- AM +5: origin port ning bo
-- AM +3: US port seattle
-- GP -60: arrival date is outside the 2027-season window
-- Source: <https://importkey.com/i/mildstar-international-inc>
-
-### 0 WEAK: 2020-02-05 BIG UNITED CO LTD / SPORTING GOODS HANDLE
-- AM -45: the record names a different buyer (RX SMART GEAR)
-- AM +8: origin port taibei
-- AM +8: US port los angeles
-- GP -60: arrival date is outside the 2027-season window
-- GP +15: description contains 'sporting goods'
-- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
-- Source: <https://importkey.com/i/big-united-co-ltd>
 
