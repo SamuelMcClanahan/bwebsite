@@ -21,7 +21,16 @@
   "to order",
   "to the order",
   "to order of shipper",
-  "order"
+  "order",
+  "no record",
+  "no records",
+  "none",
+  "-",
+  "--",
+  "n a",
+  "no data",
+  "not disclosed",
+  "blank"
  ],
  "suppliers": {
   "macro giant": {

@@ -32,6 +32,7 @@ DATA = ROOT / "data"
 LIST = ROOT / "suppliers.json"
 OUT_JSON = DATA / "supplier_scan.json"
 OUT_MD = DATA / "SUPPLIER_SCAN.md"
+HIDDEN = set()
 SEASON = ["Aug 2026", "Sep 2026", "Oct 2026", "Nov 2026", "Dec 2026", "Jan 2027"]
 PREV = ["Aug 2025", "Sep 2025", "Oct 2025", "Nov 2025", "Dec 2025", "Jan 2026"]
 
@@ -71,7 +72,8 @@ def scan_one(c: dict, prof: dict, ts: str) -> dict:
             recs.append({"rec": rec, "score": sc})
         res["records"] = recs
         best = max((x["score"]["combined"] for x in recs if x["score"]["in_window"]), default=0)
-        hidden = sum(1 for x in recs if x["score"]["in_window"] and not (x["rec"]["consignee"] or "").strip())
+        hidden = sum(1 for x in recs if x["score"]["in_window"] and
+                     (x["rec"]["consignee"] or "").strip().lower() in prof["hidden_markers"])
         # signal: new season activity, activity where there was none last year, hidden buyers, high scores
         sig = 0
         if season and not prev:
@@ -97,6 +99,8 @@ def main() -> int:
     a = ap.parse_args()
     companies = json.loads(LIST.read_text())["companies"]
     prof = correlate.load_profile()
+    global HIDDEN
+    HIDDEN = set(prof["hidden_markers"])
     old = {x["name"]: x for x in (json.loads(OUT_JSON.read_text()) if OUT_JSON.exists() else [])}
     ts = tracker.now()
     cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=20)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -152,7 +156,7 @@ def main() -> int:
         L.append(f"{r.get('products', '')}")
         for x in r.get("records", []):
             rec, sc = x["rec"], x["score"]
-            L.append(f"- {rec['arrival_date']} | buyer: {rec['consignee'] or '(hidden)'} | {rec['description'][:90]} | "
+            L.append(f"- {rec['arrival_date']} | buyer: {rec['consignee'] if (rec['consignee'] or '').strip().lower() not in HIDDEN else '(hidden)'} | {rec['description'][:90]} | "
                      f"{rec['origin_port'][:20]} > {rec['us_port'][:20]} | {rec['bol']} | score {sc['combined']}")
         L.append("")
     missing = [r["name"] for r in results if not r.get("found")]

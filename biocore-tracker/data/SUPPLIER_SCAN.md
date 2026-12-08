@@ -1,6 +1,6 @@
 # Supplier scan
 
-Made (UTC): 2026-12-08T21:12:05Z
+Made (UTC): 2026-12-08T21:16:12Z
 
 Companies in the list: 241. Companies with a public import-record page: 217.
 
@@ -8,10 +8,12 @@ Companies in the list: 241. Companies with a public import-record page: 217.
 
 | Signal | Company | Role | Aug-Jan 2026/27 | Aug-Jan 2025/26 | Hidden buyers | Best record score | Months of 2026 |
 |---|---|---|---|---|---|---|---|
+| 88 | [BUILD RAY ENTERPRISE CO LTD](https://importkey.com/i/build-ray-enterprise-co-ltd) | maker | 1 | 0 | 2 | 36 | Jul:1, Nov:1 |
+| 83 | [BIGFUN LEISURE TOYS SPORTS VIETNAM (customs:](https://importkey.com/i/bigfun-leisure-toys-sports-vietna) | maker | 4 | 0 | 2 | 27 | Feb:3, May:2, Jul:2, Sep:1, Oct:2, Nov:1 |
+| 74 | [SPORTING KING CO LTD](https://importkey.com/i/sporting-king-co-ltd) | maker | 24 | 3 | 2 | 38 | Jan:2, Feb:3, Mar:1, Apr:3, Jun:2, Jul:6, Aug:7, Sep:4, Oct:6, Nov:6, Dec:1 |
 | 40 | [S&S WORLDWIDE INC](https://importkey.com/i/s-s-worldwide-inc) | us_importer | 7 | 0 | 0 | 0 | Feb:1, Mar:3, Sep:2, Oct:2, Nov:3 |
 | 40 | [BSN SPORTS LLC](https://importkey.com/i/bsn-sports-llc) | us_importer | 1 | 0 | 0 | 0 | Nov:1 |
 | 40 | [SPARKLING INDUSTRIAL CO LTD](https://importkey.com/i/sparkling-industrial-co-ltd) | maker | 1 | 0 | 0 | 0 | Feb:1, Aug:1 |
-| 40 | [BUILD RAY ENTERPRISE CO LTD](https://importkey.com/i/build-ray-enterprise-co-ltd) | maker | 1 | 0 | 0 | 0 | Jul:1, Nov:1 |
 | 40 | [KIDDYGARDEN PRODUCTS CORP](https://importkey.com/i/kiddygarden-products-corp) | maker | 2 | 0 | 0 | 0 | May:2, Jun:1, Oct:1, Nov:1 |
 | 40 | [GOOD BALL SPORTING GOODS CO LTD](https://importkey.com/i/good-ball-sporting-goods-co-ltd) | maker | 1 | 0 | 0 | 0 | May:1, Aug:1 |
 | 40 | [EVA FOAM INDUSTRY CO LTD](https://importkey.com/i/eva-foam-industry-co-ltd) | maker | 2 | 0 | 0 | 0 | May:3, Aug:1, Oct:1 |
@@ -33,7 +35,6 @@ Companies in the list: 241. Companies with a public import-record page: 217.
 | 40 | [SHANGHAI JIAXI INTERNATION IMP EXP CO LTD](https://importkey.com/i/shanghai-jiaxi-internation-imp-exp) | trading_company | 1 | 0 | 0 | 0 | Nov:1 |
 | 40 | [CATHAY CONSOLIDATED LTD](https://importkey.com/i/cathay-consolidated-ltd) | forwarder | 4 | 0 | 0 | 0 | Sep:3, Oct:1 |
 | 40 | [SHEE LINE CO LTD](https://importkey.com/i/shee-line-co-ltd) | forwarder | 3 | 0 | 0 | 0 | Feb:1, Apr:1, Aug:1, Oct:1, Nov:1 |
-| 40 | [BIGFUN LEISURE TOYS SPORTS VIETNAM (customs:](https://importkey.com/i/bigfun-leisure-toys-sports-vietna) | maker | 4 | 0 | 0 | 0 | Feb:3, May:2, Jul:2, Sep:1, Oct:2, Nov:1 |
 | 40 | [UNIVERSAL SPORTING GOODS THAI](https://importkey.com/i/universal-sporting-goods-thai) | maker | 21 | 0 | 0 | 0 | Feb:1, Jun:17, Aug:8, Sep:3, Oct:6, Nov:2, Dec:2 |
 | 40 | [CHANGZHOU BOER PLASTIC CO LTD](https://importkey.com/i/changzhou-boer-plastic-co-ltd) | maker | 11 | 0 | 0 | 0 | Feb:1, Mar:1, May:1, Aug:3, Sep:3, Oct:5 |
 | 25 | [CHAMPION SPORTS](https://importkey.com/i/champion-sports) | us_importer | 8 | 2 | 0 | 0 | Feb:1, Mar:1, Apr:1, May:1, Jul:1, Aug:1, Sep:2, Oct:4, Nov:1 |
@@ -70,7 +71,6 @@ Companies in the list: 241. Companies with a public import-record page: 217.
 | 25 | [HEFEI MERRYBODY SPORTS CO LTD](https://importkey.com/i/hefei-merrybody-sports-co-ltd) | trading_company | 11 | 2 | 0 | 0 | Jan:1, Feb:2, Mar:2, Apr:1, May:1, Jun:2, Jul:1, Aug:2, Sep:5, Oct:3, Nov:1 |
 | 25 | [WUXI XINFDA INTERNATIONAL CORP](https://importkey.com/i/wuxi-xinfda-international-corp) | maker | 42 | 24 | 0 | 0 | Jan:15, Feb:18, Mar:24, Apr:16, May:20, Jun:14, Jul:21, Aug:13, Sep:12, Oct:7, Nov:9, Dec:1 |
 | 25 | [PEAKLIE CO LTD](https://importkey.com/i/peaklie-co-ltd) | trading_company | 43 | 6 | 0 | 0 | Jan:1, Feb:2, Mar:3, Apr:1, May:2, Jun:4, Jul:4, Aug:8, Sep:7, Oct:3, Nov:25 |
-| 25 | [SPORTING KING CO LTD](https://importkey.com/i/sporting-king-co-ltd) | maker | 24 | 3 | 0 | 0 | Jan:2, Feb:3, Mar:1, Apr:3, Jun:2, Jul:6, Aug:7, Sep:4, Oct:6, Nov:6, Dec:1 |
 | 25 | [TOPOCEAN CONSOLIDATION SVC TWN LT](https://importkey.com/i/topocean-consolidation-svc-twn-lt) | forwarder | 29 | 7 | 0 | 0 | Jan:3, Mar:2, Apr:4, May:3, Jun:1, Jul:3, Aug:7, Sep:9, Oct:10, Nov:3 |
 | 25 | [SPEEDMARK CONSOLIDATION SERVICE LT](https://importkey.com/i/speedmark-consolidation-service-lt) | forwarder | 20 | 9 | 0 | 0 | Jan:1, Feb:3, Mar:1, Apr:1, May:12, Jun:10, Jul:6, Aug:11, Sep:5, Oct:4 |
 | 25 | [ZHEJIANG SUNRISE HIGH TECH NEW MATERIAL CO L](https://importkey.com/i/zhejiang-sunrise-high-tech-new-mate) | maker | 25 | 9 | 0 | 0 | Jan:4, Feb:2, Mar:3, Apr:7, May:5, Jun:7, Jul:11, Aug:6, Sep:6, Oct:6, Nov:7 |
@@ -228,6 +228,27 @@ Companies in the list: 241. Companies with a public import-record page: 217.
 
 ## Newest records of the 25 companies with the highest signal
 
+### BUILD RAY ENTERPRISE CO LTD (signal 88)
+Massage ball/trigger-point sets, ballet bars, dance mats
+- 2026-11-17 | buyer: (hidden) | XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . . | Kao Hsiung, China > Los Angeles, Califor | EGLV003601341738 | score 36
+- 2026-07-14 | buyer: (hidden) | FREE STANDING BALLET BAR MULTI-FUNCTIONAL EXERCISE BAR FREE STANDING DOUBLE BALLET BAR LON | Taibei, China > Oakland, California | WHLC001GX24232 | score 29
+
+### BIGFUN LEISURE TOYS SPORTS VIETNAM (customs: BIGFUN LEISURE TOYS SPORTS VIETNA) (signal 83)
+Inflatable bop bags, kites, children's sporting toys
+- 2026-11-29 | buyer: (hidden) | PLASTIC CHILDRENS TOYS : -SPIDEY 36" BOP COMB O -BLUEY 36" BOP COMBO -CARS 36" BOP COMBO H | Hai Phong, Vietnam > Los Angeles, Califor | MEDUABJ83534 | score 27
+- 2026-10-25 | buyer: (hidden) | BOP COMBO SHIPPER LOAD AND COUNT | Hai Phong, Vietnam > Los Angeles, Califor | HDMUHANM34593100 | score 23
+- 2026-10-17 | buyer: BALL BOUNCE AND SPORT INC | LICENSED 42" KITE ASSTORTMENT LICENSED 23" KI TE ASST PDQ PO# 711610-00 HTS CODE: 950300 | Hai Phong, Vietnam > Long Beach, Californ | OOLU2338510530 | score 0
+- 2026-09-08 | buyer: BALL BOUNCE AND SPORT INC | SPIDERMAN SHAPED BOP BAG SAHAF SHAPED BOP BAG PAW PATROL 42" BOP BAG (2025) PO# 711585-00  | Hai Phong, Vietnam > Long Beach, Californ | OOLU2334646280 | score 0
+- 2026-07-06 | buyer: SPLINTER WOODWORKING CO | GIANT-AXE-DARTS K DARTS- KICK DARTS RED K DAR TS- KICK DARTS RED XL | Hai Phong, Vietnam > Oakland, California | WHLC040GX05699 | score 0
+
+### SPORTING KING CO LTD (signal 74)
+sporting goods / balls / accessories
+- 2026-12-01 | buyer: CAMAG INC | EXHIBITIONGOODS (FLOOR MATS PICKLEBALL SET) | Kao Hsiung, China > Los Angeles, Califor | EGLV003601411001 | score 0
+- 2026-11-18 | buyer: (hidden) | 1,331 CARTONS SPORTING GOOD . | Kao Hsiung, China > Tacoma, Washington | ONEYTPEG87645700 | score 38
+- 2026-11-18 | buyer: (hidden) | 1,331 CARTONS SPORTING GOOD . | Kao Hsiung, China > Tacoma, Washington | ONEYTPEG87645700 | score 38
+- 2026-11-17 | buyer: KAP7 INTERNATIONAL INC | AMS NO.AVLCSH2LAX26A003 SCAC CODE:AVLC MBL NO .EGLV003601335045 SPORTING GOODS PO# XXXXX I | Kao Hsiung, China > Los Angeles, Califor | EGLV003601335045 | score 0
+- 2026-11-17 | buyer: KAP7 INTERNATIONAL INC | AMS NO.AVLCSH2LAX26A003 SCAC CODE:AVLC MBL NO.EGLV003601335045 SPORTING GOODS PO# 54 102 I | Kao Hsiung, China > Los Angeles, Califor | EGLV003601335045 | score 0
+
 ### S&S WORLDWIDE INC (signal 40)
 School-PE distributor.
 - 2026-11-27 | buyer: S S WORLDWIDE INC | "SANSEI" AMUSEMENT RIDE EQUIPMENT FORSAINT LO UIS ZOO WILDCARE PARK. PART OF THE OBSERVATI | Kobe, Japan > Los Angeles, Califor | ONEYTYOGM0883800 | score 0
@@ -244,11 +265,6 @@ School-PE distributor.
 Foam balls (custom density, logo printed)
 - 2026-08-16 | buyer: BALD EAGLE MARCHANDIZING INC | FOAM BALL YELLOW COLOR | Kao Hsiung, China > Seattle, Washington | CMDUTWN1051013 | score 0
 - 2026-02-14 | buyer: ONCOURT OFFCOURT | PURCHASE ORDER NR JINGLES FOAM BALL S IZE MM WITH DENSITY YELLOW BALLWITH TWO LOGOS LOGO P | Kao Hsiung, China > Los Angeles, Califor | EGLV003600067730 | score 0
-
-### BUILD RAY ENTERPRISE CO LTD (signal 40)
-Massage ball/trigger-point sets, ballet bars, dance mats
-- 2026-11-17 | buyer: No Record | XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . . | Kao Hsiung, China > Los Angeles, Califor | EGLV003601341738 | score 0
-- 2026-07-14 | buyer: No Record | FREE STANDING BALLET BAR MULTI-FUNCTIONAL EXERCISE BAR FREE STANDING DOUBLE BALLET BAR LON | Taibei, China > Oakland, California | WHLC001GX24232 | score 0
 
 ### KIDDYGARDEN PRODUCTS CORP (signal 40)
 Inflatable Pilates balls, weighted balls, pummel balls, mini medicine balls
@@ -368,21 +384,6 @@ Field management system, kickoff kit items
 ### SHANGHAI JIAXI INTERNATION IMP EXP CO LTD (signal 40)
 FRC field management system
 - 2026-11-19 | buyer: FOR INSPIRATION AND RECOGNITION OF | FIELD MANAGEMENT SYSTEM | Shanghai, China > New York/Newark Area | OOLU4126378850 | score 0
-
-### CATHAY CONSOLIDATED LTD (signal 40)
-Taiwan consolidator
-- 2026-10-19 | buyer: HILLROM BREATHE TECHNOLOGIES INC | 3 PLTS = 80 CTNSWASHABLE SHELLAIRWAY VESTP/O NO.2155173-O3-00021 2155483-O3-000212159943-O | Kao Hsiung, China > Los Angeles, Califor | EGLV003601198633 | score 0
-- 2026-09-25 | buyer: HILL ROM SERVICE STORES | 4 PLTS = 60 CTNSCOVERP/O NO.2120123-O3-000022 130591-O3-00002HS CODE: 9404.40FREIGHT COLLE | Kao Hsiung, China > Los Angeles, Califor | EGLV003601101958 | score 0
-- 2026-09-19 | buyer: HILL ROM SERVICE STORES | 4 PLTS = 65 CTNSBLADDER, TIE DOWN, COVERP/O N O.2137128-O3-00002, 2137995-O3-00002,2142309 | Kao Hsiung, China > Los Angeles, Califor | EGLV003601067032 | score 0
-- 2026-09-12 | buyer: HILLROM BREATHE TECHNOLOGIES INC | 3 PLTS = 81 CTNSAIRWAY VESTP/O NO.2135404-O3- 00021 2135532-O3-000212137036-O3-00021 21354 | Taibei, China > Los Angeles, Califor | EGLV003601031152 | score 0
-
-### SHEE LINE CO LTD (signal 40)
-cord maker/shipper
-- 2026-11-17 | buyer: AMERICAN SECURITY PRODUCTS COMPANY | PO-132847-00 ITEM NO.3255092 SL-205+SL-11 POW ER CORD 90 DEGREE PLUG AND CONNECTOR SVT 18A | Kao Hsiung, China > Los Angeles, Califor | EGLV003601385433 | score 0
-- 2026-10-19 | buyer: RS AMERICAS INC | FAN CORD | Kao Hsiung, China > Los Angeles, Califor | EGLV003601199478 | score 0
-- 2026-08-29 | buyer: AMERICAN SECURITY PRODUCTS COMPANY | PO-132328-00 ITEM NO.3255092 SL-205 + SL-11 P OWER CORD 90 DEGREE PLUG AND CONNECTOR SVT 1 | Taibei, China > Los Angeles, Califor | EGLV003600966581 | score 0
-- 2026-04-16 | buyer: RS AMERICAS INC | FAN CORD | Kao Hsiung, China > Los Angeles, Califor | EGLV003600329092 | score 0
-- 2026-02-09 | buyer: AMERICAN SECURITY PRODUCTS COMPANY | SAID TO CONTAIN PO - ITEM NO. SL-+SL- POWER CORD DEGREE PLUG AND CONNECTOR SVT AWG/C, .M,  | Kao Hsiung, China > Los Angeles, Califor | EGLV003600032545 | score 0
 
 ## Companies with no public import-record page
 

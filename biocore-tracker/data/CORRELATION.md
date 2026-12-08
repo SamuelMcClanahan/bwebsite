@@ -1,6 +1,6 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-08 21:15
+Made (UTC): 2026-12-08 21:25
 
 Records compared: 883
 
@@ -17,6 +17,11 @@ A high score is a correlation. It is not a proof.
 | 66 | LIKELY | 100 | 43 | 2026-02-03 | MACRO GIANT ENTERPRISES CO LTD | ANDYMARK INC | " (MM) ROUNDBALL . . . . | Kao Hsiung, China > Los Angeles, Cal | ONEYTPEF97949700 | importkey |
 | 57 | LIKELY | 100 | 33 | 2025-11-06 | MACRO GIANT ENTERPRISES | ANDYMARK INC | ROUNDBALL | Ning Bo, China > Boston, Massachu | COSU6429710210 | importkey |
 | 51 | POSSIBLE | 60 | 43 | 2025-11-12 | MACRO GIANT ENTERPRISES | FOR INSPIRATION AND RECO | ROUNDBALL | Kao Hsiung, China > New York, New Yo | ONEYTPEF75534700 | importkey |
+| 38 | POSSIBLE | 37 | 40 | 2026-11-18 | SPORTING KING CO LTD | No Record | 1,331 CARTONS SPORTING GOOD . | Kao Hsiung, China > Tacoma, Washingt | ONEYTPEG87645700 | importkey |
+| 36 | POSSIBLE | 32 | 40 | 2026-11-17 | BUILD RAY ENTERPRISE CO LTD | No Record | XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . . | Kao Hsiung, China > Los Angeles, Cal | EGLV003601341738 | importkey |
+| 29 | WEAK | 18 | 48 | 2026-07-14 | BUILD RAY ENTERPRISE CO LTD | No Record | FREE STANDING BALLET BAR MULTI-FUNCTIONAL EXERCISE BAR FREE  | Taibei, China > Oakland, Califor | WHLC001GX24232 | importkey |
+| 27 | WEAK | 18 | 42 | 2026-11-29 | BIGFUN LEISURE TOYS SPORTS VIETNA | No Record | PLASTIC CHILDRENS TOYS : -SPIDEY 36" BOP COMB O -BLUEY 36" B | Hai Phong, Vietnam > Los Angeles, Cal | MEDUABJ83534 | importkey |
+| 23 | WEAK | 18 | 30 | 2026-10-25 | BIGFUN LEISURE TOYS SPORTS VIETNA | No Record | BOP COMBO SHIPPER LOAD AND COUNT | Hai Phong, Vietnam > Los Angeles, Cal | HDMUHANM34593100 | importkey |
 | 8 | WEAK | 22 | 3 | 2018-01-22 | MACRO GIANT ENTERPRISES CO LTD | DYNAMICS GLOBAL INC | MG 27" PU T-BALL SET WITH 5 BALLS MG PITCHING TARGET MG 6" S | Kao Hsiung, China > Los Angeles, Cal | HDMUKACA0558809 | importkey |
 | 0 | WEAK | 0 | 0 | 2016-01-06 | UNION PLASTIC PRODUCTS | AGIO GROUP INC | PLASTIC CONTAINER | Ning Bo, China > Oakland, Califor | UASUCNNBO813450 | importkey |
 | 0 | WEAK | 0 | 0 | 2016-08-09 | LEE CHYUN ENTERPRISE CO LTD | PLAYWELL ENTERPRISES LTD | E.V.A FOAM PRODUCTS | Kao Hsiung, China > Tacoma, Washingt | HLCUTPE160704820 | importkey |
@@ -111,7 +116,7 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2022-04-21 | SHAPE ROBOTICS A S | PITSCO INC | FABLE EXPLORE | Bremerhaven, Feder > Norfolk, Virgini | MEDUD3502454 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-06-05 | MAINWIN CO LTD | STARK SUPPLY LLC | INFLATABLE ARMRING WITH FOAM | Yantian, China > Los Angeles, Cal | HLCUSZX2205CXPB1 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-06-14 | HONGDA HARDWARE CO LIMITED | STUDICA LIMITED | U-CHANNELFLAT BRACKETSMOUNTING PLATESBUSHI NGS,BEARINGS,COUP | Yantian, China > Tacoma, Washingt | ONEYSZPCE2437600 | importkey |
-| 0 | WEAK | 0 | 0 | 2022-07-06 | YUAN CHI RUBBER SPORTING GOODS | No Record | SPORTING GOODS BASKETBALL | Amoy, China > Savannah, Georgi | ZIMUXIA8265929 | importkey |
+| 0 | WEAK | 11 | 0 | 2022-07-06 | YUAN CHI RUBBER SPORTING GOODS | No Record | SPORTING GOODS BASKETBALL | Amoy, China > Savannah, Georgi | ZIMUXIA8265929 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-07-29 | JIN SHEU ENTERPRISE CO LTD | OUTRIGHT GAMES LLC | PVC WRISTBAND | Yantian, China > New York/Newark  | ZIMUHKG83360377 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-08-03 | GREAT BALL CO LTD | GREAT BALL CO LTD | EVA PUZZLE MAT 17 CTNS (1 PLT) HS CODE: 9503.00 | Chi Lung, China > Los Angeles, Cal | HLCUTPE220682319 | importkey |
 | 0 | WEAK | 0 | 0 | 2022-08-27 | TAILLOON BALLOONS CO LTD | RHODE ISLAND NOVELTY | RUBBER BALLOONS RUBBER BALLOONS . CODE 9503.00.93.90-3 THE S | Kao Hsiung, China > New York/Newark  | EGLV002200141225 | importkey |
@@ -205,11 +210,6 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2024-10-12 | HONGKONG GUDY ELECTRONICS LIMITED | STUDICA INC | S.T.C.CHARGERSHS CODE: 850440 | Yantian, China > New York/Newark  | EGLV149406768502 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-10-16 | SHANDONG SANMING INTERNATIONAL MAC | BSN SPORTS INC | 1026610 VOLLEYBALL BASE FOR ST240PCS1033540 S TBMNSTD 24' BA | Ching Tao, China > Los Angeles, Cal | HLCUTA12408DTXQ4 | importkey |
 | 0 | WEAK | 0 | 0 | 2024-10-25 | WEIHAI RUITAI IMPORT AND EXPORT TR | SHANDONG | SOFA | Shanghai, China > Long Beach, Cali | SJHHSLSUAW00398 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-10-25 | NINGBO PIDEGREE RUBBER PLASTIC IN | GOPHER SPORT | YOGA MAT HTS: 401691 | Ning Bo, China > Seattle, Washing | COSU6397180250 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-10-28 | KESAI CO LTD | DBA KIEBA | MASSAGE BALL HS CODE:9506690000 THIS | Yantian, China > Long Beach, Cali | COSU6397522924 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-10-30 | GUANGZHOU ISSYZONE TECHNOLOGY CO L | ANE GLOBAL LOGISTICS | BAGUETTE PAN/CAR SEAT GAP FILLER ORGANIZER | Shanghai, China > Long Beach, Cali | COSU6397923000 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-11-01 | SHENZHEN TMK POWER INDUSTRIES LTD | STUDICA INC | BATTERY | Hong Kong, Hong Ko > New York/Newark  | COSU6391715862 | importkey |
-| 0 | WEAK | 0 | 0 | 2024-11-03 | SHANDONG SANMING INTERNATIONAL MAC | BSN SPORTS INC | SPORTING GOODS | Ching Tao, China > Long Beach, Cali | MEDUQW768293 | importkey |
 
 ## Cause of each score (top 25 records)
 
@@ -279,6 +279,48 @@ A high score is a correlation. It is not a proof.
 - GP +18: description contains 'ball'
 - GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
 - Source: <https://importkey.com/i/macro-giant-enterprises>
+
+### 38 POSSIBLE: 2026-11-18 SPORTING KING CO LTD / 1,331 CARTONS SPORTING GOOD .
+- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
+- AM +14: origin port kao hsiung
+- AM +3: US port tacoma
+- AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
+- Source: <https://importkey.com/i/sporting-king-co-ltd>
+
+### 36 POSSIBLE: 2026-11-17 BUILD RAY ENTERPRISE CO LTD / XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . .
+- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
+- AM +14: origin port kao hsiung
+- AM +8: US port los angeles
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
+- Source: <https://importkey.com/i/build-ray-enterprise-co-ltd>
+
+### 29 WEAK: 2026-07-14 BUILD RAY ENTERPRISE CO LTD / FREE STANDING BALLET BAR MULTI-FUNCTIONAL EXERCISE BAR FREE STANDING D
+- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
+- AM +8: origin port taibei
+- GP +20: arrival date is in the 2027-season window
+- GP +18: description contains 'ball'
+- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
+- Source: <https://importkey.com/i/build-ray-enterprise-co-ltd>
+
+### 27 WEAK: 2026-11-29 BIGFUN LEISURE TOYS SPORTS VIETNA / PLASTIC CHILDRENS TOYS : -SPIDEY 36" BOP COMB O -BLUEY 36" BOP COMBO -
+- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
+- AM +8: US port los angeles
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- GP +12: description contains 'toy'
+- Source: <https://importkey.com/i/bigfun-leisure-toys-sports-vietna>
+
+### 23 WEAK: 2026-10-25 BIGFUN LEISURE TOYS SPORTS VIETNA / BOP COMBO SHIPPER LOAD AND COUNT
+- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
+- AM +8: US port los angeles
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/bigfun-leisure-toys-sports-vietna>
 
 ### 8 WEAK: 2018-01-22 MACRO GIANT ENTERPRISES CO LTD / MG 27" PU T-BALL SET WITH 5 BALLS MG PITCHING TARGET MG 6" SOCCER (SET
 - AM -45: the record names a different buyer (DYNAMICS GLOBAL INC)
@@ -386,43 +428,4 @@ A high score is a correlation. It is not a proof.
 - AM +8: US port long beach
 - GP -60: arrival date is outside the 2027-season window
 - Source: <https://importkey.com/i/dynamics-global-inc>
-
-### 0 WEAK: 2017-12-30 NANTONG KEAI INTERNATIONAL TRADING / GIRL'S TOPSGIRL'S DRESS
-- AM -45: the record names a different buyer (DYNAMICS GLOBAL INC)
-- AM +3: origin port shanghai
-- AM +8: US port long beach
-- GP -60: arrival date is outside the 2027-season window
-- Source: <https://importkey.com/i/dynamics-global-inc>
-
-### 0 WEAK: 2018-01-24 NANTONG KEAI INTERNATIONAL TRADING / GIRL'S JUMPSUITGIRL'S TOPSGIRL'S DRESS
-- AM -45: the record names a different buyer (DYNAMICS GLOBAL INC)
-- AM +3: origin port shanghai
-- AM +8: US port long beach
-- GP -60: arrival date is outside the 2027-season window
-- Source: <https://importkey.com/i/dynamics-global-inc>
-
-### 0 WEAK: 2018-01-31 NANTONG KEAI INTERNATIONAL TRADING / 95%RAYON 5%SPANDEX GIRL'S TOPS100%POLYESTER GIRL'S DRESS100%POLYESTER 
-- AM -45: the record names a different buyer (DYNAMICS GLOBAL INC)
-- AM +3: origin port shanghai
-- AM +8: US port long beach
-- GP -60: arrival date is outside the 2027-season window
-- Source: <https://importkey.com/i/dynamics-global-inc>
-
-### 0 WEAK: 2018-02-06 LEE CHYUN ENTERPRISE CO LTD / FOAM PLAYMAT
-- AM -45: the record names a different buyer (PREMIUM JOY)
-- AM +14: origin port kao hsiung
-- AM +8: US port los angeles
-- GP -60: arrival date is outside the 2027-season window
-- GP +20: description contains 'foam'
-- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
-- Source: <https://importkey.com/i/lee-chyun-enterprise-co-ltd>
-
-### 0 WEAK: 2018-07-01 YIXING GREAT PLASTIC PRODUCT CO LTD / PVC SOCCER BALL
-- AM -45: the record names a different buyer (ACACIA SPORTS INC)
-- AM +3: origin port shanghai
-- AM +8: US port los angeles
-- GP -60: arrival date is outside the 2027-season window
-- GP +18: description contains 'ball'
-- GP +12: description contains 'pvc'
-- Source: <https://importkey.com/i/yixing-great-plastic-product-co-ltd>
 
