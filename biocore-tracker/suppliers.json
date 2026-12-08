@@ -1054,6 +1054,601 @@
    "role": "maker",
    "products": "PVC balls, PU foam balls",
    "importkey_slug": "yixing-great-plastic-product-co-ltd"
+  },
+  {
+   "name": "MING GHIANG ENTERPRISES CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "PU foam stress balls, sports balls, PU dice, flying discs, T-balls, yo-yo balls, keychains"
+  },
+  {
+   "name": "E BESLER AND CO",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Unknown; receives Kyvas shipments (ribbon, shrink bags, leaf items, hidden)",
+   "importkey_slug": "e-besler-and-co"
+  },
+  {
+   "name": "WUXI XINFDA INTERNATIONAL CORP",
+   "country": "China",
+   "role": "maker",
+   "products": "PVC balls, PU stress balls shaped as footballs, baseballs etc., volleyballs, pickleball sets",
+   "importkey_slug": "wuxi-xinfda-international-corp"
+  },
+  {
+   "name": "PEAKLIE CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Fitness goods: foam rollers, wall balls, weights",
+   "importkey_slug": "peaklie-co-ltd"
+  },
+  {
+   "name": "FOXSPORT CORP",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Playground/dodgeballs, PG soft balls, activity items",
+   "importkey_slug": "foxsport-corp"
+  },
+  {
+   "name": "ALLPLAY INC",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Squishy stress balls, dual massage (spiky) balls, finger exercisers",
+   "importkey_slug": "allplay-inc"
+  },
+  {
+   "name": "PU MASTER FACTORY LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "PU foam stress shapes, soft foam blocks",
+   "importkey_slug": "pu-master-factory-ltd"
+  },
+  {
+   "name": "SHANTOU LEKO KIDS SPORTS PRODUCTS",
+   "country": "China",
+   "role": "maker",
+   "products": "PU foam products, PU stress balls, PU baseballs"
+  },
+  {
+   "name": "SHENZHEN MINGLI TOY MAKING CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Foam 'Anti-Stress Rugby Ball' (football/oval shape), stress toys; ASTM F963 certified"
+  },
+  {
+   "name": "NINGBO HANGZHOU BAY BEST CENTURY CRAFTS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "PU rugby-shaped stress balls, PU squishy toys, TPR massage balls",
+   "importkey_slug": "ningbo-hangzhou-bay-best-century-cr"
+  },
+  {
+   "name": "NINGBO WONDERFUL PLASTIC INDUSTRY AND TRADE CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "PVC inflatables: beach balls, swim rings, pool floats",
+   "importkey_slug": "ningbo-wonderful-plastic-industry-a"
+  },
+  {
+   "name": "NINGBO WINJOY INTERNATIONAL TRADING",
+   "country": "China",
+   "role": "trading_company",
+   "products": "Bean bag sets, ladderball, ring toss",
+   "importkey_slug": "ningbo-winjoy-international-tradin"
+  },
+  {
+   "name": "OCHUA INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "School PE and soccer training equipment",
+   "importkey_slug": "ochua-industrial-co-ltd"
+  },
+  {
+   "name": "QUANZHOU WEFOAM TRADING CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "EVA/PE foam goods (kneeling pads, foam rolls)",
+   "importkey_slug": "quanzhou-wefoam-trading-co-ltd"
+  },
+  {
+   "name": "LA FANTAISIE INTERNATIONAL CORP",
+   "country": "Taiwan/China",
+   "role": "maker",
+   "products": "EVA foam products (ODM/OEM)",
+   "importkey_slug": "la-fantaisie-international-corp"
+  },
+  {
+   "name": "COG SOFT PRODUCTS AB",
+   "country": "Sweden",
+   "role": "maker",
+   "products": "Coated foam balls (Rhino Skin / soft foam 6.3 in sets)",
+   "importkey_slug": "cog-soft-products-ab"
+  },
+  {
+   "name": "TRI HANDLING LTD",
+   "country": "China",
+   "role": "trading_company",
+   "products": "Soft foam rollers, therapy/massage balls",
+   "importkey_slug": "tri-handling-ltd"
+  },
+  {
+   "name": "KESAI CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Massage balls, lacrosse balls",
+   "importkey_slug": "kesai-co-ltd"
+  },
+  {
+   "name": "HUIZHOU YIKAI RUBBER TECHNOLOGY CO",
+   "country": "China",
+   "role": "maker",
+   "products": "TPR stress toys, TPU balls"
+  },
+  {
+   "name": "WEIJUN TOY CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Plastic surprise eggs / capsules (nesting hollow shells)"
+  },
+  {
+   "name": "BESTZONE INDUSTRY SHANGHAI CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Easter eggs, capsule toys, plastic balls, vending machines",
+   "importkey_slug": "bestzone-industry-shanghai-co-ltd"
+  },
+  {
+   "name": "FOR INSPIRATION AND RECOGNITION OF SCIENCE AND TECHNOLOGY (FIRST)",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Field management system, kickoff kit items",
+   "importkey_slug": "for-inspiration-and-recognition-of"
+  },
+  {
+   "name": "SHANGHAI JIAXI INTERNATION IMP EXP CO LTD",
+   "country": "China",
+   "role": "trading_company",
+   "products": "FRC field management system",
+   "importkey_slug": "shanghai-jiaxi-internation-imp-exp"
+  },
+  {
+   "name": "TAIZHOU HUANGYAN HUAYU TOY CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Plastic toys, table games",
+   "importkey_slug": "taizhou-huangyan-huayu-toy-co-ltd"
+  },
+  {
+   "name": "YIWU JITENG TOYS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "TPR squeeze/textured sensory balls, plastic toys",
+   "importkey_slug": "yiwu-jiteng-toys-co-ltd"
+  },
+  {
+   "name": "INTERNATIONAL FREIGHT SERVICES (TAIWAN INC)",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "Taiwan origin NVOCC / consolidator (house bills IFS...; own SCAC CXNC). It is ASF Global's Taiwan origin agent.",
+   "importkey_slug": "international-freight-services"
+  },
+  {
+   "name": "INTERNATIONAL FREIGHT SERVICES TAIW",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "Second customs spelling of IFS Taiwan (same address)",
+   "importkey_slug": "international-freight-services-taiw"
+  },
+  {
+   "name": "ASF ASIA SHANGHAI LIMITED",
+   "country": "China",
+   "role": "forwarder",
+   "products": "ASF Asia origin office",
+   "importkey_slug": "asf-asia-shanghai-limited"
+  },
+  {
+   "name": "ASF ASIA SHANGHAI LIMITED SHENZHEN",
+   "country": "China",
+   "role": "forwarder",
+   "products": "ASF Asia Shenzhen branch",
+   "importkey_slug": "asf-asia-shanghai-limited-shenzhen"
+  },
+  {
+   "name": "ASF ASIA SHANGHAI LIMITED NINGBO",
+   "country": "China",
+   "role": "forwarder",
+   "products": "ASF Asia Ningbo branch",
+   "importkey_slug": "asf-asia-shanghai-limited-ningbo"
+  },
+  {
+   "name": "ASF GLOBAL VIETNAM COMPANY LIMITED",
+   "country": "Vietnam",
+   "role": "forwarder",
+   "products": "ASF Vietnam office",
+   "importkey_slug": "asf-global-vietnam-company-limited"
+  },
+  {
+   "name": "ASF ASIA LIMITED",
+   "country": "Hong Kong",
+   "role": "forwarder",
+   "products": "former ASF HK office",
+   "importkey_slug": "asf-asia-limited"
+  },
+  {
+   "name": "ASF GLOBAL",
+   "country": "USA",
+   "role": "forwarder",
+   "products": "ASF spelling variant",
+   "importkey_slug": "asf-global"
+  },
+  {
+   "name": "ASF GLOBAL LOGISTICS",
+   "country": "USA",
+   "role": "forwarder",
+   "products": "ASF spelling variant",
+   "importkey_slug": "asf-global-logistics"
+  },
+  {
+   "name": "ASF LOGISTICS INC",
+   "country": "USA",
+   "role": "forwarder",
+   "products": "ASF sister company / customs broker",
+   "importkey_slug": "asf-logistics-inc"
+  },
+  {
+   "name": "SEVEN SHIELD LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "FRC robot parts sourcing agent in Kaohsiung",
+   "importkey_slug": "seven-shield-ltd"
+  },
+  {
+   "name": "ANE GLOBAL LOGISTICS",
+   "country": "USA",
+   "role": "forwarder",
+   "products": "forwarder",
+   "importkey_slug": "ane-global-logistics"
+  },
+  {
+   "name": "HANGZHOU WELL TRANS SUPPLY CHAIN MA",
+   "country": "China",
+   "role": "forwarder",
+   "products": "e-commerce forwarder",
+   "importkey_slug": "hangzhou-well-trans-supply-chain-ma"
+  },
+  {
+   "name": "ANDY MARK INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "AndyMark alternate spelling",
+   "importkey_slug": "andy-mark-inc"
+  },
+  {
+   "name": "COSMIC EXPRESS CORP",
+   "country": "USA",
+   "role": "forwarder",
+   "products": "LA NVOCC; IFS's main US partner (SCAC CXNC)",
+   "importkey_slug": "cosmic-express-corp"
+  },
+  {
+   "name": "SPORTING KING CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "sporting goods / balls / accessories",
+   "importkey_slug": "sporting-king-co-ltd"
+  },
+  {
+   "name": "FORMOSA TRANSPORTATION CO LTD KAO",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "Kaohsiung forwarder (SCAC FTCA)",
+   "importkey_slug": "formosa-transportation-co-ltdkao"
+  },
+  {
+   "name": "CATHAY CONSOLIDATED LTD",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "Taiwan consolidator",
+   "importkey_slug": "cathay-consolidated-ltd"
+  },
+  {
+   "name": "TOPOCEAN CONSOLIDATION SVC TWN LT",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "Taiwan consolidator to LA",
+   "importkey_slug": "topocean-consolidation-svc-twn-lt"
+  },
+  {
+   "name": "SPEEDMARK CONSOLIDATION SERVICE LT",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "Taiwan consolidator",
+   "importkey_slug": "speedmark-consolidation-service-lt"
+  },
+  {
+   "name": "PROTRANS INTL LOGISTICS CO LTD",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "forwarder",
+   "importkey_slug": "protrans-intl-logistics-co-ltd"
+  },
+  {
+   "name": "COSMIC LOGISTICS CORPORATION",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "forwarder",
+   "importkey_slug": "cosmic-logistics-corporation"
+  },
+  {
+   "name": "SHEE LINE CO LTD",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "cord maker/shipper",
+   "importkey_slug": "shee-line-co-ltd"
+  },
+  {
+   "name": "PANDA LOGISTICS CO LTD KAO",
+   "country": "Taiwan",
+   "role": "forwarder",
+   "products": "Kaohsiung forwarder",
+   "importkey_slug": "panda-logistics-co-ltdkao"
+  },
+  {
+   "name": "ZHEJIANG SUNRISE HIGH TECH NEW MATERIAL CO LTD (customs: ZHEJIANG SUNRISE HIGH TECH NEW MATE)",
+   "country": "China (Cixi, Ningbo)",
+   "role": "maker",
+   "products": "PU antistress (PU foam stress) items, custom promotional PU foam shapes",
+   "importkey_slug": "zhejiang-sunrise-high-tech-new-mate"
+  },
+  {
+   "name": "NINGBO LUCKY CRAFT CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "PU stress balls, promotional items",
+   "importkey_slug": "ningbo-lucky-craft-co-ltd"
+  },
+  {
+   "name": "ZHANGZHOU ENYANG PREMIUM CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Polyurethane stress relievers (custom PU foam shapes)",
+   "importkey_slug": "zhangzhou-enyang-premium-co-ltd"
+  },
+  {
+   "name": "ARIEL PREMIUM SUPPLY INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Promotional products incl. PU stress relievers, light-up balls",
+   "importkey_slug": "ariel-premium-supply-inc"
+  },
+  {
+   "name": "BRODER BROS LLC DBA PRIMELINE (S S ACTIVEWEAR DBA PRIME LINE)",
+   "country": "USA",
+   "role": "distributor",
+   "products": "Promotional products incl. PU stress balls",
+   "importkey_slug": "broder-bros-llc-dba-primeline"
+  },
+  {
+   "name": "HIT PROMOTIONAL PRODUCTS INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Promotional products",
+   "importkey_slug": "hit-promotional-products-inc"
+  },
+  {
+   "name": "NINGBO GECEN PROMOTION GIFT CO LTD",
+   "country": "China",
+   "role": "trading_company",
+   "products": "Push-pop balls/fidgets, keychains, promo gifts",
+   "importkey_slug": "ningbo-gecen-promotion-gift-co"
+  },
+  {
+   "name": "LEADER PREMIUMS LIMITED",
+   "country": "China",
+   "role": "trading_company",
+   "products": "Light-up balls, bags, promo items",
+   "importkey_slug": "leader-premiums-limited"
+  },
+  {
+   "name": "GUANGZHOU RESOURCEFUL PROMOTION CO",
+   "country": "China",
+   "role": "trading_company",
+   "products": "Stress ball keychains, promo goods",
+   "importkey_slug": "guangzhou-resourceful-promotion-co"
+  },
+  {
+   "name": "BALL BOUNCE AND SPORT INC (Hedstrom, One Hedstrom Drive, Ashland OH)",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "PVC/rubber playground balls, foam balls, outdoor toys",
+   "importkey_slug": "ball-bounce-and-sport-inc"
+  },
+  {
+   "name": "WUJIANG CHUANGYUAN TOYS CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "PVC playground balls (shipped deflated in bulk), BOSU domes, pumps",
+   "importkey_slug": "wujiang-chuangyuan-toys-co-ltd"
+  },
+  {
+   "name": "NINGBO TIANLIN PLASTIC CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Plastic bats/balls, flying discs, table tennis goods, PVC racks",
+   "importkey_slug": "ningbo-tianlin-plastic-co-ltd"
+  },
+  {
+   "name": "BIGFUN LEISURE TOYS SPORTS VIETNAM (customs: BIGFUN LEISURE TOYS SPORTS VIETNA)",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Inflatable bop bags, kites, children's sporting toys",
+   "importkey_slug": "bigfun-leisure-toys-sports-vietna"
+  },
+  {
+   "name": "VEGA BALLS MANUFACTURING CO LTD",
+   "country": "Thailand (also ships from Vietnam)",
+   "role": "maker",
+   "products": "Rubber/composite basketballs and sport balls (Wilson OEM)",
+   "importkey_slug": "vega-balls-manufacturing-co-ltd"
+  },
+  {
+   "name": "SIAM BALL SPORT FACTORY CO LTD",
+   "country": "Thailand",
+   "role": "maker",
+   "products": "Rubber volleyballs, soccer balls, basketballs, tetherballs",
+   "importkey_slug": "siam-ball-sport-factory-co-ltd"
+  },
+  {
+   "name": "ALFA SPORT CO LTD",
+   "country": "Thailand",
+   "role": "maker",
+   "products": "Hollow rubber sport balls (60 mm), custom-logo balls",
+   "importkey_slug": "alfa-sport-co-ltd"
+  },
+  {
+   "name": "UNIVERSAL SPORTING GOODS THAI",
+   "country": "Thailand/Vietnam",
+   "role": "maker",
+   "products": "Rubber basketballs, rubber American footballs",
+   "importkey_slug": "universal-sporting-goods-thai"
+  },
+  {
+   "name": "ENI JR286 INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Imports of balls, yoga mats/blocks from Vietnam/Thailand/Taiwan",
+   "importkey_slug": "eni-jr286-inc"
+  },
+  {
+   "name": "CHANG WONG INDUSTRIAL CO LTD",
+   "country": "Taiwan",
+   "role": "maker",
+   "products": "Yoga mats, yoga blocks (EVA/foam)",
+   "importkey_slug": "chang-wong-industrial-co-ltd"
+  },
+  {
+   "name": "YEGIN INDUSTRY VIETNAM CO LTD",
+   "country": "Vietnam",
+   "role": "maker",
+   "products": "Volleyballs, soccer balls, basketballs, footballs (Mikasa, Mizuno OEM)",
+   "importkey_slug": "yegin-industry-vietnam-co-ltd"
+  },
+  {
+   "name": "MOLTEN U S A INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Athletic sport balls (volleyballs, basketballs)",
+   "importkey_slug": "molten-u-s-a-inc"
+  },
+  {
+   "name": "MOLTEN THAILAND CO LTD",
+   "country": "Thailand",
+   "role": "maker",
+   "products": "Athletic sport balls",
+   "importkey_slug": "molten-thailand-co-ltd"
+  },
+  {
+   "name": "ASIA REGENT CORPORATION",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Sporting goods, exercise equipment, massage lacrosse balls, hand grips",
+   "importkey_slug": "asia-regent-corporation"
+  },
+  {
+   "name": "TSO I SPORTS TRADING CO LTD",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Volleyball/basketball strategy boards, ball carts, pressure gauges",
+   "importkey_slug": "tso-i-sports-trading-co-ltd"
+  },
+  {
+   "name": "ANN BIN PRODUCTS INC",
+   "country": "Taiwan",
+   "role": "trading_company",
+   "products": "Ball carts, hand pumps, line-judge flags (Mikasa)",
+   "importkey_slug": "ann-bin-products-inc"
+  },
+  {
+   "name": "MIKASA USA INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Volleyballs, sport balls",
+   "importkey_slug": "mikasa-usa-inc"
+  },
+  {
+   "name": "FRANKLIN SPORTS INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Sports balls incl. foam balls (Lucky Bell, Xiamen Zaifeng), ball sets",
+   "importkey_slug": "franklin-sports-inc"
+  },
+  {
+   "name": "SCHYLLING INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "NeeDoh squishy balls (TPR), novelty toys",
+   "importkey_slug": "schylling-inc"
+  },
+  {
+   "name": "INTEX RECREATION CORP",
+   "country": "USA (factories China)",
+   "role": "us_importer",
+   "products": "Inflatables, pools, floats",
+   "importkey_slug": "intex-recreation-corp"
+  },
+  {
+   "name": "FORWARD SPORTS PVT LTD",
+   "country": "Pakistan",
+   "role": "maker",
+   "products": "Thermo-bonded soccer balls (Adidas)",
+   "importkey_slug": "forward-sports-pvt-ltd"
+  },
+  {
+   "name": "INNOVATION FIRST INTERNATIONAL INC (VEX Robotics)",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Robotics kits and VEX game elements (made in China/HK)",
+   "importkey_slug": "innovation-first-international-inc"
+  },
+  {
+   "name": "PITSCO INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "STEM/robotics education (FTC partner historically)",
+   "importkey_slug": "pitsco-inc"
+  },
+  {
+   "name": "DONGGUAN HUIHENG PLASTIC PRODUCT CO",
+   "country": "China",
+   "role": "maker",
+   "products": "Squeeze poppers (foam-ball shooters), plastic toys",
+   "importkey_slug": "dongguan-huiheng-plastic-product-co"
+  },
+  {
+   "name": "KID GALAXY INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "Plastic and soft toys",
+   "importkey_slug": "kid-galaxy-inc"
+  },
+  {
+   "name": "CHANGZHOU BOER PLASTIC CO LTD",
+   "country": "China",
+   "role": "maker",
+   "products": "Inflatable animal hoppers, slam balls",
+   "importkey_slug": "changzhou-boer-plastic-co-ltd"
+  },
+  {
+   "name": "XIAMEN QYH-PROMO TRADE CO LTD",
+   "country": "China",
+   "role": "trading_company",
+   "products": "Custom PU foam stress balls (e.g. 20 cm round)"
+  },
+  {
+   "name": "CHIAO FU ENTERPRISES CO LTD",
+   "country": "Taiwan (plants in mainland China)",
+   "role": "maker",
+   "products": "PU foam"
   }
  ]
 }
