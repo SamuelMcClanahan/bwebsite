@@ -47,12 +47,36 @@
   "ts": "2026-12-08T20:06:42Z",
   "url": "https://andymark.com/sitemap.xml"
  },
+ "cd_new_topics": {
+  "manual_steps": "",
+  "name": "Chief Delphi: new topics and Rumor Mill",
+  "note": "60 new topics",
+  "status": "ok",
+  "ts": "2026-12-08T20:18:52Z",
+  "url": ""
+ },
  "cd_search": {
   "manual_steps": "",
   "name": "Chief Delphi searches",
   "note": "130 new posts",
   "status": "ok",
   "ts": "2026-12-08T20:06:42Z",
+  "url": ""
+ },
+ "cd_topic_523670": {
+  "manual_steps": "",
+  "name": "Chief Delphi: Official Scorer role missing from 2027 volunteer roles",
+  "note": "10 new posts read, topic has 10",
+  "status": "ok",
+  "ts": "2026-12-08T20:18:52Z",
+  "url": ""
+ },
+ "cd_topic_526167": {
+  "manual_steps": "",
+  "name": "Chief Delphi: 2027 thread 526167",
+  "note": "75 new posts read, topic has 75",
+  "status": "ok",
+  "ts": "2026-12-08T20:18:52Z",
   "url": ""
  },
  "cd_topic_predictions": {
@@ -126,6 +150,22 @@
   "status": "ok",
   "ts": "2026-12-08T20:11:25Z",
   "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive"
+ },
+ "giga_robotics_mx": {
+  "manual_steps": "",
+  "name": "Giga Robotics (Mexico distributor) am-5901 listing",
+  "note": "76 lines",
+  "status": "ok",
+  "ts": "2026-12-08T20:18:52Z",
+  "url": "https://www.gigarobotics.mx/product-page/am-5901"
+ },
+ "importkey_companies": {
+  "manual_steps": "",
+  "name": "ImportKey: import records of AndyMark and its known suppliers",
+  "note": "12 company pages, 11 new shipment records, 0 page errors",
+  "status": "ok",
+  "ts": "2026-12-08T20:18:52Z",
+  "url": ""
  },
  "youtube_first_channel": {
   "manual_steps": "",

@@ -41,7 +41,14 @@
   "kit of parts": 4,
   "distributor": 6,
   "studica": 8,
-  "pre-order": 4
+  "pre-order": 4,
+  "tracking": 10,
+  "fedex": 8,
+  "box dimensions": 20,
+  "official scorer": 10,
+  "season specific box": 15,
+  "asf global": 25,
+  "roundball": 25
  },
  "sources": [
   {
@@ -123,12 +130,16 @@
    "base": "https://www.chiefdelphi.com",
    "queries": [
     "am-5901",
-    "BIOCORE scoring element",
-    "BIOCORE game piece",
-    "bill of lading",
+    "biocore scoring element",
+    "biocore shipped",
+    "biocore fedex tracking",
+    "package details scoring element",
+    "macrogiant",
+    "macro giant",
     "importyeti",
-    "MacroGiant",
-    "scoring element shipping",
+    "bill of lading",
+    "official scorer",
+    "season specific box",
     "game piece leak 2027"
    ]
   },
@@ -215,6 +226,183 @@
    "include_regex": "2026|2027|blast|\\[link\\]|biocore|kickoff|scoring",
    "weight": 4,
    "change_bonus": 15
+  },
+  {
+   "id": "importkey_companies",
+   "name": "ImportKey: import records of AndyMark and its known suppliers",
+   "type": "importkey",
+   "weight": 10,
+   "companies": [
+    {
+     "slug": "andymark-inc",
+     "role": "consignee",
+     "note": "AndyMark's own page. Its records stop at Feb 2026. A new record here means the name is public again."
+    },
+    {
+     "slug": "macro-giant-enterprises-co-ltd",
+     "role": "supplier",
+     "note": "Made the 2026 FUEL ball. A new shipment month here in 2026 is a strong signal."
+    },
+    {
+     "slug": "k-k-intelligent-technology-inc",
+     "role": "supplier",
+     "note": "Past AndyMark supplier in Taipei."
+    },
+    {
+     "slug": "hubei-dongmei-industry-co-ltd",
+     "role": "supplier",
+     "note": "Past supplier. AndyMark is its only listed US buyer."
+    },
+    {
+     "slug": "ningbo-gaosheng-mechanical-electri",
+     "role": "supplier",
+     "note": "Past supplier. AndyMark is its only listed US buyer."
+    },
+    {
+     "slug": "fu-sheng-optical-industry-co-ltd",
+     "role": "supplier",
+     "note": "Past supplier."
+    },
+    {
+     "slug": "rainbow-hardware-co-ltd",
+     "role": "supplier",
+     "note": "Past supplier."
+    },
+    {
+     "slug": "seven-shield-ltd",
+     "role": "supplier",
+     "note": "Past supplier."
+    },
+    {
+     "slug": "for-inspiration-recognition-of-science",
+     "role": "consignee",
+     "note": "FIRST as a buyer."
+    },
+    {
+     "slug": "for-inspiration-and-recognition-of",
+     "role": "consignee",
+     "note": "FIRST as a buyer (second spelling)."
+    },
+    {
+     "slug": "gopher-sport",
+     "role": "consignee",
+     "note": "Supplied the 2024 NOTE. A possible middle company."
+    },
+    {
+     "slug": "asf-global-llc",
+     "role": "forwarder",
+     "note": "Forwarder on the 2026 FUEL house bills."
+    }
+   ]
+  },
+  {
+   "id": "cd_topic_526167",
+   "name": "Chief Delphi: 2027 thread 526167",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 526167,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_523670",
+   "name": "Chief Delphi: Official Scorer role missing from 2027 volunteer roles",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 523670,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_524211",
+   "name": "Chief Delphi: 2027 thread 524211 (AndyMark staff weights)",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 524211,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_526118",
+   "name": "Chief Delphi: 2027 thread 526118",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 526118,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_523645",
+   "name": "Chief Delphi: FIRST Scoring Element Process Reflection",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 523645,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_526822",
+   "name": "Chief Delphi: 2027 thread 526822",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 526822,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_525009",
+   "name": "Chief Delphi: 2027 thread 525009",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 525009,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_526343",
+   "name": "Chief Delphi: 2027 thread 526343",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 526343,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_523601",
+   "name": "Chief Delphi: WCP vendor release thread",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 523601,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_topic_524510",
+   "name": "Chief Delphi: TTB vendor release thread",
+   "type": "discourse_topic",
+   "base": "https://www.chiefdelphi.com",
+   "topic_id": 524510,
+   "min_score": 14,
+   "max_posts_per_run": 300
+  },
+  {
+   "id": "cd_new_topics",
+   "name": "Chief Delphi: new topics and Rumor Mill",
+   "type": "discourse_latest",
+   "base": "https://www.chiefdelphi.com",
+   "paths": [
+    "/latest.json?order=created",
+    "/c/first/rumor-mill/21.json"
+   ]
+  },
+  {
+   "id": "giga_robotics_mx",
+   "name": "Giga Robotics (Mexico distributor) am-5901 listing",
+   "type": "page",
+   "url": "https://www.gigarobotics.mx/product-page/am-5901",
+   "include_regex": "am-5901|biocore|peso|weight|kg|\\[img\\]|MXN|\\$|dimension|descrip",
+   "weight": 10,
+   "change_bonus": 35
   }
  ]
 }

@@ -1,0 +1,76 @@
+[json-ld] {"@context":"https://schema.org/","@type":"Product","name":"BIOCORE™ FRC Scoring Element preventa","description":"El elemento de puntuación oficial para la temporada FIRST Robotics Competition 2026-27 BIOCORE™, fabricado exclusivamente por AndyMark. Es una pieza de manufactura personalizada con propiedades específicas para este reto — la única fuente oficial además del Kit of Parts que reciben los equipos en Kickoff. Ideal para entrenar desde el primer día con el elemento real de competencia.","image":[{"@type":"ImageObject","height":"1080","width":"1080","name":"am-5901 BIOCORE FRC","contentUrl":"https://static.wixstatic.com/media/b7b1a3_409117dc31c64c5e93f810c81a0c98eb~mv2.png/v1/fit/w_500,h_500,q_90/file.png","representativeOfPage":true,"thumbnail":{"@type":"ImageObject","height":"50","width":"50","name":"am-5901 BIOCORE FRC","contentUrl":"https://static.wixstatic.com/media/b7b1a3_409117dc31c64c5e93f810c81a0c98eb~mv2.png/v1/fit/w_50,h_50,q_90/file.png"}},{"@type":"ImageObject","height":"1080","width":"1080","name":"am-5901 BIOCORE FRC","contentUrl":"https://static.wixstatic.com/media/b7b1a3_7ba136e00ebc4d12804829d7bb60fdc2~mv2.png/v1/fit/w_500,h_500,q_90/file.png","representativeOfPage":true,"thumbnail":{"@type":"ImageObject","height":"50","width":"50","name":"am-5901 BIOCORE FRC","contentUrl":"https://static.wixstatic.com/media/b7b1a3_7ba136e00ebc4d12804829d7bb60fdc2~mv2.png/v1/fit/w_50,h_50,q_90/file.png"}}],"offers":{"@type":"Offer","url":"https://www.gigarobotics.mx/product-page/am-5901","priceCurrency":"MXN","price":"3100","availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"Giga Robotics","sameAs":"https://www.gigarobotics.mx"}}}
+BIOCORE™ FRC Scoring Element preventa | Giga Robotics
+[meta description] El elemento de puntuación oficial para la temporada FIRST Robotics Competition 2026-27 BIOCORE™, fabricado exclusivamente por AndyMark. Es una pieza de manufactura personalizada con propiedades específicas para este reto — la única fuente oficial además del Kit of Parts que reciben los equipos en Kickoff. Ideal para entrenar desde el primer día con el elemento real de competencia.
+[meta og:title] BIOCORE™ FRC Scoring Element preventa | Giga Robotics
+[meta og:description] El elemento de puntuación oficial para la temporada FIRST Robotics Competition 2026-27 BIOCORE™, fabricado exclusivamente por AndyMark. Es una pieza de manufactura personalizada con propiedades específicas para este reto — la única fuente oficial además del Kit of Parts que reciben los equipos en Kickoff. Ideal para entrenar desde el primer día con el elemento real de competencia.
+[meta og:url] https://www.gigarobotics.mx/product-page/am-5901
+[meta google-site-verification] i9cAZb6B4yv_q9FGC8z_VvqvHtV9M_-Wf-EXOFkGI4o
+[meta product:price:currency] MXN
+[meta twitter:title] BIOCORE™ FRC Scoring Element preventa | Giga Robotics
+[meta twitter:description] El elemento de puntuación oficial para la temporada FIRST Robotics Competition 2026-27 BIOCORE™, fabricado exclusivamente por AndyMark. Es una pieza de manufactura personalizada con propiedades específicas para este reto — la única fuente oficial además del Kit of Parts que reciben los equipos en Kickoff. Ideal para entrenar desde el primer día con el elemento real de competencia.
+[img] https://static.wixstatic.com/media/b7b1a3_4d1661367dd340fb8dc5e858e9416be7~mv2.png/v1/fill/w_167,h_73,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b7b1a3_4d1661367dd340fb8dc5e858e9416be7~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_409117dc31c64c5e93f810c81a0c98eb~mv2.png/v1/fill/w_54,h_54,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_409117dc31c64c5e93f810c81a0c98eb~mv2.png am-5901 BIOCORE FRC
+[img] data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs%3D
+[img] https://static.wixstatic.com/media/b7b1a3_409117dc31c64c5e93f810c81a0c98eb~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_409117dc31c64c5e93f810c81a0c98eb~mv2.png Miniatura: am-5901 BIOCORE FRC
+[img] https://static.wixstatic.com/media/b7b1a3_7ba136e00ebc4d12804829d7bb60fdc2~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_7ba136e00ebc4d12804829d7bb60fdc2~mv2.png Miniatura: am-5901 BIOCORE FRC
+El elemento de puntuación oficial para la temporada FIRST Robotics Competition 2026-27 BIOCORE™, fabricado exclusivamente por AndyMark. Es una pieza de manufactura personalizada con propiedades específicas para este reto — la única fuente oficial además del Kit of Parts que reciben los equipos en Kickoff. Ideal para entrenar desde el primer día con el elemento real de competencia.
+BIOCORE™ FRC Scoring Element preventa
+Desde $3,100.00Precio de oferta
+Descripción
+Este es un artículo de fabricación especial. Aunque puedan existir productos similares en el mercado, el elemento oficial de BIOCORE™ solo se consigue a través del Kit of Parts o de AndyMark y sus distribuidores autorizados como Giga Robotics.
+FIRST Robotics Competition (FRC) — Temporada 2026-27 BIOCORE™
+[img] https://static.wixstatic.com/media/b7b1a3_ac7ed98b8f19498b9f0a25e492954c97~mv2.png/v1/fill/w_64,h_64,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/entrega-rapida.png entrega-rapida.png
+[img] https://static.wixstatic.com/media/b7b1a3_c9034ecfcfcd4c7fb38e75a2004a8567~mv2.png/v1/fill/w_64,h_64,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/boleto.png boleto.png
+[img] https://static.wixstatic.com/media/b7b1a3_2c9f6fc78c714a3fb1b4ef6b6dc1c929~mv2.png/v1/fill/w_64,h_64,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/tarjeta-bancaria.png tarjeta-bancaria.png
+[img] https://static.wixstatic.com/media/b7b1a3_8cc4aba1672f496199e829e9af4635df~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_8cc4aba1672f496199e829e9af4635df~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_4bd90e8203e74d0f99f40d45eecfd5ab~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_4bd90e8203e74d0f99f40d45eecfd5ab~mv2.png
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_1770483f93cb496a8204869a9fb3d60c~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_1770483f93cb496a8204869a9fb3d60c~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_9d8bfbbe1bf2430eb02255dbf3412c9a~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_9d8bfbbe1bf2430eb02255dbf3412c9a~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_bbd720aa4466426ba61125ba4b68dfea~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_bbd720aa4466426ba61125ba4b68dfea~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_7046f6ff887a4a8f9d15ab3de8289b53~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_7046f6ff887a4a8f9d15ab3de8289b53~mv2.png
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_3292579e74cb483a86c01dc1e5e8f5ec~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_3292579e74cb483a86c01dc1e5e8f5ec~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_1ca920d5d6aa47658b3ac00a7f50ce02~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_1ca920d5d6aa47658b3ac00a7f50ce02~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_258eaeccc0d646deb7bf6e615a59d8dd~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_258eaeccc0d646deb7bf6e615a59d8dd~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_a5a38350640b46078533a944a5315062~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_a5a38350640b46078533a944a5315062~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_2a1df1895ef54195b54bf37e0acc1426~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_2a1df1895ef54195b54bf37e0acc1426~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_319d148b2b6c4d3ca85ab9d7676726a2~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_319d148b2b6c4d3ca85ab9d7676726a2~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_ee3dcaaa9c7d47d9a81c149c44f12a54~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_ee3dcaaa9c7d47d9a81c149c44f12a54~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_ff33564ce1134d8ea77f7955ede5cc5f~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_ff33564ce1134d8ea77f7955ede5cc5f~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_b43839e347c4474fa9fdf68162e3cb1b~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_b43839e347c4474fa9fdf68162e3cb1b~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_65e1a988991844b481bc0bfa3eab3b6e~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_65e1a988991844b481bc0bfa3eab3b6e~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_f727e02b97c240f0bc2d91d219f2e2d0~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_f727e02b97c240f0bc2d91d219f2e2d0~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_bffe26593f5a46f0af9e12ded3888b8c~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_bffe26593f5a46f0af9e12ded3888b8c~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_eca8bb936e0640dfae6ca75d1599cad6~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_eca8bb936e0640dfae6ca75d1599cad6~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_a7603c2083514df58987460f049da12a~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_a7603c2083514df58987460f049da12a~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_caf1d99b2e8d4927b23973e72e1cc8d7~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_caf1d99b2e8d4927b23973e72e1cc8d7~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_622bdcf9eb97438c932ed8e1a3f4e4db~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_622bdcf9eb97438c932ed8e1a3f4e4db~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_1a666d2814cf4fc9bc8687502fdd0d44~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_1a666d2814cf4fc9bc8687502fdd0d44~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_d3ca89f86032473d9693a9483858716f~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_d3ca89f86032473d9693a9483858716f~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_6653e8e9acbd4091a31e352456939da2~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_6653e8e9acbd4091a31e352456939da2~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_e915bc596dec4a29b5288732f44b3660~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_e915bc596dec4a29b5288732f44b3660~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_ea399e97bc3e4b9993ed2724b5f194f9~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_ea399e97bc3e4b9993ed2724b5f194f9~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_aed4192641c54c78a97661f6c667038a~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_aed4192641c54c78a97661f6c667038a~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_0408a0d0429d479f97f331cac47cc84e~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_0408a0d0429d479f97f331cac47cc84e~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_41ff81ff37394c118843ded4275be132~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_41ff81ff37394c118843ded4275be132~mv2.png
+Precio$0.00
+[img] https://static.wixstatic.com/media/b7b1a3_33c1ab0400e14c6e8b0e88988c02b7e0~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_33c1ab0400e14c6e8b0e88988c02b7e0~mv2.png
+[img] https://static.wixstatic.com/media/b7b1a3_10c5cb4849ab486998cb63ccfd2fd0f3~mv2.webp/v1/fill/w_126,h_126,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b7b1a3_10c5cb4849ab486998cb63ccfd2fd0f3~mv2.webp
+Precio$0.00
+[img] https://static.wixstatic.com/shapes/11062b_216d4f3d9fc341d68ae730e78538655c.svg Icono del programa de fidelización
+[img] https://static.wixstatic.com/media/b7b1a3_00d0dbdc42cb44d89d0dc60d4bf19f83~mv2.png/v1/fill/w_39,h_39,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b7b1a3_00d0dbdc42cb44d89d0dc60d4bf19f83~mv2.png correo
+[img] https://static.wixstatic.com/media/11062b_7268d2bd4cf9497b997234c7cb71f24b~mv2.png/v1/fill/w_39,h_39,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7268d2bd4cf9497b997234c7cb71f24b~mv2.png Whatsapp
+[img] https://static.wixstatic.com/media/11062b_ca1d837ce7194421b781ee7384061a8e~mv2.png/v1/fill/w_39,h_39,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_ca1d837ce7194421b781ee7384061a8e~mv2.png Instagram

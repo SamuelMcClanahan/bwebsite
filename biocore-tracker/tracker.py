@@ -367,6 +367,32 @@ def h_discourse_topic(src: dict, run: Run) -> None:
     run.set_health(src, "ok", f"{got} new posts read, topic has {d.get('posts_count')}")
 
 
+def h_discourse_latest(src: dict, run: Run) -> None:
+    """New topics on a Discourse forum (the newest-topics list and category lists)."""
+    base = src["base"].rstrip("/")
+    st = load_state(src["id"])
+    first = "seen" not in st
+    seen = set(st.get("seen", []))
+    n = 0
+    for path in src.get("paths", ["/latest.json?order=created"]):
+        r = fetch(base + path)
+        if r.blocked:
+            return run.set_health(src, "blocked", f"HTTP {r.status}")
+        if not r.ok:
+            continue
+        for t in json.loads(r.text).get("topic_list", {}).get("topics", []):
+            if t["id"] in seen:
+                continue
+            seen.add(t["id"])
+            n += 1
+            run.emit(src, "forum_topic", f"New topic: {t.get('title')} ({t.get('created_at', '')[:10]})",
+                     f"{base}/t/{t['id']}", t.get("excerpt") or "", baseline=first,
+                     bonus=int(src.get("topic_bonus", 0)))
+    st.update({"seen": sorted(seen)[-20000:], "last_ok": run.ts})
+    save_state(src["id"], st)
+    run.set_health(src, "ok", f"{n} new topics")
+
+
 def _feed_items(xml_text: str) -> list[dict]:
     items = []
     root = ET.fromstring(xml_text)
@@ -611,6 +637,85 @@ def h_file(src: dict, run: Run) -> None:
     run.set_health(src, "ok", f"{len(r.body)} bytes")
 
 
+def _importkey_parse(doc: str) -> tuple[list[dict], dict]:
+    """Shipment rows and the shipments-per-month chart of one ImportKey company page."""
+    rows = []
+    for li in re.findall(r'<li class="dwnnor">(.*?)</li>', doc, re.S):
+        cells = [strip_tags(c) for c in re.findall(r'<div class="dwncol ship[^"]*">(.*?)</div>', li, re.S)]
+        if len(cells) < 7 or not re.match(r"\d{4}-\d\d-\d\d", cells[0]):
+            continue
+        cells += [""] * (8 - len(cells))
+        rows.append({"arrival_date": cells[0], "shipper": cells[1], "consignee": cells[2],
+                     "description": cells[3], "origin_port": re.sub(r"^\d+\s+", "", cells[4]),
+                     "us_port": re.sub(r"^\d+\s+", "", cells[5]),
+                     "hs_code": "" if "unavailable" in cells[6].lower() else cells[6], "bol": cells[7]})
+    chart = {}
+    lab = re.search(r"labels\s*:\s*\[([^\]]*)\]", doc)
+    dat = re.search(r"data\s*:\s*\[([^\]]*)\]", doc)
+    if lab and dat:
+        labels = re.findall(r"'([^']+)'", lab.group(1))
+        vals = [v.strip() for v in dat.group(1).split(",") if v.strip()]
+        chart = dict(zip(labels, vals))
+    return rows, chart
+
+
+def h_importkey(src: dict, run: Run) -> None:
+    """Public company pages of importkey.com (US import records, about 1 week behind).
+    Each page shows the newest shipments of one company and its shipments per month.
+    New shipments go into data/shipments.jsonl and get a correlation score."""
+    import correlate
+    prof = correlate.load_profile()
+    st = load_state(src["id"])
+    first_run = "companies" not in st
+    comp_state = st.get("companies", {})
+    n_new = n_err = 0
+    DATA.mkdir(exist_ok=True)
+    for c in src["companies"]:
+        slug, role = c["slug"], c.get("role", "supplier")
+        url = f"https://importkey.com/i/{slug}"
+        r = fetch(url)
+        if r.blocked:
+            return run.set_health(src, "blocked", f"HTTP {r.status} on {slug}")
+        if not r.ok:
+            n_err += 1
+            continue
+        rows, chart = _importkey_parse(r.text)
+        cs = comp_state.setdefault(slug, {"seen": [], "chart": {}})
+        first = first_run or not cs.get("init")
+        seen = set(cs["seen"])
+        for row in rows:
+            key = sha(f"{row['bol']}|{row['arrival_date']}|{row['description']}")
+            if key in seen:
+                continue
+            seen.add(key)
+            n_new += 1
+            rec = dict(row, source="importkey", source_url=url, page_role=role, first_seen=run.ts)
+            with (DATA / "shipments.jsonl").open("a") as f:
+                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            sc = correlate.score(rec, prof)
+            run.emit(src, "shipment",
+                     f"Import record ({role} page {slug}): {row['arrival_date']} {row['shipper']} -> "
+                     f"{row['consignee'] or '(hidden)'}: {row['description'][:80]}",
+                     url, f"route: {row['origin_port']} > {row['us_port']}\nBOL: {row['bol']}\n"
+                          f"correlation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
+                          f"game piece {sc['game_piece']}\n" + "\n".join(sc["why"][:8]),
+                     baseline=first, bonus=sc["combined"] if sc["in_window"] else 0)
+        old_chart = cs.get("chart", {})
+        if not first:
+            for label, val in chart.items():
+                if old_chart.get(label) != val:
+                    run.emit(src, "shipment_count",
+                             f"ImportKey {role} {slug}: shipments in {label} changed {old_chart.get(label, '0')} -> {val}",
+                             url, c.get("note", ""), bonus=35 if role == "supplier" else 45)
+        cs.update({"seen": sorted(seen), "chart": chart or old_chart, "init": True,
+                   "last_month": list(chart)[-1] if chart else cs.get("last_month", "")})
+    st.update({"companies": comp_state, "last_ok": run.ts})
+    save_state(src["id"], st)
+    correlate.write_report()
+    run.set_health(src, "ok" if not n_err else "error",
+                   f"{len(src['companies'])} company pages, {n_new} new shipment records, {n_err} page errors")
+
+
 def h_manual(src: dict, run: Run) -> None:
     """A source that a script may not read. It goes in the manual checklist."""
     run.set_health(src, "manual", src.get("why", "needs a person with a browser"))
@@ -619,7 +724,7 @@ def h_manual(src: dict, run: Run) -> None:
 HANDLERS = {
     "page": h_page, "discourse_search": h_discourse_search, "discourse_topic": h_discourse_topic,
     "feed": h_feed, "sitemap": h_sitemap, "json": h_json, "manual": h_manual,
-    "shopify_catalog": h_shopify_catalog, "file": h_file,
+    "shopify_catalog": h_shopify_catalog, "file": h_file, "importkey": h_importkey, "discourse_latest": h_discourse_latest,
 }
 
 

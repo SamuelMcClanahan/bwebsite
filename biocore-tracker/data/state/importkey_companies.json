@@ -1,0 +1,298 @@
+{
+ "companies": {
+  "andymark-inc": {
+   "chart": {
+    "Apr 2019": "1",
+    "Apr 2020": "2",
+    "Apr 2022": "3",
+    "Apr 2023": "4",
+    "Apr 2024": "2",
+    "Apr 2025": "1",
+    "Aug 2016": "1",
+    "Aug 2018": "1",
+    "Aug 2019": "1",
+    "Aug 2020": "3",
+    "Aug 2021": "9",
+    "Dec 2022": "8",
+    "Dec 2023": "10",
+    "Dec 2024": "1",
+    "Dec 2025": "2",
+    "Feb 2016": "2",
+    "Feb 2018": "1",
+    "Feb 2022": "3",
+    "Feb 2023": "1",
+    "Feb 2024": "3",
+    "Feb 2025": "1",
+    "Feb 2026": "2",
+    "Jan 2016": "1",
+    "Jan 2017": "3",
+    "Jan 2018": "2",
+    "Jan 2020": "2",
+    "Jan 2022": "4",
+    "Jan 2024": "2",
+    "Jan 2026": "4",
+    "Jul 2016": "1",
+    "Jul 2017": "3",
+    "Jul 2018": "1",
+    "Jul 2020": "1",
+    "Jul 2022": "2",
+    "Jul 2023": "3",
+    "Jul 2024": "7",
+    "Jun 2019": "6",
+    "Jun 2023": "1",
+    "Mar 2017": "2",
+    "Mar 2020": "2",
+    "Mar 2021": "2",
+    "Mar 2022": "1",
+    "Mar 2025": "1",
+    "May 2016": "5",
+    "May 2018": "6",
+    "May 2020": "7",
+    "May 2022": "1",
+    "May 2023": "1",
+    "Nov 2021": "9",
+    "Nov 2023": "2",
+    "Nov 2025": "6",
+    "Oct 2017": "3",
+    "Oct 2018": "4",
+    "Oct 2020": "3",
+    "Oct 2021": "4",
+    "Oct 2022": "4",
+    "Oct 2023": "1",
+    "Oct 2025": "3",
+    "Sep 2016": "3",
+    "Sep 2017": "6",
+    "Sep 2019": "5",
+    "Sep 2020": "1",
+    "Sep 2022": "8",
+    "Sep 2023": "2",
+    "Sep 2025": "1"
+   },
+   "init": true,
+   "last_month": "Feb 2026",
+   "seen": [
+    "32be385e61b99d5b",
+    "4841bef0507478e9",
+    "69889fec79770098",
+    "717f0b102258f2d3",
+    "df639fd11149a503"
+   ]
+  },
+  "asf-global-llc": {
+   "chart": {
+    "Apr 2026": "975",
+    "Aug 2026": "1213",
+    "Dec 2025": "1045",
+    "Dec 2026": "223",
+    "Feb 2026": "1234",
+    "Jan 2026": "1607",
+    "Jul 2026": "944",
+    "Jun 2026": "1061",
+    "Mar 2026": "1387",
+    "May 2026": "1097",
+    "Nov 2026": "925",
+    "Oct 2026": "1052",
+    "Sep 2026": "890"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "1d067284af922d7c",
+    "27964dbf1c482647",
+    "519a3553fce44dbc",
+    "5aa812a2ae27ba93",
+    "7d8b21a20efa557b"
+   ]
+  },
+  "for-inspiration-and-recognition-of": {
+   "chart": {
+    "Nov 2026": "1"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "bba6b2bbf4cf5fda"
+   ]
+  },
+  "for-inspiration-recognition-of-science": {
+   "chart": {},
+   "init": true,
+   "last_month": "",
+   "seen": []
+  },
+  "fu-sheng-optical-industry-co-ltd": {
+   "chart": {
+    "Apr 2026": "1",
+    "Aug 2026": "2",
+    "Feb 2026": "1",
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Sep 2026",
+   "seen": [
+    "442ec5c4093040d8",
+    "4930fe21cd74be8b",
+    "811232dab5c667d0",
+    "c4da3f7aebc2cabf",
+    "f4bd339ea3dd1c4f"
+   ]
+  },
+  "gopher-sport": {
+   "chart": {
+    "Apr 2026": "79",
+    "Aug 2026": "96",
+    "Dec 2025": "74",
+    "Feb 2026": "121",
+    "Jan 2026": "81",
+    "Jul 2026": "15",
+    "Jun 2026": "36",
+    "Mar 2026": "60",
+    "May 2026": "98",
+    "Nov 2025": "64",
+    "Oct 2025": "2",
+    "Oct 2026": "22",
+    "Sep 2026": "176"
+   },
+   "init": true,
+   "last_month": "Oct 2026",
+   "seen": [
+    "064d127b1c41168e",
+    "0c0b6189fa649ebc",
+    "49fc6c1b3e6b125e",
+    "5b71b4649e3ea10f",
+    "e07312e724e17fdd"
+   ]
+  },
+  "hubei-dongmei-industry-co-ltd": {
+   "chart": {
+    "Apr 2023": "2",
+    "Dec 2022": "3",
+    "Dec 2023": "4",
+    "Feb 2023": "1",
+    "Feb 2024": "1",
+    "Jul 2023": "1",
+    "Jul 2024": "6",
+    "Jun 2023": "1",
+    "Oct 2022": "2",
+    "Sep 2023": "2"
+   },
+   "init": true,
+   "last_month": "Jul 2024",
+   "seen": [
+    "14b7d589c0d7f383",
+    "1714299f385fb5d4",
+    "305706e4536c86b3",
+    "37b112c3cb9bd563",
+    "960846db52fab8f2"
+   ]
+  },
+  "k-k-intelligent-technology-inc": {
+   "chart": {
+    "Jun 2026": "1",
+    "Oct 2026": "1"
+   },
+   "init": true,
+   "last_month": "Oct 2026",
+   "seen": [
+    "0c7830a28067878b",
+    "e4f475fbd7c7be68"
+   ]
+  },
+  "macro-giant-enterprises-co-ltd": {
+   "chart": {
+    "Apr 2020": "1",
+    "Aug 2020": "1",
+    "Aug 2025": "1",
+    "Dec 2025": "2",
+    "Feb 2024": "2",
+    "Feb 2026": "2",
+    "Jan 2018": "1",
+    "Jan 2026": "4",
+    "Jul 2018": "1",
+    "Jul 2020": "1",
+    "Jul 2022": "2",
+    "May 2019": "2",
+    "Nov 2018": "1",
+    "Nov 2025": "2",
+    "Oct 2017": "1",
+    "Oct 2019": "1",
+    "Oct 2025": "2"
+   },
+   "init": true,
+   "last_month": "Feb 2026",
+   "seen": [
+    "32be385e61b99d5b",
+    "4841bef0507478e9",
+    "69889fec79770098",
+    "717f0b102258f2d3",
+    "df639fd11149a503"
+   ]
+  },
+  "ningbo-gaosheng-mechanical-electri": {
+   "chart": {
+    "Aug 2020": "2",
+    "Aug 2021": "4",
+    "Feb 2025": "1",
+    "Jan 2022": "4"
+   },
+   "init": true,
+   "last_month": "Feb 2025",
+   "seen": [
+    "0f1fb03319c2cdeb",
+    "3107ffce871ac4ec",
+    "aaac8b4cabbd50bf",
+    "ad340cbcfd08eb3b"
+   ]
+  },
+  "rainbow-hardware-co-ltd": {
+   "chart": {
+    "Apr 2025": "1",
+    "Apr 2026": "1",
+    "Aug 2025": "1",
+    "Dec 2022": "3",
+    "Feb 2025": "1",
+    "Jun 2024": "1",
+    "Jun 2025": "1",
+    "Mar 2023": "1",
+    "Mar 2024": "1",
+    "Mar 2026": "1",
+    "May 2026": "2",
+    "Nov 2023": "1",
+    "Nov 2025": "2",
+    "Oct 2023": "1",
+    "Sep 2022": "2",
+    "Sep 2023": "1",
+    "Sep 2024": "1"
+   },
+   "init": true,
+   "last_month": "May 2026",
+   "seen": [
+    "4859849c66d5d3e6",
+    "693849ff1b9e3a64",
+    "6f6a9ad2f4aeba8d",
+    "7681fb7e3f291da8",
+    "c6f7edeeefd676a7"
+   ]
+  },
+  "seven-shield-ltd": {
+   "chart": {
+    "Apr 2026": "1",
+    "Jan 2026": "2",
+    "Mar 2026": "2",
+    "Nov 2025": "1",
+    "Nov 2026": "1",
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "06f5449a5e40b708",
+    "0a8e8ba3b9fe2d9a",
+    "b50b9851dc614a5e",
+    "eca976d6ffd46b74",
+    "f1e552e91bb7e2c9"
+   ]
+  }
+ },
+ "last_ok": "2026-12-08T20:18:52Z"
+}
