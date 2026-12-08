@@ -43,7 +43,7 @@ HEALTH = DATA / "health.json"
 CONFIG = ROOT / "sources.json"
 
 # The tracker tells each site that it is a script. It does not pretend to be a browser.
-UA = "biocore-tracker/1.0 (automated hobby script; one poll per day)"
+UA = "biocore-tracker/1.0 (automated hobby script; two polls per day)"
 HOST_DELAY_S = 1.5          # minimum wait between two requests to one host
 BLOCK_MARKERS = (
     "just a moment...", "verifying your connection", "cf-mitigated",
