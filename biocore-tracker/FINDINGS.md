@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 21 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.21). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 22 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.22). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -939,6 +939,8 @@ This rule is the same for each candidate. It does not give the size of the piece
 | B: Taiwan ball, customs value $14.60 | $70 / ((2.6\text{ to }3.05) \times 14.6) \approx 1.6$ to $1.8$ | less than 2 | Does not agree. A kit of 3 needs a markup of 1.31 on landed cost; 2026 had 2.2 to 2.3. |
 | C: foam ball, $2.00 as in 2026 | $70 / ((2.9\text{ to }3.05) \times 2) \approx 11.5$ to $12$ | 12; 1/5 field 30; field 150; approximately $5.83 each | Agrees too. But no foam lot is visible. |
 
+**Added in round 22: counts are whole numbers. With a kit of 3, 4 or 5 the model permits only a field of 40, 50 or 65 (1/5 field 8, 10 or 13). The minimum field is 40. The forum guess "field 40, 1/5 field 8, kit 3" is the solution for a kit of 3; it is not data. In 2026 AndyMark's full field (504) was the count for regional and district events; championships could use up to 600.**
+
 Limits (GUESS for all 2027 counts): if the US customs value of the India ball is 1.5 to 1.7 times the India export value (section 0.15), the kit count of candidate A goes down to 3 or 4. Price alone cannot separate A from C. **The kit count at kickoff decides: 3 to 5 supports the large inflatable ball; 11 to 13 supports a foam piece.** The typed weights of the Sydney listing (ratio 4.67) agree with no candidate; they are freight estimates (LIKELY).
 
 **C. AndyMark's lines in the Census data**
@@ -1017,6 +1019,80 @@ Limits (GUESS for all 2027 counts): if the US customs value of the India ball is
 **Sites that scripts and agents must not try again:** rulings.cbp.gov, tarifflens.ai, studica.ca, grabcad.com, thingiverse.com, printables.com, makerworld.com, old.reddit.com search, federalregister.gov web pages (its JSON API works), chiefdelphi.com/search.
 
 **Steps for a person (optional, new):** in a browser, search CROSS (rulings.cbp.gov) for "rugby", "9506.62.4040" and "scoring element" from 2025-06-01 (a hit is not likely: 85 to 92% that none exists, GUESS). In a browser, open the Studica BIOCORE pages and read weight and count if shown.
+
+### 0.22 Round 22: field count and ranking point threshold, from past games (2026-12-09)
+
+Question of the user: how sure is the field count, and how many pieces must an alliance score for the bonus ranking point (RP)? 3 lanes (game manuals 2017 to 2026; all qualification matches of 7 seasons from the public Statbotics data, 85,900 matches; a score model), 3 skeptics, 1 judge. Result file: `round22_result.json` (scratchpad). **All 2027 numbers are GUESS. No effect on the piece estimates.**
+
+**A. Field count**
+
+No source gives the count. It is an output of the price model (section 0.20 B). Counts are whole numbers:
+
+| Kit $k$ | 1/5 field $n$ | Full field $F = 5n$ |
+|---|---|---|
+| 3 | 8 | 40 |
+| 4 | 10 | 50 |
+| 5 | 13 | 65 |
+| 6 to 9 | 15 to 22 | 75 to 110 |
+| 12 | 29 to 32 | 145 to 160 |
+
+| Field count | Probability (GUESS) |
+|---|---|
+| 40 to 65 | 47% |
+| 66 to 110 | 28% |
+| 111 to 200 | 17% |
+| other | 8% |
+
+- The minimum is 40, because the kit has 3 or more (LIKELY).
+- AndyMark's "full field" was the count staged for a match in 2026 ($12 \times 42 = 504$, CONFIRMED). That this is true again in 2027: 65 to 70% (1 season only).
+- Large balls had small counts: 2022 CARGO 22, 2025 ALGAE 18, 2020 POWER CELLS 48 (CONFIRMED, manuals).
+
+**B. Past games (from the manuals and the match data)**
+
+| Year | Piece types | On the field | Robot holds | Scored pieces | RP threshold (regional and district events) | Alliances with the RP in week 1 |
+|---|---|---|---|---|---|---|
+| 2017 | 2 | FUEL approximately 600; GEARS 50 | no limit; 1 | FUEL comes back; GEARS stay | 40 kPa (40 to 360 FUEL); 12 gears | - |
+| 2018 | 1 | 60 | 1 | most stay | not a count of pieces | - |
+| 2019 | 2 | 48 + 48 | 1 | stay | 1 full rocket (12 pieces) | 2.0% |
+| 2020 | 1 | 48 | 5 | come back | 49 and more tasks | 0% |
+| 2022 | 1 | 22 (11 for each colour) | 2 | come back | 20 (18 with 5 in autonomous) | 14.6% |
+| 2023 | 2 | 98 | 1 | stay | 15 (12 with coopertition); championship 18 (15) | 3 to 4% |
+| 2024 | 1 | 107 | 1 | stay (LIKELY) | 18 (15 with coopertition); district championship 21 (18); championship 25 (21) | 22.3% |
+| 2025 | 2 | 126 + 18 | 1 + 1 | stay | 20 (15 with coopertition) | 5.6% |
+| 2026 | 1 | 504 (up to 600 at championships) | no limit | come back | 100 and 360 (two levels); district championship 240 and 360; championship 360 and 500 | 45.7% and 1.5% |
+
+Note on 2023: the manual lane read the final manual (18 and 15). The match data shows 12 as the minimum at events and 15 at the championship. Thus 15 (12) at events is LIKELY.
+
+Rules from the table:
+
+- The threshold does not follow the field count. In games where pieces come back it was 0.2 to 1.0 times the field count.
+- In games where a robot holds more than 1 piece (2020, 2022): $T / h \approx 10$, where $T$ is the threshold and $h$ is the holding limit (2 seasons only).
+- In seasons with one piece RP: $T \approx 1.45$ to $1.85$ times the mean alliance score of week 1 ($\mu_1$). With coopertition: approximately $1.35\,\mu_1$.
+- In 2026 (two levels): $T_{low} \approx 0.89\,\mu_1$ and $T_{high} \approx 3.19\,\mu_1$.
+- Week 1 rates were 0% to 46%. FIRST sets the thresholds before the season. These rules describe the past only.
+
+**C. Extrapolation for 2027 (GUESS)**
+
+RP structure: two levels as in 2026: 45%; one piece RP with a coopertition version: 40%; an RP that is not a plain count: 15%.
+
+Mean alliance score in week 1, from the 2022 value (10.8), a handling factor $f$ for the rugby shape and a factor $g_h$ for the holding limit:
+
+$$\mu_1 \approx 10.8\,f\,g_h,\qquad f = 0.8\text{ to }1.0,\qquad g_2 = 1,\qquad g_3 \approx 1.1\text{ to }1.25$$
+
+| Scenario | $\mu_1$ | One RP: base | One RP: with coopertition | Two levels: low | Two levels: high | Championship (one RP) |
+|---|---|---|---|---|---|---|
+| Field 50, robot holds 2 | 9 to 11 | 18 (14 to 22) | 14 (12 to 17) | 9 (8 to 12) | 30 (25 to 35) | 22 to 25 |
+| Field 50, robot holds 3 | 10 to 13 | 20 (16 to 24) | 15 (13 to 18) | 11 (9 to 13) | 35 (28 to 40) | 25 to 30 |
+| Field 150, foam ball | 25 to 45 | 55 (40 to 75) | 45 (30 to 60) | 32 (25 to 40) | 110 (90 to 140) | 70 to 90 |
+
+**Short answer for the lead (rugby-shape ball, field approximately 50): approximately 18 to 20 scored pieces for one alliance for the base RP at regional events, approximately 25 at the championship. Uncertainty: ±5 or more.**
+
+**Corrections of my first answer to the user (given before the check):**
+
+- I wrote "each game with one piece type put the scored pieces back into play". That was wrong. 2018 (most stay) and 2024 (stay, LIKELY) are against it.
+- I wrote that the threshold is 0.7 to 1.0 times the field count in one-piece games. That is true for 2020 and 2022 only.
+- I gave "approximately 30 pieces" as the best number. The checked model gives 18 to 20.
+- My table had "12" for 2023 (that is the coopertition value; the base is 15) and "many" for the field counts of 2023, 2024 and 2025 (the counts are 98, 107 and 126 + 18).
 
 ## 1. Facts about the piece
 
