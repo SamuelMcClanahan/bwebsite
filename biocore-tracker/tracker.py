@@ -575,6 +575,7 @@ def h_shopify_catalog(src: dict, run: Run) -> None:
     known = st.get("known", {})
     watched = st.get("watched", {})
     flag = src.get("flag_regex", "")
+    label = src.get("label", "AndyMark")
     n_new = n_chg = 0
     for handle, p in prods.items():
         skus = ", ".join(v.get("sku") or "?" for v in p.get("variants", []))
@@ -586,7 +587,7 @@ def h_shopify_catalog(src: dict, run: Run) -> None:
             grams = sorted({v.get("grams") for v in p.get("variants", [])} - {None})
             imgs = " ".join(i.get("src", "") for i in p.get("images", [])[:4])
             if not first or hot:
-                run.emit(src, "new_product", f"{'Watched' if first else 'New'} AndyMark product: {p.get('title')} [{skus[:120]}]",
+                run.emit(src, "new_product", f"{'Watched' if first else 'New'} {label} product: {p.get('title')} [{skus[:120]}]",
                          url, f"type: {p.get('product_type')}\ncreated: {p.get('created_at')}\nweight (g): {grams}\n"
                               f"images: {imgs}\n{strip_tags(p.get('body_html') or '')[:600]}",
                          baseline=first, bonus=35 if hot else 6)
@@ -598,13 +599,13 @@ def h_shopify_catalog(src: dict, run: Run) -> None:
                 ch = _diff_flat(watched[handle], flat)
                 if ch:
                     n_chg += 1
-                    run.emit(src, "product_changed", f"Watched AndyMark product changed: {p.get('title')} ({len(ch)} fields)",
+                    run.emit(src, "product_changed", f"Watched {label} product changed: {p.get('title')} ({len(ch)} fields)",
                              url, "\n".join(ch[:60]), bonus=45)
             watched[handle] = flat
     gone = [h for h in known if h not in prods]
     for h in gone[:50]:
         if not first:
-            run.emit(src, "product_removed", f"AndyMark product removed or hidden: {h}", f"{base}/products/{h}", "",
+            run.emit(src, "product_removed", f"{label} product removed or hidden: {h}", f"{base}/products/{h}", "",
                      bonus=25 if flag and re.search(flag, h, re.I) else 2)
         known.pop(h, None)
         watched.pop(h, None)

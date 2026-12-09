@@ -23,14 +23,6 @@
   "ts": "2026-12-08T22:17:36Z",
   "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order.json"
  },
- "andymark_am5901_sydney": {
-  "manual_steps": "",
-  "name": "AndyMark am-5901 Sydney listing (has typed shipping weights: kit 6804 g, 1/5 field 31751 g)",
-  "note": "HTTP 404 ",
-  "status": "error",
-  "ts": "2026-12-08T23:45:44Z",
-  "url": "https://andymark.com/products/sydney-biocore-frc-scoring-element-pre-order.js"
- },
  "andymark_biocore_collection": {
   "manual_steps": "",
   "name": "AndyMark BIOCORE collection (product list)",
@@ -44,8 +36,16 @@
   "name": "AndyMark full catalog (new products, and changes to BIOCORE / game-piece products)",
   "note": "1976 products, 0 new, 0 watched products changed",
   "status": "ok",
-  "ts": "2026-12-08T22:17:36Z",
+  "ts": "2026-12-09T00:01:36Z",
   "url": ""
+ },
+ "andymark_new_for_2027": {
+  "manual_steps": "",
+  "name": "AndyMark collection 'New for 2027' (product list; 11 products on 2026-12-08)",
+  "note": "1741 fields, 0 changed",
+  "status": "ok",
+  "ts": "2026-12-09T00:01:36Z",
+  "url": "https://andymark.com/collections/new-for-2027/products.json?limit=250"
  },
  "andymark_sitemap": {
   "manual_steps": "",
@@ -260,7 +260,7 @@
   "name": "India export records of Sporting Syndicate International (maker of the ANDYMARK/FIRST rugby ball)",
   "note": "0 lines",
   "status": "ok",
-  "ts": "2026-12-08T22:24:37Z",
+  "ts": "2026-12-09T00:01:36Z",
   "url": "https://importkey.com/countries/india/sporting-syndicate-international-private-limited"
  },
  "manual_andymark_cart": {
@@ -350,6 +350,30 @@
   "status": "manual",
   "ts": "2026-12-08T22:17:36Z",
   "url": "https://www.importinfo.com/vessels"
+ },
+ "ssi_shop_catalog": {
+  "manual_steps": "",
+  "name": "Sporting Syndicate web shop sportsgoodsindia.com (new products; robot or FIRST words)",
+  "note": "946 products, 0 new, 0 watched products changed",
+  "status": "ok",
+  "ts": "2026-12-09T00:01:36Z",
+  "url": ""
+ },
+ "stemos_br_am5901": {
+  "manual_steps": "",
+  "name": "stemOS (Brazil distributor) am-5901 listing (weight, dimensions, images)",
+  "note": "64 fields, 0 changed",
+  "status": "ok",
+  "ts": "2026-12-09T00:01:36Z",
+  "url": "https://stemos.com.br/wp-json/wc/store/v1/products/26231"
+ },
+ "synco_shop_catalog": {
+  "manual_steps": "",
+  "name": "Sporting Syndicate brand shop syncoshop.com (new products; robot or FIRST words)",
+  "note": "399 products, 0 new, 0 watched products changed",
+  "status": "ok",
+  "ts": "2026-12-09T00:01:36Z",
+  "url": ""
  },
  "vessel_watch": {
   "manual_steps": "",

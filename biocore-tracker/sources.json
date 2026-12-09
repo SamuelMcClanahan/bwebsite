@@ -60,7 +60,21 @@
   "jalandhar": 20,
   "football shape": 12,
   "95066940": 30,
-  "seed": 4
+  "seed": 4,
+  "synco": 25,
+  "football": 8,
+  "oval": 8,
+  "ball pump": 15,
+  "inflation needle": 15,
+  "pressure gauge": 12,
+  "psi": 6,
+  "needle valve": 15,
+  "ex5464": 40,
+  "t32636": 40,
+  "fscu8311034": 40,
+  "solitaire logistic": 30,
+  "prolate": 15,
+  "bladder": 12
  },
  "sources": [
   {
@@ -99,7 +113,7 @@
    "name": "AndyMark full catalog (new products, and changes to BIOCORE / game-piece products)",
    "type": "shopify_catalog",
    "base": "https://andymark.com",
-   "flag_regex": "biocore|canopy|am-5901|2027 FIRST|scoring element|game piece|pre-?order|kickoff"
+   "flag_regex": "biocore|canopy|am-5901|am-59[0-3][0-9]|2027 FIRST|scoring element|game piece|pre-?order|kickoff|pump|needle|gauge|inflat|\\bjig\\b"
   },
   {
    "id": "andymark_sitemap",
@@ -636,7 +650,7 @@
    "type": "page",
    "name": "India export records of Sporting Syndicate International (maker of the ANDYMARK/FIRST rugby ball)",
    "url": "https://importkey.com/countries/india/sporting-syndicate-international-private-limited",
-   "include_regex": "ANDYMARK|FIRST CUSTOM|CUSTOMS?IED|INDIANA|KOKOMO",
+   "include_regex": "ANDYMARK|FIRST CUSTOM|CUSTOMS?IED|INDIANA|KOKOMO|EX5464|2026-(09|1[0-2])-",
    "weight": 20,
    "change_bonus": 60
   },
@@ -664,6 +678,48 @@
    "include_regex": "kickoff|season specific|box|weight|lb|inch|scoring element|biocore",
    "weight": 20,
    "change_bonus": 60
+  },
+  {
+   "id": "andymark_new_for_2027",
+   "name": "AndyMark collection 'New for 2027' (product list; 11 products on 2026-12-08)",
+   "type": "json",
+   "url": "https://andymark.com/collections/new-for-2027/products.json?limit=250",
+   "ignore_keys": [
+    "updated_at",
+    "body_html"
+   ],
+   "weight": 10,
+   "change_bonus": 30
+  },
+  {
+   "id": "stemos_br_am5901",
+   "name": "stemOS (Brazil distributor) am-5901 listing (weight, dimensions, images)",
+   "type": "json",
+   "url": "https://stemos.com.br/wp-json/wc/store/v1/products/26231",
+   "ignore_keys": [
+    "review_count",
+    "average_rating",
+    "add_to_cart",
+    "nonce"
+   ],
+   "weight": 10,
+   "change_bonus": 35
+  },
+  {
+   "id": "ssi_shop_catalog",
+   "name": "Sporting Syndicate web shop sportsgoodsindia.com (new products; robot or FIRST words)",
+   "type": "shopify_catalog",
+   "base": "https://sportsgoodsindia.com",
+   "label": "SSI shop",
+   "flag_regex": "robot|biocore|andymark|canopy|\\bfrc\\b|seed"
+  },
+  {
+   "id": "synco_shop_catalog",
+   "name": "Sporting Syndicate brand shop syncoshop.com (new products; robot or FIRST words)",
+   "type": "shopify_catalog",
+   "base": "https://syncoshop.com",
+   "label": "Synco shop",
+   "flag_regex": "robot|biocore|andymark|canopy|\\bfrc\\b|seed"
   }
  ]
 }

@@ -1,6 +1,6 @@
 # BIOCORE tracker report
 
-Run time (UTC): 2026-12-08T23:45:44Z
+Run time (UTC): 2026-12-09T00:01:36Z
 
 ## 1. Alerts from this run (score 40 or more): 0
 
@@ -10,6 +10,45 @@ None.
 
 None.
 
+## 3. First-read items (a source was read for the first time): 2
+
+These items are not changes. The 40 with the highest score follow.
+
+- **[57]** `andymark_new_for_2027` First read of AndyMark collection 'New for 2027' (product list; 11 products on 2026-12-08) (1741 fields)  
+  <https://andymark.com/collections/new-for-2027/products.json?limit=250>  
+  watch words: am-5901, biocore, scoring element, kit of parts, pre-order
+  > products[0].created_at = 2026-06-03T10:20:50-04:00
+  > products[0].handle = biocore-frc-scoring-element-pre-order
+  > products[0].id = 8574924751020
+  > products[0].images[0].created_at = 2026-06-03T10:28:32-04:00
+  > products[0].images[0].height = 2000
+  > products[0].images[0].id = 42709141094572
+  > products[0].images[0].position = 1
+  > products[0].images[0].product_id = 8574924751020
+  > products[0].images[0].src = https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-5901.jpg?v=1780496914
+  > products[0].images[0].width = 2000
+  > products[0].options[0].name = Quantity
+  > products[0].options[0].position = 1
+  > products[0].options[0].values[0] = # included in the Kit of Parts
+  > 
+- **[47]** `stemos_br_am5901` First read of stemOS (Brazil distributor) am-5901 listing (weight, dimensions, images) (64 fields)  
+  <https://stemos.com.br/wp-json/wc/store/v1/products/26231>  
+  watch words: am-5901, biocore, distributor
+  > _links.collection[0].href = https://stemos.com.br/wp-json/wc/store/v1/products
+  > _links.related[0].embeddable = True
+  > _links.related[0].href = https://stemos.com.br/wp-json/wc/store/v1/products?related=26231&per_page=10
+  > _links.self[0].href = https://stemos.com.br/wp-json/wc/store/v1/products/26231
+  > _links.self[0].targetHints.allow[0] = GET
+  > attributes[0].has_variations = False
+  > attributes[0].id = 1
+  > attributes[0].name = Marca
+  > attributes[0].taxonomy = pa_marca
+  > attributes[0].terms[0].id = 138
+  > attributes[0].terms[0].name = AndyMark
+  > attributes[0].terms[0].slug = andymark
+  > categories[0].id = 58
+  > categories[0].link = https://stemos.com.br/categoria-produt
+
 ## 4. Alerts from the last 14 days
 
 - 2026-12-08 **[75]** `andymark_am5901_page` AndyMark am-5901 product page (visible text and image links): 1 new lines, 0 removed <https://andymark.com/products/biocore-frc-scoring-element-pre-order>
@@ -18,7 +57,6 @@ None.
 
 | Source | Status | Note |
 |---|---|---|
-| AndyMark am-5901 Sydney listing (has typed shipping weights: kit 6804 g, 1/5 field 31751 g) | error | HTTP 404  |
 | AndyMark cart shipping estimate | manual | The AndyMark agents.md file does not let scripts use the cart. |
 | CBP FOIA request | manual | A person must file the request with their name and email address. |
 | ImportGenius search for the product words | manual | Search needs a login. |
@@ -35,6 +73,7 @@ None.
 | AndyMark am-5901 product data (weight, images, text, variants) | ok | 83 fields, 0 changed |
 | AndyMark BIOCORE collection (product list) | ok | 58 fields, 0 changed |
 | AndyMark full catalog (new products, and changes to BIOCORE / game-piece products) | ok | 1976 products, 0 new, 0 watched products changed |
+| AndyMark collection 'New for 2027' (product list; 11 products on 2026-12-08) | ok | 1741 fields, 0 changed |
 | AndyMark sitemap (new pages and collections) | ok | 260 URLs, 0 new |
 | Chief Delphi: new topics and Rumor Mill | ok | 3 new topics |
 | Chief Delphi searches | ok | 128 new posts |
@@ -62,6 +101,9 @@ None.
 | ImportKey: import records of AndyMark and its known suppliers | ok | 25 company pages, 20 new shipment records, 0 page errors |
 | India export records that name AndyMark (India customs data, names are not hidden) | ok | 4 lines |
 | India export records of Sporting Syndicate International (maker of the ANDYMARK/FIRST rugby ball) | ok | 0 lines |
+| Sporting Syndicate web shop sportsgoodsindia.com (new products; robot or FIRST words) | ok | 946 products, 0 new, 0 watched products changed |
+| stemOS (Brazil distributor) am-5901 listing (weight, dimensions, images) | ok | 64 fields, 0 changed |
+| Sporting Syndicate brand shop syncoshop.com (new products; robot or FIRST words) | ok | 399 products, 0 new, 0 watched products changed |
 | Ships of the Kaohsiung to Los Angeles service that carried the 2026 game piece | ok | 8 vessel pages read, 0 page errors |
 | YouTube: FIRST main channel | ok | 15 items, 0 new |
 | YouTube: FIRST Robotics Competition channel | ok | 15 items, 0 new |

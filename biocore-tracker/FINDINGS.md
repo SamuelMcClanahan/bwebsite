@@ -1,8 +1,8 @@
 # BIOCORE game piece: findings
 
-Status date: 2026-12-08. Kickoff: 2027-01-09.
+Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 4 search rounds with skeptic checks: approximately 60% that this is the BIOCORE piece, and approximately 60% that the container of 2026-11-09 is for AndyMark. My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 5 search rounds with skeptic checks: approximately 57% that this is the BIOCORE piece, and approximately 58% that the container of 2026-11-09 is for AndyMark. My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -53,22 +53,6 @@ Facts that make the lead weaker:
 | The public pages show only 5 of 61 rows of ASF Global. A lot of a different buyer through ASF is possible. | CONFIRMED |
 | No public page shows the India export row of September 2026, the weight, the count or the buyer. The India data sites refuse scripts. | CONFIRMED |
 
-### 0.2 New data point (2026-12-08): typed shipping weights on AndyMark's Sydney listing
-
-AndyMark has a second BIOCORE listing for Australia ("Ships from Sydney", made 2026-10-27; it is in the public product feed `https://andymark.com/products.json`). Its variants have typed weights. All other BIOCORE variants have the placeholder 999 lb.
-
-| Variant | Price | Weight in the feed |
-|---|---|---|
-| am-5901_kopAUS (kit quantity) | AUD 93 | 6,804 g = 15.0 lb |
-| am-5901_partialAUS (1/5 field) | AUD 220 | 31,751 g = 70.0 lb |
-
-- For 171 of 175 Sydney variants the weight is a copy of the US weight. For BIOCORE a person typed these 2 values on 2026-10-28. That is 6 weeks after the maker's invoice of 2026-09-15. (CONFIRMED)
-- The 2 values are round numbers in pounds. They can be true shipping weights or safe estimates for the Australian freight calculation. (GUESS)
-- Contradiction 1: the US checkout bills a 1/5 field box as approximately 20 lb (section 2.1). The Sydney listing says 70 lb.
-- Contradiction 2: the weight ratio is $70 / 15 = 4.67$. The price ratio is $169 / 70 = 2.41$. With an equal price for each ball the 2 ratios must be equal.
-- If the weights are true and one ball with packing is approximately 1 lb: approximately 14 balls in the kit and approximately 66 in 1/5 field (330 on a field, $2.56 each). That does not agree with a custom stitched rugby ball at this price, and one container is then too small for the kits. Thus the Sydney weights and the rugby ball estimate of 5 and 12 do not agree. One of them is wrong, or the weights are estimates only.
-- Level for the use of these weights: WEAK. The catalog poll watches the listing. A change of the weights gives an alert.
-
 What the lead says about the piece:
 
 - Shape: rugby ball (oval, 2 pointed ends). Inflatable. (CONFIRMED from the sample text, if the piece is this ball.)
@@ -92,6 +76,71 @@ How to get the proof:
 2. ImportKey India pages (automatic, in the poll): the data ends 2026-02-28 now. When it passes September 2026, the row of shipping bill 6932765 will show the buyer.
 3. The November 2026 Census files (publication 2027-01-07): `census_detail.py` reads the 10-digit file and looks for the line from India with unlading at Norfolk. It gives the count and the value for each ball. `census_watch.py` reads the state file.
 4. CMA CGM tracking is no longer useful: the container is in a new cycle, and the site shows only the current cycle.
+
+### 0.2 New data point (2026-12-08): typed shipping weights on AndyMark's Sydney listing
+
+AndyMark has a second BIOCORE listing for Australia ("Ships from Sydney", made 2026-10-27; it is in the public product feed `https://andymark.com/products.json`). Its variants have typed weights. All other BIOCORE variants have the placeholder 999 lb.
+
+| Variant | Price | Weight in the feed |
+|---|---|---|
+| am-5901_kopAUS (kit quantity) | AUD 93 | 6,804 g = 15.0 lb |
+| am-5901_partialAUS (1/5 field) | AUD 220 | 31,751 g = 70.0 lb |
+
+- For 171 of 175 Sydney variants the weight is a copy of the US weight. For BIOCORE a person typed these 2 values on 2026-10-28. That is 6 weeks after the maker's invoice of 2026-09-15. (CONFIRMED)
+- The 2 values are round numbers in pounds. They can be true shipping weights or safe estimates for the Australian freight calculation. (GUESS)
+- Contradiction 1: the US checkout bills a 1/5 field box as approximately 20 lb (section 2.1). The Sydney listing says 70 lb.
+- Contradiction 2: the weight ratio is $70 / 15 = 4.67$. The price ratio is $169 / 70 = 2.41$. With an equal price for each ball the 2 ratios must be equal.
+- If the weights are true and one ball with packing is approximately 1 lb: approximately 14 balls in the kit and approximately 66 in 1/5 field (330 on a field, $2.56 each). That does not agree with a custom stitched rugby ball at this price, and one container is then too small for the kits. Thus the Sydney weights and the rugby ball estimate of 5 and 12 do not agree. One of them is wrong, or the weights are estimates only.
+- Level for the use of these weights: WEAK. The catalog poll watches the listing. A change of the weights gives an alert.
+
+### 0.3 Results of round 5 (2026-12-09, 6 search agents, skeptics, 1 final judge)
+
+Estimate of the final judge. All numbers are GUESS.
+
+| # | Hypothesis | Estimate | Reason |
+|---|---|---|---|
+| H1 | Custom inflatable rugby-shape ("seed") ball from Sporting Syndicate International | 57% | The export row names AndyMark and FIRST. The container went to AndyMark's forwarder. The logo and the seed theme agree. Against: the buyer of the container is not proven; FIRST's lesson about a grippy surface; FRC never used an oval ball. |
+| H2 | Custom inflatable round ball from a different maker. The rugby ball was only a sample that FIRST did not select. | 13% | FIRST tests more than 1 candidate. 2022 and 2025 used inflatable round balls. |
+| H3 | Foam oval, seed or nut shape (not inflatable) | 10% | Agrees with the theme. Against: no foam supplier record; the Sydney kit weight (15 lb) is high for foam. |
+| H4 | Rigid or semi-rigid plastic seed, nut or berry | 8% | Agrees with the teaser. Against: no supplier record. |
+| H5 | Fabric piece or bean bag | 4% | No record. |
+| H6 | Other (disc, ring, cube, tube) | 8% | The remainder. |
+
+New facts of round 5:
+
+| Fact | Level | Effect |
+|---|---|---|
+| FIRST's blog "2026 scoring element process reflection" says about a test piece: "the grippy coating on the outside made them a significant challenge for robots – they stuck to everything!" BIOCORE is a game where a robot holds more than 1 piece. | CONFIRMED | Small minus for a pimple-grip rubber surface (approximately 2 points). The final ball can have a smoother skin: the customs text is the maker's standard text. |
+| The maker's GSV audit says: US exports "By Sea 100", the forwarder is client-nominated. | CONFIRMED | Small plus: agrees with a buyer that selects ASF Global. |
+| The maker's GSV and WCA audits have numbers 7 apart, and the WCA audit says "It is a self-reference audit". The maker ordered the audits itself. | CONFIRMED | The link "audit date > AndyMark" is removed as evidence. I used it in round 4. That was an error. |
+| The maker's catalogue has mini, midi, AFL, triangular and Hi-Vis yellow balls, hand stitched and machine stitched. | CONFIRMED | Small plus: a low-cost custom ball is possible. |
+| In 2025 the kit had 2 of each piece and the holding limit was 1 of each. | CONFIRMED | The rule "kit count = holding limit" is false. Only "kit count > limit" is safe (FIRST says this for 2027). |
+| FTC 2026-27, FIRST Global 2026 and the AndyMark catalog have no rugby ball or football. | CONFIRMED | The sample of 2025-12-09 is for FRC BIOCORE (estimate 85%). |
+| Distributors Giga Robotics (Mexico, MXN 3,100 and 6,500) and stemOS (Brazil, R$2,520 for 1/5 field) list am-5901. No weight, size, material or photo. | CONFIRMED | No change. |
+| AndyMark sells no pump, needle or gauge for 2027 at this time. In 2022 and 2023 these items came at kickoff. | CONFIRMED | No change. |
+| No CBP ruling, trademark or patent names the piece. | CONFIRMED | No change. |
+| The agents did not find the 1/5 field shipping price ($42.11) in Chief Delphi. | CONFIRMED | The price is from the checkout screenshot of December 2026 (section 2.1), not from Chief Delphi. The agents' shipping-weight model is not used. |
+
+Estimates of the piece, if H1 is correct (all GUESS):
+
+- Shape: oval with 2 pointed ends. The logo oval has a length-to-width ratio of approximately $1.55$. A size 5 rugby ball has approximately $1.5$.
+- Size: size 5 class (280 to 300 mm long, 185 to 195 mm wide), 65%. Size 4 (approximately 270 mm) is possible.
+- Weight: 380 to 450 g with air.
+- Construction: 4 stitched panels, synthetic rubber skin on fabric, bladder with a valve. 40% chance of a smooth or low-grip skin.
+- Colour: yellow near HEX F7E326, 50%. Yellow with a second colour, 25%. A different colour, 25%.
+- Kit count: approximately 6 (range 5 to 8). 1/5 field: approximately 15 (range 12 to 20). Full field: approximately 75 (range 60 to 100).
+- Holding limit: approximately 3 (range 2 to 4).
+- Price for each ball: $70 / 6 \approx \$11.7$.
+- If the Sydney weights (section 0.2) are accurate, the numbers change: kit 10 to 12, 1/5 field 45 to 50, approximately $6 each, and more than 1 container.
+
+What is still missing, and the source that will give it:
+
+| Missing | Source | Date |
+|---|---|---|
+| Proof that the Norfolk container is AndyMark's | India export row of shipping bill 6932765 (ImportKey India pages when the data passes 2026-09-15; or a person asks an India data site) | not known |
+| Count and value of the Norfolk lot | Census 10-digit file, November 2026 (`census_detail.py`) | 2027-01-07 |
+| Box size and weight of the kit | FIRST blog post "Just a few days until Kickoff" (source `first_kickoff_blog`) | approximately 2027-01-05 |
+| Shape, size, photo, holding limit | AndyMark product page and the game manual | 2027-01-09 |
 
 ## 1. Facts about the piece
 
@@ -190,7 +239,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 7. Candidates
 
-Ranking of the independent critic (round 3, 2026-12-08), with candidate 1 updated after round 4. Round 4 critic: 50 to 60% rugby-shape ball; 25% a different seed-shape or pod-shape item on a route that is not visible; 12% round ball; 13% other. All numbers are GUESS.
+The newest ranking is in section 0.3 (round 5: 57% rugby-shape ball). The table below is the older ranking of the independent critic (round 3, 2026-12-08), with candidate 1 updated after round 4. Round 4 critic: 50 to 60% rugby-shape ball; 25% a different seed-shape or pod-shape item on a route that is not visible; 12% round ball; 13% other. All numbers are GUESS.
 
 | # | Candidate | For | Against | Estimate |
 |---|---|---|---|---|
