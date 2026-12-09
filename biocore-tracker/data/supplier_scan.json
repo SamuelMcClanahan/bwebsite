@@ -387845,5 +387845,1188 @@
   "signal": 0,
   "best_score": 0,
   "hidden_buyers": 0
+ },
+ {
+  "name": "OUTDOOR GEAR VIETNAM CO LTD",
+  "role": "maker",
+  "country": "Vietnam, Nga Son, Thanh Hoa",
+  "products": "outdoor sport equipment. Owner group: Outdoor Gear (Singapore)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "outdoor-gear-vietnam-co-ltd"
+ },
+ {
+  "name": "CHOLON PLASTIC",
+  "role": "maker",
+  "country": "Vietnam, Ho Chi Minh City",
+  "products": "plastic toys, ride-ons",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "cholon-plastic"
+ },
+ {
+  "name": "COTEC PLASTIC VIETNAM",
+  "role": "maker",
+  "country": "Vietnam, Thai Binh",
+  "products": "plastic toys. Owner group: Cotec (Hong Kong)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "cotec-plastic-vietnam"
+ },
+ {
+  "name": "3H PLASTIC JSC",
+  "role": "maker",
+  "country": "Vietnam",
+  "products": "plastic toys",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "3h-plastic-jsc"
+ },
+ {
+  "name": "APEX PLASTECH VIETNAM CO LTD",
+  "role": "maker",
+  "country": "Vietnam, Ho Chi Minh City",
+  "products": "plastic toys for export",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "apex-plastech-vietnam-co-ltd"
+ },
+ {
+  "name": "HDNN VIETNAM CO LTD",
+  "role": "maker",
+  "country": "Vietnam",
+  "products": "plastic promotional toys",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "hdnn-vietnam-co-ltd"
+ },
+ {
+  "name": "XUXIN VIETNAM",
+  "role": "maker",
+  "country": "Vietnam",
+  "products": "EVA moulded cases",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "xuxin-vietnam"
+ },
+ {
+  "name": "NAM THANG NEOPRENE CO LTD",
+  "role": "maker",
+  "country": "Vietnam",
+  "products": "neoprene",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "nam-thang-neoprene-co-ltd"
+ },
+ {
+  "name": "TAI THAI RUBBER CO LTD",
+  "role": "maker",
+  "country": "Thailand",
+  "products": "rubber goods, toy HS codes",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "tai-thai-rubber-co-ltd",
+  "slug": "tai-thai-rubber-co-ltd",
+  "url": "https://importkey.com/i/tai-thai-rubber-co-ltd",
+  "chart": {
+   "Feb 2020": "2",
+   "Mar 2020": "1",
+   "Jun 2020": "1",
+   "Jul 2020": "4",
+   "Aug 2020": "6",
+   "May 2021": "7",
+   "Aug 2021": "11",
+   "Sep 2021": "4",
+   "Nov 2021": "5",
+   "Dec 2021": "21",
+   "Jan 2022": "17",
+   "Feb 2022": "16",
+   "Mar 2022": "21",
+   "Apr 2022": "1",
+   "May 2022": "4",
+   "Jun 2022": "10",
+   "Jul 2022": "39",
+   "Aug 2022": "96",
+   "Sep 2022": "53",
+   "Oct 2022": "53",
+   "Nov 2022": "37",
+   "Dec 2022": "31",
+   "Jan 2023": "18",
+   "Feb 2023": "3",
+   "Mar 2023": "25",
+   "Apr 2023": "19",
+   "May 2023": "17",
+   "Jun 2023": "4",
+   "Jul 2023": "15",
+   "Sep 2023": "2",
+   "Oct 2023": "7",
+   "Nov 2023": "5",
+   "Dec 2023": "4",
+   "Jan 2024": "3",
+   "Feb 2024": "6",
+   "Mar 2024": "15",
+   "Apr 2024": "16",
+   "May 2024": "1",
+   "Jun 2024": "14",
+   "Jul 2024": "23",
+   "Aug 2024": "2",
+   "Sep 2024": "17",
+   "Oct 2024": "8",
+   "Nov 2024": "11",
+   "Dec 2024": "15",
+   "Jan 2025": "4",
+   "Feb 2025": "4",
+   "Mar 2025": "1",
+   "Apr 2025": "4",
+   "May 2025": "7",
+   "Jul 2025": "7",
+   "Aug 2025": "3",
+   "Sep 2025": "3",
+   "Oct 2025": "1",
+   "Nov 2025": "2",
+   "Dec 2025": "4",
+   "Jan 2026": "4",
+   "Feb 2026": "2",
+   "Mar 2026": "1",
+   "Apr 2026": "1",
+   "May 2026": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 17,
+  "months_2026": {
+   "Jan 2026": "4",
+   "Feb 2026": "2",
+   "Mar 2026": "1",
+   "Apr 2026": "1",
+   "May 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-05-26",
+     "shipper": "TAI THAI RUBBER CO LTD",
+     "consignee": "PENTAIR FLOW TECHNOLOGIES LLC",
+     "description": "RUBBER PART",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUR6881102",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tai-thai-rubber-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PENTAIR FLOW TECHNOLOGIES LLC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-05-17",
+     "shipper": "TAI THAI RUBBER CO LTD",
+     "consignee": "BOYD CORPORATION",
+     "description": "RUBBER PARTS",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU2322535880",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tai-thai-rubber-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BOYD CORPORATION)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-08",
+     "shipper": "TAI THAI RUBBER CO LTD",
+     "consignee": "PENTAIR FLOW TECHNOLOGIES LLC",
+     "description": "RUBBER PART",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYBKKG49107400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tai-thai-rubber-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PENTAIR FLOW TECHNOLOGIES LLC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-02",
+     "shipper": "TAI THAI RUBBER CO LTD",
+     "consignee": "TRICO PRODUCTS C O R O BRAVO",
+     "description": "CARTONS IN PALLETSRUBBER PARTINVOICE N O. IEDATE://",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYBKKG17535400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tai-thai-rubber-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (TRICO PRODUCTS C O R O BRAVO)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-02-24",
+     "shipper": "TAI THAI RUBBER CO LTD",
+     "consignee": "TOPGOLF CALLAWAY BRANDS CORP",
+     "description": "GR UNIVERSAL MENS BLK/DRKGRY CP G HTS:",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYBKKG02866500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tai-thai-rubber-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (TOPGOLF CALLAWAY BRANDS CORP)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "ACUSHNET TITLEIST (THAILAND) CO LTD",
+  "role": "maker",
+  "country": "Thailand, Rayong (Hemaraj ESIE)",
+  "products": "golf balls (Ball Plant 4). Owner group: Acushnet",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "acushnet-titleist-co-ltd"
+ },
+ {
+  "name": "MITSUWA TOYS (THAILAND) CO LTD",
+  "role": "maker",
+  "country": "Thailand, Pathum Thani",
+  "products": "toys. Owner group: Japan",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "mitsuwa-toys-co-ltd"
+ },
+ {
+  "name": "TOMY (THAILAND) LTD",
+  "role": "maker",
+  "country": "Thailand, Khlong Luang, Pathum Thani",
+  "products": "toys. Owner group: Tomy (Japan)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "tomy-ltd",
+  "slug": "tomy-thailand-ltd",
+  "url": "https://importkey.com/i/tomy-thailand-ltd",
+  "chart": {
+   "Apr 2026": "2",
+   "Aug 2026": "1",
+   "Oct 2026": "2"
+  },
+  "latest_cartons": 8,
+  "season_2026": 3,
+  "season_2025": 0,
+  "months_2026": {
+   "Apr 2026": "2",
+   "Aug 2026": "1",
+   "Oct 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-14",
+     "shipper": "TOMY THAILAND LTD",
+     "consignee": "TOMY INTERNATIONAL INC",
+     "description": "PLASTIC TOYS HTS: 950300",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HTS: 950300",
+     "bol": "ZIMUBKK80471192",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tomy-thailand-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 62,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TOMY INTERNATIONAL INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-07",
+     "shipper": "TOMY THAILAND LTD",
+     "consignee": "TOMY INTERNATIONAL INC",
+     "description": "PLASTIC TOYS HTS: 950300",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "HTS: 950300",
+     "bol": "ZIMUBKK80471192",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tomy-thailand-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 62,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TOMY INTERNATIONAL INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-05",
+     "shipper": "TOMY THAILAND LTD",
+     "consignee": "TOMY INTERNATIONAL INC",
+     "description": "PLASTIC TOYS HTS: 950300",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HTS: 950300",
+     "bol": "ZIMUBKK80461548",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tomy-thailand-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 62,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TOMY INTERNATIONAL INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-24",
+     "shipper": "TOMY THAILAND LTD",
+     "consignee": "TOMY INTERNATIONAL INC",
+     "description": "PLASTIC TOYS HTS: 850300",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Long Beach, California",
+     "hs_code": "HTS: 850300",
+     "bol": "ONEYBKKG60479900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tomy-thailand-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (TOMY INTERNATIONAL INC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-24",
+     "shipper": "TOMY THAILAND LTD",
+     "consignee": "TOMY INTERNATIONAL INC",
+     "description": "PLASTIC TOYS HTS:",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYBKKG60479900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tomy-thailand-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (TOMY INTERNATIONAL INC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DIRECTOR TOY CO LTD",
+  "role": "maker",
+  "country": "Thailand, Nong Khaem, Bangkok",
+  "products": "plastic toys",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "director-toy-co-ltd"
+ },
+ {
+  "name": "ACADEMY PLASTIC MODEL TOY CO INC",
+  "role": "maker",
+  "country": "Philippines",
+  "products": "plastic model toys. Owner group: Academy (Korea)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "academy-plastic-model-toy-co-inc",
+  "slug": "academy-plastic-model-toy-co-inc",
+  "url": "https://importkey.com/i/academy-plastic-model-toy-co-inc",
+  "chart": {
+   "Oct 2025": "1",
+   "Mar 2026": "3",
+   "Jun 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "4"
+  },
+  "latest_cartons": 1513,
+  "season_2026": 6,
+  "season_2025": 1,
+  "months_2026": {
+   "Mar 2026": "3",
+   "Jun 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "4"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-02",
+     "shipper": "ACADEMY PLASTIC MODEL TOY CO INC",
+     "consignee": "SIG SAUER INC",
+     "description": "1X40'HC CNTR SAID TO CONTAIN: 1513 CARTONS AIRSOFT REPLICAS FOR P.I.NR SIG SAUER 26008 AIR-S1-MCX-RATTLER-LT MCX RATTLER LT SPRING (BLACK) AIR-SI-MCX-M17-S EGSU9211422 001 MCX VIRTUS SPRING (BLACK) + P320-M17(TAN) AIR-SI-MPX226 MPX-K SPRING (BLACK) + P226 (BLACK) HS CODE: 9304.00.2000",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 9304.00",
+     "bol": "EGLV060600189142",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/academy-plastic-model-toy-co-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SIG SAUER INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-02",
+     "shipper": "ACADEMY PLASTIC MODEL TOY CO INC",
+     "consignee": "SIG SAUER INC",
+     "description": "1X40'HC CNTR SAID TO CONTAIN: 1494 CARTONS AIRSOFT REPLICAS FOR P.I.NR SIG SAUER 26006 AIR-S1-MPX226 MPX-K SPRING (BLACK)+ P226 (BLACK) AIR-S1-MCX-RATTLER-LT BSIU8025960 001 MCX RATTLER LT SPRING (BLACK) HS CODE: 9304.00.2000",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 9304.00",
+     "bol": "EGLV060600187556",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/academy-plastic-model-toy-co-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SIG SAUER INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-02",
+     "shipper": "ACADEMY PLASTIC MODEL TOY CO INC",
+     "consignee": "SIG SAUER INC",
+     "description": "1X40'HC CNTR SAID TO CONTAIN: 1505 CARTONS AIRSOFT REPLICAS FOR P.I.NR SIG SAUER 26010 AIR-S1-MPX-S MPX-K SPRING (BLACK) HS CODE: 9304.00.2000",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 9304.00",
+     "bol": "EGLV060600188901",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/academy-plastic-model-toy-co-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SIG SAUER INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-02",
+     "shipper": "ACADEMY PLASTIC MODEL TOY CO INC",
+     "consignee": "SIG SAUER INC",
+     "description": "1X40'HC CNTR SAID TO CONTAIN: 1489 CARTONS AIRSOFT REPLICAS FOR P.I.NR SIG SAUER 26009 AIR-S1-MPX226 MPX-K SPRING (BLACK)+ P226 (BLACK) HS CODE: 9304.00.2000",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 9304.00",
+     "bol": "EGLV060600187599",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/academy-plastic-model-toy-co-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SIG SAUER INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-30",
+     "shipper": "ACADEMY PLASTIC MODEL TOY CO INC",
+     "consignee": "SIG SAUER INC",
+     "description": "1X40'HC CNTR SAID TO CONTAIN: 1321 CARTONS AIRSOFT REPLICAS FOR P.I.NR SIG SAUER 26007 AIR-S1-MCX-M17-S MCX VIRTUS SPRING (BLACK)+P320-M17(TAN) HS CODE: 9304.00.2000",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 9304.00",
+     "bol": "EGLV060600187572",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/academy-plastic-model-toy-co-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SIG SAUER INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "BANDAI NAMCO PHILIPPINES",
+  "role": "maker",
+  "country": "Philippines",
+  "products": "toys. Owner group: Bandai Namco",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "bandai-namco-philippines",
+  "slug": "bandai-namco-philippines",
+  "url": "https://importkey.com/i/bandai-namco-philippines",
+  "chart": {
+   "Apr 2023": "1",
+   "Jun 2023": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-06-19",
+     "shipper": "BANDAI NAMCO PHILIPPINES",
+     "consignee": "BANDAI NAMCO AMUSEMENT AMERICA INC",
+     "description": "CAPSULE VENDING MACHINE",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYMNLD13289400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bandai-namco-philippines",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BANDAI NAMCO AMUSEMENT AMERICA INC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-04-04",
+     "shipper": "BANDAI NAMCO PHILIPPINES",
+     "consignee": "BANDAI NAMCO AMUSEMENT AMERICA INC",
+     "description": "CAPSULE TOYS CAPSULE VENDING MACHINE GASHAPON MACHINE VM73 1 PCS PER MASTER CARTON BARCODE NO N/A P.O NO 004836 HTS CODE 8476.89.0000 EGHU8280301 001 GASHAPON MACHINE VM73 (REP BOX) HTS CODE 4819.10.0040",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HTS CODE 8476.89,HTS CODE 4819.10",
+     "bol": "EGLV060300023159",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bandai-namco-philippines",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BANDAI NAMCO AMUSEMENT AMERICA INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "STAR PLASTIC PRODUCTS INC",
+  "role": "maker",
+  "country": "Philippines, Malabon",
+  "products": "plastic toys",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "star-plastic-products-inc"
+ },
+ {
+  "name": "SIN HING PLASTIC MFG CORP",
+  "role": "maker",
+  "country": "Philippines",
+  "products": "plastic toys",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "sin-hing-plastic-mfg-corp"
+ },
+ {
+  "name": "MATTEL DE MEXICO SA DE CV (MONTOI PLANT)",
+  "role": "maker",
+  "country": "Mexico, Escobedo, Nuevo Leon",
+  "products": "toys; largest Mattel plant. Owner group: Mattel",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "mattel-de-mexico-sa-de-cv",
+  "slug": "mattel-de-mexico-sa-de-cv",
+  "url": "https://importkey.com/i/mattel-de-mexico-sa-de-cv",
+  "chart": {
+   "May 2016": "6",
+   "Sep 2016": "1",
+   "Nov 2016": "1",
+   "Oct 2017": "1",
+   "Sep 2019": "1",
+   "Oct 2019": "1",
+   "Sep 2020": "2",
+   "Jan 2021": "1",
+   "Apr 2021": "1",
+   "May 2021": "2",
+   "Aug 2021": "1",
+   "Oct 2021": "2",
+   "Jul 2023": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-07-22",
+     "shipper": "MATTEL DE MEXICO SA DE CV",
+     "consignee": "NASA ZONA LIBRE",
+     "description": "------------ TLLU2791036 DESCRIPTION--------- TOYS HS CODE: 950300 -------------GENERIC DESCRIPTION------------- FREIGHT COLLECT",
+     "origin_port": "Veracruz, Mexico",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "HS CODE: 950300",
+     "bol": "CMDUMXO0650701",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mattel-de-mexico-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (NASA ZONA LIBRE)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-10-03",
+     "shipper": "MATTEL DE MEXICO SA DE CV",
+     "consignee": "PUERTO RICO SUPPLIES GROUP INC",
+     "description": "TOYS",
+     "origin_port": "Manzanillo, Panama",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "",
+     "bol": "SEAU212320263",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mattel-de-mexico-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PUERTO RICO SUPPLIES GROUP INC)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-08-30",
+     "shipper": "MATTEL DE MEXICO SA DE CV",
+     "consignee": "PUERTO RICO SUPPLIES GROUP INC",
+     "description": "TOYS",
+     "origin_port": "Manzanillo, Panama",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "",
+     "bol": "SEAU212320263",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mattel-de-mexico-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PUERTO RICO SUPPLIES GROUP INC)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-05-02",
+     "shipper": "MATTEL DE MEXICO SA DE CV",
+     "consignee": "MATTEL IMPORT SERVICES CORP",
+     "description": "CHILDREN TOYS DISPLAYED IN SETS OR ASSORTS",
+     "origin_port": "Altamira, Mexico",
+     "us_port": "Mobile, Alabama",
+     "hs_code": "",
+     "bol": "MEDUM5255804",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mattel-de-mexico-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MATTEL IMPORT SERVICES CORP)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-04-29",
+     "shipper": "MATTEL DE MEXICO SA DE CV",
+     "consignee": "MATTEL IMPORT SERVICES CORP",
+     "description": "CHILDREN TOYS DISPLAYED IN SETS OR ASSORTS",
+     "origin_port": "Altamira, Mexico",
+     "us_port": "Mobile, Alabama",
+     "hs_code": "",
+     "bol": "MEDUM5255804",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mattel-de-mexico-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MATTEL IMPORT SERVICES CORP)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PLASTIEXPORTS SA DE CV",
+  "role": "maker",
+  "country": "Mexico, Apodaca, Nuevo Leon",
+  "products": "plastics; started as toy maker (Duncan tops, yoyos)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "plastiexports-sa-de-cv",
+  "slug": "plastiexports-sa-de-cv",
+  "url": "https://importkey.com/i/plastiexports-sa-de-cv",
+  "chart": {
+   "Aug 2025": "1",
+   "Sep 2025": "1",
+   "Nov 2025": "1",
+   "Mar 2026": "3",
+   "Jul 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 3,
+  "months_2026": {
+   "Mar 2026": "3",
+   "Jul 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-07-17",
+     "shipper": "PLASTIEXPORTS SA DE CV",
+     "consignee": "BSH EV ALETLERI SAN VE TIC AS",
+     "description": "MOLDURAS POR INYECCION DE PLASTICO",
+     "origin_port": "Veracruz, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MEDUXF959605",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/plastiexports-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BSH EV ALETLERI SAN VE TIC AS)",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-25",
+     "shipper": "SEGOS CO LTD",
+     "consignee": "PLASTIEXPORTS SA DE CV",
+     "description": "ROLLER",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "HDMUSELM91315800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/plastiexports-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PLASTIEXPORTS SA DE CV)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-18",
+     "shipper": "PLASTIEXPORTS SA DE CV",
+     "consignee": "BSH EV ALETLERI SAN VE TIC AS",
+     "description": "MOLDURAS POR INYECCION DE PLASTICO",
+     "origin_port": "Veracruz, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MEDUXF789184",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/plastiexports-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BSH EV ALETLERI SAN VE TIC AS)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-05",
+     "shipper": "PLASTIEXPORTS SA DE CV",
+     "consignee": "BSH EV ALETLERI SAN VE TIC AS",
+     "description": "MOLDURAS POR INYECCION DE PLASTICO",
+     "origin_port": "Veracruz, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MEDUXF766695",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/plastiexports-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BSH EV ALETLERI SAN VE TIC AS)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-11-07",
+     "shipper": "SEGOS CO LTD",
+     "consignee": "PLASTIEXPORTS SA DE CV",
+     "description": "ROLLER",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "SMLMSEL5K9604600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/plastiexports-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PLASTIEXPORTS SA DE CV)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PROMEYCO SA DE CV",
+  "role": "maker",
+  "country": "Mexico, Jalisco",
+  "products": "tricycles and toys, export to US and Canada",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "promeyco-sa-de-cv"
  }
 ]
