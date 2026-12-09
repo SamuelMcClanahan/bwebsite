@@ -63989,13 +63989,15 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Parent of Synco brand; rugby, soccer, net balls, training gear (CIN U92412PB2006PTC030548)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "sporting-syndicate-private-limited",
   "slug": "sporting-syndicate-private-limited",
   "url": "https://importkey.com/i/sporting-syndicate-private-limited",
   "chart": {
    "Sep 2019": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -64013,7 +64015,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sporting-syndicate-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 8,
@@ -64042,8 +64044,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Bill spelling of the known lead (truncated SPORTING SYNDICATE INTERNATIONAL PV); 2026 rugby ball and sports goods shipments",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "sporting-syndicate-international-pv",
   "slug": "sporting-syndicate-international-pv",
   "url": "https://importkey.com/i/sporting-syndicate-international-pv",
   "chart": {
@@ -64051,6 +64054,7 @@
    "Jun 2026": "1",
    "Sep 2026": "2"
   },
+  "latest_cartons": null,
   "season_2026": 2,
   "season_2025": 0,
   "months_2026": {
@@ -64072,7 +64076,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sporting-syndicate-international-pv",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 7,
@@ -64108,7 +64112,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sporting-syndicate-international-pv",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 7,
@@ -64142,7 +64146,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sporting-syndicate-international-pv",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 1,
@@ -64175,7 +64179,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sporting-syndicate-international-pv",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 6,
@@ -64204,8 +64208,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Short shipper name used on bills to American Soccer Co and Weisser Distributing (2024)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "sporting-syndicate",
   "slug": "sporting-syndicate",
   "url": "https://importkey.com/i/sporting-syndicate",
   "chart": {
@@ -64213,6 +64218,7 @@
    "Mar 2024": "1",
    "May 2024": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -64230,7 +64236,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sporting-syndicate",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 18,
@@ -64263,7 +64269,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sporting-syndicate",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 14,
@@ -64296,7 +64302,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sporting-syndicate",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 8,
@@ -64325,54 +64331,61 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Kohli family group firm, Kapurthala Road, Village Sanghal Sohal (CIN U36900PB2011PTC035071)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SPORTS SYNDICATE PRIVATE LIMITED",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls, kicking tees (Industrial Area listing)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SYNDICATE SPORTS PRIVATE LIMITED",
   "role": "trading_company",
   "country": "India, Jalandhar",
   "products": "Kohli family sports firm, New Vijay Nagar (CIN U36939PB1994PTC014387)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SPORTING SYNDICATE TRAINING & AIDS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Training aids and rugby equipment unit of Sporting Syndicate",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SPORTS4U (INDIA) PRIVATE LIMITED",
   "role": "trading_company",
   "country": "India, Jalandhar",
   "products": "Jalandhar sports firm surfaced with the Syndicate group on Tofler; link not confirmed",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "RUGBY EXPORTS INDIA PVT LTD",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Inflatable rugby balls, netballs, soccer balls; shipped to Ruggers Inc USA",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "rugby-exports-india-pvt-ltd",
   "slug": "rugby-exports-india-pvt-ltd",
   "url": "https://importkey.com/i/rugby-exports-india-pvt-ltd",
   "chart": {
    "May 2016": "1",
    "Jan 2017": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -64390,7 +64403,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rugby-exports-india-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64424,7 +64437,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rugby-exports-india-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64458,7 +64471,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rugby-exports-india-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64615,8 +64628,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Inflatable balls, rugby equipment; 2026 shipments to Ruggers Inc, Harrow Sports",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "r-k-mahajan-exports",
   "slug": "r-k-mahajan-exports",
   "url": "https://importkey.com/i/r-k-mahajan-exports",
   "chart": {
@@ -64624,6 +64638,7 @@
    "Apr 2026": "1",
    "Sep 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -64645,7 +64660,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/r-k-mahajan-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64677,7 +64692,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/r-k-mahajan-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64706,7 +64721,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/r-k-mahajan-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64734,8 +64749,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Inflatable net and rugby balls; 2026 shipments to Net World Sports OH, Gray Nicolls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "wintex-exports",
   "slug": "wintex-exports",
   "url": "https://importkey.com/i/wintex-exports",
   "chart": {
@@ -64743,6 +64759,7 @@
    "Sep 2026": "1",
    "Nov 2026": "1"
   },
+  "latest_cartons": 54,
   "season_2026": 2,
   "season_2025": 0,
   "months_2026": {
@@ -64764,7 +64781,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wintex-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64798,7 +64815,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wintex-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64832,7 +64849,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wintex-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64862,8 +64879,9 @@
   "role": "maker",
   "country": "India",
   "products": "Inflatable rugby balls to Ruggers Real Rugby and Rugby City (2018-2019)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "double-life-rubber-industries",
   "slug": "double-life-rubber-industries",
   "url": "https://importkey.com/i/double-life-rubber-industries",
   "chart": {
@@ -64873,6 +64891,7 @@
    "May 2019": "2",
    "Jun 2019": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -64890,7 +64909,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/double-life-rubber-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64923,7 +64942,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/double-life-rubber-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64956,7 +64975,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/double-life-rubber-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -64990,7 +65009,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/double-life-rubber-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65022,7 +65041,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/double-life-rubber-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65053,8 +65072,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Inflatable footballs and soccer balls; buyers Ruggers Real Rugby, Rugby Americas North",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "rattan-brothers",
   "slug": "rattan-brothers",
   "url": "https://importkey.com/i/rattan-brothers",
   "chart": {
@@ -65068,6 +65088,7 @@
    "May 2022": "2",
    "Nov 2022": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -65085,7 +65106,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rattan-brothers",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65115,7 +65136,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rattan-brothers",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65143,7 +65164,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rattan-brothers",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65171,7 +65192,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rattan-brothers",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65201,7 +65222,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rattan-brothers",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65228,13 +65249,15 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PVC inflatable soccer balls, rugby and netballs; Oct 2026 shipment to Diamond Imprints (promo)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "reds-impex",
   "slug": "reds-impex",
   "url": "https://importkey.com/i/reds-impex",
   "chart": {
    "Oct 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -65254,7 +65277,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/reds-impex",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65285,8 +65308,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Sports goods, balls; buyers KidStrong, MBG Brybelly (Greenfield, Indiana)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "hans-raj-mahajan-sons",
   "slug": "hans-raj-mahajan-sons",
   "url": "https://importkey.com/i/hans-raj-mahajan-sons",
   "chart": {
@@ -65298,6 +65322,7 @@
    "Jun 2025": "1",
    "May 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -65317,7 +65342,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65346,7 +65371,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65377,7 +65402,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65408,7 +65433,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65439,7 +65464,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65466,8 +65491,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Same firm, bill variant; soccer, rugby, net balls; Indiana consignee Brybelly",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "hans-raj-mahajan-and-sons",
   "slug": "hans-raj-mahajan-and-sons",
   "url": "https://importkey.com/i/hans-raj-mahajan-and-sons",
   "chart": {
@@ -65482,6 +65508,7 @@
    "Nov 2022": "1",
    "Jan 2023": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -65499,7 +65526,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-and-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65530,7 +65557,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-and-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65560,7 +65587,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-and-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65588,7 +65615,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-and-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65617,7 +65644,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-and-sons",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65644,8 +65671,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Soccer, rugby, American football, water polo balls; 2026 US shipments",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "hans-raj-mahajan-worldwide",
   "slug": "hans-raj-mahajan-worldwide",
   "url": "https://importkey.com/i/hans-raj-mahajan-worldwide",
   "chart": {
@@ -65661,6 +65689,7 @@
    "Apr 2026": "1",
    "May 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -65681,7 +65710,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-worldwide",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65712,7 +65741,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-worldwide",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65745,7 +65774,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-worldwide",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65778,7 +65807,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-worldwide",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65809,7 +65838,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hans-raj-mahajan-worldwide",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65836,8 +65865,9 @@
   "role": "maker",
   "country": "India",
   "products": "Sports goods to MBG Brybelly Holdings, Greenfield, Indiana (2022)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "maxwell-exporters",
   "slug": "maxwell-exporters",
   "url": "https://importkey.com/i/maxwell-exporters",
   "chart": {
@@ -65853,6 +65883,7 @@
    "Aug 2022": "2",
    "Oct 2022": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -65870,7 +65901,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwell-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65901,7 +65932,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwell-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65932,7 +65963,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwell-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65963,7 +65994,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwell-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -65994,7 +66025,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwell-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66022,8 +66053,9 @@
   "role": "maker",
   "country": "India",
   "products": "Sports goods and athletic equipment; Nov 2026 shipments via Mundra; also listed as American Soccer Co supplier",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "maxwel-exporters",
   "slug": "maxwel-exporters",
   "url": "https://importkey.com/i/maxwel-exporters",
   "chart": {
@@ -66038,6 +66070,7 @@
    "Oct 2026": "9",
    "Nov 2026": "6"
   },
+  "latest_cartons": null,
   "season_2026": 25,
   "season_2025": 8,
   "months_2026": {
@@ -66065,7 +66098,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwel-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66097,7 +66130,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwel-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66129,7 +66162,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwel-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66160,7 +66193,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwel-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66191,7 +66224,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maxwel-exporters",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66220,14 +66253,16 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Inflatable balls (rugby, soccer, net, volley, promotional); bill name variant",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "union-sports-intl",
   "slug": "union-sports-intl",
   "url": "https://importkey.com/i/union-sports-intl",
   "chart": {
    "Feb 2017": "1",
    "Feb 2023": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -66245,7 +66280,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/union-sports-intl",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66275,7 +66310,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/union-sports-intl",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66303,16 +66338,18 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Inflatable balls; rugby promo balls, soccer, net, volleyballs (est. 1996)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SOCCER INTERNATIONAL PVT LTD",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Vector X brand; soccer balls, footballs; 2026 US buyers Franklin Sports, Champro",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "soccer-international-pvt-ltd",
   "slug": "soccer-international-pvt-ltd",
   "url": "https://importkey.com/i/soccer-international-pvt-ltd",
   "chart": {
@@ -66329,6 +66366,7 @@
    "Sep 2026": "4",
    "Oct 2026": "2"
   },
+  "latest_cartons": null,
   "season_2026": 9,
   "season_2025": 20,
   "months_2026": {
@@ -66357,7 +66395,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/soccer-international-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66389,7 +66427,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/soccer-international-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66420,7 +66458,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/soccer-international-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66453,7 +66491,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/soccer-international-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66485,7 +66523,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/soccer-international-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66514,13 +66552,15 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Same firm, full name (truncated on bills); buyer Ball Bounce and Sport",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "soccer-international-private-limite",
   "slug": "soccer-international-private-limite",
   "url": "https://importkey.com/i/soccer-international-private-limite",
   "chart": {
    "Feb 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -66538,7 +66578,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/soccer-international-private-limite",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66565,8 +66605,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Nivia brand; soccer balls (Umbro for Walmart 2026), basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "freewill-sports-private-limited",
   "slug": "freewill-sports-private-limited",
   "url": "https://importkey.com/i/freewill-sports-private-limited",
   "chart": {
@@ -66575,6 +66616,7 @@
    "Mar 2026": "5",
    "Apr 2026": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -66596,7 +66638,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66626,7 +66668,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66657,7 +66699,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66688,7 +66730,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66719,7 +66761,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66747,8 +66789,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Same firm, bill variant; cricket tennis balls, sports goods 2026",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "freewill-sports-pvt-ltd",
   "slug": "freewill-sports-pvt-ltd",
   "url": "https://importkey.com/i/freewill-sports-pvt-ltd",
   "chart": {
@@ -66774,6 +66817,7 @@
    "Mar 2026": "1",
    "Jun 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {
@@ -66795,7 +66839,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66826,7 +66870,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66857,7 +66901,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66888,7 +66932,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66919,7 +66963,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/freewill-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -66948,8 +66992,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PVC inflatable balls, net balls, basketballs; buyer Y K Industries",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "wasan-exports",
   "slug": "wasan-exports",
   "url": "https://importkey.com/i/wasan-exports",
   "chart": {
@@ -66976,6 +67021,7 @@
    "Jun 2021": "1",
    "Dec 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {},
@@ -66993,7 +67039,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wasan-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67021,7 +67067,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wasan-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67054,7 +67100,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wasan-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67086,7 +67132,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wasan-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67116,7 +67162,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wasan-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67143,8 +67189,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Basketballs, sports goods; 2026 shipments to Penn Monto",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "konika-exports",
   "slug": "konika-exports",
   "url": "https://importkey.com/i/konika-exports",
   "chart": {
@@ -67192,6 +67239,7 @@
    "May 2026": "1",
    "Jun 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -67212,7 +67260,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/konika-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67243,7 +67291,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/konika-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67274,7 +67322,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/konika-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67305,7 +67353,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/konika-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67336,7 +67384,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/konika-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67365,8 +67413,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Sports goods; 2026 shipments to Longstreth Sporting Goods",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "cameo-sports-agencies-pvt-ltd",
   "slug": "cameo-sports-agencies-pvt-ltd",
   "url": "https://importkey.com/i/cameo-sports-agencies-pvt-ltd",
   "chart": {
@@ -67396,6 +67445,7 @@
    "Apr 2026": "1",
    "May 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -67417,7 +67467,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/cameo-sports-agencies-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67448,7 +67498,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/cameo-sports-agencies-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67479,7 +67529,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/cameo-sports-agencies-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67510,7 +67560,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/cameo-sports-agencies-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67541,7 +67591,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/cameo-sports-agencies-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67569,8 +67619,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Sports goods; Nov 2026 shipments to P5 Wear, Emeristar",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "krishna-sports-industries",
   "slug": "krishna-sports-industries",
   "url": "https://importkey.com/i/krishna-sports-industries",
   "chart": {
@@ -67578,6 +67629,7 @@
    "Oct 2026": "1",
    "Nov 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 2,
   "season_2025": 1,
   "months_2026": {
@@ -67599,7 +67651,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/krishna-sports-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67631,7 +67683,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/krishna-sports-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67663,7 +67715,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/krishna-sports-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67691,8 +67743,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Sports vests, exercise equipment; American Soccer Co supplier",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "onkar-exports",
   "slug": "onkar-exports",
   "url": "https://importkey.com/i/onkar-exports",
   "chart": {
@@ -67765,6 +67818,7 @@
    "Sep 2024": "3",
    "Mar 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -67782,7 +67836,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/onkar-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67812,7 +67866,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/onkar-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67842,7 +67896,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/onkar-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67871,7 +67925,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/onkar-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67900,7 +67954,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/onkar-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67927,8 +67981,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls, medicine balls, sports goods; buyer YK Industries",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "anandco-sporting-corporation",
   "slug": "anandco-sporting-corporation",
   "url": "https://importkey.com/i/anandco-sporting-corporation",
   "chart": {
@@ -67941,6 +67996,7 @@
    "Oct 2022": "1",
    "Dec 2023": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -67958,7 +68014,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anandco-sporting-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -67988,7 +68044,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anandco-sporting-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68019,7 +68075,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anandco-sporting-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68049,7 +68105,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anandco-sporting-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68079,7 +68135,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anandco-sporting-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68106,8 +68162,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Cricket and sports goods; 2026 shipment to Cricket Zone USA",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "robinson-sports",
   "slug": "robinson-sports",
   "url": "https://importkey.com/i/robinson-sports",
   "chart": {
@@ -68126,6 +68183,7 @@
    "Apr 2025": "1",
    "May 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -68145,7 +68203,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/robinson-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68176,7 +68234,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/robinson-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68207,7 +68265,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/robinson-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68237,7 +68295,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/robinson-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68268,7 +68326,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/robinson-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68296,14 +68354,16 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Net balls, sports goods (HS 95)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "beat-all-sports",
   "slug": "beat-all-sports",
   "url": "https://importkey.com/i/beat-all-sports",
   "chart": {
    "Apr 2016": "2",
    "Apr 2017": "10"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -68321,7 +68381,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/beat-all-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68352,7 +68412,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/beat-all-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68383,7 +68443,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/beat-all-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68414,7 +68474,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/beat-all-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68445,7 +68505,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/beat-all-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68473,8 +68533,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby, net and soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "ceela-international",
   "slug": "ceela-international",
   "url": "https://importkey.com/i/ceela-international",
   "chart": {
@@ -68482,6 +68543,7 @@
    "Dec 2016": "1",
    "Feb 2017": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -68499,7 +68561,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ceela-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68530,7 +68592,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ceela-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68561,7 +68623,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ceela-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68589,13 +68651,15 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rubber balls, rugby, mini soccer balls, custom basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "maurya-export",
   "slug": "maurya-export",
   "url": "https://importkey.com/i/maurya-export",
   "chart": {
    "Jun 2018": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -68613,7 +68677,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/maurya-export",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68642,8 +68706,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Promotional soccer, rugby, net balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "powerhawke-enterprises",
   "slug": "powerhawke-enterprises",
   "url": "https://importkey.com/i/powerhawke-enterprises",
   "chart": {
@@ -68653,6 +68718,7 @@
    "Mar 2019": "1",
    "Nov 2019": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -68670,7 +68736,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/powerhawke-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68700,7 +68766,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/powerhawke-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68730,7 +68796,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/powerhawke-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68761,7 +68827,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/powerhawke-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68790,7 +68856,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/powerhawke-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68816,24 +68882,27 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "JJ Jonex rugby, soccer, basketballs; promotional balls (est. 1968)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "HIKE INTERNATIONAL",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby, beach rugby, Aussie rules, soccer, net balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "BELCO SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Soccer, rugby, volley, net, beach balls (Behari Lal & Co); ImportKey belco-sports is an unrelated archery shipper",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "belco-sports",
   "url": "https://importkey.com/i/belco-sports",
   "chart": {
@@ -68845,6 +68914,7 @@
    "Aug 2026": "1",
    "Oct 2026": "1"
   },
+  "latest_cartons": 25,
   "season_2026": 2,
   "season_2025": 5,
   "months_2026": {
@@ -68868,7 +68938,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/belco-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68899,7 +68969,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/belco-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68929,7 +68999,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/belco-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68958,7 +69028,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/belco-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -68988,7 +69058,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/belco-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69014,8 +69084,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rubber rugby balls, mini rugby, PVC soccer, basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "legend-international",
   "url": "https://importkey.com/i/legend-international",
   "chart": {
@@ -69025,6 +69096,7 @@
    "Oct 2026": "1",
    "Nov 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 6,
   "season_2025": 0,
   "months_2026": {
@@ -69048,7 +69120,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/legend-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69078,7 +69150,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/legend-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69108,7 +69180,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/legend-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69138,7 +69210,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/legend-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69168,7 +69240,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/legend-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69196,88 +69268,99 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls 301/302/304",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "STARFISH SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby, PVC soccer, net balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "ROVIA SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby, soccer, net, Aussie rules balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "A G ENTERPRISES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Custom promotional balls, rugby, soccer, net, basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "G & T INTERNATIONAL",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Promotional soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "RAJ INTERNATIONAL EXPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Promotional rugby balls, PU footballs, basketballs, net balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "VERMA EXPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Promotional soccer, rugby, American football, basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "R K SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PVC and rubber rugby balls, PVC soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "HANSON SPORTS INDUSTRY",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Promotional balls, net balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "LETGO SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby, netball, PVC and PU soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "M Y MAHAJAN & CO",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "JJ Jonex match rugby balls, netballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "AR VEE INTERNATIONAL",

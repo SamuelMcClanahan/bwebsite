@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 35 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.36). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 37 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.37). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -2052,6 +2052,53 @@ A size 5 rugby ball (approximately 11.4 in long, 7.3 to 7.8 in across) fits in t
 | 2027-01-07 | US Census file for November 2026 | The Norfolk line test of section 0.32. |
 | 2027-01-09 | Kickoff: game manual, KitBot instructions | The piece. |
 
+### 0.37 Round 37: AndyMark removed the sentence about late orders (2026-12-09)
+
+**Fact (CONFIRMED, tracker snapshots):** between 2026-12-09 10:22 UTC and 22:17 UTC, AndyMark removed this sentence from the pre-order page of am-5901: "Orders placed after 11/30 and through kickoff will not ship until the week of 1/18/27." No other text changed. The page still says that pre-orders "begin shipping January 11th in the order they were received" and that the piece is "a custom item manufactured overseas". The weight field is still the placeholder (453,139 g). The data has no stock count.
+
+2 lanes (the history of the sentence; a likelihood calculation), 2 skeptics, 1 judge.
+
+**Verdict of the judge: the removal is neutral evidence. The estimates do not change (56% and approximately 32%, GUESS).**
+
+**What the sentence meant (LIKELY):** in the 2025 season FIRST wrote that the pre-order cut-off date "is based on the latest date that we could place a secondary order and have the game pieces available prior to Kickoff" (FIRST blog, 2024-09-26). Thus the 11/30 sentence most likely separated the first stock from a later lot or a later packing slot. The date when AndyMark added the sentence is not known (the first tracker copy is from 2026-12-08). The FIRST blog post about the 2027 pre-orders (2026-06-08) never had the sentence. The 2026 season had no cut-off date.
+
+**Possible causes of the removal (GUESS; share of each cause):**
+
+| Cause | If the Norfolk container is AndyMark's | If it is not |
+|---|---|---|
+| The stock is in the warehouse and counted | 29% | 28% |
+| A second lot is confirmed or comes early | 20% | 21% |
+| Fewer pre-orders than stock | 15% | 14% |
+| The packing or shipping plan changed | 10% | 10% |
+| The words were made equal to the FIRST blog, or a page clean-up | 15% | 14% |
+| The later date became not sure, so the promise was removed | 7% | 10% |
+| An error | 4% | 4% |
+
+**Likelihood ratio (GUESS):** for "the Norfolk container is AndyMark's": approximately 0.96 (range 0.74 to 1.25) by the judge and approximately 1.04 (range 0.83 to 1.29) by the lane. For the piece: approximately 0.98. These values are inside the noise. Reason: if the Norfolk lot was AndyMark's, it was most likely in Kokomo by 2026-11-15 to 2026-11-24 (rail from Norfolk to Indianapolis takes approximately 5 days), which is before the 11/30 cut-off. Then a removal on 12-09 needs one more event (a late count, a second lot, fewer orders). Other lots that arrived in early December fit the removal equally well.
+
+**My first reading was too strong.** In my report of the poll I wrote that the removal "agrees with a lot that arrived in November". The check shows that it agrees equally with a lot that arrived in early December and with causes that have no relation to a lot.
+
+**What the removal says about the stock (GUESS):** AndyMark now expects to ship all pre-orders from January 11th. If the cause is "stock in the warehouse" or "fewer orders than stock", a lot reached a US port by approximately 2026-12-05. The saved public rows that fit this date:
+
+| Lot | Arrival | Note |
+|---|---|---|
+| Norfolk container, bill CMDUCEI0349988 (the lead) | 2026-11-09 | approximately 32% |
+| 5 bills from Seven Seas Freight to ASF Global, goods text hidden | 2026-11-30 (Savannah), 2026-12-01 (Baltimore) | Weak: not on AndyMark's known lanes |
+| ASF Asia Shanghai to ASF Global, bill CMDUCHN4142742, goods text hidden | 2026-12-02 (Norfolk) | Weak (approximately 1%, section 0.24) |
+| A lot that the public record sites hide (AndyMark has confidentiality from 2026-02), an air lot | not known | Cannot be seen |
+
+The saved data has no Macro Giant row and no row with AndyMark's name after 2026-02-03. In the 2026 season the FUEL lots for AndyMark came on 2025-11-06, 2025-11-24, 2025-12-20, 2026-01-02 (before kickoff) and 2026-01-24, 2026-02-03 (after kickoff).
+
+**Corrections:**
+
+- Section 1 says "Orders after 11/30 ship in the week of 2027-01-18". This is out of date from 2026-12-09.
+- The tracker alert "COUNT IN A VARIANT TITLE: am-5901_partial: 1" was false. Its pattern read the "1" of "1/5 of Full Field". The pattern is corrected in `tracker.py`. This number was never a kit count.
+- Section 3: the first FUEL arrival date 2025-10-29 comes from the AndyMark white paper and is not confirmed by a bill.
+
+**Rule notes of the lanes:** one request to the FIRST site came 3 seconds after the robots request (the rule was 6 seconds; small breach); one lane guessed 2 FIRST blog addresses, and the two gave 404 (grey area; not bill or order numbers). No lane opened the AndyMark site or the forum.
+
+**What the tracker watches next:** a new ship-date sentence on the page; a real weight or count in the product data; a new row from the maker's forwarder to ASF Global; the goods text of the 6 hidden ASF rows; the Census file (2027-01-07); the box size post (approximately 2027-01-06).
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -2062,7 +2109,7 @@ A size 5 rugby ball (approximately 11.4 in long, 7.3 to 7.8 in across) fits in t
 | AndyMark part number: am-5901. Kit quantity: $70. 1/5 of a field: $169. Full field: $5 \times \$169 = \$845$. | CONFIRMED | AndyMark product page |
 | Text: "a custom item manufactured overseas with properties specific to BIOCORE". | CONFIRMED | AndyMark product page |
 | Text: "similar items may be available from other sources". Thus the piece is a version of a product type that you can buy. | CONFIRMED | AndyMark product page |
-| The listing was made on 2026-06-03. Pre-orders ship from 2027-01-11. Orders after 11/30 ship in the week of 2027-01-18. | CONFIRMED | AndyMark product data |
+| The listing was made on 2026-06-03. Pre-orders ship from 2027-01-11. Until 2026-12-09 the page said that orders after 11/30 ship in the week of 2027-01-18; AndyMark removed this sentence on 2026-12-09 (section 0.37). | CONFIRMED | AndyMark product data |
 | The listing weight (999 lb) is a placeholder. | CONFIRMED | AndyMark product data |
 | Part numbers am-5902 to am-5938 are not in use. | CONFIRMED | AndyMark catalog |
 

@@ -664,7 +664,7 @@ def h_shopify_catalog(src: dict, run: Run) -> None:
                     # Round 20: after kickoff, AndyMark writes the count into the variant title
                     # (2026: "10 (Qty in Kit of Parts)", "42 (1/12 of a Full Field)").
                     cnt = [f"{v.get('sku')}: {m.group(1)}" for v in p.get("variants", [])
-                           if (m := re.match(r"\s*(\d+)\b", v.get("title") or ""))]
+                           if (m := re.match(r"\s*(\d+)(?![\d/.,])\b", v.get("title") or ""))]  # not "1/5 of Full Field"
                     if cnt and re.search(r"biocore|am-59", blob, re.I):
                         ch.insert(0, "COUNT IN A VARIANT TITLE: " + "; ".join(cnt) + ". Reading (GUESS): a kit count of 3 to 5 "
                                      "agrees with a large inflatable ball at approximately 17 USD each; a kit count of 11 to 13 "
