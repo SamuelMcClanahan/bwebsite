@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-09 19:55
+Made (UTC): 2026-12-09 21:28
 
-Records compared: 11379
+Records compared: 11480
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -165,6 +165,7 @@ A high score is a correlation. It is not a proof.
 | 23 | WEAK | 18 | 30 | 2026-09-03 | JINAN DEMEIJIA MACHINERY CO LTD | No Record | PU SPRAY MACHINE ISOCYANATE SPRAY GUN 9PKGS=2 PLT(8DRUMS)+1W | Ching Tao, China > Long Beach, Cali | CMDUQGD3309099 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-09-04 | HARMONO SPORTS GOODS CAMBODIA CO | No Record | WILSON TENNIS RACKETS | Vung Tau, Vietnam > Long Beach, Cali | MAEU274217379 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-09-18 | TIDE INTERNATIONAL CO LTD | No Record | MUNG BEAN STARCH MUNG BEAN STARCH HEBEI PROVINCE ORIGINAL DR | Ching Tao, China > Los Angeles, Cal | EGLV140657368756 | importkey |
+| 23 | WEAK | 18 | 30 | 2026-09-24 | JOU YOUNG INDUSTRIAL CO LTD | No Record | PUZZLE SPORT MAT | Amoy, China > Long Beach, Cali | MEDUWB253070 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-10-18 | TIANJIN LUCKY TOY CO LTD | No Record | PLUSH PILLOWS THCDOC COLLECT | Dagu/Tanggu, China > Los Angeles, Cal | MAEU802560380 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-10-24 | HUIZHOU DOUBLE STAR SPORTS GOODS C | No Record | HTS#9506400000 PO#XXXXXXXX JOOLA INSIDE 13 - PROFESSIONAL MD | Hai Phong, Vietnam > Los Angeles, Cal | MEDUAHU23702 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-10-25 | BIGFUN LEISURE TOYS SPORTS VIETNA | No Record | BOP COMBO SHIPPER LOAD AND COUNT | Hai Phong, Vietnam > Los Angeles, Cal | HDMUHANM34593100 | importkey |
@@ -209,7 +210,6 @@ A high score is a correlation. It is not a proof.
 | 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | LI'L WOODZEEZ SLOTHINGTON SLOTH FAMILY 4 PIE CES SET WITH ST | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
 | 21 | WEAK | 11 | 42 | 2026-11-13 | CHUNG HOP PLASTIC PRODUCTS FACTORY | No Record | PLASTIC TOYS 1.(NO SWPM) 2.H.S.CODE9503 00. 3 .MARKET CODE U | Busan, South Korea > New York/Newark  | MAEU276044985 | importkey |
 | 21 | WEAK | 11 | 42 | 2026-11-19 | DANU INTERNATIONAL LIMITED | No Record | PLUSH TOYS PO# XXXXXXXXX, W-9703117, W-974181 1, W-9741814,  | All Other Viet Nam > Savannah, Georgi | ZIMUHCM80690094 | importkey |
-| 21 | WEAK | 11 | 42 | 2026-11-21 | HANGZHOU BRIGHT RUBBER PLASTIC PRO | No Record | RUBBER SEALS | Yangshan, China > New York, New Yo | YMJAE237088096 | importkey |
 
 ## Cause of each score (top 25 records)
 

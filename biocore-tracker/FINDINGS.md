@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 33 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.34). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 34 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.35). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1754,6 +1754,8 @@ Question of round 32: round 31 showed gaps in the supplier list for Jalandhar, f
 - The new rugby and oval names: Rown Export, Vijayata Traders, Pooja Enterprises (Alfa Hockey) and Supreme Sports Industries (Jalandhar; the last one is possibly only a shop); Neelkanth Associates and Valencia Industries (Delhi); Duck India (Meerut; a miniature stress ball in rugby shape).
 - 89 of the new names are Sialkot soccer ball makers from the IMAC list. 79 of them are former members and are possibly closed. They are last in the scan.
 
+**Corrected in round 34 (section 0.35): the Taiwan and China rows of the table above and the text below about "one more round" are replaced by the numbers of section 0.35.**
+
 **Is each gap closed? (judge, GUESS)**
 
 | Class | New names that one more round would add | Closed? |
@@ -1911,6 +1913,83 @@ Sources: the FRC blog post "2027 KitBot Shopping List" (FIRST staff, 2026-12-09)
 3. If the shipping number of post 12 is true, the 1/5 field lot is a small and light box. This agrees with balls that ship without air, and it is against large foam or rigid pieces that ship at full volume. The number is not checked, and AndyMark can lower its shipping price, so the weight of this point is small (likelihood ratio approximately 1.2 for the inflatable classes).
 4. Effect: a small plus for the inflatable classes (approximately 2 to 3 points for the lead). No skeptic checked this, so the estimate of the header stays at 56% and approximately 32%. The piece is not proven.
 
+### 0.35 Round 34: the China and Taiwan supplier gaps, read to the last page (2026-12-09)
+
+Question: the goal check said that the supplier coverage is an estimate, not a complete list. Round 34 worked only on the two open gaps: China sellers of rugby and American football shapes, and Taiwan exporters of balls, foam and inflatable goods. 2 search lanes, 2 skeptics, 1 judge.
+
+**Result: no sign of AndyMark, FIRST, a robot competition, or a custom oval or seed-shape ball for a US buyer.** The estimates do not change (56% and approximately 32%, GUESS).
+
+**What was read**
+
+| Lane | Source | Volume | Relevant companies met | In the list | New |
+|---|---|---|---|---|---|
+| China | ecer.com, all 16 keyword lists for oval balls, each to its last page | 2,920 rows | 14 sellers of oval shapes | 12 | 2 (low relevance) |
+| China | Pages of ecer.com that round 34 read for the first time | | 0 new sellers of real oval balls | | |
+| China | everychina.com, sourceready.com, 7 other directories | refused, empty, or no oval list | 0 | | |
+| China | 18 search queries in Chinese and English | approximately 40 names | all relevant names were in the list | | 1 brand without a company name ("Gangqi", Fujian) |
+| Taiwan | taiwantrade.com (official export directory), 50 keyword lists, each to its last page or to page 60 | 763 list pages, 119 company pages, 1,848 companies | 218 | 136 | 82 |
+| Taiwan | Pages that round 34 read for the first time | | 21 | 8 | 13 |
+
+3 Taiwan product lists were cut at page 60 (EVA foam, plastic ball, custom foam). Their supplier lists were read in full.
+
+**New names:** 89 rows after removal of duplicates; the judge classed 60 as relevant (51 makers, 9 traders) and 29 as not relevant (earplugs, mats, medical goods, tools, tables, storage boxes, mould making). The 60 relevant names are in `suppliers.json` (`"added": "round 34"`), which now holds 6,791 companies. Most relevant new names: Yung Chin Chemical (Chiayi; self-skin PU foam parts, the same process family as the 2026 piece, but its products are chair parts), Lain Hong Shing Yeh (Tainan; EVA and PE foam processing), Shen Kang (New Taipei; gym balls), Puu-Jiuh (Taichung; hollow plastic balls), Fullswin (Taoyuan; OEM sport balls for Latin America and South Africa), Taiwan Newangle (PVC soft balls), Xin Yue Boutique (custom foam props). No name has a link to a US buyer of a game piece.
+
+**Field size by capture and recapture (GUESS).** Formula: $\hat N = \frac{(n_1+1)(n_2+1)}{m+1} - 1$.
+
+| Class | Pair of sources | $n_1$ | $n_2$ | $m$ | $\hat N$ | Limit |
+|---|---|---|---|---|---|---|
+| Taiwan, broad class | The list before round 31 and taiwantrade.com | 234 | 218 | 77 to 95 | 535 to 659 | The two sources prefer exporters, so the true number is probably larger. |
+| China, oval shapes | TradeKey and Bossgoo | 20 | 26 | 1 | approximately 282 | Bossgoo was read to page 8 only. |
+| China, oval shapes | TradeKey and mfrbee | 20 | 93 | 3 | approximately 492 | The mfrbee listings are from 2009 to 2010. |
+| China, oval shapes | Bossgoo and mfrbee | 26 | 93 | 4 | approximately 507 | Same limit. |
+
+The overlaps for China are very small ($m \le 4$). Thus the error of each estimate is very large. The field is approximately 300 to 1,000 sellers.
+
+**Coverage after round 34 (GUESS). These numbers replace the Taiwan and China rows of the table in section 0.31.**
+
+| Class | Coverage of the list | Range | Before |
+|---|---|---|---|
+| China and Hong Kong sellers of rugby and American football shapes | approximately 50% | 30 to 65% | 45 to 50% (40 to 60%) |
+| Taiwan, broad class (balls, bladders, foam shapes, inflatable and vinyl goods, hollow moulded plastic, squeeze toys, soft pet toys) | approximately 60% | 45 to 70% | not measured |
+| Taiwan, narrow class (balls, inflatables, foam toys, squeeze and pet toys) | approximately 70% | 55 to 85% | 72% (55 to 82%) |
+
+**Corrections of section 0.31 (my earlier text was too optimistic):**
+
+- "Taiwan: approximately 72%": this number came from a partial reading (5 to 8 pages for each keyword) and a narrow relevance cut. After the full reading, the list held only 99 of the 218 relevant companies of the directory before round 32 (45%). After rounds 32 and 34 it holds 194 of these 218 (the judge classed the other 24 as not relevant for a game piece). The estimate for the full field is approximately 60% (broad class) or approximately 70% (narrow class).
+- "Before round 32: approximately 65%" for Taiwan: the correct value is 45% (broad class) or approximately 50% (narrow class).
+- "One more round gives 15 to 30% (China) and 10 to 20% (Taiwan) new names": with the sources that this project can read, one more round gives less than 5% for each. The lists of ecer.com and taiwantrade.com are read to the end and they repeat the same companies.
+- The common name check missed "YOSEM(SIXTY NINE)" against the listed "YOSEM SIXTY NINE", because it deleted text in parentheses. The check is corrected. The duplicate was not merged.
+
+**Verdict of the judge on the two gaps**
+
+- With the sources that this project can read, the two gaps are closed: one more name round adds less than 5%.
+- The fields are NOT complete. Approximately half of the China sellers and approximately 30 to 40% of the Taiwan companies are only on sources that refuse this project or that its rules do not permit (1688, Global Sources, HKTDC, Alibaba, Tradewheel profiles, Yiwu market booths; Taiwan firms with only a Chinese name and no export listing).
+- A complete list of every supplier is not possible from the open internet. A complete list is also not necessary for the lead: the maker of the lead is known, and the missing field is the buyer of the Norfolk lot (section 0.32).
+- Recommendation of the judge: stop the name rounds.
+
+**Rule breaches and grey areas of the lanes (I gave the rules; the breaches are my responsibility):**
+
+| Lane | What occurred | Class |
+|---|---|---|
+| China | 9 new directory hosts were tried; the limit was 8. | Breach (robots.txt requests only) |
+| China | 2 requests to sourceready.com were 5 seconds apart; the rule was 6 seconds. | Breach (small) |
+| China | Task keywords were put into the list address form of ecer.com that the site shows for other keywords. | Grey area |
+| China | The 18 search queries were not written to the log. | Report error |
+| Taiwan | List pages were opened by the direct address with a page number (the form of the site's own next-page link). | Grey area |
+| Taiwan | Only 5 of approximately 26 names in Chinese from the yellow pages got an English name. | Not complete |
+
+No lane opened a site of the do-not-try list. New sites on the do-not-try list: everychina.com (empty answer), gaden.en.taiwantrade.com (503), hc360.com, 11467.com, atobo.com.cn, cnlinfo.net, globalmarket.com, tootoo.com (no connection).
+
+**Scan result of the round 34 names (complete on 2026-12-09 at approximately 21:35 UTC):** no row fits a game piece lot. Counts: 60 names, 26 with a public record page, 8 with shipments in the season, 1 with a hidden buyer.
+
+| Row type | What the rows show |
+|---|---|
+| Hidden buyer (1 name) | Jou Young Industrial: "puzzle sport mat", Xiamen to Long Beach, 2026-09-24. A floor mat, not a ball. |
+| Highest scores | Sun Rising Enterprise to Martin Yale (cutting mats); G.C. Kean Synthetics (sport clothing and knee supports to its own US firm); Arka Industries (barbell plates to Eleiko and Ivanko); Handy-Age (guitar repair tools). |
+| The most relevant new names | Yung Chin Chemical, Shen Kang, Fullswin, Taiwan Newangle, Xin Yue Boutique, Huizhou Lexiang: no public US sea record under these names. Lain Hong Shing Yeh: last row in 2021 (foam rollers). Puu-Jiuh: last row in 2019. Dongguan MHC: moulds to Prima Marketing (2026). |
+
+No row is to Norfolk. No row shows AndyMark, FIRST, ASF Global or Solitaire. Limits: the page of a company shows only its 5 newest rows, and a company without a page has no public US sea record under this name.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -1994,7 +2073,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 6,731 companies after round 32 (merged 2026-12-09; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 32 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 6,791 companies after round 34 (merged 2026-12-09; 6,731 after round 32; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 34 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 

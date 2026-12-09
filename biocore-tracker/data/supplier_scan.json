@@ -512395,5 +512395,4386 @@
   "scanned": "2026-12-09T19:08:24Z",
   "found": false,
   "given_slug": "saga-sports-ltd"
+ },
+ {
+  "name": "HUIZHOU LEXIANG PLASTIC TECHNOLOGY CO LTD",
+  "role": "maker",
+  "country": "China, Huizhou (Boluo County), Guangdong",
+  "products": "PVC inflatable luminous balloons, indoor and outdoor luminous baseball, basketball and rugby decoration scene props; Inflatable Football Target - Double-Sided Toss Training Game with Mini Footballs 45 Inch; Multi Color LED Light PVC Inflatable Football And Inf",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "huizhou-lexiang-plastic-technology"
+ },
+ {
+  "name": "DONGGUAN MHC INDUSTRIAL CO LTD",
+  "role": "maker",
+  "country": "China, Dongguan (Chang an town), Guangdong",
+  "products": "Anxiety Relief Children'S Educational Toy Football Shape Stress Balls Fidget Toys (the shape is not stated; ecer shows it under the lists toy american football and stress ball rugby)",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "dongguan-mhc-industrial-co-ltd",
+  "slug": "dongguan-mhc-industrial-co-ltd",
+  "url": "https://importkey.com/i/dongguan-mhc-industrial-co-ltd",
+  "chart": {
+   "Dec 2025": "2",
+   "Jan 2026": "1",
+   "Apr 2026": "1",
+   "Jun 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "latest_cartons": 15,
+  "season_2026": 2,
+  "season_2025": 3,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Apr 2026": "1",
+   "Jun 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-20",
+     "shipper": "DONGGUAN MHC INDUSTRIAL CO LTD",
+     "consignee": "PRIMA MARKETING",
+     "description": "XXXXXXXXX MOULDS",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "CMDUSHZ8589475",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-mhc-industrial-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PRIMA MARKETING)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-13",
+     "shipper": "DONGGUAN MHC INDUSTRIAL CO LTD",
+     "consignee": "PRIMA MARKETING",
+     "description": "XXXXXXXXX MOULDS",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU9509085551",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-mhc-industrial-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PRIMA MARKETING)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-14",
+     "shipper": "DONGGUAN MHC INDUSTRIAL CO LTD",
+     "consignee": "PRIMA MARKETING",
+     "description": "COLLECTION MOULDFINNABAIR MOULDS",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "OOLU2327536680",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-mhc-industrial-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PRIMA MARKETING)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-03",
+     "shipper": "DONGGUAN MHC INDUSTRIAL CO LTD",
+     "consignee": "PRIMA MARKETING",
+     "description": "SILICONE MOULD",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "CMDUSHZ7953420",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-mhc-industrial-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PRIMA MARKETING)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-25",
+     "shipper": "DONGGUAN MHC INDUSTRIAL CO LTD",
+     "consignee": "RBG PLASTIC LLC",
+     "description": "BAKERY EQUIPMENT HS CODE . LABEL STAINL ESS STEEL SQUEEZE BOTTLE HOLDER TOP STAINLESS STEEL SQUEEZE BOTTLE HOLDER PO#LHK ITME N ORWP C VISAGE CLEAR PLASTIC TOP HAT -IN- STRAW OR SIPPY CUP LID -FITS , AND OZ - COUNT BOX SQUARE PINE HAMMER ROUND PINE HAMMER WITH ABS HANDLE STAINLESS STEEL FRENC TCKU6816815 001 H FRIES SHOVEL STAINLESS STEEL EGG SEPARATOR MEAT SLICER RWT S ICE CREAM SPOON ICE CREA M SPADE STAINLESS STEEL SAUCE CUPS",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MAEU263205984",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-mhc-industrial-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (RBG PLASTIC LLC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'steel'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "FULLSWIN CORP",
+  "role": "maker and trader",
+  "country": "Taiwan, Taoyuan",
+  "products": "sporting balls, sporting protectors (OEM)",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "fullswin-corp"
+ },
+ {
+  "name": "LAIN HONG SHING YEH CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Tainan",
+  "products": "EVA, PE and TPE foam products, foam processing, foam rollers, rescue tubes",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "lain-hong-shing-yeh-co-ltd",
+  "slug": "lain-hong-shing-yeh-co-ltd",
+  "url": "https://importkey.com/i/lain-hong-shing-yeh-co-ltd",
+  "chart": {
+   "Mar 2016": "1",
+   "Jul 2016": "1",
+   "Jul 2017": "1",
+   "Nov 2017": "2",
+   "Jun 2018": "1",
+   "Oct 2018": "1",
+   "Dec 2018": "1",
+   "May 2019": "1",
+   "Mar 2021": "3"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2021-03-21",
+     "shipper": "LAIN HONG SHING YEH CO LTD",
+     "consignee": "FITNESS SYSTEMS UNITED PRO T A POWE",
+     "description": "HOLLOW CORE MASSAGE GRID FOAM ROLLER H S CODE 901910 . . . . . TEMU7275812 001 . . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "H S CODE 901910",
+     "bol": "YMLUW209149528",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lain-hong-shing-yeh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FITNESS SYSTEMS UNITED PRO T A POWE)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +20: description contains 'foam'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-03-11",
+     "shipper": "LAIN HONG SHING YEH CO LTD",
+     "consignee": "FITTER INTERNATIONAL INC",
+     "description": "IRON HINGE (GALVANIZED) BLACK FITTER FIRST BA 90,8302.10",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HLCUTPE210185154",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lain-hong-shing-yeh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FITTER INTERNATIONAL INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2019-05-26",
+     "shipper": "LAIN HONG SHING YEH CO LTD",
+     "consignee": "FITTER INTERNATIONAL INC",
+     "description": "CLASSIC BALL CHAIR FRAME SOFT BOARD OFFICE LE YOGA MAT",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HLCUTPE190500637",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lain-hong-shing-yeh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FITTER INTERNATIONAL INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-12-23",
+     "shipper": "LAIN HONG SHING YEH CO LTD",
+     "consignee": "FITNESS SYSTEMS UNITED PTY LTD",
+     "description": "HOLLOW CORE MASSAGEGRID FOAM ROLLER",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HDMUKAWB0744310",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lain-hong-shing-yeh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FITNESS SYSTEMS UNITED PTY LTD)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +20: description contains 'foam'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-10-30",
+     "shipper": "LAIN HONG SHING YEH CO LTD",
+     "consignee": "FITNESS SYSTEMS UNITED PTY LTD",
+     "description": "HOLLOW CORE MASSAGEGRID FOAM ROLLER",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HDMUKAWB0703720",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lain-hong-shing-yeh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FITNESS SYSTEMS UNITED PTY LTD)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +20: description contains 'foam'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "YUNG CHIN CHEMICAL ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Chiayi",
+  "products": "integral self-skin PU foam parts, PU pads, armrests",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "yung-chin-chemical-enterprise-co-lt"
+ },
+ {
+  "name": "KUOHOMLI INDUSTRIAL CO LTD",
+  "role": "maker or trader",
+  "country": "Taiwan, Taipei",
+  "products": "inflatable toys, promotion items, novelty products",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "kuohomli-industrial-co-ltd"
+ },
+ {
+  "name": "COMMARK INTERNATIONAL INC",
+  "role": "maker or trader",
+  "country": "Taiwan, city not shown",
+  "products": "self-inflatable balloons, inflatable face masks, helium balloons, plastic toys",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "commark-international-inc"
+ },
+ {
+  "name": "TAIWAN ANGELA CORP",
+  "role": "maker and trader",
+  "country": "Taiwan, New Taipei",
+  "products": "inflatable toys, promotion items, novelty products, kitchen gadgets",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "taiwan-angela-corp",
+  "slug": "taiwan-angela-corp",
+  "url": "https://importkey.com/i/taiwan-angela-corp",
+  "chart": {
+   "Mar 2016": "1",
+   "Apr 2016": "1",
+   "Jul 2016": "1",
+   "Nov 2016": "2",
+   "Jan 2017": "2",
+   "Jul 2017": "1",
+   "Sep 2017": "1",
+   "Mar 2019": "1",
+   "May 2019": "2",
+   "Nov 2019": "2",
+   "Dec 2019": "1",
+   "Aug 2021": "1",
+   "Oct 2021": "3",
+   "Nov 2021": "1",
+   "Dec 2021": "1",
+   "Jan 2022": "1",
+   "Mar 2022": "1",
+   "Jul 2022": "2",
+   "Dec 2022": "1",
+   "Sep 2023": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-09-20",
+     "shipper": "TAIWAN ANGELA CORP",
+     "consignee": "CAFRAMO LIMITED",
+     "description": "747KT 747 CLAMP ACCESSORY KIT,USER MANUAL",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "ZIMUXIA8333107",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/taiwan-angela-corp",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CAFRAMO LIMITED)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-12-06",
+     "shipper": "TAIWAN ANGELA CORP",
+     "consignee": "CAFRAMO LIMITED",
+     "description": "747MP08B SUCTION CUP, BLACK 1,200 PCS,747MP08 W SUCTION CUP, WHITE 2,250 PCS",
+     "origin_port": "Amoy, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HLCUXM1221100213",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/taiwan-angela-corp",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CAFRAMO LIMITED)",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-07-12",
+     "shipper": "TAIWAN ANGELA CORP",
+     "consignee": "CAFRAMO LIMITED",
+     "description": "PO#54362 747KT 747 CLAMP ACCESSORY KIT 500 PCS . . . . . TCLU5033690 001 .",
+     "origin_port": "Amoy, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HLCUXM1220600142",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/taiwan-angela-corp",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CAFRAMO LIMITED)",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-03-04",
+     "shipper": "TAIWAN ANGELA CORP",
+     "consignee": "CAFRAMO LTD",
+     "description": "CHUCK KEY HS CODE: 7326.90 . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "HS CODE: 7326.90",
+     "bol": "CMDUTWN0645499",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/taiwan-angela-corp",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CAFRAMO LTD)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-01-20",
+     "shipper": "TAIWAN ANGELA CORP",
+     "consignee": "CAFRAMO LIMITED",
+     "description": "747MP08B SUCTION CUP (BLACK) 2,250 PCS 747MP08W SUCTION CUP (WHITE) 2,250 PCS . .",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2685650900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/taiwan-angela-corp",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CAFRAMO LIMITED)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "G C KEAN SYNTHETICS INC",
+  "role": "maker and trader",
+  "country": "Taiwan, New Taipei",
+  "products": "PVC inflatable towable banana boats and ski tubes",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "g-c-kean-synthetics-inc",
+  "slug": "g-c-kean-synthetics-inc",
+  "url": "https://importkey.com/i/g-c-kean-synthetics-inc",
+  "chart": {
+   "Nov 2025": "2",
+   "Dec 2025": "1",
+   "May 2026": "1",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "latest_cartons": 12,
+  "season_2026": 3,
+  "season_2025": 3,
+  "months_2026": {
+   "May 2026": "1",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-19",
+     "shipper": "G C KEAN SYNTHETICS INC",
+     "consignee": "G C KEAN SYNTHETICS INC",
+     "description": "SPORTING GOODS AND EQUIPMENT (94% POLYESTER X 6% SPANDEX HWS COMBOCLAVA)",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "CMDUTWN1062243",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/g-c-kean-synthetics-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 55,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (G C KEAN SYNTHETICS INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-25",
+     "shipper": "G C KEAN SYNTHETICS INC",
+     "consignee": "G C KEAN SYNTHETICS INC",
+     "description": "SPORTING GOODS AND EQUIPMENT PO.422421-2,422 422-2,422426-2, 422353-2",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003601097331",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/g-c-kean-synthetics-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 55,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (G C KEAN SYNTHETICS INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-29",
+     "shipper": "G C KEAN SYNTHETICS INC",
+     "consignee": "G C KEAN SYNTHETICS INC",
+     "description": "SPORTING GOODS AND EQUIPMENT (\"HYPERFLEX NUC LEAR KNEE\")",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "CMDUTWN1052664",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/g-c-kean-synthetics-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 55,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (G C KEAN SYNTHETICS INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-24",
+     "shipper": "G C KEAN SYNTHETICS INC",
+     "consignee": "G C KEAN SYNTHETICS INC",
+     "description": "SPORTING GOODS AND EQUIPMENT (100% POLYEST ER \"NEOFLEECE HEADBAND\")",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600634804",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/g-c-kean-synthetics-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (G C KEAN SYNTHETICS INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-05-26",
+     "shipper": "G C KEAN SYNTHETICS INC",
+     "consignee": "G C KEAN SYNTHETICS INC",
+     "description": "SPORTING GOODS AND EQUIPMENT (88% POLYESTE R X 12% SPANDEX)",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600378913",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/g-c-kean-synthetics-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (G C KEAN SYNTHETICS INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PAN ASEL TAIWAN CO LTD",
+  "role": "maker",
+  "country": "Taiwan, New Taipei",
+  "products": "inflatable PVC water and snow sport products, towables, pools",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "pan-asel-taiwan-co-ltd"
+ },
+ {
+  "name": "YU TAY HAND BAG INDUSTRY CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taipei",
+  "products": "inflatables, towables, kayaks, ski tubes",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "yu-tay-hand-bag-industry-co-ltd"
+ },
+ {
+  "name": "PUU-JIUH CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "transparent plastic balls, children toys, playpens, injection and hollow products",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "puu-jiuh-co-ltd",
+  "slug": "puu-jiuh-co-ltd",
+  "url": "https://importkey.com/i/puu-jiuh-co-ltd",
+  "chart": {
+   "Jul 2018": "1",
+   "Dec 2018": "1",
+   "May 2019": "2",
+   "Aug 2019": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2019-08-07",
+     "shipper": "PUU JIUH CO LTD",
+     "consignee": "ENESCO PROPERTIES LLC DBA THINGS",
+     "description": "SOLAR GLOBE BEIGE SOLAR GLOBE BEIGE",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "OOLU2623392920",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/puu-jiuh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ENESCO PROPERTIES LLC DBA THINGS)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2019-05-19",
+     "shipper": "PUU JIUH CO LTD",
+     "consignee": "THINGS REMEMBERED INC",
+     "description": "HS CODE 8470100040 3926909996 CURVD CALC PNSN .",
+     "origin_port": "Yantian, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HS CODE 8470100040",
+     "bol": "ONEYHKGV68595900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/puu-jiuh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (THINGS REMEMBERED INC)",
+      "AM +4: origin port yantian",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-12-30",
+     "shipper": "PUU JIUH CO LTD",
+     "consignee": "THINGS REMEMBERED",
+     "description": "CURVD CALC PNSND SPNG CUBE PNSTD HGB NAMEBAR GRAVITY PEN SLV",
+     "origin_port": "Yantian, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "APLUAJD0124422",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/puu-jiuh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (THINGS REMEMBERED)",
+      "AM +4: origin port yantian",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-07-08",
+     "shipper": "PUU JIUH CO LTD",
+     "consignee": "THINGS REMEMBERED",
+     "description": "CURVD CALC PNSND HTS8470100040 GRAVITY PEN S .",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "HTS8470100040",
+     "bol": "COSU6188174480",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/puu-jiuh-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (THINGS REMEMBERED)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHEN KANG ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taipei",
+  "products": "pilates balls, gym balls, jumping balls, massage balls, weighted balls",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "shen-kang-enterprise-co-ltd"
+ },
+ {
+  "name": "TAIWAN INOAC POLYMER CORPORATION",
+  "role": "maker or trader",
+  "country": "Taiwan, Taipei",
+  "products": "PU foam (INOAC group; products not shown on list page)",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "taiwan-inoac-polymer-corporation"
+ },
+ {
+  "name": "TAIWAN NEWANGLE INTERNATIONAL CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "PVC soft baseballs and softballs",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "taiwan-newangle-international-co-lt"
+ },
+ {
+  "name": "XIN YUE BOUTIQUE CO LTD",
+  "role": "maker",
+  "country": "Taiwan, Taipei",
+  "products": "custom foam sculpture props, puppets",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "xin-yue-boutique-co-ltd"
+ },
+ {
+  "name": "BEAR&WILSON TECHNOLOGY INC",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "gym balls, exercisers, daily living aids",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "bear-wilson-technology-inc",
+  "slug": "bear-wilson-technology-inc",
+  "url": "https://importkey.com/i/bear-wilson-technology-inc",
+  "chart": {
+   "Jan 2016": "3",
+   "Mar 2016": "2",
+   "Apr 2016": "1",
+   "May 2016": "2",
+   "Jun 2016": "3",
+   "Aug 2016": "2",
+   "Sep 2016": "4",
+   "Oct 2016": "1",
+   "Nov 2016": "4",
+   "Jan 2017": "3",
+   "Feb 2017": "3",
+   "Mar 2017": "1",
+   "May 2017": "2",
+   "Jun 2017": "5",
+   "Aug 2017": "4",
+   "Sep 2017": "3",
+   "Oct 2017": "1",
+   "Nov 2017": "3",
+   "Dec 2017": "2",
+   "Jan 2018": "1",
+   "Feb 2018": "1",
+   "Mar 2018": "1",
+   "Apr 2018": "1",
+   "May 2018": "2",
+   "Jun 2018": "1",
+   "Aug 2018": "1",
+   "Sep 2018": "2",
+   "Nov 2018": "1",
+   "Jan 2019": "3",
+   "Apr 2019": "1",
+   "May 2019": "4",
+   "Jun 2019": "1",
+   "Aug 2019": "3",
+   "Oct 2019": "1",
+   "Jan 2020": "1",
+   "Apr 2020": "1",
+   "Jul 2020": "1",
+   "Jan 2021": "1",
+   "Apr 2021": "1",
+   "Jul 2021": "1",
+   "Aug 2021": "5",
+   "Jan 2022": "3",
+   "Feb 2022": "1",
+   "Apr 2022": "1",
+   "Jul 2022": "1",
+   "Jun 2023": "3",
+   "Dec 2023": "2",
+   "Mar 2024": "3",
+   "Jul 2024": "2",
+   "Nov 2024": "3",
+   "Feb 2025": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-02-09",
+     "shipper": "BEAR WILSON TECHNOLOGY INC",
+     "consignee": "ADVANTECH INTERNATIONAL INC",
+     "description": "ADAPT-A-REACHER HARDWARE, OFFSET THE SAME THE SAME THE SAME",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003500034155",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bear-wilson-technology-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADVANTECH INTERNATIONAL INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-11-29",
+     "shipper": "BEAR WILSON TECHNOLOGY INC",
+     "consignee": "ADVANTECH INTERNATIONAL INC",
+     "description": "ITEM# All.053501A, HARDWARE, OFFSET THE SAME THE SAME THE SAME THE SAME",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003401552000",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bear-wilson-technology-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADVANTECH INTERNATIONAL INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-07-31",
+     "shipper": "BEAR WILSON TECHNOLOGY INC",
+     "consignee": "ADVANTECH INTERNATIONAL INC",
+     "description": "ADAPT-A-REACHER 32\" THE SAME THE SAME THE SAME THE SAME",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003400995382",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bear-wilson-technology-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADVANTECH INTERNATIONAL INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-03-15",
+     "shipper": "BEAR WILSON TECHNOLOGY INC",
+     "consignee": "PERFORMANCE HEALTH SUPPLY LLC",
+     "description": "SP LUMBAR ROLL, STANDARD, NAVYROLYAN REACH MA .",
+     "origin_port": "Chi Lung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEE06843300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bear-wilson-technology-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PERFORMANCE HEALTH SUPPLY LLC)",
+      "AM +8: origin port chi lung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-03-09",
+     "shipper": "BEAR WILSON TECHNOLOGY INC",
+     "consignee": "PERFORMANCE HEALTH SUPPLY LLC",
+     "description": "SP LUMBAR ROLL, STANDARD, NAVYSP LUMBAR ROLL, N",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYTPEE05068800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bear-wilson-technology-inc",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PERFORMANCE HEALTH SUPPLY LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GENERAL RICH CORPORATION",
+  "role": "maker or trader",
+  "country": "Taiwan, Taipei",
+  "products": "sports balls (listing last updated 2008)",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "general-rich-corporation"
+ },
+ {
+  "name": "SANYU CORP",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "sport balls, ball inflators and ball pumps, mini air compressors",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "sanyu-corp"
+ },
+ {
+  "name": "KAI JIAN CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "bags, caps, balls, sporting goods",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "kai-jian-co-ltd"
+ },
+ {
+  "name": "JERCI ENTERPRISE LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "Velcro target balls and dartboards, sport toys",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "jerci-enterprise-ltd"
+ },
+ {
+  "name": "NORDITION CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Tainan",
+  "products": "street and inline hockey balls, hockey pucks, mouth guards",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "nordition-co-ltd",
+  "slug": "nordition-co-ltd",
+  "url": "https://importkey.com/i/nordition-co-ltd",
+  "chart": {
+   "Mar 2021": "1",
+   "Dec 2021": "2",
+   "Mar 2022": "1",
+   "Jul 2022": "1",
+   "May 2023": "1",
+   "Nov 2025": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 1,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-11-12",
+     "shipper": "NORDITION CO LTD",
+     "consignee": "HOWIES HOCKEY TAPE",
+     "description": "SPORT ACCESSORY (STREET HOCKEY BALL ) HS CODE: .",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "HLCUTPE250931608",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nordition-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (HOWIES HOCKEY TAPE)",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-05-07",
+     "shipper": "NORDITION CO LTD",
+     "consignee": "WHOLESALE SPORTS INC",
+     "description": "SPORT ACCESSORIES H S CODE 7609 00 00 00 1 7318 16 00 00 5 3924 90 00 30 2 6006 90 90 00 4 9506 99 00 90 4 EMCU5321994 001 42CTNS ARE EQUAL TO 2PLTS",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H S CODE 7609",
+     "bol": "EGLV003300752828",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nordition-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WHOLESALE SPORTS INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-07-30",
+     "shipper": "NORDITION CO LTD",
+     "consignee": "WHOLESALE SPORTS INC",
+     "description": "SPORT ACCESSORIES H S CODE 7318 16 00 00 5 3924 90 00 30 2 8302 50 00 00 8 9506 99 00 90 4 ACCORDING TO SHIPPER EMCU5500710 001 SHIPMENT CONTAINS NO SOLID WOOD PACKING MATERIAL SCAC CODE OSTI AMS B L OSTITPLAX2270124",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H S CODE 7318",
+     "bol": "EGLV003201932305",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nordition-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WHOLESALE SPORTS INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-03-17",
+     "shipper": "NORDITION CO LTD",
+     "consignee": "WHOLESALE SPORTS INC",
+     "description": "SPORT ACCESSORIES H S CODE 7609 00 00 00 1 3924 90 00 30 2 8302 50 00 00 8 6006 90 90 00 4 9506 99 00 90 4 EMCU5477605 001 ACCORDING TO SHIPPER THIS SHIPMENT CONTAINS NO SOLID WOOD PACKING MATERIAL SCAC CODE OSTI AMS B L OSTITPLAX2220026",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H S CODE 7609",
+     "bol": "EGLV003200355771",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nordition-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WHOLESALE SPORTS INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-12-27",
+     "shipper": "NORDITION CO LTD",
+     "consignee": "HOWIE S HOCKEY INCORPORATED",
+     "description": "SPORT ACCESSORY",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HDMUTPEM98500300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nordition-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (HOWIE S HOCKEY INCORPORATED)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SUNSHINY ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "croquet balls, plastic injection goods",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "sunshiny-enterprise-co-ltd",
+  "slug": "sunshiny-enterprise-co-ltd",
+  "url": "https://importkey.com/i/sunshiny-enterprise-co-ltd",
+  "chart": {
+   "Jan 2017": "1",
+   "Oct 2017": "1",
+   "Nov 2018": "1",
+   "Jan 2022": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2022-01-05",
+     "shipper": "SUNSHINY ENTERPRISE CO LTD",
+     "consignee": "OAKLEY WOODS CROQUET",
+     "description": "SPORTING GOODS",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2684850050",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sunshiny-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (OAKLEY WOODS CROQUET)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-11-27",
+     "shipper": "SUNSHINY ENTERPRISE CO LTD",
+     "consignee": "OAKLEY WOODS CROQUET",
+     "description": "SPORTING GOODS",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2611018430",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sunshiny-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (OAKLEY WOODS CROQUET)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-10-05",
+     "shipper": "SUNSHINY ENTERPRISE CO LTD",
+     "consignee": "OAKLEY WOODS CROQUET",
+     "description": "SPORTING GOODS",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2593913920",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sunshiny-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (OAKLEY WOODS CROQUET)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-01-24",
+     "shipper": "SUNSHINY ENTERPRISE CO LTD",
+     "consignee": "OAKLEY WOODS CROQUET",
+     "description": "SPORTING GOODS (CROQUET BALLS)",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "OOLU2582810170",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sunshiny-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (OAKLEY WOODS CROQUET)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "RELAX INTERNATIONAL CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "natural rubber massage balls, yoga props",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "relax-international-co-ltd"
+ },
+ {
+  "name": "INDICIA ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "freestanding punching ball, NBR dipped foam protectors, martial arts equipment",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "indicia-enterprise-co-ltd",
+  "slug": "indicia-enterprise-co-ltd",
+  "url": "https://importkey.com/i/indicia-enterprise-co-ltd",
+  "chart": {
+   "Jul 2026": "1"
+  },
+  "latest_cartons": 35,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {
+   "Jul 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-07-31",
+     "shipper": "INDICIA ENTERPRISE CO LTD",
+     "consignee": "JOY HOLDING CORPORATION",
+     "description": "MARTIAL ARTS EQUIPMENT HANDLE LARGER WOOD HA NDLE IN BLACK HANDLE 1 LARGER WOOD HANDLE IN BLACK WITH HOLE HANDLE 2 SMALLER WOOD HANDL E IN BLACK",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600829010",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/indicia-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JOY HOLDING CORPORATION)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "CHING-CHING TRADING CO",
+  "role": "maker and trader",
+  "country": "Taiwan, Changhua",
+  "products": "play balls, ball house, play tent, plastic playground toys, playpens",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "ching-ching-trading-co",
+  "slug": "ching-ching-trading-co",
+  "url": "https://importkey.com/i/ching-ching-trading-co",
+  "chart": {
+   "May 2018": "1",
+   "Jun 2018": "1",
+   "Sep 2018": "3",
+   "Oct 2018": "3",
+   "Sep 2019": "4",
+   "Oct 2019": "8",
+   "Nov 2019": "1",
+   "Apr 2020": "1",
+   "May 2020": "2",
+   "Jul 2020": "2",
+   "Oct 2020": "5",
+   "Nov 2020": "5",
+   "Jan 2021": "1",
+   "May 2021": "4",
+   "Aug 2021": "2",
+   "Oct 2021": "1",
+   "Nov 2021": "3",
+   "Dec 2021": "4",
+   "Jun 2022": "2",
+   "Nov 2022": "2",
+   "Feb 2023": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-02-16",
+     "shipper": "CHING CHING TRADING CO",
+     "consignee": "CUSTOMER SATISFACTION LLC",
+     "description": "PLASTIC BALLS",
+     "origin_port": "Amoy, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MEDUTW229362",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ching-ching-trading-co",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOMER SATISFACTION LLC)",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-11-01",
+     "shipper": "CHING CHING TRADING CO",
+     "consignee": "CUSTOMER SATISFACTION LLC",
+     "description": "PLASTIC BALLS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUTW169741",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ching-ching-trading-co",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOMER SATISFACTION LLC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-06-24",
+     "shipper": "CHING CHING TRADING CO",
+     "consignee": "CUSTOMER SATISFACTION LLC",
+     "description": "425 CARTONS OF PLASTIC BALLS PO NO. CH-09MA R22-MAY FBA16NLX4S8D",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "YMLUW216131542",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ching-ching-trading-co",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOMER SATISFACTION LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-12-14",
+     "shipper": "CHING CHING TRADING CO",
+     "consignee": "CUSTOMER SATISFACTION LLC",
+     "description": "PLASTIC BALLS",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "YMLUW216125613",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ching-ching-trading-co",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOMER SATISFACTION LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-12-11",
+     "shipper": "CHING CHING TRADING CO",
+     "consignee": "CUSTOMER SATISFACTION LLC",
+     "description": "PLASTIC BALLS HS CODE9503.00",
+     "origin_port": "Chi Lung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE9503.00",
+     "bol": "HLCUTPE211017295",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ching-ching-trading-co",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOMER SATISFACTION LLC)",
+      "AM +8: origin port chi lung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "B-LINK SPORTS INTERNATIONAL CORP",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "basketball game, massage foam roller",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "b-link-sports-international-corp"
+ },
+ {
+  "name": "SUN RISING ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "pompom (wool) balls for toss games, craft supplies",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "sun-rising-enterprise-co-ltd",
+  "slug": "sun-rising-enterprise-co-ltd",
+  "url": "https://importkey.com/i/sun-rising-enterprise-co-ltd",
+  "chart": {
+   "Feb 2026": "1",
+   "Aug 2026": "1",
+   "Nov 2026": "1"
+  },
+  "latest_cartons": 7,
+  "season_2026": 2,
+  "season_2025": 0,
+  "months_2026": {
+   "Feb 2026": "1",
+   "Aug 2026": "1",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-03",
+     "shipper": "SUN RISING ENTERPRISE CO LTD",
+     "consignee": "MARTIN YALE INDUSTRIES LLC",
+     "description": "CUTTING MAT HTS: 392610",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HTS: 392610",
+     "bol": "HDMUKHHM15385900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sun-rising-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 60,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MARTIN YALE INDUSTRIES LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-17",
+     "shipper": "SUN RISING ENTERPRISE CO LTD",
+     "consignee": "MARTIN YALE INDUSTRIES LLC",
+     "description": "CUTTING MAT HTS: 392610",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HTS: 392610",
+     "bol": "HDMUKHHM58703100",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sun-rising-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 60,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MARTIN YALE INDUSTRIES LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-02-24",
+     "shipper": "SUN RISING ENTERPRISE CO LTD",
+     "consignee": "SCHAFF PIANO SUPPLY CO",
+     "description": "LB WIRE CANISTER HS CODE . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600098601",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sun-rising-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SCHAFF PIANO SUPPLY CO)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GOGET ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "clear fillable plastic ornaments (stars, balls), bath bomb moulds",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "goget-enterprise-co-ltd",
+  "slug": "goget-enterprise-co-ltd",
+  "url": "https://importkey.com/i/goget-enterprise-co-ltd",
+  "chart": {
+   "Mar 2016": "1",
+   "May 2016": "1",
+   "Jul 2016": "1",
+   "Sep 2016": "1",
+   "Nov 2016": "1",
+   "Feb 2017": "1",
+   "May 2017": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2017-05-03",
+     "shipper": "GOGET ENTERPRISE CO LTD",
+     "consignee": "THE CONTAINER STORE INC",
+     "description": "SOAP DISH WHITE PEBBLE,PUMP DISPENSER",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "OOLU2585786600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/goget-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (THE CONTAINER STORE INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-02-01",
+     "shipper": "GOGET ENTERPRISE CO LTD",
+     "consignee": "THE CONTAINER STORE INC",
+     "description": "PO 10016584447 ITEM NO GH611792RA SKU 10054573 SOAP DISH WHITE PEBBLE ITEM NO GH611792RB SKU 10054574 PUMP DISPENSER ITEM NO GH611792RC SKU 10054594 PEBBLED TUMBLER WHITE ITEM NO.GH611792RD (SKU# 10054606) BMOU5135464 001 PEBBLED TOOTHBRUSH HOLDER ITEM NO.GH611887 (SKU# 10064313) ACRYLIC SOAP PUMP RECTANGLE ITEM NO.GH611888 (SKU# 10064314) ACRYLIC SOAP PUMP SQUARE . . . BMOU5135464 001 . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003700113953",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/goget-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (THE CONTAINER STORE INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2016-11-30",
+     "shipper": "GOGET ENTERPRISE CO LTD",
+     "consignee": "THE CONTAINER STORE INC",
+     "description": "SOAP DISH WHITE PEBBLE PUMP DISPENSER",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "OOLU2579468199",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/goget-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (THE CONTAINER STORE INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2016-09-07",
+     "shipper": "GOGET ENTERPRISE CO LTD",
+     "consignee": "THE CONTAINER STORE INC",
+     "description": "PO 10016176201 ITEM NO GH611792RA SKU 10054573 SOAP DISH WHITE PEBBLE ITEM NO GH611792RB SKU 10054574 PUMP DISPENSER ITEM NO GH611792RC SKU 10054594 PEBBLED TUMBLER WHITE ITEM NO GH611792RD SKU 10054606 PEBBLED TOOTHBRUSH FSCU8637252 001 HOLDER ITEM NO.GH611888 (SKU# 10064314) ACRYLIC SOAP PUMP SQUARE ++ THE CONTAINER STORE, INC. 500 FREEPORT PARKWAY COPPELL, TX 75019 CONTACT: IMPORTS PHONE: 972-538-6970 FAX: 972-538-7972 . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H FSCU8637252",
+     "bol": "EGLV003602112669",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/goget-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (THE CONTAINER STORE INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2016-07-14",
+     "shipper": "GOGET ENTERPRISE CO LTD",
+     "consignee": "THE CONTAINER STORE INC",
+     "description": "PART LOAD - 3/3 PART CARGOES IN CONTAINER FREIGHT UNDER B/L NO.:0271284 PO 10016014930 ================= ITEM NO.GH611792RA (SKU 10054573) SOAP DISH WHITE PEBBLE ECMU4608974 001 ITEM NO.GH611792RB (SKU 10054574) PUMP DISPENSER ITEM NO.GH611792RC (SKU 10054594) PEBBLED TUMBLER WHITE ITEM NO.GH611792RD (SKU 10054606) ECMU4608974 001 PEBBLED TOOTHBRUSH HOLDER ITEM NO.GH611887 (SKU 10064313) ACRYLIC SOAP PUMP RECTANGLE NOTIFY: THE CONTAINER STORE, INC. ECMU4608974 001 500 FREEPORT PARKWAY COPPELL, TX 75019 CONTACT: IMPORTS PHONE: 972-538-6970 FAX: 972-538-7972 CARGO RECEIVE DATE:21/JUN/2016 PART LOAD CONTAINER(S) COVERED BY BLS:TWN0271284,TWN0271424,TWN0271446 ECMU4608974 001 FREIGHT COLLECT EXPRESS RELEASE - WAYBILL ISSUED",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "CMDUTWN0271446",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/goget-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (THE CONTAINER STORE INC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "LEAP TONG INDUSTRIAL CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "magnetic massage balls, magnetic therapy goods",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "leap-tong-industrial-co-ltd"
+ },
+ {
+  "name": "HANDY-AGE INDUSTRIAL CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "pilates ball, gym ball base (tool and household trader)",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "handy-age-industrial-co-ltd",
+  "slug": "handy-age-industrial-co-ltd",
+  "url": "https://importkey.com/i/handy-age-industrial-co-ltd",
+  "chart": {
+   "Nov 2025": "1",
+   "Dec 2025": "2",
+   "Jan 2026": "3",
+   "Mar 2026": "3",
+   "Apr 2026": "2",
+   "May 2026": "3",
+   "Jun 2026": "2",
+   "Jul 2026": "2",
+   "Aug 2026": "1",
+   "Sep 2026": "3",
+   "Oct 2026": "1"
+  },
+  "latest_cartons": 264,
+  "season_2026": 5,
+  "season_2025": 6,
+  "months_2026": {
+   "Jan 2026": "3",
+   "Mar 2026": "3",
+   "Apr 2026": "2",
+   "May 2026": "3",
+   "Jun 2026": "2",
+   "Jul 2026": "2",
+   "Aug 2026": "1",
+   "Sep 2026": "3",
+   "Oct 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-23",
+     "shipper": "HANDY AGE INDUSTRIAL CO LTD",
+     "consignee": "STEWART MACDONALD S GUITAR SHOP SUP",
+     "description": "(264CTNS=11PLTS) GUITAR REPAIR TOOLS SCAC C ODE: TWGD AMS NO.: TWGDTWNCLE260916 ACI CODE: 8FPT ACI NO.: 8FPTTWNCLE260916",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "CMDUTWN1066623",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/handy-age-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (STEWART MACDONALD S GUITAR SHOP SUP)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-30",
+     "shipper": "HANDY AGE INDUSTRIAL CO LTD",
+     "consignee": "STEWART MACDONALD S GUITAR SHOP SUP",
+     "description": "(39CTNS=1PLT) GUITAR REPAIR TOOLS SCAC CODE : TWGD AMS NO.: TWGDTWNCLE260819",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYTPEG67125500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/handy-age-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (STEWART MACDONALD S GUITAR SHOP SUP)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-12",
+     "shipper": "HANDY AGE INDUSTRIAL CO LTD",
+     "consignee": "STEWART MACDONALD S GUITAR SHOP SUP",
+     "description": "(336CTNS=8PLTS) GUITAR REPAIR TOOLS SCAC CO DE: TWGD AMS NO.: TWGDTWNCLE260720",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEG58215500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/handy-age-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (STEWART MACDONALD S GUITAR SHOP SUP)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-06",
+     "shipper": "HANDY AGE INDUSTRIAL CO LTD",
+     "consignee": "ERNIE BALL INC",
+     "description": "CORDLESS SCREWDRIVER BLISTER PACK",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "CMDUNGP4021605",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/handy-age-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ERNIE BALL INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -30: description contains routine part word 'screw'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-04",
+     "shipper": "HANDY AGE INDUSTRIAL CO LTD",
+     "consignee": "ERNIE BALL INC",
+     "description": "XXXXXXXXXXXXXXXXXXXXXXXXXXXX . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600847727",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/handy-age-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ERNIE BALL INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "LADY FLORA CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "rubber foam tubes, educational and magic block toy sets",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "lady-flora-co-ltd"
+ },
+ {
+  "name": "TRADE CHANCE ENTERPRISE CO LTD",
+  "role": "maker",
+  "country": "Taiwan, Taichung",
+  "products": "EVA foam mats and puzzle toys, injection products",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "trade-chance-enterprise-co-ltd",
+  "slug": "trade-chance-enterprise-co-ltd",
+  "url": "https://importkey.com/i/trade-chance-enterprise-co-ltd",
+  "chart": {
+   "Mar 2022": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2022-03-05",
+     "shipper": "TRADE CHANCE ENTERPRISE CO LTD",
+     "consignee": "HANS MILL CORP",
+     "description": "POLYPROPYLENE HS CODE 3902 10 ACCORDING TO SHIPPER THIS SHIPMENT CONTAINS NO SOLID WOODEN PACKING MATERIALS SCAC CODE OSTI AMS B L OSTITPSAV21C0823",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE 3902",
+     "bol": "YMLUE216044007",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/trade-chance-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (HANS MILL CORP)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port savannah",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "JOU YOUNG INDUSTRIAL CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "massage balls, foam rollers, yoga blocks, exercise mats",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "jou-young-industrial-co-ltd",
+  "slug": "jou-young-industrial-co-ltd",
+  "url": "https://importkey.com/i/jou-young-industrial-co-ltd",
+  "chart": {
+   "Oct 2025": "1",
+   "Jan 2026": "1",
+   "Mar 2026": "2",
+   "Apr 2026": "1",
+   "Jun 2026": "3",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "latest_cartons": 30,
+  "season_2026": 2,
+  "season_2025": 2,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Mar 2026": "2",
+   "Apr 2026": "1",
+   "Jun 2026": "3",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-11",
+     "shipper": "JOU YOUNG INDUSTRIAL CO LTD",
+     "consignee": "JOU YOUNG INDUSTRIAL CO LTD",
+     "description": "YOGA KNEE PAD",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003601150398",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jou-young-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JOU YOUNG INDUSTRIAL CO LTD)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-24",
+     "shipper": "JOU YOUNG INDUSTRIAL CO LTD",
+     "consignee": "No Record",
+     "description": "PUZZLE SPORT MAT",
+     "origin_port": "Amoy, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUWB253070",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jou-young-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 18,
+     "game_piece": 30,
+     "combined": 23,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-26",
+     "shipper": "JOU YOUNG INDUSTRIAL CO LTD",
+     "consignee": "No Record",
+     "description": "PUZZLE MAT",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "HLCUTPE260501527",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jou-young-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 21,
+     "game_piece": 20,
+     "combined": 20,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-15",
+     "shipper": "JOU YOUNG INDUSTRIAL CO LTD",
+     "consignee": "PJ WHOLESALE INC",
+     "description": "BLACK EPR COW MAT, COW MAT BROWN, COW MAT BRO WN INTERLOCK, HORSE MAT GREEN INTERLOCK",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "",
+     "bol": "EGLV003600348071",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jou-young-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PJ WHOLESALE INC)",
+      "AM +14: origin port kao hsiung",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-07",
+     "shipper": "JOU YOUNG INDUSTRIAL CO LTD",
+     "consignee": "JOU YOUNG INDUSTRIAL CO LTD",
+     "description": "YOGA MAT,FOLDABLE YOGA MAT, YOGA KNEE PAD",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "OOLU2327089990",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jou-young-industrial-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JOU YOUNG INDUSTRIAL CO LTD)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 51,
+  "best_score": 23,
+  "hidden_buyers": 2
+ },
+ {
+  "name": "DONGXING SPRING INDUSTRIAL CO LTD",
+  "role": "maker",
+  "country": "Taiwan, Changhua (Fuxing)",
+  "products": "yoga foam roller, fitness trainers",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "dongxing-spring-industrial-co-ltd"
+ },
+ {
+  "name": "LUCKY EAGLE ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, New Taipei",
+  "products": "inflatable toys, dolls, ornaments, novelty products",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "lucky-eagle-enterprise-co-ltd"
+ },
+ {
+  "name": "NOVAPEX CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "PVC inflatable cushion masks, foam grips",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "novapex-co-ltd",
+  "slug": "novapex",
+  "url": "https://importkey.com/i/novapex",
+  "chart": {
+   "Jul 2017": "1",
+   "Dec 2017": "1",
+   "Jan 2018": "2",
+   "Feb 2018": "2",
+   "Mar 2018": "2",
+   "May 2018": "2",
+   "Jul 2018": "2",
+   "Feb 2020": "1",
+   "Apr 2020": "1",
+   "May 2020": "1",
+   "Dec 2021": "2",
+   "Mar 2022": "2",
+   "May 2022": "12",
+   "Sep 2022": "1",
+   "May 2024": "2",
+   "Nov 2024": "3",
+   "Jan 2025": "1",
+   "Mar 2025": "1",
+   "Apr 2025": "1",
+   "May 2025": "1",
+   "Aug 2025": "1",
+   "Oct 2025": "3",
+   "Dec 2025": "2",
+   "Jan 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 7,
+  "months_2026": {
+   "Jan 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-01-15",
+     "shipper": "NOVAPEX",
+     "consignee": "ACETO CORPORATION",
+     "description": "? EMAIL: [email protected] / DAPHNE.GONG@RG INYC.COM TEL: - -",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "CMDUANT1962534",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/novapex",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ACETO CORPORATION)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-12-08",
+     "shipper": "NOVAPEX",
+     "consignee": "ACETO CORPORATION",
+     "description": "ACETOPHENONE",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU261125937",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/novapex",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ACETO CORPORATION)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-10-05",
+     "shipper": "NOVAPEX",
+     "consignee": "ACETO CORPORATION",
+     "description": "MANIFEST FILER CARRIER USACETOPHENONEHS CODE HTS",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU258914649",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/novapex",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ACETO CORPORATION)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-08-29",
+     "shipper": "NOVAPEX",
+     "consignee": "ACETO CORPORATION",
+     "description": "? EMAIL: [email protected] / DAPHNE.GONG@RG INYC.COM TEL: - - THC DESTINATION PRE PAID",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU257256637",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/novapex",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ACETO CORPORATION)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-05-24",
+     "shipper": "NOVAPEX",
+     "consignee": "ACETO CORPORATION",
+     "description": "ACETOPHENONE",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU252898914",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/novapex",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ACETO CORPORATION)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "JAME LEE INDUSTRIES CO LTD",
+  "role": "maker or trader",
+  "country": "Taiwan, Taipei",
+  "products": "PVC inflatable products, frame pools",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "jame-lee-industries-co-ltd"
+ },
+ {
+  "name": "SUN HAW ENTERPRISE CO LTD",
+  "role": "trader",
+  "country": "Taiwan, Taipei",
+  "products": "exercise gym ball, fitness equipment (trader)",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "sun-haw-enterprise-co-ltd"
+ },
+ {
+  "name": "ROCK TONE ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Changhua",
+  "products": "bath balls, TPR items, cleaning products",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "rock-tone-enterprise-co-ltd",
+  "slug": "rock-tone-enterprise-co-ltd",
+  "url": "https://importkey.com/i/rock-tone-enterprise-co-ltd",
+  "chart": {
+   "Jan 2026": "1",
+   "Apr 2026": "1",
+   "Jul 2026": "1",
+   "Oct 2026": "1"
+  },
+  "latest_cartons": 1600,
+  "season_2026": 1,
+  "season_2025": 1,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Apr 2026": "1",
+   "Jul 2026": "1",
+   "Oct 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-11",
+     "shipper": "ROCK TONE ENTERPRISE CO LTD",
+     "consignee": "ALFA PRODUCES USA CORP",
+     "description": "HOUSEWARES (MEGA MOP)",
+     "origin_port": "Taibei, China",
+     "us_port": "New York, New York",
+     "hs_code": "",
+     "bol": "WHLC001GX31553",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/rock-tone-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ALFA PRODUCES USA CORP)",
+      "AM +8: origin port taibei",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-30",
+     "shipper": "ROCK TONE ENTERPRISE CO LTD",
+     "consignee": "HOLLYWOODWINDS INC",
+     "description": "AMAZING MACE CLASSIC DOME 9209.99",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "EGLV003600789263",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/rock-tone-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (HOLLYWOODWINDS INC)",
+      "AM +14: origin port kao hsiung",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-27",
+     "shipper": "ROCK TONE ENTERPRISE CO LTD",
+     "consignee": "US BAND ORCHESTRA SUPPLIES INC",
+     "description": "PAD SAVER BRASS SAVER HS CODE . PLTS CTNS",
+     "origin_port": "Chi Lung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEG21956700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/rock-tone-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (US BAND ORCHESTRA SUPPLIES INC)",
+      "AM +8: origin port chi lung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-20",
+     "shipper": "ROCK TONE ENTERPRISE CO LTD",
+     "consignee": "HOLLYWOODWINDS INC",
+     "description": "REEDS,ACCESSORIES,PACKAGING /",
+     "origin_port": "Taibei, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "EGLV003501622573",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/rock-tone-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (HOLLYWOODWINDS INC)",
+      "AM +8: origin port taibei",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "LOVELY CREATIONS CORP",
+  "role": "maker and trader",
+  "country": "Taiwan, Taipei",
+  "products": "roly-poly inflatable boxer toy, stuffed toys",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "lovely-creations-corp"
+ },
+ {
+  "name": "LEOS' QUALITY PRODUCTS CO LTD",
+  "role": "maker",
+  "country": "Taiwan, Taichung",
+  "products": "silicone pop-it fidget and anti-stress toys, stationery",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "leos-quality-products-co-ltd",
+  "slug": "leos-quality-products-co-ltd",
+  "url": "https://importkey.com/i/leos-quality-products-co-ltd",
+  "chart": {
+   "Nov 2025": "3",
+   "Jan 2026": "1",
+   "Feb 2026": "2",
+   "Mar 2026": "1",
+   "Apr 2026": "1",
+   "May 2026": "1",
+   "Jun 2026": "1",
+   "Aug 2026": "3",
+   "Sep 2026": "1",
+   "Oct 2026": "2"
+  },
+  "latest_cartons": 2498,
+  "season_2026": 6,
+  "season_2025": 4,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Feb 2026": "2",
+   "Mar 2026": "1",
+   "Apr 2026": "1",
+   "May 2026": "1",
+   "Jun 2026": "1",
+   "Aug 2026": "3",
+   "Sep 2026": "1",
+   "Oct 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-27",
+     "shipper": "LEOS QUALITY PRODUCTS CO LTD",
+     "consignee": "C LINE PRODUCTS INC",
+     "description": "STATIONERY PLASTIC DOCUMENTARY FILES HS CODE: 3926100000/6307909891",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "HS CODE: 3926100000",
+     "bol": "YMJAW226870485",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/leos-quality-products-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (C LINE PRODUCTS INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-02",
+     "shipper": "LEOS QUALITY PRODUCTS CO LTD",
+     "consignee": "WEST TEXAS LIGHTHOUSE FOR THE BLIND",
+     "description": "STATIONERY CARD HOLDER HS CODE 392610",
+     "origin_port": "Chi Lung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE 392610",
+     "bol": "ONEYTPEG75225500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/leos-quality-products-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WEST TEXAS LIGHTHOUSE FOR THE BLIND)",
+      "AM +8: origin port chi lung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-12",
+     "shipper": "LEOS QUALITY PRODUCTS CO LTD",
+     "consignee": "C LINE PRODUCTS INC",
+     "description": "STATIONERY PLASTIC DOCUMENTARY FILES HS CODE 3926100000/6307909891/7315891000 POXXXXXX 1/4002736/4002742",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE 3926100000",
+     "bol": "CMDUHKA2678249",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/leos-quality-products-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (C LINE PRODUCTS INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-19",
+     "shipper": "LEOS QUALITY PRODUCTS CO LTD",
+     "consignee": "C LINE PRODUCTS INC",
+     "description": "SHIPPER'S LOAD AND COUNT AND SEAL STATIONERY PLASTIC DOCUMENTARY FILES HS CODE​ : 3926100000 PO#XXXXXXX 4002717 . THIS SHIPMENT CONTAINS NO SOLID WOOD FCIU7363950 001 PACKAGING MATERIALS.",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUYE760697",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/leos-quality-products-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (C LINE PRODUCTS INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-06",
+     "shipper": "LEOS QUALITY PRODUCTS CO LTD",
+     "consignee": "WEST TEXAS LIGHTHOUSE FOR THE BLIND",
+     "description": "STATIONERY CARD HOLDER HS CODE 3926.10 4PLTS 100CTNS",
+     "origin_port": "Chi Lung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE 3926.10",
+     "bol": "ONEYTPEG56443600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/leos-quality-products-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WEST TEXAS LIGHTHOUSE FOR THE BLIND)",
+      "AM +8: origin port chi lung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SKY WOODS INDUSTRIAL CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taipei",
+  "products": "plastic needle massage balls, massagers",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "sky-woods-industrial-co-ltd"
+ },
+ {
+  "name": "MONITA DECORATION INDUSTRY CO LTD",
+  "role": "maker or trader",
+  "country": "Taiwan, Taipei",
+  "products": "Christmas decorations, plastic balls, artificial fruit and flowers",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "monita-decoration-industry-co-ltd",
+  "slug": "monita-decoration-industry-co-ltd",
+  "url": "https://importkey.com/i/monita-decoration-industry-co-ltd",
+  "chart": {
+   "Oct 2019": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2019-10-10",
+     "shipper": "MONITA DECORATION INDUSTRY CO LTD",
+     "consignee": "EXCELLENT STORES SAINT LUCIA LIMITE",
+     "description": "X MAS DECORATION",
+     "origin_port": "Manzanillo, Panama",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "",
+     "bol": "SMLU5825761A",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/monita-decoration-industry-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (EXCELLENT STORES SAINT LUCIA LIMITE)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "CHAO ZHI CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "Wisdom Ball maze ball puzzle toys",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "chao-zhi-co-ltd"
+ },
+ {
+  "name": "J & J SUPPLY CO",
+  "role": "maker and trader",
+  "country": "Taiwan, New Taipei",
+  "products": "squeeze frog ring toys, promotion toys, stickers",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "j-j-supply-co"
+ },
+ {
+  "name": "ROSESTANLEY INTERNATIONAL LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "foam rollers",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "rosestanley-international-ltd"
+ },
+ {
+  "name": "JACKEN CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "yoga rollers, massage rollers, DIY fitness products",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "jacken-co-ltd",
+  "slug": "jacken-co-ltd",
+  "url": "https://importkey.com/i/jacken-co-ltd",
+  "chart": {
+   "Jun 2026": "1"
+  },
+  "latest_cartons": 43,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {
+   "Jun 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-06-24",
+     "shipper": "JACKEN CO LTD",
+     "consignee": "DBV DISTRIBUTION",
+     "description": "XXXXXXXXXXXXXXXXXXXXX . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600648716",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jacken-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DBV DISTRIBUTION)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "TAKUE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taichung",
+  "products": "massage balls, foam rollers, yoga mats, yoga wheels",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "takue-co-ltd",
+  "slug": "takue-co-ltd",
+  "url": "https://importkey.com/i/takue-co-ltd",
+  "chart": {
+   "Jul 2019": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2019-07-25",
+     "shipper": "TAKUE CO LTD",
+     "consignee": "LANDINGS YOGA AND LIFESTYLE",
+     "description": "SPORTING GOODS . . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2107760910",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/takue-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (LANDINGS YOGA AND LIFESTYLE)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "KAO-DIEN ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taipei",
+  "products": "pilates balls, EVA bricks, yoga goods",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "kao-dien-enterprise-co-ltd"
+ },
+ {
+  "name": "JIN SHANG MFG CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Changhua",
+  "products": "gym balls, massage rollers, fitness equipment",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "jin-shang-mfg-co-ltd"
+ },
+ {
+  "name": "ARKA INDUSTRIES CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "foam rollers",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "arka-industries-co-ltd",
+  "slug": "arka-industries-co-ltd",
+  "url": "https://importkey.com/i/arka-industries-co-ltd",
+  "chart": {
+   "Dec 2025": "7",
+   "Jan 2026": "2",
+   "Feb 2026": "2",
+   "Mar 2026": "1",
+   "Apr 2026": "2",
+   "May 2026": "2",
+   "Jun 2026": "2",
+   "Jul 2026": "4",
+   "Aug 2026": "1",
+   "Sep 2026": "2",
+   "Oct 2026": "5",
+   "Nov 2026": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 10,
+  "season_2025": 9,
+  "months_2026": {
+   "Jan 2026": "2",
+   "Feb 2026": "2",
+   "Mar 2026": "1",
+   "Apr 2026": "2",
+   "May 2026": "2",
+   "Jun 2026": "2",
+   "Jul 2026": "4",
+   "Aug 2026": "1",
+   "Sep 2026": "2",
+   "Oct 2026": "5",
+   "Nov 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-24",
+     "shipper": "ARKA INDUSTRIES CO LTD",
+     "consignee": "ELEIKO SPORT INC",
+     "description": "XXXXXXXX GOODS SPORT PLATE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6471920100",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/arka-industries-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ELEIKO SPORT INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-11",
+     "shipper": "ARKA INDUSTRIES CO LTD",
+     "consignee": "IVANKO BARBELL COMPANY",
+     "description": "NORMAL SPORTING GOODS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "HDMUSHAZ0A200900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/arka-industries-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (IVANKO BARBELL COMPANY)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-28",
+     "shipper": "ARKA INDUSTRIES CO LTD",
+     "consignee": "ELEIKO SPORT INC",
+     "description": "SPORTING GOODS BUMPER PLATE 3W CASES 3CASES HS CODE 950691",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE 950691",
+     "bol": "ONEYTPEG85595900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/arka-industries-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 55,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ELEIKO SPORT INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-22",
+     "shipper": "ARKA INDUSTRIES CO LTD",
+     "consignee": "ELEIKO SPORT INC",
+     "description": "XXXXXXXX GOODS SPORT PLATE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6468411390",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/arka-industries-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ELEIKO SPORT INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-14",
+     "shipper": "ARKA INDUSTRIES CO LTD",
+     "consignee": "ELEIKO SPORT INC",
+     "description": "XXXXXXXX GOODS SPORT PLATE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "ZIMUNNJ3005295",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/arka-industries-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ELEIKO SPORT INC)",
+      "AM +3: origin port shanghai",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "CHERG LE INDUSTRY CO",
+  "role": "maker",
+  "country": "Taiwan, Changhua",
+  "products": "gym half dome ball, fitness accessories",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "cherg-le-industry-co",
+  "slug": "cherg-le-industry-co",
+  "url": "https://importkey.com/i/cherg-le-industry-co",
+  "chart": {
+   "Feb 2016": "3",
+   "Apr 2016": "2",
+   "May 2016": "2",
+   "Jul 2016": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2016-07-18",
+     "shipper": "CHERG LE INDUSTRY CO",
+     "consignee": "JUMP ROPE TECHNOLOGY INC",
+     "description": "JUMP ROPE",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MOLU13501799160",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/cherg-le-industry-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (JUMP ROPE TECHNOLOGY INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2016-05-03",
+     "shipper": "CHERG LE INDUSTRY CO",
+     "consignee": "AVON PRODUCTS INC",
+     "description": "HERB SAVER PO#584939 ITEM:F4018191 PP#5270552 . PO#582247 ITEM:C10145014 TEMU3697445 001 RECONDITIONING CARTON HERB SAVER . HTS#3924.10.4000/ 4819.10.0040",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HTS#3924.10",
+     "bol": "YMLUW216065255",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/cherg-le-industry-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (AVON PRODUCTS INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2016-04-26",
+     "shipper": "CHERG LE INDUSTRY CO",
+     "consignee": "AVON PRODUCTS INC",
+     "description": "ADJUSTABLE SIT UP BAR F.S.C.F3987811 P.O NO.584058 P/M#NO.:16-HAVUS-0078-1 RELEASE NO.:58405801 . HS CODE:9006919000 MAGU5796261 001 . 2ND NOTIFY: AVON PRODUCTS PASADENA",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE:9006919000",
+     "bol": "YMLUW216064897",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/cherg-le-industry-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (AVON PRODUCTS INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2016-04-26",
+     "shipper": "CHERG LE INDUSTRY CO",
+     "consignee": "AVON PRODUCTS INC",
+     "description": "CORE TONING WHEEL F.S.C.F3987821 P.O NO.584057 P/M#NO.:16-HAVUS-0079-1 RELEASE NO:58405701 . HS CODE:9006919000 FSCU4942263 001 . 2ND NOTIFY: AVON PRODUCTS PASADENA 2940 EAST FOOTHILL BLVD. PASADENA, CA 91121 ATTN:RECEIVING DEPARTMENT TEL:626-578-8127 FAX:626-578-8283",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE:9006919000",
+     "bol": "YMLUW216064897",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/cherg-le-industry-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (AVON PRODUCTS INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -15: description contains routine part word 'wheel'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PHOENIX CREATIVE ENTERPRISE CO LTD",
+  "role": "trader",
+  "country": "Taiwan, city not shown",
+  "products": "PU exercise ball",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "phoenix-creative-enterprise-co-ltd"
+ },
+ {
+  "name": "FAMOSA CORP",
+  "role": "maker or trader",
+  "country": "Taiwan, city not shown",
+  "products": "PVC-free balance ball",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "famosa-corp",
+  "slug": "famosa-corp",
+  "url": "https://importkey.com/i/famosa-corp",
+  "chart": {
+   "Dec 2015": "1",
+   "Jan 2016": "17",
+   "Feb 2016": "5",
+   "Mar 2016": "3",
+   "Apr 2016": "10",
+   "May 2016": "17",
+   "Jun 2016": "12",
+   "Jul 2016": "12",
+   "Aug 2016": "11",
+   "Sep 2016": "6",
+   "Oct 2016": "6",
+   "Nov 2016": "17",
+   "Dec 2016": "7",
+   "Jan 2017": "7",
+   "Feb 2017": "11",
+   "Mar 2017": "12",
+   "Apr 2017": "9",
+   "May 2017": "9",
+   "Jun 2017": "9",
+   "Jul 2017": "17",
+   "Aug 2017": "13",
+   "Sep 2017": "9",
+   "Oct 2017": "10",
+   "Nov 2017": "22",
+   "Dec 2017": "27",
+   "Jan 2018": "5",
+   "Feb 2018": "8",
+   "Mar 2018": "2",
+   "Apr 2018": "9",
+   "May 2018": "15",
+   "Jun 2018": "17",
+   "Jul 2018": "15",
+   "Aug 2018": "7",
+   "Sep 2018": "24",
+   "Oct 2018": "15",
+   "Nov 2018": "3",
+   "Dec 2018": "4",
+   "Jan 2019": "11",
+   "Feb 2019": "6",
+   "Apr 2019": "2",
+   "May 2019": "8",
+   "Jun 2019": "7",
+   "Jul 2019": "9",
+   "Aug 2019": "6",
+   "Sep 2019": "8",
+   "Oct 2019": "12",
+   "Nov 2019": "14",
+   "Dec 2019": "12",
+   "Jan 2020": "1",
+   "Feb 2020": "4",
+   "Apr 2020": "9",
+   "May 2020": "3",
+   "Jun 2020": "2",
+   "Jul 2020": "2",
+   "Aug 2020": "1",
+   "Sep 2020": "2",
+   "Oct 2020": "1",
+   "Dec 2020": "1",
+   "Jan 2021": "3",
+   "Feb 2021": "2",
+   "Mar 2021": "7",
+   "Apr 2021": "2",
+   "Jun 2021": "9",
+   "Aug 2021": "1",
+   "Sep 2021": "6",
+   "Oct 2021": "16",
+   "Dec 2021": "7",
+   "Jan 2022": "6",
+   "Apr 2022": "5",
+   "Jun 2022": "7",
+   "Jul 2022": "1",
+   "Aug 2022": "3",
+   "Oct 2022": "3",
+   "May 2025": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-05-31",
+     "shipper": "FAMOSA CORP",
+     "consignee": "MERRITHEW INTERNATIONAL INC",
+     "description": "SPORTING GOODS",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "CMDUTWN0954164",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/famosa-corp",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MERRITHEW INTERNATIONAL INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sporting goods'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-10-02",
+     "shipper": "FAMOSA CORP",
+     "consignee": "EXERTOOLS INC",
+     "description": "EXERTOOLS DYNADISC THE SAME THE SAME THE SAME THE SAME",
+     "origin_port": "Taibei, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "EGLV003202479311",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/famosa-corp",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (EXERTOOLS INC)",
+      "AM +8: origin port taibei",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-10-01",
+     "shipper": "FAMOSA CORP",
+     "consignee": "PROPHT CORPORATION DBA GOPHER SPORT",
+     "description": "MINI ELECTRIC COMPRESSOR, RUBBER SPONGE TENNIS RING HSCODE 9506.91, 8414.80",
+     "origin_port": "Chi Lung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HSCODE 9506.91",
+     "bol": "ONEYTPEC73145700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/famosa-corp",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PROPHT CORPORATION DBA GOPHER SPORT)",
+      "AM +8: origin port chi lung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-08-18",
+     "shipper": "FAMOSA CORP",
+     "consignee": "PROPHT CORPORATION DBA GOPHER SPORT",
+     "description": "GOPHER F20000 HANDLE HS CODE 9506.91, 8414.80",
+     "origin_port": "Chi Lung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE 9506.91",
+     "bol": "ONEYTPEC61643700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/famosa-corp",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PROPHT CORPORATION DBA GOPHER SPORT)",
+      "AM +8: origin port chi lung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-07-11",
+     "shipper": "FAMOSA CORP",
+     "consignee": "MAD DOGG ATHLETICS INC",
+     "description": "DELUXE PILATE RING, TONE-CUFF SCAC CODE FTCA . .",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003201656499",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/famosa-corp",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MAD DOGG ATHLETICS INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "TAIPEI YUEH CHUNG INDUSTRIAL CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taipei",
+  "products": "pet toys, dog chew toys, pet food",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": "taipei-yueh-chung-industrial-co-ltd"
+ },
+ {
+  "name": "GRAND FORT ENTERPRISE CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, Taipei",
+  "products": "inflatable tubes, water sport equipment",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "grand-fort-enterprise-co-ltd",
+  "slug": "grand-fort-enterprise-co-ltd",
+  "url": "https://importkey.com/i/grand-fort-enterprise-co-ltd",
+  "chart": {
+   "Aug 2017": "1",
+   "Dec 2018": "1",
+   "Aug 2019": "1",
+   "Mar 2020": "1",
+   "Apr 2020": "1",
+   "Feb 2021": "1",
+   "Mar 2021": "1",
+   "May 2021": "1",
+   "Feb 2022": "1",
+   "Jan 2023": "1",
+   "Apr 2025": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-04-10",
+     "shipper": "GRAND FORT ENTERPRISE CO LTD",
+     "consignee": "KAREN STEWART GLASPRO INC",
+     "description": "PE ROPE HS CODE: 9506.29 200CTNS=5PLTS AMS NO #TVLCHMIA5224PU01 AMS SCAC#TVLC",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE: 9506.29",
+     "bol": "OOLU2756282980",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grand-fort-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (KAREN STEWART GLASPRO INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port savannah",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-01-18",
+     "shipper": "GRAND FORT ENTERPRISE CO LTD",
+     "consignee": "DOOMSWELL BOARDING CO",
+     "description": "WATER SKI HANDLE & ROPE HS CODE: 9506.29 AM S#TVLCHHOU2D14EU01",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 9506.29",
+     "bol": "EGLV003203327972",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grand-fort-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DOOMSWELL BOARDING CO)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-02-07",
+     "shipper": "GRAND FORT ENTERPRISE CO LTD",
+     "consignee": "KAREN STEWART GLASPRO INC",
+     "description": "PE ROPE H.S. CODE:9506.29 AMS NO#TVLCHMIA1D 01PU01",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "H.S. CODE:9506.29",
+     "bol": "CMDUTWN0629657",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grand-fort-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (KAREN STEWART GLASPRO INC)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-05-15",
+     "shipper": "GRAND FORT ENTERPRISE CO LTD",
+     "consignee": "DOOMSWELL BOARDING CO",
+     "description": "WATER SKI HANDLE & ROPE HS CODE: 9506.29 AM S#TVLCHHOU1407EU01",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 9506.29",
+     "bol": "EGLV003101136476",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grand-fort-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DOOMSWELL BOARDING CO)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-03-01",
+     "shipper": "GRAND FORT ENTERPRISE CO LTD",
+     "consignee": "DOOMSWELL BOARDING CO",
+     "description": "WATER SKI HANDLE & ROPE HS CODE:9506.29 AMS# TVLCHHOU1120EU01",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE:9506.29",
+     "bol": "EGLV003100234695",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grand-fort-enterprise-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DOOMSWELL BOARDING CO)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GINN I ENTERPRISES CO LTD",
+  "role": "maker and trader",
+  "country": "Taiwan, city not shown",
+  "products": "suction ball",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": true,
+  "given_slug": "ginn-i-enterprises-co-ltd",
+  "slug": "ginn-i-enterprises-co-ltd",
+  "url": "https://importkey.com/i/ginn-i-enterprises-co-ltd",
+  "chart": {
+   "Feb 2016": "2",
+   "Aug 2016": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2016-08-16",
+     "shipper": "GINN I ENTERPRISES CO LTD",
+     "consignee": "H PAULIN CO A DIVISION OF THE",
+     "description": "HEAVY DUTY COIL, SPRINGSTABILIZER(AP1003 FRON",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "OOLU2576132280",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ginn-i-enterprises-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (H PAULIN CO A DIVISION OF THE)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2016-02-12",
+     "shipper": "GINN I ENTERPRISES CO LTD",
+     "consignee": "H PAULIN CO A DIVISION OF THE",
+     "description": "FRONT COIL SPRING STABILIZERREAR COIL SPRING",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "OOLU2569396110",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ginn-i-enterprises-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T21:21:50Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (H PAULIN CO A DIVISION OF THE)",
+      "AM +14: origin port kao hsiung",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "YUNG KUANG FOAM CO LTD (永光泡綿有限公司; ENGLISH NAME IS A WADE-GILES GUESS)",
+  "role": "maker",
+  "country": "Taiwan, Taichung (Shengang)",
+  "products": "foam processing and forming (sponge, EVA, high-expansion foam, synthetic sponge); since 1984",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": ""
+ },
+ {
+  "name": "CHEN HSI CHUANG YI INDUSTRIAL CO LTD (晨僖創藝興業有限公司; ENGLISH NAME IS A WADE-GILES GUESS)",
+  "role": "maker",
+  "country": "Taiwan, Changhua (Fuxing)",
+  "products": "precision cutting and forming of EVA, rubber, EPE, PE and PP; EVA trading",
+  "scanned": "2026-12-09T21:21:50Z",
+  "found": false,
+  "given_slug": ""
  }
 ]
