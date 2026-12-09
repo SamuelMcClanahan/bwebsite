@@ -356,6 +356,17 @@ Corrections from round 10 (statements of mine that were wrong or too strong):
 
 Round 11 (validation tests) started on 2026-12-09: public India customs enquiry pages, count and capacity test, back-test with past games, a search for a competing lot, and a test of the "SIZE: 5" text.
 
+### 0.8 Reading of ImportInfo, Trademo and ImportYeti by a person (2026-12-09)
+
+A browser session of the user read these sites. My scripts did not read them. The values are as the user reported them.
+
+- A search for the exporter name gives only 2 US bills in the period 2026-09-17 to 2026-12-08: The Soccer Wall Company (arrival 2026-09-29, 279 packages, 3,541 kg, training cones, other tariff codes) and Indesco Rhino (arrival 2026-09-30, 195 packages, 2,026 kg, bill CMDUAMC2595499, Nhava Sheva to New York, "Inflatable Ball Synthetic Rubber Rug Ball").
+- **Neither bill is the Norfolk order.** The Norfolk order has invoice date 2026-09-15 and shipping bill date 2026-09-17. A ship needs 4 to 6 weeks from India to the US east coast. A lot that arrived on 2026-09-30 left India before the invoice date. The package counts (195 and 279) and the ports also do not agree with 681 cartons from Mundra to Norfolk. (LIKELY, by logic)
+- Reason that the exporter search does not find the Norfolk order: on that bill the shipper is the forwarder SOLITAIRE LOGISTIC and the consignee is ASF GLOBAL. The maker's name is only in the goods text (invoice number and IEC). Search keys that find it: bill `CMDUCEI0349988`, container `FSCU8311034`, text `SSI/26-27/EX5464`, `6932765`, `ABDCS2600K`, or consignee `ASF GLOBAL` with shipper `SOLITAIRE LOGISTIC`.
+- New number: the Indesco Rhino lot has $2{,}026 / 195 = 10.4$ kg for each carton. With approximately 0.5 kg for each size 5 ball with packing, that is approximately 20 balls in each carton. This agrees with the estimate of 20 balls for each carton (section 0.4). (GUESS: the lot can contain other goods.)
+- Open: the weight of the Norfolk bill. ImportYeti shows the kilograms of a bill. Weight divided by 681 gives the kilograms for each carton: approximately 10 kg = size 5 at 20 in a carton; the count for midi or mini is then 45 or 75 in a carton. A very low weight (3 to 5 kg) is a sign of a small or light ball.
+- Trademo data stops at March 2026 (user's reading).
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
