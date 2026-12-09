@@ -317,7 +317,7 @@
     {
      "slug": "asf-global-llc",
      "role": "forwarder",
-     "note": "Forwarder on the 2026 FUEL house bills."
+     "note": "Forwarder on the 2026 FUEL house bills. The Solitaire > CMA CGM > Norfolk lane also files under this name (yarn bill CMDUEID1008277, arrival 2026-12-03). Approximately 925 rows in November 2026 and 223 in December; only the 5 newest show. Look for SSI/, ABDCS2600K, 95066940, PO T + 5 digits, RUGBY, INFLATABLE BALL."
     },
     {
      "slug": "international-freight-services",
@@ -385,12 +385,16 @@
      "note": "Second spelling of the Indian origin agent."
     },
     {
+     "slug": "solitaire-logistic-pvt-ltd",
+     "role": "forwarder",
+     "note": "Third spelling of the Indian origin agent (round 17)."
+    },
+    {
      "slug": "sporting-syndicate-international",
      "role": "supplier",
      "note": "Sporting Syndicate International, Jalandhar, India. Sent a rugby ball marked ANDYMARK/FIRST to AndyMark by air on 2025-12-09."
     },
     "indesco-rhino",
-    "asf-global-llc",
     "sporting-syndicate-international-pv",
     "sporting-syndicate-intl-pvt-ltd"
    ]

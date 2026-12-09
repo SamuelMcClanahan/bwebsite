@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 16 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.16). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 17 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.17). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -117,7 +117,7 @@ New facts of round 5:
 | In 2025 the kit had 2 of each piece and the holding limit was 1 of each. | CONFIRMED | The rule "kit count = holding limit" is false. Only "kit count > limit" is safe (FIRST says this for 2027). |
 | FTC 2026-27, FIRST Global 2026 and the AndyMark catalog have no rugby ball or football. | CONFIRMED | The sample of 2025-12-09 is for FRC BIOCORE (estimate 85%). |
 | Distributors Giga Robotics (Mexico, MXN 3,100 and 6,500) and stemOS (Brazil, R$2,520 for 1/5 field) list am-5901. No weight, size, material or photo. | CONFIRMED | No change. |
-| AndyMark sells no pump, needle or gauge for 2027 at this time. In 2022 and 2023 these items came at kickoff. | CONFIRMED | No change. |
+| AndyMark sells no pump, needle or gauge for 2027 at this time. In 2022 and 2023 these items came at kickoff. (Corrected in round 17: in 2022 the inflation value of 3.5 psi and the gauge came in Team Update 02 on 2022-01-14, 6 days after kickoff. The dates of the 2023 and 2025 measuring jigs are not known. Thus "at or after kickoff" has 1 confirmed case.) | CONFIRMED | No change. |
 | No CBP ruling, trademark or patent names the piece. | CONFIRMED | No change. |
 | The agents did not find the 1/5 field shipping price ($42.11) in Chief Delphi. | CONFIRMED | The price is from the checkout screenshot of December 2026 (section 2.1), not from Chief Delphi. The agents' shipping-weight model is not used. |
 
@@ -150,7 +150,7 @@ Question of round 6: is the Norfolk container (681 cartons, arrival 2026-11-09) 
 |---|---|---|---|
 | Census base rate (10-digit file, June 2025 to October 2026) | No lot with the football code (9506.62.40.40; rugby ball importers use this code) from India was unladen at Norfolk in 17 months. | CONFIRMED | Small plus: the container is not part of a regular flow of a known rugby importer. |
 | Regular importers | The rugby ball lots at Savannah are World Rugby Shop (Alabama): maker Savi International, approximately 730 cartons and 14,500 to 16,900 balls for each lot, own name on the bills. The soccer ball lot at Norfolk with entry at Chicago (September 2026, $2.75 each) is most likely Champro Sports (Illinois): maker Soccer International, own name on the bill. | CONFIRMED (bills), LIKELY (match with Census) | These 2 are not the owner. But 681 cartons is a usual size for a commercial rugby lot: approximately 20 balls in each carton, thus approximately 13,600 balls. My range of 17,000 to 34,000 balls was too high. |
-| Route | Solitaire Logistic is the general agent of ASF Global in India (179 of 195 visible rows go to ASF). 30 Solitaire rows go to Norfolk (yarn, cotton fabric). ASF Global LLC had 13,653 shipments in 12 months. | CONFIRMED | Minus: the route and the port do not point to AndyMark. Earlier rounds gave them too much weight. |
+| Route | Solitaire Logistic is the general agent of ASF Global in India (179 of 195 visible rows go to ASF). (Added in round 17: 6 of the 15 different saved Solitaire bills go to Uber Freight International. Solitaire is a general consolidator with more than one US partner.) 30 Solitaire rows go to Norfolk (yarn, cotton fabric). ASF Global LLC had 13,653 shipments in 12 months. | CONFIRMED | Minus: the route and the port do not point to AndyMark. Earlier rounds gave them too much weight. |
 | House bill test | The data site shows no house bill for the sports lot. But it shows no house bill for the other lots of this route. No control lot is available. | CONFIRMED | Neutral. |
 | Empty container at Omaha | A delivery to Indiana returns the empty container at Indianapolis or Chicago. Carriers move empty containers from Chicago to Omaha for farm exports in the autumn. A buyer near Omaha is also possible. No buyer near Omaha with a link to this maker or to ASF was found. | LIKELY | Small minus (approximately 5 points). |
 | Other buyers | No public record gives a different buyer. Candidates and estimates: unknown ASF client with hidden name 30%; unknown buyer near Omaha, Kansas City or Minneapolis 7%; US Rugby Foundation (a buyer of this maker, school kits, ships through Los Angeles) 4%; FIRST itself 2%; Champro 2%; World Rugby Shop 1%; other rugby importers 1%. | GUESS | AndyMark stays the best single candidate (53%). |
@@ -549,7 +549,7 @@ Step for a person (best test of the Taiwan candidate): with a free ImportYeti ac
 | Community opinion | Most common guess: a "seed" in a football shape (from the logo). Some users say inflatable (reason: low shipping price). Some say foam or hard plastic. No guess has evidence. | CONFIRMED (posts) |
 | Teaser video | FIRST published "Get Ready to Grow with BIOCORE" on 2026-11-13 (YouTube `Ksc0ZJl8NqQ`). It shows birds that carry berries (3 carried, 4 dropped), a squirrel with nuts, a seed that drops into the logo, and a drone. Users read a holding limit of 3 or 4. The video shows no material and no size. | CONFIRMED (video), GUESS (meaning) |
 | FIRST documents | The kit blog of 2026-11-12 says that the Season Specific box contains "BIOCORE Scoring Element(s)". No size, no weight. The volunteer training file (revision 2026-12-03) has no role for ball inflation. | CONFIRMED |
-| AndyMark and distributors | The am-5901 listings did not change. No pump, needle or ball cart for 2027. The distributor pages in Mexico, Brazil, Israel, India and the EU give no weight, tariff code, origin or photo. | CONFIRMED |
+| AndyMark and distributors | The am-5901 listings did not change (round 17: the tracker history starts 2026-12-08, thus this covers approximately 1 day only). No pump, needle or ball cart for 2027. The distributor pages in Mexico, Brazil, Israel, India and the EU give no weight, tariff code, origin or photo. | CONFIRMED |
 | FIRST's own lot | No lot of the piece under FIRST's name is visible from 2026-08-01 to 2026-12-09. FIRST's only import in 12 months is the field electronics lot of 2026-11-19. In 2025 the 2 kit lots were visible in the middle of November. | CONFIRMED |
 | Theme logic | Weak. The yellow oval of the logo has a ratio of $1.58$ (fill) or $1.41$ (with outline). Each rugby ball or American football is in this range. The only safe statement: the icon is not round. In 2025 and 2026 the logo icon did not show the piece. | CONFIRMED (measurement), GUESS (meaning) |
 
@@ -751,6 +751,46 @@ Official sources: `https://foservices.icegate.gov.in/#/public-enquiries/availabl
   2. The 4 control tests of section 0.14 (first: `INMUN1` / `6927401` / `17-09-2026`; second: `INDEL4` / `7708508` / `09-12-2025`).
   3. If a manifest record appears, write down: gross weight, total packages, destination port, container data. The result table of this function has these columns (CONFIRMED in the page script: `grossWt`, `totPckt`, `destPort`, `ContainerDetails`).
 - CBP: the user's result agrees with section 4 and section 9. The FOIA request (Request D) is the only official way to the weight and the notify party. A reply before kickoff (2027-01-09) is not likely. (GUESS)
+
+### 0.17 Round 17: second container, posts of the maker, accessories (2026-12-09)
+
+3 lanes, 3 skeptics, 1 judge. The container restarted during this round; the round was resumed and all agent results were kept. Full result: scratchpad file `round17_result.json` (not in the repository). All estimates are GUESS.
+
+**Question 1: is there a second container of the same order? None is visible.**
+
+| Fact | Level | Source |
+|---|---|---|
+| No visible row from 2026-10-01 to approximately 2026-12-04 has `SSI/26-27/EX`, `ABDCS2600K`, a PO of the form T + 5 digits, or code 95066940 with Solitaire or ASF, other than the Norfolk bill. | CONFIRMED (visible rows only) | 20 ImportKey pages (allowed paths), compared with `data/shipments.jsonl` |
+| The page with the exact name "ASF GLOBAL" counts 4 rows for November 2026. All 4 are visible: the Norfolk lot and 3 pipe-stand lots. No December row yet. The newest row is of 2026-11-22. | CONFIRMED | ImportKey page asf-global |
+| The same lane (Solitaire > CMA CGM > Norfolk) also uses the name "ASF GLOBAL LLC" (yarn bill CMDUEID1008277, shipping bill of 2026-10-19, arrival 2026-12-03). This name has approximately 925 rows in November and 223 in December. Only the 5 newest show. | CONFIRMED | ImportKey pages |
+| Approximately 73 Solitaire rows of October and November 2026 are hidden (3 name variants). | CONFIRMED | Page charts compared with local rows |
+| The pages are approximately 5 to 6 days behind the arrival date. | LIKELY | Newest dates on the pages |
+| The maker's own US pages show only bills with the maker as shipper. Their newest rows are of 2026-09-29 and 2026-09-30. They cannot show a lot that a forwarder ships. The Norfolk lot is not on them. | CONFIRMED | ImportKey pages of the maker |
+| Time from shipping bill or invoice to arrival on this lane: 45 to 66 days. A lot of early October could be in the USA now, among the hidden rows. | LIKELY | Dates on the bills |
+| One 40 ft high cube container holds approximately 30,000 to 35,000 flat size 5 balls with dense packing (47 to 50 in each carton), approximately 35,000 to 40,000 size 4 balls, or approximately 13,600 to 14,500 size 5 balls with usual commercial packing (20 in each carton). | GUESS (arithmetic) | Container size; Savi lots |
+| The maker's home page says it makes 20,000 balls each day. An order of 30,000 balls is approximately 2 days of output. | CONFIRMED (text) | Maker's web site |
+
+Meaning: the absence of a second lot is weak evidence. With dense packing (scenario A of section 0.15) one container holds the full rest of September (approximately 32,000 balls), and no second container is necessary. With 20 balls in each carton (scenario B) more lots must come. This corrects the line in section 0.7 ("No second lot before the end of January 2027 is a minus for the lead"): that is true only in scenario B.
+
+Estimate of the second-lot picture: one dense container is the full sea order 35%; a later lot arrives from the middle of December to January 25%; a second lot is in the USA now among hidden rows 20%; other lots went by air or with a different forwarder or buyer name 20%.
+
+**Question 2: is there a sign that the piece is inflatable and rugby-shape? None, for or against.**
+
+| Fact | Level | Source |
+|---|---|---|
+| AndyMark has 1,976 products. 54 were made from 2026-09-01. None is a pump, needle, gauge, ball bag, net or a 2027 jig. The only BIOCORE products are am-5901 (US) and its Sydney copy. | CONFIRMED | AndyMark public product feed, 2026-12-09 |
+| West Coast Products, The Thrifty Bot and CTRE show no such product. | CONFIRMED | Their public pages |
+| 2022: the listing of the inflatable piece (CARGO, am-4600) said "shipped uninflated". FIRST gave the pressure (3.5 psi) 6 days after kickoff. Thus no accessory before kickoff is the usual condition. | CONFIRMED | FIRST Team Update 02 of 2022-01-14; AndyMark listing |
+| Past ball prices at AndyMark: 2022 CARGO $12; 2025 ALGAE $9; 2023 CUBE $4.30; 2019 CARGO $6.90. At $9 to $12 for each ball the $70 kit has approximately 6 to 8 balls. | CONFIRMED prices; GUESS count | AndyMark product feed |
+| FIRST blog from 2026-11-01: 3 posts. Only the post of 2026-11-12 names the piece. It gives no count, size or inflation. | CONFIRMED | FIRST blog |
+| The maker shows no custom, robot or FIRST trace. Its public product list (946 products) got 4 new products from June to December 2026, all "Pro Match Balls" (most likely soccer). No rugby product was added after 2026-01-08. Items for one customer do not show in this list. | CONFIRMED | Maker's shop feed and site |
+| LinkedIn, Instagram, Facebook, Indeed and IndiaMART refused access after one try each. | CONFIRMED | Round 17 lane |
+| Solitaire Logistic is at Nehru Place, New Delhi. It is a general consolidator. Its use gives no sign of the buyer. | CONFIRMED | Search snippets; saved bills |
+| Vector X is a brand of Soccer International (a different company in Jalandhar). | CONFIRMED | Search snippets |
+
+**Estimates after round 17:** piece is the SSI rugby-shape ball 55% (no change); the Norfolk container is AndyMark's 50% (no change).
+
+**Changes in the tracker:** the poll list now has the third name variant of the forwarder (`solitaire-logistic-pvt-ltd`). The page `asf-global-llc` was in the list before; its note now says what to look for.
 
 ## 1. Facts about the piece
 
