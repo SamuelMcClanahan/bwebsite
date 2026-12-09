@@ -519107,5 +519107,1479 @@
   "scanned": "2026-12-09T22:45:53Z",
   "found": false,
   "given_slug": ""
+ },
+ {
+  "name": "CHANGTAI JIEYU SPORTS EQUIPMENT CO LTD",
+  "role": "maker",
+  "country": "China, Changtai, Fujian",
+  "products": "bouncing and high-bounce rubber balls, solid rubber balls, yoga massage balls. Domain chiehyueco.com: possibly linked to the listed Chieh Yuh (GUESS)",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "changtai-jieyu-sports-equipment-co",
+  "slug": "changtai-jieyu-sports-equipment-co",
+  "url": "https://importkey.com/i/changtai-jieyu-sports-equipment-co",
+  "chart": {
+   "Nov 2018": "2",
+   "Jul 2023": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-07-24",
+     "shipper": "CHANGTAI JIEYU SPORTS EQUIPMENT CO",
+     "consignee": "PORTAIL PHOENIX",
+     "description": "YOGA BALLMESH BAG",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2300373500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/changtai-jieyu-sports-equipment-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PORTAIL PHOENIX)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-11-18",
+     "shipper": "CHANGTAI JIEYU SPORTS EQUIPMENT CO",
+     "consignee": "WELLROUND",
+     "description": "RUBBER BALL",
+     "origin_port": "Amoy, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "CMDUXIA0356023",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/changtai-jieyu-sports-equipment-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WELLROUND)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "NANTONG TIANYUAN TOYS & GIFTS CO LTD",
+  "role": "maker",
+  "country": "China, Nantong, Jiangsu",
+  "products": "soccer balls. Same domain (cooperball.com) as the listed Nantong Cooper and Yiwu Spark (LIKELY one group)",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "nantong-tianyuan-toys-gifts-co-ltd",
+  "slug": "nantong-tianyuan-toys-gifts-co-ltd",
+  "url": "https://importkey.com/i/nantong-tianyuan-toys-gifts-co-ltd",
+  "chart": {
+   "Feb 2021": "2",
+   "Jun 2022": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2022-06-13",
+     "shipper": "NANTONG TIANYUAN TOYS GIFTS CO LTD",
+     "consignee": "MASTERMIND LP O A MASTERMIND TOYS",
+     "description": "SOCCER BALL",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYNB2JB1541300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-tianyuan-toys-gifts-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MASTERMIND LP O A MASTERMIND TOYS)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-02-11",
+     "shipper": "NANTONG TIANYUAN TOYS GIFTS CO LTD",
+     "consignee": "MASTERMIND LP O A MASTERMIND TOYS",
+     "description": "SOCCER BALL AND HINGES",
+     "origin_port": "Yangshan, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "COSU6287111530",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-tianyuan-toys-gifts-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MASTERMIND LP O A MASTERMIND TOYS)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "XIAMEN EFIT SPORTS CO LTD",
+  "role": "maker and trader",
+  "country": "China, Xiamen, Fujian",
+  "products": "gym balls, yoga mats, fitness accessories; OEM with customer logo for chains in Europe and America",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "xiamen-efit-sports-co-ltd",
+  "slug": "xiamen-efit-sports-co-ltd",
+  "url": "https://importkey.com/i/xiamen-efit-sports-co-ltd",
+  "chart": {
+   "Oct 2025": "8",
+   "Nov 2025": "18",
+   "Dec 2025": "1",
+   "Feb 2026": "3",
+   "Mar 2026": "3",
+   "Apr 2026": "1",
+   "May 2026": "6",
+   "Jun 2026": "3",
+   "Sep 2026": "1"
+  },
+  "latest_cartons": 22,
+  "season_2026": 1,
+  "season_2025": 27,
+  "months_2026": {
+   "Feb 2026": "3",
+   "Mar 2026": "3",
+   "Apr 2026": "1",
+   "May 2026": "6",
+   "Jun 2026": "3",
+   "Sep 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-09-22",
+     "shipper": "XIAMEN EFIT SPORTS CO LTD",
+     "consignee": "SOUTH BEACH SOURCING INC",
+     "description": "BLACK ROLLER HS CODE:950691",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "HS CODE:950691",
+     "bol": "CMDUCHN3917015",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/xiamen-efit-sports-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SOUTH BEACH SOURCING INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-17",
+     "shipper": "XIAMEN EFIT SPORTS CO LTD",
+     "consignee": "SOUTH BEACH SOURCING INC",
+     "description": "BATTLE XXXXXXXX BARS FOR GYM EQUIPMENT 600643",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "",
+     "bol": "CMDUQGD2849320",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/xiamen-efit-sports-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SOUTH BEACH SOURCING INC)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-11",
+     "shipper": "XIAMEN EFIT SPORTS CO LTD",
+     "consignee": "No Record",
+     "description": "PO#XXXXXXXX UPPERCUTS OTD HOOP- CLAM SHELL HT S:9503000073 400299693776 PO#XXXXXXXX UPPERCU TS STANDING BOXING SET HTS:9503000073 4002996 93783",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "HT S:9503000073,HTS:9503000073",
+     "bol": "MEDUTB754926",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/xiamen-efit-sports-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 22,
+     "game_piece": 40,
+     "combined": 30,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-11",
+     "shipper": "XIAMEN EFIT SPORTS CO LTD",
+     "consignee": "No Record",
+     "description": "PO#XXXXXXXX UPPERCUTS POP-UP BASEBALL PITCHER SET HTS:9503000073 400299693769 PO#XXXXXXXX UPPERCUTS STANDING BOXING SET HTS:9503000073 400299693783",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "HTS:9503000073,HTS:9503000073",
+     "bol": "MEDUTB754926",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/xiamen-efit-sports-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 22,
+     "game_piece": 58,
+     "combined": 36,
+     "label": "POSSIBLE",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-05-23",
+     "shipper": "XIAMEN EFIT SPORTS CO LTD",
+     "consignee": "No Record",
+     "description": "PO#XXXXXXXX UPPERCUTS OTD HOOP- CLAM SHELL HT S:9503000073 400299693745 PO#XXXXXXXX UPPERCU TS STANDING BOXING SET HTS:9503000073 4002996 93752",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "HT S:9503000073,HTS:9503000073",
+     "bol": "MEDUTB744117",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/xiamen-efit-sports-co-ltd",
+     "page_role": "maker and trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 22,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'"
+     ]
+    }
+   }
+  ],
+  "signal": 58,
+  "best_score": 36,
+  "hidden_buyers": 2
+ },
+ {
+  "name": "HUBEI LEGOMAID OUTDOOR PRODUCTS CO LTD",
+  "role": "maker",
+  "country": "China, Xiangyang, Hubei",
+  "products": "PVC inflatable air mattresses, air sofas, water products; OEM/ODM; markets include North America",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "hubei-legomaid-outdoor-products-co",
+  "slug": "hubei-legomaid-outdoor-products-co",
+  "url": "https://importkey.com/i/hubei-legomaid-outdoor-products-co",
+  "chart": {
+   "Aug 2025": "3",
+   "Sep 2025": "5",
+   "Oct 2025": "7",
+   "Nov 2025": "4",
+   "Dec 2025": "7",
+   "Jan 2026": "5",
+   "Jun 2026": "1",
+   "Aug 2026": "1"
+  },
+  "latest_cartons": 300,
+  "season_2026": 1,
+  "season_2025": 31,
+  "months_2026": {
+   "Jan 2026": "5",
+   "Jun 2026": "1",
+   "Aug 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-08-04",
+     "shipper": "HUBEI LEGOMAID OUTDOOR PRODUCTS CO",
+     "consignee": "ABORDER PRODUCTS INC C O FBA",
+     "description": "AIR MATTRESS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "CMDUCHN3699279",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hubei-legomaid-outdoor-products-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ABORDER PRODUCTS INC C O FBA)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-08",
+     "shipper": "HUBEI LEGOMAID OUTDOOR PRODUCTS CO",
+     "consignee": "NEWELL BRANDS CANADA ULC",
+     "description": "PVC AIRBED 818 CARTONS PO:XXXXXXXXXX, 4504526882 ALSO NOTIFY: NEWELL BRANDS XXXXXX ULC XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXEMAIL: ARRIVALNOTICE NEWE NEWELL IMPORT LOGISTICS NEWELLCO.COM TRHU7824069 001 FRONTIER5 FRONTIERSCS.COM, IMPORTS FRONTIERSCS.COM, PARS FRONTIERSCS.COM",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "CMDUCHN3329952",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hubei-legomaid-outdoor-products-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 32,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (NEWELL BRANDS CANADA ULC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-29",
+     "shipper": "HUBEI LEGOMAID OUTDOOR PRODUCTS CO",
+     "consignee": "ABORDER PRODUCTS INC C O FBA",
+     "description": "AIR MATTRESS",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "HLCUSHA2511FVND5",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hubei-legomaid-outdoor-products-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ABORDER PRODUCTS INC C O FBA)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-21",
+     "shipper": "HUBEI LEGOMAID OUTDOOR PRODUCTS CO",
+     "consignee": "ABORDER PRODUCTS INC C O FBA",
+     "description": "AIR MATTRESS",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MAEU721225951",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hubei-legomaid-outdoor-products-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ABORDER PRODUCTS INC C O FBA)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-10",
+     "shipper": "HUBEI LEGOMAID OUTDOOR PRODUCTS CO",
+     "consignee": "ABORDER PRODUCTS INC C O FBA",
+     "description": "AIR MATTRESS",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "HLCUSHA2511BSSO7",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hubei-legomaid-outdoor-products-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ABORDER PRODUCTS INC C O FBA)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "CIXI ENJOY GO LEISURE GOODS CO LTD",
+  "role": "maker",
+  "country": "China, Cixi, Zhejiang",
+  "products": "inflatable toys (category only)",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "cixi-enjoy-go-leisure-goods-co-ltd",
+  "slug": "cixi-enjoy-go-leisure-goods-co-ltd",
+  "url": "https://importkey.com/i/cixi-enjoy-go-leisure-goods-co-ltd",
+  "chart": {
+   "Jul 2019": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2019-07-12",
+     "shipper": "CIXI ENJOY GO LEISURE GOODS CO LTD",
+     "consignee": "MERCHSOURCE LLC",
+     "description": "LUGGAGE SCALE MANUAL TSS PO RELEASE:(MSL1)RL-408202-7 CU STOMER PO NUMBER:2310516 CUS TOMER RELEASE NO.:RL23105163A -EMAIL: [email protected] --EMAIL: [email protected] ---EMAIL: [email protected] 2) SUDU7353800 001 EXPEDITORS INTERNATIONAL OF WA SHINGTON INC. 19701 HAMILTON AVENUE,SUITE 100 TORRANCE,CA 90502 TEL:310-343-6200 ATT N:MARLENE BAEZA/GIOVANNI NAVAS EMAIL:GIOVANNI.NAVAS@EXPEDI TORS.COM 3)GEMINI SHIPPERS A SSOCIATION 137 WEST 25TH STR SUDU7353800 001 EET 3RD FLOOR NEW YORK,NY 10 001 USA TEL:212 947 3424 S AY ONE HUNDRED AND TWENTY CART ONS ONLY",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MAEU581882546",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/cixi-enjoy-go-leisure-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MERCHSOURCE LLC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2019-07-06",
+     "shipper": "CIXI ENJOY GO LEISURE GOODS CO LTD",
+     "consignee": "MERCHSOURCE LLC",
+     "description": "LUGGAGE SCALE MANUAL TSS PO RELEASE(MSL1)RL-408202-3/4/5 CUSTOMER PO NUMBER:2310516 CUSTOMER RELEASE NO.:RL2310516 2/ RL23105163/RL23105164 -EM AIL: [email protected] -- -2)EXPEDITORS INTERNATIONAL OF TCLU9310005 001 WASHINGTON INC. 19701 HAM ILTON AVE,SUITE 100 ATTN:MAR LENE BAEZA/GIOVANNI NAVAS TE L:310-343-6200 3)GEMINI SHIP PERS ASSOCIATION 137 WEST 25 TH STREET 3RD FLOOR TEL:212 947 3424 SAY FIVE HUNDRED AN D THREE CARTONS ONLY",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MAEU581882525",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/cixi-enjoy-go-leisure-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MERCHSOURCE LLC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "HUIZHOU ENJOY TOYS AND GIFTS CO LTD",
+  "role": "maker",
+  "country": "China, Huizhou, Guangdong",
+  "products": "inflatable dolls and figures",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "huizhou-enjoy-toys-and-gifts-co-ltd",
+  "slug": "huizhou-enjoy-toys-and-gifts-co-ltd",
+  "url": "https://importkey.com/i/huizhou-enjoy-toys-and-gifts-co-ltd",
+  "chart": {
+   "Aug 2024": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-08-11",
+     "shipper": "HUIZHOU ENJOY TOYS AND GIFTS CO LTD",
+     "consignee": "M J TRIMMING CO INC",
+     "description": "4FT HANUKKAH BEAR INFLATABLE",
+     "origin_port": "All Other Peoples Republic of China Ports 57069 Amoy 57003, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUGGZ2176577",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/huizhou-enjoy-toys-and-gifts-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (M J TRIMMING CO INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +30: description contains 'inflatable'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHANGHAI AIRTOUR OUTDOORS CO LTD",
+  "role": "maker",
+  "country": "China, Shanghai",
+  "products": "inflatable outdoor products",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "shanghai-airtour-outdoors-co-ltd",
+  "slug": "shanghai-airtour-outdoors-co-ltd",
+  "url": "https://importkey.com/i/shanghai-airtour-outdoors-co-ltd",
+  "chart": {
+   "Nov 2024": "1",
+   "Apr 2025": "1",
+   "Apr 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {
+   "Apr 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-04-23",
+     "shipper": "SHANGHAI AIRTOUR OUTDOORS CO LTD",
+     "consignee": "TEXAS SPEED PERFORMANCE",
+     "description": ". IGNITION COIL CTNS SLAC PLTS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "ONEYNB6BC2465800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-airtour-outdoors-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (TEXAS SPEED PERFORMANCE)",
+      "AM +5: origin port ning bo",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-04-28",
+     "shipper": "SHANGHAI AIRTOUR OUTDOORS CO LTD",
+     "consignee": "PRENCO PROGRESS AND ENGINEERING",
+     "description": "IGNITION COIL 1PKGS=14CTNS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2157483080",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-airtour-outdoors-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PRENCO PROGRESS AND ENGINEERING)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-11-22",
+     "shipper": "SHANGHAI AIRTOUR OUTDOORS CO LTD",
+     "consignee": "PRENCO PROGRESS AND ENGINEERING",
+     "description": "Ignition coil 2PKGS=27CTNS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2153127310",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-airtour-outdoors-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PRENCO PROGRESS AND ENGINEERING)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "JINHUA JINHUI TOYS CO LTD",
+  "role": "maker",
+  "country": "China, Lanxi (Jinhua), Zhejiang",
+  "products": "decompression (squeeze) toys, category only",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "jinhua-jinhui-toys-co-ltd",
+  "slug": "jinhua-jinhui-toys-co-ltd",
+  "url": "https://importkey.com/i/jinhua-jinhui-toys-co-ltd",
+  "chart": {
+   "Mar 2022": "2",
+   "Jun 2022": "15"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2022-06-16",
+     "shipper": "JINHUA JINHUI TOYS CO LTD",
+     "consignee": "ANKER PLAY PRODUCTS LLC",
+     "description": "COLOR CHANGE RUBBER DUCKS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6334488880",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jinhua-jinhui-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ANKER PLAY PRODUCTS LLC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-06-16",
+     "shipper": "JINHUA JINHUI TOYS CO LTD",
+     "consignee": "ANKER PLAY PRODUCTS LLC",
+     "description": "DUCKY FAMILY SET",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6334488880",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jinhua-jinhui-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ANKER PLAY PRODUCTS LLC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-06-16",
+     "shipper": "JINHUA JINHUI TOYS CO LTD",
+     "consignee": "ANKER PLAY PRODUCTS LLC",
+     "description": "WONDERWATER SPRITZ BUDDIES",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6334488880",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jinhua-jinhui-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ANKER PLAY PRODUCTS LLC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-03-05",
+     "shipper": "JINHUA JINHUI TOYS CO LTD",
+     "consignee": "IG DESIGN GROUP AMERICAS INC",
+     "description": "PO#415165 850158/DOM COLOR CHANGE DUCKY",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "HLCUNG12201URTJ0",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jinhua-jinhui-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (IG DESIGN GROUP AMERICAS INC)",
+      "AM +5: origin port ning bo",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-03-05",
+     "shipper": "JINHUA JINHUI TOYS CO LTD",
+     "consignee": "IG DESIGN GROUP AMERICAS INC",
+     "description": "PO#415165 850164/DOM BATH SQUIRTERS OCEAN LIF E",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "HLCUNG12201URTJ0",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jinhua-jinhui-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (IG DESIGN GROUP AMERICAS INC)",
+      "AM +5: origin port ning bo",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "HAORUN (JIANGSU) TOYS AND GIFTS CO LTD",
+  "role": "maker",
+  "country": "China, Jiangsu",
+  "products": "latex balloons 5 to 36 in",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": false,
+  "given_slug": "haorun-jiangsu-toys-and-gifts-co-lt"
+ },
+ {
+  "name": "QINGDAO QUNZE TOYS CO LTD",
+  "role": "maker",
+  "country": "China, Qingdao, Shandong",
+  "products": "plush toys, pet toys, cushions; exports to the US",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "qingdao-qunze-toys-co-ltd",
+  "slug": "qingdao-qunze-toys-co-ltd",
+  "url": "https://importkey.com/i/qingdao-qunze-toys-co-ltd",
+  "chart": {
+   "Sep 2025": "1",
+   "Jul 2026": "1"
+  },
+  "latest_cartons": 10,
+  "season_2026": 0,
+  "season_2025": 1,
+  "months_2026": {
+   "Jul 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-07-19",
+     "shipper": "QINGDAO QUNZE TOYS CO LTD",
+     "consignee": "GIFTEN LLC",
+     "description": "PLUSH TOYS CANVAS BAG",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "COSU6505133060",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-qunze-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 32,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GIFTEN LLC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-09-02",
+     "shipper": "QINGDAO QUNZE TOYS CO LTD",
+     "consignee": "STORYTIME TOYS INC",
+     "description": "STUFFED DOLL",
+     "origin_port": "Ching Tao, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU2762597410",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-qunze-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STORYTIME TOYS INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHANGHAI MON COEUR TOYS & GIFTS CO LTD",
+  "role": "maker",
+  "country": "China, Shanghai",
+  "products": "plush toys (category only); export markets EU and USA",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "shanghai-mon-coeur-toys-gifts-co-lt",
+  "slug": "shanghai-mon-coeur-toys-gifts-co-l",
+  "url": "https://importkey.com/i/shanghai-mon-coeur-toys-gifts-co-l",
+  "chart": {
+   "Jun 2025": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-06-29",
+     "shipper": "SHANGHAI MON COEUR TOYS GIFTS CO L",
+     "consignee": "HEARTWOOD CREATIONS INC DBA DUTCH A",
+     "description": "PLUSH TOYS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "CMDUCHN2357823",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-mon-coeur-toys-gifts-co-l",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (HEARTWOOD CREATIONS INC DBA DUTCH A)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHENZHEN BAORUNDA TOYS TRADING CO LTD",
+  "role": "trader",
+  "country": "China, Shenzhen",
+  "products": "plastic toys, rubberized toys (category only)",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "shenzhen-baorunda-toys-trading-co-l",
+  "slug": "shenzhen-baorunda-toys-trading-co",
+  "url": "https://importkey.com/i/shenzhen-baorunda-toys-trading-co",
+  "chart": {
+   "Jun 2026": "1",
+   "Oct 2026": "2",
+   "Nov 2026": "1"
+  },
+  "latest_cartons": 6,
+  "season_2026": 3,
+  "season_2025": 0,
+  "months_2026": {
+   "Jun 2026": "1",
+   "Oct 2026": "2",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-06",
+     "shipper": "SHENZHEN BAORUNDA TOYS TRADING CO",
+     "consignee": "LEMIEUX USA",
+     "description": "TOY RIDER BODY PROTECTOR AND NUMBER BIB",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "EGLV010601020144",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shenzhen-baorunda-toys-trading-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (LEMIEUX USA)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-22",
+     "shipper": "SHENZHEN BAORUNDA TOYS TRADING CO",
+     "consignee": "LEMIEUX USA",
+     "description": "TOY RIDER BODY PROTECTOR AND NUMBER BIB",
+     "origin_port": "Yantian, China",
+     "us_port": "New York, New York",
+     "hs_code": "",
+     "bol": "EGLV010601020144",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shenzhen-baorunda-toys-trading-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (LEMIEUX USA)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-07",
+     "shipper": "SHENZHEN BAORUNDA TOYS TRADING CO",
+     "consignee": "LEMIEUX USA C O KANOPY LOGISTICS",
+     "description": "IT09535001 PONY KEY RING DREAM ONE SIZE IT095 36001 PONY KEY RING SPIKE ONE SIZE",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "EGLV010600892164",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shenzhen-baorunda-toys-trading-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (LEMIEUX USA C O KANOPY LOGISTICS)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-10",
+     "shipper": "SHENZHEN BAORUNDA TOYS TRADING CO",
+     "consignee": "LEMIEUX LTD",
+     "description": "TOY RIDER CHLOE TOY RIDER OLIVIA TOY RIDER MAYA TOY RIDER OUTFIT HUNTER GREEN ONE SIZE HS CODE:9503002900",
+     "origin_port": "All Other Peoples Republic of China Ports 57069 Amoy 57003, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:9503002900",
+     "bol": "OOLU2325130900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shenzhen-baorunda-toys-trading-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 32,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (LEMIEUX LTD)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "INVENTBOX CO LTD",
+  "role": "maker or trader",
+  "country": "Thailand",
+  "products": "product group Leisure > Balls; no product text",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": true,
+  "given_slug": "inventbox-co-ltd",
+  "slug": "inventbox-co-ltd",
+  "url": "https://importkey.com/i/inventbox-co-ltd",
+  "chart": {
+   "Dec 2025": "1",
+   "Mar 2026": "2",
+   "May 2026": "2",
+   "Jul 2026": "2",
+   "Aug 2026": "1",
+   "Sep 2026": "2",
+   "Oct 2026": "2",
+   "Nov 2026": "4"
+  },
+  "latest_cartons": 1728,
+  "season_2026": 9,
+  "season_2025": 1,
+  "months_2026": {
+   "Mar 2026": "2",
+   "May 2026": "2",
+   "Jul 2026": "2",
+   "Aug 2026": "1",
+   "Sep 2026": "2",
+   "Oct 2026": "2",
+   "Nov 2026": "4"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-17",
+     "shipper": "INVENTBOX CO LTD",
+     "consignee": "THAMES KOSMOS LLC",
+     "description": "EDUCATIONAL TOYS FOR CHILDREN POXXXXXXXXXX 16 17848 I DIG IT DINOS! - DINO EGG (24/DSP) - U S TRACKING CODE : 4882L47D3126 INV.XXXXXXX",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "",
+     "bol": "ZIMUBKK80478435",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/inventbox-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (THAMES KOSMOS LLC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-17",
+     "shipper": "INVENTBOX CO LTD",
+     "consignee": "THAMES KOSMOS LLC",
+     "description": "EDUCATIONAL TOYS FOR CHILDREN POXXXXXXXXXX 16 18077 I DIG IT! ROCKS&FOSS.-MINI EXC(24/DY)-U S TRACKING CODE : 4881L47D3126 INV.XXXXXXX",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "",
+     "bol": "ZIMUBKK80478086",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/inventbox-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (THAMES KOSMOS LLC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-08",
+     "shipper": "INVENTBOX CO LTD",
+     "consignee": "FRANCKH KOSMOS VERLAGS GMBH CO KG",
+     "description": "EDUCATIONAL TOYS FOR CHILDREN POXXXXXXXXXX 16 19880 I DIG IT ROCKS & FOSSILS (18-PDQ) - US TRACKING CODE: 4879L47D2926 INV.XXXXXXX",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "",
+     "bol": "ZIMUBKK80477824",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/inventbox-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FRANCKH KOSMOS VERLAGS GMBH CO KG)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-01",
+     "shipper": "INVENTBOX CO LTD",
+     "consignee": "FRANCKH KOSMOS VERLAGS GMBH CO KG",
+     "description": "EDUCATIONAL TOYS FOR CHILDREN POXXXXXXXXXX 16 19879 I DIG IT! DINO: DINO EGG (18-PDQ) - US TRACKING CODE: 4880L47D2926 H.S.CODE : 9503.0 070 INV.XXXXXXX",
+     "origin_port": "Tanjung Pelepas, Malaysia",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "H.S.CODE : 9503.0",
+     "bol": "HLCUBKK260803805",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/inventbox-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FRANCKH KOSMOS VERLAGS GMBH CO KG)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-24",
+     "shipper": "INVENTBOX CO LTD",
+     "consignee": "FRANCKH KOSMOS VERLAGS GMBH CO KG",
+     "description": "EDUCATIONAL TOYS FOR CHILDREN POXXXXXXXXXX 16 19880 I DIG IT ROCKS & FOSSILS (18-PDQ) - US TRACKING CODE: 4879L47D2926 INV.XXXXXXX",
+     "origin_port": "Tanjung Pelepas, Malaysia",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "",
+     "bol": "HLCUBKK2607BDPZ1",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/inventbox-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T23:42:53Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FRANCKH KOSMOS VERLAGS GMBH CO KG)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "HUANG CHIU ENTERPRISE CO LTD",
+  "role": "maker",
+  "country": "Taiwan, Taichung (Daya)",
+  "products": "latex balloons for events and advertising. Chinese name: 皇球企業股份有限公司",
+  "scanned": "2026-12-09T23:42:53Z",
+  "found": false,
+  "given_slug": ""
  }
 ]

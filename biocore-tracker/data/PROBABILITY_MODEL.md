@@ -130,7 +130,7 @@ Note on G1: with $q = P(A \mid \text{a custom SSI rugby sample was made})$ the b
 
 $p_0 = P(\text{ball}) \cdot P(\text{inflatable} \mid \text{ball}) \cdot P(\text{oval} \mid \cdot) \cdot P(\text{SSI} \mid \cdot) = 0.625 \cdot 0.36 \cdot 0.15 \cdot 0.10 \approx 0.0034$ (range 0.0006 to 0.016). The factory changed in 2025 and 2026, so a new maker is the normal case. No past piece was oval; Laplace gives 0.15 to 0.2 at most.
 
-**q** = P(the sampled type is chosen) = 0.20 / 0.35 / 0.50. FIRST tested more than one type for FUEL (the grippy balls were rejected). A Dec 2025 sample is 6 months before pre-orders, like the FUEL "Round 0" stage.
+**q** = P(the sampled type is chosen) = 0.20 / 0.35 / 0.50. Corrected in round 38: the earlier reason ("the grippy balls were rejected") had no source; that text of FIRST is about the pieces of 2020 and 2021. Reason now: the FUEL request for proposals went to several suppliers and fixed the shape; the Round 0 samples of AndyMark were already of the final type (n = 1). The sample of December 2025 is approximately 13 months before kickoff, which fits the first stage (several suppliers). q stays a GUESS.
 
 **B prior.** $b_0$ = share of SSI's large autumn US lots that would be AndyMark's if A = 0.25 / 0.40 / 0.55. Reason: SSI ships about 1 large (600+ carton) US lot each autumn (DMC 2024), plus smaller named lots (Indesco Rhino 195, Soccer Wall 279); under A, AndyMark adds about 1 large lot (P(sea lot in September) ~0.7). $P(B \mid \neg A)$ = 0.003 / 0.01 / 0.03. Thus $P(A \mid B) \approx 0.99$.
 

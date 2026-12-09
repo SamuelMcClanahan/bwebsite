@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-09 23:21
+Made (UTC): 2026-12-09 23:44
 
-Records compared: 11507
+Records compared: 11544
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -31,6 +31,7 @@ A high score is a correlation. It is not a proof.
 | 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 95 BOXES (NINETY FIVE BOXES ONLY) CONTAINING PIPE STAND/JACK | Mundra, India > Charleston, Sout | CMDUCAD0911896 | importkey |
 | 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 40 BOXES (FOURTY BOXES ONLY) CONTAINING PIPE STAND/JACK ACCE | Mundra, India > Charleston, Sout | CMDUCAD0910723 | importkey |
 | 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 45 BOXES (FOURTY FIVE ONLY) CONTAINING PIPE STAND/JACK ACCES | Mundra, India > Charleston, Sout | CMDUCAD0913189 | importkey |
+| 36 | POSSIBLE | 22 | 58 | 2026-06-11 | XIAMEN EFIT SPORTS CO LTD | No Record | PO#XXXXXXXX UPPERCUTS POP-UP BASEBALL PITCHER SET HTS:950300 | Yantian, China > Long Beach, Cali | MEDUTB754926 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-11-17 | BUILD RAY ENTERPRISE CO LTD | No Record | XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . . | Kao Hsiung, China > Los Angeles, Cal | EGLV003601341738 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-12-01 | C H ROBINSON FREIGHT SERVICES TAIW | No Record | BICYCLE PARTS (ALLOY REAR KICKSTAND) | Kao Hsiung, China > Los Angeles, Cal | COSU6471870710 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-12-01 | C H ROBINSON FREIGHT SERVICES TAIW | No Record | BICYCLE PARTS (BRAKE) | Kao Hsiung, China > Los Angeles, Cal | COSU6471870710 | importkey |
@@ -60,6 +61,7 @@ A high score is a correlation. It is not a proof.
 | 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN FURNITURE TABLE, MEDIA CONSOLE FREIGHT COLLECT HBL AS | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPY7 | importkey |
 | 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | FURNITURE (SOFA CHAIR) FREIGHT COLLECT HBL ASFNVGLX2610506 S | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTOJ6 | importkey |
 | 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN KD - FURNITURE NIGHTSTAND, 2 DRAWER CHEST, 5 DRAWER D | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPS0 | importkey |
+| 30 | WEAK | 22 | 40 | 2026-06-11 | XIAMEN EFIT SPORTS CO LTD | No Record | PO#XXXXXXXX UPPERCUTS OTD HOOP- CLAM SHELL HT S:9503000073 4 | Yantian, China > Long Beach, Cali | MEDUTB754926 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-08-19 | DANLI TOYS LONGCHUAN CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX DISNEY STITCH ULTI MATE STITCH IN | Yantian, China > Norfolk, Virgini | MEDUYE512767 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-08-19 | HUIZHOU KIDTOYS CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX BATTAT PLAY CIRCL E SINGING TEAPO | Yantian, China > Norfolk, Virgini | MEDUYE521321 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-09-26 | SHAO GUAN EARLY LIGHT INTERNATIONA | No Record | HTS#9503000073 PO#XXXXXXXX LITTLEST PET SHOP DELUXE HOLIDAY  | Yantian, China > Long Beach, Cali | MEDUAFT42466 | importkey |
@@ -208,8 +210,6 @@ A high score is a correlation. It is not a proof.
 | 21 | WEAK | 11 | 42 | 2026-10-21 | HANGZHOU BRIGHT RUBBER PLASTIC PRO | No Record | RUBBER SEALS | Yangshan, China > New York, New Yo | YMJAE237084757 | importkey |
 | 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | GLITTER GIRLS 14-INCH DOLL CLOTHES GLISTEN & GLAM LACE OVERA | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
 | 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | BATTAT CLASSIC SCOOP & TOSS PLAYSET 4 PIECE S CATCH & THROW  | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | LI'L WOODZEEZ BUSHYTAILS SQUIRREL FAMILY SET OF 4 COLLECTIBL | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | LI'L WOODZEEZ WOODLAND SCHOOLHOUSE DOLLHOUSE PLAYSET WITH 1  | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
 
 ## Cause of each score (top 25 records)
 
@@ -423,6 +423,15 @@ A high score is a correlation. It is not a proof.
 - GP +10: arrival month is one in which game pieces arrived in past years
 - Source: <https://importkey.com/i/asf-global>
 
+### 36 POSSIBLE: 2026-06-11 XIAMEN EFIT SPORTS CO LTD / PO#XXXXXXXX UPPERCUTS POP-UP BASEBALL PITCHER SET HTS:9503000073 40029
+- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
+- AM +4: origin port yantian
+- AM +8: US port long beach
+- GP +20: arrival date is in the 2027-season window
+- GP +20: description contains '\bhts:? ?(9503|9506|3926|3921|4016)'
+- GP +18: description contains 'ball'
+- Source: <https://importkey.com/i/xiamen-efit-sports-co-ltd>
+
 ### 36 POSSIBLE: 2026-11-17 BUILD RAY ENTERPRISE CO LTD / XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . .
 - AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
 - AM +14: origin port kao hsiung
@@ -442,15 +451,6 @@ A high score is a correlation. It is not a proof.
 - Source: <https://importkey.com/i/c-h-robinson-freight-services-taiw>
 
 ### 36 POSSIBLE: 2026-12-01 C H ROBINSON FREIGHT SERVICES TAIW / BICYCLE PARTS (BRAKE)
-- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
-- AM +14: origin port kao hsiung
-- AM +8: US port los angeles
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
-- Source: <https://importkey.com/i/c-h-robinson-freight-services-taiw>
-
-### 36 POSSIBLE: 2026-12-01 C H ROBINSON FREIGHT SERVICES TAIW / BICYCLE BICYCLE XXXXXXXXXXXXX
 - AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
 - AM +14: origin port kao hsiung
 - AM +8: US port los angeles

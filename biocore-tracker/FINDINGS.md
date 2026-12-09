@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 37 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.38). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 38 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.39). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -110,7 +110,7 @@ New facts of round 5:
 
 | Fact | Level | Effect |
 |---|---|---|
-| FIRST's blog "2026 scoring element process reflection" says about a test piece: "the grippy coating on the outside made them a significant challenge for robots – they stuck to everything!" BIOCORE is a game where a robot holds more than 1 piece. | CONFIRMED | Small minus for a pimple-grip rubber surface (approximately 2 points). The final ball can have a smoother skin: the customs text is the maker's standard text. |
+| FIRST's blog "2026 scoring element process reflection" says about the pieces of 2020 and 2021 (corrected in round 38; my first text said "about a test piece"): "the grippy coating on the outside made them a significant challenge for robots – they stuck to everything!" The same post says that a smooth surface that does not grip was a "must have" for 2026. BIOCORE is a game where a robot holds more than 1 piece. | CONFIRMED | Small minus for a pimple-grip rubber surface (approximately 2 points). The final ball can have a smoother skin: the customs text is the maker's standard text. |
 | The maker's GSV audit says: US exports "By Sea 100", the forwarder is client-nominated. | CONFIRMED | Small plus: agrees with a buyer that selects ASF Global. |
 | The maker's GSV and WCA audits have numbers 7 apart, and the WCA audit says "It is a self-reference audit". The maker ordered the audits itself. | CONFIRMED | The link "audit date > AndyMark" is removed as evidence. I used it in round 4. That was an error. |
 | The maker's catalogue has mini, midi, AFL, triangular and Hi-Vis yellow balls, hand stitched and machine stitched. | CONFIRMED | Small plus: a low-cost custom ball is possible. |
@@ -2158,7 +2158,7 @@ The weak group is the promotional traders of stress balls and inflatable goods f
 - After rounds 23 to 36, the permitted sources can add approximately 3 to 5% more of the relevant field (range 1 to 10%), and approximately 0% of the China oval-shape field.
 - Approximately 45 to 50% of the China oval-shape field and 30 to 45% of the Taiwan broad class are only on sources that refuse this project.
 - A further name round is not justified. The missing datum is the buyer of the Norfolk lot, not a maker name. 14 name rounds gave 0 signs of a buyer.
-- Round 38 (in work) completes the 3 sources that round 36 did not read to the end, so that the statement "all permitted lists are read to the end" becomes true.
+- Round 38 read the 3 sources that round 36 did not read to the end. Result in section 0.39: one category of iyp.com.tw (plastic products) is still not complete.
 
 **Rule breaches and grey areas of the lanes (I gave the rules; the breaches are my responsibility):**
 
@@ -2182,6 +2182,80 @@ No lane opened a site of the do-not-try list, logged in, solved a captcha or tri
 | No page | Mittal Sports, Yiwu Spark, Flash Sales Products, Shenzhen Jinqi, Jinhua Hongwei, Fungram Balloons, Nanjing Xinzhen, and all 7 Taiwan names (their English names are guesses, so "no page" is weak evidence for them). |
 
 No row is to Norfolk. No row shows AndyMark, FIRST, ASF Global or Solitaire. The scan data of these 22 names goes into `data/supplier_scan.json` with the next full scan.
+
+### 0.39 Round 38: a route to Taiwan statistics, the lists that were not complete, and a critic (2026-12-09)
+
+Question: three items were open. (1) Can a script read Taiwan exports to the USA by detailed code from a source other than the customs portal? (2) Round 36 did not read 3 sources to the end. (3) Which tests did no round do? 3 lanes, 3 skeptics, 1 judge. Full result: scratchpad file `round38_result.json` (not in the repository).
+
+**Result: no lane gave direct evidence about the piece or about the buyer of the Norfolk container.** The estimates do not change (56% and approximately 32%, GUESS).
+
+**Part 1: Taiwan export statistics. No route for a script exists (CONFIRMED for each route; LIKELY that no other route exists).**
+
+| Source | What it gives | Why it does not help |
+|---|---|---|
+| Customs portal (GA28, GA30) | Country and 11-digit code, quantity and weight | Closed to scripts (timeout, captcha). The statistics links of the customs web site lead to this portal. |
+| Trade administration (cuswebo) | Country and code | Its host disallows this project's agent in `robots.txt`. |
+| Government open data platform (data.gov.tw) | Country data in 19 wide sections only | `robots.txt` answered HTTP 500 (read as "do not open"). Too coarse. |
+| Ministry of Finance database | 6-digit code for the world only (to October 2026); by country only for approximately 55 goods groups with no toy or sports group | No country at 6 digits. |
+| OEC (oec.world) | 2-digit chapter by country, to July 2026; the newest data needs a paid token | Too coarse. |
+
+- The test with the 2026 piece (FUEL) cannot be made. In the world series of code 9503.00 the mean is 23,534 thousand US dollars each month and the standard deviation is 3,384. One FUEL lot (approximately 79 thousand US dollars) is $79 / 3384 \approx 0.023$ standard deviations. No statistic at this level can show one lot.
+- Likelihood ratio for "a hidden Taiwan lot": 1.0. The alternative stays at approximately 7% (GUESS).
+- Only a person can read the portal (section 9). The November numbers come on 2026-12-10.
+
+**Part 2: the lists that round 36 did not finish.**
+
+| Source | Read in round 38 | Complete now? | Relevant met | In the list | New |
+|---|---|---|---|---|---|
+| iyp.com.tw, rubber products | pages 41 to 187 (1,439 firms) | Yes | 1 (Ho Tong Rubber Ball Works) | 1 | 0 (1 borderline balloon maker) |
+| iyp.com.tw, gift makers | pages 41 to 58 | Yes | 0 | | |
+| iyp.com.tw, plastic products | page 41 only | **No.** The category has 7,651 results (approximately 766 pages). Round 39 reads the rest. | | | |
+| Mega Show Hong Kong 2026 | the full lists (2,122 entries); 123 new detail pages, selected by name | List: yes. Detail pages: approximately 152 of 2,122 in rounds 36 and 38. | 16 | 4 (6 with 2 firms of listed groups) | 10 to 12 |
+| Spielwarenmesse Nuremberg 2027 | all product groups for balls, inflatables, foam toys, soft toys | Yes | 0 new relevant among the entries without text | | |
+
+- Sellers of rugby or American football shapes: 1 (Jinxian ANT Sporting Products; in the list from round 8). New: 0.
+- 27 new rows after removal of duplicates; 14 relevant (11 makers, 3 traders), 13 not relevant. The 14 are in `suppliers.json` (`"added": "round 38"`), which now holds 6,827 companies.
+- No page names AndyMark, FIRST, a robot competition, or a custom oval ball for a US buyer.
+
+**Coverage after round 38 (GUESS). This table replaces the table of section 0.38.**
+
+| Class | Coverage of the list | Range | Before |
+|---|---|---|---|
+| China and Hong Kong sellers of rugby and American football shapes | approximately 50% | 30 to 65% | no change |
+| China and Hong Kong, broad class | approximately 50% | 30 to 70% | 55% (35 to 75%) |
+| Promotional and inflatable traders (part of the broad class) | approximately 25 to 35% | | approximately 25% |
+| Taiwan, broad class | approximately 55% | 40 to 70% | no change |
+| Taiwan, narrow class | approximately 70% | 55 to 85% | no change |
+
+The China broad class went down because the full Mega Show reading found 16 relevant firms and the list held only 4 to 6 of them.
+
+**Scan result of the 14 round 38 names (2026-12-09):** no row fits a game piece lot. Counts: 14 names, 12 with a public record page, 4 with shipments in the season, 1 with a hidden buyer (Xiamen Efit: toy sport sets of a retail brand to Long Beach in May and June 2026, code 9503.00.0073; not in the season). Other rows: Inventbox (science toy kits to Thames and Kosmos, Baltimore), Shenzhen Baorunda (toy horse rider goods to LeMieux), Hubei Legomaid (air beds). No row is to Norfolk in the season. No row shows AndyMark, FIRST, ASF Global or Solitaire.
+
+**Part 3: the critic. Tests that no round did.**
+
+| Rank | Test | Verdict of the judge |
+|---|---|---|
+| 1 | Calculate now the chance that the Norfolk lot is in the Census file of November 2026 (from the timing of the 6 FUEL lots). Then a missing line on 2027-01-07 has a known weight against B. | Worth doing. In work (round 39). |
+| 2 | Write now the rule for reading the size of the Season Specific box (FIRST post, approximately 2027-01-06). | Worth doing. In work (round 39). |
+| 3 | Search-engine results for 2027 documents of FIRST that are already indexed. Chance of a hit below 3%; a hit decides. | Low cost. In work (round 39). |
+| 4 | What did FIRST publish before kickoff in 2022 and 2025? | Low value (likelihood ratio 1.0 to 1.1). In round 39 with test 3. |
+| 5 | India export data at 8 digits by port (code 95066940, Mundra to the USA, September 2026). It gives the count and value of the Norfolk lot. | Tested: needs a paid login with a captcha and a one-time code. Only the user can decide to pay. |
+| 6 | Gross weight of container FSCU8311034 from a public page of the Mundra terminal. | Probably a person step. Not tested. |
+| 7 | India design journal (a registered design for an oval ball), district data for Jalandhar, hiring posts. | Not worth it (chance approximately 2% or likelihood ratio 0.9 to 1.2). |
+
+**Audit of the arithmetic by the critic (checked by a skeptic):**
+
+- The header pair holds within noise. Fair band from the audit: A 53 to 58%, B 30 to 35%. With the header values: $c = \frac{0.56 - 0.32}{1 - 0.32} \approx 0.353$, inside the range 0.30 to 0.36.
+- One real double count: the India export value of approximately $5.8 for each ball is used in 2 groups of `data/PROBABILITY_MODEL.md`. The effect is small.
+- The critic proposed a higher value for q (the chance that FIRST selects the type of the sample). The skeptic and the judge did not accept it: the 2026 process had several suppliers at the first stage, and the sample of December 2025 fits that first stage.
+
+**Corrections of earlier text (my errors):**
+
+- Section 0.3 said that FIRST's sentence about a "grippy coating" was about a test piece of 2026. That is wrong. The sentence is about the pieces of 2020 and 2021. The same post says that a smooth surface that does not grip was a "must have" for 2026, so that robots can hold many pieces. The direction of the effect stays (a small minus for a rubber surface with pimples). The row is corrected.
+- `data/PROBABILITY_MODEL.md` gave "the grippy balls were rejected" as the reason for a low q. That reason had no source. The text is corrected; the value of q stays (GUESS).
+- Section 0.38 said that round 38 would make the statement "all permitted lists are read to the end" true. That is true only in part: the plastic products category of iyp.com.tw is not complete (round 39), and the detail pages of the Mega Show were selected by name.
+
+**Rule breaches and grey areas of the lanes:** no breach. Grey areas: `robots.txt` was read on the host of the closed trade statistics application (no page was opened); 2 links of the customs web site answered with a redirect to the closed portal (not followed); list pages of iyp.com.tw by direct page number (same as rounds 34 and 36); 1 detail page of an exhibitor from a country outside the task; 1 page loaded twice; 3 search queries not in the log; menu clicks 3 seconds apart (no data load). New sites on the do-not-try list: data.gov.tw (`robots.txt` HTTP 500), publicinfo.trade.gov.tw (disallows this agent), nstatdb.dgbas.gov.tw (firewall refusal), ftddp.dgciskol.gov.in (login with captcha).
 
 ## 1. Facts about the piece
 
@@ -2266,7 +2340,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 6,813 companies after round 36 (merged 2026-12-09; 6,791 after round 34; 6,731 after round 32; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 34 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 6,827 companies after round 38 (merged 2026-12-09; 6,813 after round 36; 6,791 after round 34; 6,731 after round 32; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 34 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
