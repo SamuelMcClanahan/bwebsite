@@ -45,6 +45,7 @@ CONFIG = ROOT / "sources.json"
 # The tracker tells each site that it is a script. It does not pretend to be a browser.
 UA = "biocore-tracker/1.0 (automated hobby script; two polls per day)"
 HOST_DELAY_S = 1.5          # minimum wait between two requests to one host
+HOST_DELAYS = {"importkey.com": 3.0}    # a longer wait for the record site (many requests in a scan)
 BLOCK_MARKERS = (
     "just a moment...", "verifying your connection", "cf-mitigated",
     "attention required! | cloudflare", "enable javascript and cookies to continue",
@@ -89,7 +90,7 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
     host = urllib.parse.urlsplit(url).netloc
     last = Fetched(0, b"", "not tried")
     for attempt in range(tries):
-        wait = HOST_DELAY_S - (time.time() - _last_hit.get(host, 0))
+        wait = HOST_DELAYS.get(host, HOST_DELAY_S) - (time.time() - _last_hit.get(host, 0))
         if wait > 0:
             time.sleep(wait)
         cmd = ["curl", "-sS", "-L", "--compressed", "-m", str(timeout), "-A", UA,
@@ -345,7 +346,7 @@ def h_head(src: dict, run: Run) -> None:
     n_there = 0
     for url in src["urls"]:
         host = urllib.parse.urlsplit(url).netloc
-        wait = HOST_DELAY_S - (time.time() - _last_hit.get(host, 0))
+        wait = HOST_DELAYS.get(host, HOST_DELAY_S) - (time.time() - _last_hit.get(host, 0))
         if wait > 0:
             time.sleep(wait)
         try:
