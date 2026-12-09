@@ -14,6 +14,8 @@ Robotics Competition game BIOCORE before the kickoff on 2027-01-09.
 | `andymark_profile.json` | AndyMark's known shipping pattern (suppliers, forwarder, ports, bill of lading series, words). |
 | `scan_suppliers.py` | Checks a list of candidate makers on ImportKey for 2026 shipments. Writes `data/SUPPLIER_SCAN.md`. |
 | `suppliers.json` | The list of candidate makers, importers and forwarders. |
+| `india_stats.py` | Reads the India government export statistics (balls to the USA, by month). Writes `data/INDIA_STATS.md`. No exporter names. |
+| `models/` | 3D models (STEP, STL) and dimension tables of the candidate ball classes. Estimates only. |
 | `FINDINGS.md` | The current analysis: facts, logic, candidates, manual checks. |
 | `data/` | Saved state, snapshots, events and reports. |
 

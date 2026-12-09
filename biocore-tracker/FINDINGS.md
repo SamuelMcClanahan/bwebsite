@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 11 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece, and approximately 50 to 55% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.9). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 13 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.10). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -15,15 +15,15 @@ Each line has a level:
 | # | Evidence | Level | Source |
 |---|---|---|---|
 | 1 | India customs export record, 2025-12-09. Exporter: SPORTING SYNDICATE INTERNATIONAL PRIVATE LIMITED (Jalandhar, Punjab). Buyer: ANDYMARK INC. Text: "SPORTS GOODS-INFLATABLE BALL MADE OF SYNTHETIC RUBBER-RUGBY BALL-RUGBY BALL ANDYMARK/FIRST CUSTOMSIED SIZE: 5-". By air, Delhi to New York. India code 95066940 (rugby ball). Shipping bill 7708508. | CONFIRMED | `https://importkey.com/countries/india/andymark-inc` |
-| 2 | US import record (master bill), arrival Norfolk, Virginia, 2026-11-09. Shipper: Solitaire Logistic Private Limited (freight agent in India). Consignee: ASF GLOBAL, the freight forwarder that AndyMark uses. Text: "681 CARD BOARD CARTONS ... CONTAINING SPORTS GOODS AS PER INVOICE INVOICE NO. SSI/26-27/EX5464 DT.15.09.2026 S/B NO. 6932765 DT. 17.09.2026 HS CODE: 95066940 PO T32636 FSCU8311034 IEC NO. ABDCS2600K SCAC CODE: ASFN FREIGHT COLLECT". Mundra to Norfolk. Master bill CMDUCEI0349988. | CONFIRMED | `https://importkey.com/i/asf-global` |
+| 2 | US import record (master bill), arrival Norfolk, Virginia, 2026-11-09. Shipper: Solitaire Logistic Private Limited (freight agent in India). Consignee: ASF GLOBAL, a freight forwarder. AndyMark uses it on its Taiwan lane (round 13: the Norfolk bill itself has no link to AndyMark). Text: "681 CARD BOARD CARTONS ... CONTAINING SPORTS GOODS AS PER INVOICE INVOICE NO. SSI/26-27/EX5464 DT.15.09.2026 S/B NO. 6932765 DT. 17.09.2026 HS CODE: 95066940 PO T32636 FSCU8311034 IEC NO. ABDCS2600K SCAC CODE: ASFN FREIGHT COLLECT". Mundra to Norfolk. Master bill CMDUCEI0349988. | CONFIRMED | `https://importkey.com/i/asf-global` |
 | 3 | The exporter number in record 2 (IEC ABDCS2600K) is the tax number (PAN) of Sporting Syndicate International Private Limited. In India the IEC is the PAN. The invoice prefix "SSI" agrees. Thus record 2 is from the same maker as record 1. | CONFIRMED | GST register copy (GSTIN 03ABDCS2600K1ZQ) |
 | 4 | Record 2 has the same India code as record 1: 95066940, rugby ball. | CONFIRMED | records 1 and 2 |
-| 5 | "FREIGHT COLLECT" with SCAC ASFN: the buyer selected the forwarder ASF Global. AndyMark uses ASF Global for its Taiwan and Ningbo freight. The ImportKey page of ASF GLOBAL LLC (874 Walt Miller Street, Mount Pleasant, South Carolina) lists ASF ASIA SHANGHAI LIMITED NINGBO as its supplier, the agent on AndyMark's 2025 Ningbo lot. Thus it is the same forwarder group. The maker's other US buyers use other forwarders and the port Nhava Sheva. Limit: ASF Global has many other clients in India (candles, furniture, pipe stands, yarn). The forwarder alone is not a proof. | LIKELY | ImportKey pages `asf-global`, `solitaire-logistic-private-limited`, `sporting-syndicate-international` (read 2026-12-08) |
+| 5 | "FREIGHT COLLECT" with SCAC ASFN: the buyer selected the forwarder ASF Global. AndyMark uses ASF Global on its Taiwan lane (house bill ASFNIFS2511032). **Corrected in round 13: my statement that ASF was the agent on AndyMark's 2025 Ningbo lot had no source. That bill (COSU6429710210) shows Macro Giant to AndyMark, with no ASF on it. This link is now WEAK, almost neutral: ASF has approximately 13,600 shipments each year and many clients.** The maker's other US buyers use other forwarders and the port Nhava Sheva. Limit: ASF Global has many other clients in India (candles, furniture, pipe stands, yarn). The forwarder alone is not a proof. | LIKELY | ImportKey pages `asf-global`, `solitaire-logistic-private-limited`, `sporting-syndicate-international` (read 2026-12-08) |
 | 6 | US Census statistics, corrected 2026-12-08 with the 10-digit file. The Indiana sea lot of December 2025 (1,954 kg, $9,251) is 4,224 volleyballs. It is not related. The Indiana air lot of June 2026 ($9,300) is in a line that has lots each month. It is not special. The New Hampshire air lot of May 2026 ($11,487, inflatable balls from India, the only month in 22) stays possible, but the 10-digit file cannot isolate it. | WEAK | `data/CENSUS.md`, Census IMDB files |
 | 7 | The BIOCORE logo shows a yellow oval shape with 2 pointed ends ("seed"). A rugby ball has this shape. The season theme speaks of seeds. | CONFIRMED (logo); GUESS (link) | FIRST brand material |
 | 8 | An inflatable ball ships without air. This agrees with the very low shipping prices (section 2.1). Teams made the same guess in June 2026. | LIKELY | shipping quotes |
 | 9 | "Similar items may be available from other sources": FIRST used the same sentence in 2025 and 2026. It is standard text. It gives no support for a rugby ball. It only does not disagree. | NO SUPPORT | FIRST blog texts |
-| 10 | The time agrees: record by air in December 2025, invoice on 2026-09-15, arrival on 2026-11-09, shipping to teams from 2027-01-11. FIRST gets samples 6 to 12 months before pre-orders. Limit: this maker sends many lots by air, so the air record is not by itself a sample. The text "ANDYMARK/FIRST CUSTOMSIED" is the reason to read it as a sample. | LIKELY | records above |
+| 10 | The time agrees: record by air in December 2025, invoice on 2026-09-15, arrival on 2026-11-09, shipping to teams from 2027-01-11. FIRST gets samples 6 to 12 months before pre-orders. Limit: this maker sends many lots by air, so the air record is not by itself a sample. The text "ANDYMARK/FIRST CUSTOMSIED" is the reason to read it as a sample. Round 13: the public record has no quantity and no value, and the maker puts a client label at the same place in other rows ("EV TITANS"). Thus "sample" is a GUESS. | LIKELY (time), GUESS (sample) | records above |
 | 11 | 10-digit Census file, control: each AndyMark FUEL lot of 2025 shows as 1 entry line (Taiwan, code 9503.00.00.71, entry Chicago, unlading Los Angeles, 39,480 balls, $78,960, 9,870 kg). Thus the Norfolk lot must show in the November or December 2026 file as a line from India, code 9506.62, unlading district Norfolk (14), with the number of balls and the value. The November file comes on 2027-01-07. | CONFIRMED (control); the 2026 line is not published yet | Census IMDB files |
 
 ### 0.1 Results of round 4 (2026-12-08, 8 search agents, each with a skeptic)
@@ -458,6 +458,48 @@ Design table (best estimate; all counts are GUESS):
 | Mini | $160 \times 89$ | 115 to 125 | 0.61 | 67 to 80 | 32 / 63 |
 
 Rounds 12 (other makers and countries), 13 (audit of the evidence chain) and 14 (evidence outside the trade records) started on 2026-12-09.
+
+### 0.10 Round 13: audit of the evidence chain (2026-12-09)
+
+4 audit lanes read the sources again. A skeptic checked each lane. **No link is broken. 2 links are weaker than I wrote. 1 statement of mine had no source.** The judge did not have the India statistics of section 0.9.
+
+| Link | Level after the audit |
+|---|---|
+| India export row of 2025-12-09: the maker to ANDYMARK INC, "RUGBY BALL ANDYMARK/FIRST CUSTOMSIED SIZE: 5-", shipping bill 7708508 | CONFIRMED (read again on 2026-12-09; the exact text is in the page) |
+| The buyer is AndyMark of Kokomo | LIKELY (the name only; the record has no address) |
+| "FIRST" is FIRST Robotics | LIKELY ("first lot" is possible) |
+| The row is a sample | GUESS (no quantity and no value in the public record) |
+| The row is for BIOCORE (not for a different product) | GUESS |
+| Norfolk bill: same maker (IEC), same code, 681 cartons | CONFIRMED |
+| "ASF Global is AndyMark's forwarder", as a pointer to AndyMark for this container | WEAK, almost neutral. The Ningbo part had no source (my error). |
+| Time (arrival 63 days before the ship date) | WEAK: lots of 600 to 700 cartons in the autumn are usual for this maker |
+| Port Norfolk | NEUTRAL: the usual port of the CMA CGM service from Mundra |
+| Empty container at Omaha | NEUTRAL |
+| Facts from FIRST (1 type; holding limit more than 1; kit count larger than the limit; custom item made overseas) | CONFIRMED word for word in the FIRST blog of 2026-06-08 |
+
+Round 13 judge: piece 53%, container is AndyMark's 45% (GUESS). With the India statistics (section 0.9, a plus that this judge did not see) my estimate stays at approximately 55% and 45 to 50%.
+
+New facts of round 13:
+
+- FIRST blog of 2026-06-08, exact words: "the holding limit is more than one"; "a quantity of scoring elements in the Kickoff Kit Season Specific Box greater than the holding limit"; "We are intentionally not specifying the number of scoring elements included in each quantity." (CONFIRMED)
+- FIRST posted nothing about the piece from 2026-11-25 to 2026-12-09. (CONFIRMED)
+- The AndyMark listing am-5901 shows a new change time: 2026-12-08 22:23 (US east). The text, the prices and the placeholder weight did not change. The cause is not known. (CONFIRMED values)
+- ASF's web site lists "Sporting Goods" and "Toys & Games" as retail goods that it ships. Its US offices are in Charleston, Savannah and Mobile. It has no office in the Midwest. (CONFIRMED)
+- Census, September 2026: a buyer in the Minneapolis district (this district includes Omaha) entered India inflatable balls through Norfolk: 1,011 pieces, $15.89 each. A buyer near Omaha that uses Norfolk for India balls is thus real. That lot is small. (CONFIRMED)
+- Net World Sports most likely enters its India rugby balls under the soccer ball code 9506.62.40.80. Thus the football code is not a safe filter. `census_detail.py` now reads the other codes too and looks for a jump in a regular line. (LIKELY)
+
+Corrections (my statements that were wrong or too strong):
+
+- Section 0, row 5: the Ningbo statement had no source. Corrected there.
+- Section 0, row 2: "the freight forwarder that AndyMark uses" was too strong. Corrected there.
+- Section 0.1: "The record of 2025-12-09 is for FRC BIOCORE, 85%" joins 2 claims. "FIRST is FIRST Robotics" is LIKELY. "For BIOCORE" is GUESS.
+- Section 1: the listing was created on 2026-06-03 and published on 2026-06-08.
+- Section 0.4: the first FUEL sea lot of 2025 has 3 different dates in this file (2025-10-29, 2025-11-06, 2025-11-24). The earliest saved bill is 2025-11-06.
+- Section 0.4: "no lot with the football code from India was unladen at Norfolk in 17 months" is true, but India rugby balls did come through Norfolk under a different code.
+- Section 4: the tile bill KK-AM2499 is LIKELY, not CONFIRMED. No copy is saved.
+- Section 8: "The ImportKey India data stops at 2026-02-28" was checked only for the maker's page.
+
+Price logic with the India statistics (GUESS): the 2025 FUEL lot had a customs value of $2.00 for each ball, and the kit price was $5.80 for each ball. That is a factor of 2.9. The September 2026 excess has approximately $5.3 for each ball. With a factor of 2.2 to 2.9, the store price is $12 to $15 for each ball, and a kit of $70 has 4 to 6 balls. This agrees with a large ball (size 4 or 5), not with a mini ball.
 
 ## 1. Facts about the piece
 

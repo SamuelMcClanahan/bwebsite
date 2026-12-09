@@ -146,10 +146,11 @@ def flags(rows: list[dict]) -> list[dict]:
     """India ball lots that can be the Norfolk rugby ball lot."""
     out = []
     # Lines (code, entry, unlading) that were in 2 or more months before the Norfolk lot: a regular importer.
-    seen = {}
+    seen, base = {}, {}
     for r in rows:
         if r["cty"] == "5330" and r["ym"] < "202610":
             seen.setdefault((r["hs"], r["de"], r["du"]), set()).add(r["ym"])
+            base.setdefault((r["hs"], r["de"], r["du"]), []).append((r["qty"], r["val"]))
     for r in rows:
         if r["cty"] != "5330" or r["hs"][:6] not in ("950662", "950669") or r["ym"] < "202610":
             continue
@@ -157,6 +158,13 @@ def flags(rows: list[dict]) -> list[dict]:
         if len(seen.get((r["hs"], r["de"], r["du"]), ())) >= 2:
             score -= 30
             why.append("regular line: the same code and districts were in 2 or more earlier months")
+            # Census adds all lots with the same code and districts into 1 line. A second lot shows as a jump.
+            b = sorted(base[(r["hs"], r["de"], r["du"])])
+            mq, mv = b[len(b) // 2]
+            unit, munit = (r["val"] / r["qty"] if r["qty"] else 0), (mv / mq if mq else 0)
+            if r["qty"] - mq >= 5000 or (r["qty"] >= 5000 and munit and unit >= 1.5 * munit):
+                score += 45
+                why.append(f"jump above the regular level (usual {mq:,} pieces at ${munit:.2f}): possibly a second lot is in this line")
         if r["du"] == "14":
             score += 40
             why.append("unlading Norfolk")
@@ -204,11 +212,13 @@ def write_report(rows: list[dict]) -> list[dict]:
     else:
         L.append("No line with a score of 50 or more. The Norfolk lot arrived on 2026-11-09. It will be in the file of November or December 2026.")
     L += ["", "How to read a line here (round 6 judge, 2026-12-09):", "",
-          "- Code 9506624040 (footballs; importers of rugby balls use this code), entry Chicago or Cleveland, unlading Norfolk, 1 or 2 entries, 8,000 to 34,000 pieces: the lot is most likely AndyMark's. No such line from India was at Norfolk from June 2025 to October 2026.",
+          "- Code 9506624040 (footballs), entry Chicago or Cleveland, unlading Norfolk, 1 or 2 entries, 8,000 to 47,000 pieces: the lot is most likely AndyMark's. No such line from India was at Norfolk from June 2025 to October 2026.",
+          "- Corrected in round 13: the code is not safe. One importer of rugby balls (Net World Sports) most likely uses code 9506624080 (soccer balls). Read the codes 9506624080 and 9506628060 with unlading Norfolk too. A lot under 9506624080 with entry Chicago goes into the regular Champro line: look for a jump of 5,000 pieces or more, or a higher price for each ball.",
+          "- In September 2026 a buyer in the Minneapolis district (with Omaha) entered 1,011 India balls of code 9506628060 through Norfolk at $15.89 each. A large line with these districts is a buyer near Omaha, not AndyMark.",
           "- The same code with entry Norfolk, Charleston or Savannah: a buyer at the east coast. Against AndyMark.",
           "- A small India ball line with entry Norfolk and unlading Norfolk (500 to 1,200 balls each month): most likely Net World Sports (maker Wintex Exports). It is not the lot.",
           "- The same code with entry Minneapolis (with Omaha) or St. Louis (with Kansas City): a buyer near Omaha. Against AndyMark.",
-          "- Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately $2.75 for each ball: this is a regular importer (most likely Champro Sports). It is not the lot.",
+          "- Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately 10,000 to 13,000 pieces at $2.75 for each ball: this is a regular importer (most likely Champro Sports). At the usual level it is not the lot.",
           "- A ball code with entry Boston and 8,000 pieces or more in 1 or 2 entries: possibly FIRST's own lot for the kits (in 2025 FIRST's lot of 40,000 FUEL entered at Boston in the same month as AndyMark's first lot; 40,000 for approximately 3,700 teams agrees with the kit of 10). Pieces divided by 3,700 gives the kit count.",
           "- Pieces divided by 681 cartons gives the balls in each carton. Value divided by pieces gives the price for each ball.",
           "- Kilograms divided by pieces gives the size class of the maker's catalog: approximately 0.50 to 0.55 kg = size 5, approximately 0.23 kg = midi, approximately 0.14 kg = mini (shipping weight, 1.16 times the ball weight)."]
