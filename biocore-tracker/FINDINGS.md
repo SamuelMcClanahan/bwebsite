@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 25 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.25). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 27 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.27). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1122,9 +1122,9 @@ Coverage of the supplier list after round 23 (all GUESS, from the judge):
 
 | Group | Share that the list covers | Reason |
 |---|---|---|
-| Taiwan ball and foam makers that ship to the US under their own name | approximately 80% of the makers (range 70 to 90%); approximately 90% of the volume | Of 64 new names, only 1 (Lively Technology) had ball rows in 2026. |
-| China makers of balls, foam and soft toys that ship to the US | approximately 20% of the makers (range 12 to 30%); approximately 50 to 60% of the ball volume | The field is probably 1,500 to 3,000 exporters. The large clusters (Nantong, Wuxi, Ningbo, Dingyuan, Sihong, Yiwu) are covered. |
-| India and Pakistan makers of inflatable balls | approximately 85 to 90% | |
+| Taiwan ball and foam makers that ship to the US under their own name | approximately 80% of the makers (range 70 to 90%); approximately 90% of the volume (**corrected in round 26: the number by count was too high; it was 50 to 65% at this time, see section 0.26**) | Of 64 new names, only 1 (Lively Technology) had ball rows in 2026. |
+| China makers of balls, foam and soft toys that ship to the US | approximately 20% of the makers (range 12 to 30%); approximately 50 to 60% of the ball volume (**after round 27: approximately 45% by count and 65% by volume, see sections 0.26 and 0.27; the clusters Yiwu, Haimen, Hebei and Jiangxi were not fully covered at this time**) | The field is probably 1,500 to 3,000 exporters. The large clusters (Nantong, Wuxi, Ningbo, Dingyuan, Sihong, Yiwu) are covered. |
+| India and Pakistan makers of inflatable balls | approximately 85 to 90% (**corrected in round 27: correct only for Jalandhar, approximately 95%; Meerut approximately 30%; Sialkot low; together 50 to 60% at this time, see section 0.27**) | |
 
 Classes that the list still covers badly: foam, hollow plastic and rubber piece makers outside Taiwan and China; Mexico (truck lots are not in sea data); China makers whose export name is different from their maker name.
 
@@ -1311,6 +1311,147 @@ New steps for a person (all optional; the list in section 9 has them):
 2. **PortExaminer search form in a browser** (the form is disallowed only for scripts): first see if it shows a bill of 2026. If not, stop. If yes: search "SSI/26-27" or "ABDCS2600K" in the marks, and "ASF GLOBAL" as importer.
 3. **USPTO trademark search in a browser**: owner "FOR INSPIRATION AND RECOGNITION OF SCIENCE AND TECHNOLOGY", mark BIOCORE. A goods text with "balls" is a small sign.
 
+### 0.26 Round 26: more supplier names from China, Taiwan and the buyer side (2026-12-09)
+
+Question of round 26: the supplier list had approximately 20% of the China makers by count. How far can public name lists raise that number? 6 search lanes, 1 skeptic for each lane, 1 final judge. The lanes collected names only. The main session scanned each new name on its public import-record page after the round.
+
+**Result: 989 new companies are in `suppliers.json` (2,224 in total). No new record fits a game piece lot (see "Scan result" below). No lane found a sign of AndyMark, FIRST, a robot competition, or a custom seed-shape or oval game ball for a US buyer in 2026. The estimates do not change** (rugby-shape ball from India 56%; the Norfolk container is AndyMark's 50%; all GUESS).
+
+New names for each lane, after the removal of duplicates:
+
+| Lane | Sources | New names | Of these: real makers of balls, foam or soft plastic (GUESS) |
+|---|---|---|---|
+| China: Jiangsu and Anhui | 128 made-in-china list pages (78 keywords), search snippets | 24 | approximately 13 |
+| China: Zhejiang and Shanghai | 50 made-in-china list pages, search snippets | 92 | approximately 41 |
+| China: Guangdong, Fujian, Hong Kong | made-in-china list pages, search snippets | 113 | approximately 35 |
+| China: north and inland | 142 made-in-china list pages, search snippets | 22 (18 from the lane, 4 that the skeptic found in the saved pages; 9 names from one blog list were removed because the companies are possibly not real) | approximately 11 |
+| Taiwan | The public member search of the Taiwan Sporting Goods Manufacturers Association (169 current members), its 2026 directory (197 names), search snippets | 227 | approximately 33 (most new names are fitness, apparel, racket and golf companies) |
+| Buyer side | ImportDoor public pages for codes 9506.62, 9506.69, 9506.61 and 9503.00 and 71 company pages; the supplier lists that Amer Sports, Mattel, Hasbro, Target and other brands publish | 511 (446 suppliers, 65 US importers) | approximately 110 |
+
+The list has a new field `class` for the round 26 names: "ball, foam or soft plastic" (438 names), "other" (480), "us_importer" (65), "forwarder" (6).
+
+**Coverage estimate (GUESS), by capture and recapture.** Method: of the relevant names that a lane met, which share was in the list before the round?
+
+| Group | Share that was in the list before round 26 | Estimate after round 26 |
+|---|---|---|
+| China: Jiangsu and Anhui | 50 to 63% | - |
+| China: Zhejiang and Shanghai | 36% | - |
+| China: Guangdong and Fujian | 20 to 23% | - |
+| China: north and inland | 39% | - |
+| China, all lanes together, by count | approximately 33% (119 of 362) | approximately 40% (range 30 to 55%) |
+| China, by US ball volume | 50 to 60% (ImportDoor top inflatable-ball shippers: 18 to 23 of 42 were in the list) | approximately 65% (range 55 to 75%) |
+| China toy shippers (code 9503) | approximately 8% (6 of 72) | approximately 25 to 35%; still thin |
+| Taiwan makers of balls, foam and inflatables, by count | 50 to 65% (33 of 71 search names; 9 of 14 association members in the ball and net class) | approximately 80% (range 70 to 90%) |
+| Taiwan, all sporting goods makers | 22% | approximately 70% |
+| Taiwan, by US ball volume | approximately 90% | approximately 90% |
+
+A rough estimate of the full field (Lincoln-Petersen method): approximately $310 \times 362 / 119 \approx 940$ China exporters of balls, foam and soft toys are visible in public directories.
+
+**Correction of section 0.23 (my estimate there was too high for Taiwan):** section 0.23 said "Taiwan approximately 80% of the makers". The capture data of round 26 shows that the correct number before round 26 was 50 to 65%. It is approximately 80% only now.
+
+**Correction of section 0.23 (clusters):** section 0.23 said that the large clusters (Nantong, Wuxi, Ningbo, Dingyuan, Sihong, Yiwu) were covered. That was not fully correct. Round 26 found 29 new names in Yiwu and new makers in Haimen (Nantong). The list also had no company from the Hebei ball clusters (Cangzhou Xingji, Langfang Luofa: a China Daily text reports more than 30 ball factories in Anci district) and few from Jiangxi (Jiujiang, Nanchang).
+
+Classes that are still thin after round 26: the Hebei and Jiangxi ball clusters; Chenghai toy makers; Jinjiang EVA foam makers; makers of PU foam promotional rugby balls; blow-moulding and rotational-moulding makers; US toy shippers under code 9503; makers that ship through e-commerce consolidators (the customs record shows the consolidator, not the maker); the Vietnam, Cambodia and Indonesia plants of Taiwan groups; the Taiwan toy, plastics and rubber associations (their member lists were not found or refuse scripts); Mexico. Round 27 searches these classes.
+
+Other new facts:
+
+| Fact | Level |
+|---|---|
+| ImportDoor, code 9506.62 (inflatable balls), 2018 to October 2026: 32,179 US sea shipments. India has 380 of them. Norfolk has 489. Thus a ball lot from India to Norfolk is a rare type of record. | CONFIRMED (saved pages) |
+| Gopher Sport's largest import class is inflatable balls (313 shipments). | CONFIRMED |
+| PU foam balls in rugby shape are a usual promotional product in Ningbo and Shanghai (Bestar, Lion Promotional Gift, Topwin Gift, Best Century Crafts, Taizhou Harsoul, Good Idea Promotion, Telamon). Thus a foam oval piece has many possible makers, and a name list cannot exclude it. | CONFIRMED (made-in-china list page "foam-rugby-ball") |
+| Jiangxi Eco Sporting Goods (Nanchang) lists a PVC rugby ball with custom logo. Yiwu Guanqing lists rugby and PVC balls for OEM. No source connects them with AndyMark. | CONFIRMED (pages); no link |
+| The name check of the earlier rounds failed for names with a "(customs: ...)" suffix and for spelling variants (INDUSTRY and INDUSTRIAL, ENTERPRISE and ENTERPRISES). The "new name" counts of sections 0.23 and 0.24 can thus hold some duplicates. The merge of round 26 uses a better check. | CONFIRMED |
+
+**Scan result of the round 26 names (2026-12-09).** The scan read the public record page of each of the 989 names.
+
+| Item | Count |
+|---|---|
+| Names scanned | 989 |
+| Names with a public record page | 670 |
+| Names with one or more US shipments from August 2026 | 353 |
+| Names with a hidden buyer in a row from August 2026 | 45 |
+| Names with signal 40 or more | 117 |
+
+I read each row from August 2026 that has a hidden buyer together with a ball, foam, rubber or sports text, each row with a record score of 35 or more, and each row with ASF, Solitaire, International Freight Services, AndyMark or FIRST as a party. **No row fits a game piece lot.** The rows with a hidden buyer are branded toys (Battat, B. Toys, Paw Patrol, doll clothes), locks, golf balls and martial arts goods. The priority names show named buyers only: Nantong Xiake sends basketballs to Escalade; Yiwu Guanqing sent 363 cartons "FOOTBALL" to Arriba Sports (2026-08-02); Hebei Starry sent soccer balls to a named buyer in New York; Bestar sent rubber ducks. No new name has a row from India to Norfolk, and no new name shows ASF Global or Solitaire Logistic as a party.
+
+Limit of this result: a page shows only the 5 newest rows, and 319 names have no page under the names that the scan tried. "No page" does not prove "no shipments".
+
+A mistake of mine in this scan: I reported a wait of 3 seconds between requests to the record site. The script waited only 1.5 seconds for the first 785 names. I found this when I checked the scan speed, and I set the wait to 3 seconds in `tracker.py` (`HOST_DELAYS`). The site did not refuse a request.
+
+Judgement of the judge: more name rounds give less and less. The largest risk is not a missing name. It is a lot that hides in a forwarder's house bill, an air lot, or a row older than the 5 newest rows of a page. The Census file of 2027-01-07 and the kickoff watch list stay the main tests.
+
+Steps for a person: no new necessary step. Optional: (1) in a browser, use the province filter of made-in-china.com (scripts are not permitted to use it) for "rugby ball" and "pvc inflatable ball" in Hebei and Jiangxi; (2) in a browser, look for the member lists of the Taiwan rubber, toy and plastics associations; (3) the exhibitor list of the China Sport Show on jufair.com costs 100 CNY (your decision only).
+
+Tracker changes of round 26: `suppliers.json` has 2,224 companies; `scan_suppliers.py` stops while the scheduled poll runs (10:12 to 10:32 and 22:12 to 22:32 UTC), so that two readers do not halve the time between requests to the same site; `tracker.py` waits 3 seconds between requests to the record site; the page reader of `tracker.py` ignores the `priceValidUntil` date that the AndyMark shop writes again each day and a share button line (these two caused a false alert in the poll of 2026-12-09 10:17 UTC).
+
+### 0.27 Round 27: the thin regions (deep list pages, Hebei, Jiangxi, Chenghai, Jinjiang, Southeast Asia, Mexico, India, Pakistan) (2026-12-09)
+
+Question of round 27: round 26 named regions and product classes that the supplier list covered badly. How many more names do public sources give for them? 5 search lanes, 1 skeptic for each lane, 1 final judge. The lanes collected names only.
+
+**Result: 1,782 new companies are in `suppliers.json` (4,006 in total). No lane found a sign of AndyMark, FIRST, a robot competition, or a custom seed-shape or oval game ball for a US buyer in 2026. The estimates do not change** (rugby-shape ball from India 56%; the Norfolk container is AndyMark's 50%; all GUESS). The scan result of these names is under "Scan result" below.
+
+New names for each lane, after the removal of duplicates:
+
+| Lane | Sources | New names | Of these: real makers of balls, foam or soft or hollow plastic (GUESS) |
+|---|---|---|---|
+| China sports balls, deep list pages | 257 made-in-china list pages (20 keywords, pages 1 to 20) | 356 | 60 to 90 (17 to 25%) |
+| China foam and hollow plastic, deep list pages | 406 made-in-china list pages (28 keywords, pages 1 to 20) | 1,046 | 350 to 450 (35 to 43%) |
+| Hebei, Jiangxi, Chenghai, Jinjiang | China company directories, local news, company sites | 143 | 65 to 75 (most Jinjiang names make shoe foam; many Hebei names make stands and tables) |
+| Southeast Asia and Mexico | Brand supplier lists, park lists, news | 90 | 30 to 35 |
+| India and Pakistan | ExportersIndia city pages (30), Pakistan Trade Portal (28 pages), the member list of the Pakistan sports goods association (701 names), the Sialkot chamber search | 147 (India 95, Pakistan 52) | 70 to 90 |
+
+The field `class` in `suppliers.json` shows the judge's class for each round 27 name: "ball, foam or soft plastic" (1,029 names) or "other" (753 names).
+
+**Coverage (GUESS), by capture and recapture:**
+
+| Group | Share of the relevant names that the lanes met that was in the list before round 27 | Estimate after round 27 |
+|---|---|---|
+| China, sports ball sellers on the deep list pages | 17 to 21% (approximately 72 of 350 to 430) | - |
+| China, foam and hollow plastic sellers on the deep list pages | 18 to 31% | - |
+| China, the 4 clusters | 12 to 22% | - |
+| China, all lanes together, by count | approximately 27% | approximately 45% (range 30 to 60%) |
+| China, by US ball volume | approximately 65% | approximately 65% (the new names are mostly small traders; none shows a US lot) |
+| Vietnam | approximately 45% (25 known, 30 new) | higher; not calculated |
+| Southeast Asia and Mexico together | 40 to 60% | - |
+| India: Jalandhar makers of rugby and inflatable balls | approximately 95% (32 of 33 rugby rows; 17 of 17 promotional ball rows; 30 of 30 netball rows) | approximately 95% |
+| India: Meerut ball makers | approximately 30% (5 of 16 rugby rows; 4 of 16 soccer rows) | higher; round 28 searches this |
+| Pakistan: Sialkot ball makers | low (1 of 10 on the trade portal; 9 of 13 rugby makers in search results) | higher; round 28 searches this |
+
+**Correction of section 0.26 (my number there was too high):** section 0.26 says "China approximately 40% by count after round 26". The data of round 27 shows that the list had only 20 to 30% of the China sellers after round 26. An estimate of the full field: approximately $570 / 0.27 \approx 2{,}100$ relevant China sellers in public directories (range 1,900 to 3,300). This is a lower limit, because 26 keywords had more pages after page 20.
+
+**Correction of section 0.23:** the line "India and Pakistan makers of inflatable balls approximately 85 to 90%" is correct only for Jalandhar. For Meerut it was approximately 30%, and for Sialkot it was low. For India and Pakistan together the number before round 27 was approximately 50 to 60% (GUESS). The Jalandhar test is also weak in one way: round 8 used the same directories.
+
+What this means for the lead: the rugby-shape ball lead is from Jalandhar, and the Jalandhar list is nearly complete. Only 1 new Jalandhar rugby maker was found (Chopra Synthetic Rubber Udyog, which made training balls for Webb Ellis from 2007). Thus an unknown Jalandhar maker with a second, similar lot is not probable.
+
+Status of the classes that round 26 named as thin:
+
+| Class | Status after round 27 |
+|---|---|
+| Hebei ball factories (Cangzhou, Langfang) | Partly closed: 46 names, 20 to 30 of them ball makers. China Daily (2022-10-28): Anci district has more than 30 ball factories and makes more than 5 million balls each year. |
+| Jiangxi ball factories | Partly closed: 17 names. Jiangxi Huayang Sports Goods (Duchang) shows a rugby ball series and custom balls on its site. |
+| Chenghai toy makers | Partly closed: approximately 21 relevant names. |
+| Jinjiang EVA foam | Closed for names. Most make shoe material. |
+| PU self-skin foam makers | Mostly closed. Most were in the list before. |
+| PU foam promotional rugby balls | Not closed. Round 28 searches this. |
+| Blow-moulding and rotational moulding | The class has names now, but nearly all make pallets, seats, coolers, buoys and tanks. Only 4 make hollow ball shapes (Ningbo Yihong: toss-game balls; Shanghai Shengyun Mould: pickleballs; NingBo Botai: floats; Dongguan Yuxing Toys). |
+| Plants in Southeast Asia, Mexico | Partly closed. No maker of an oval inflatable ball was found there. |
+| Deep pages of the made-in-china lists | Not closed: 26 keywords have more pages after page 20. Round 28 reads them. |
+
+Other new facts:
+
+| Fact | Level |
+|---|---|
+| PT Yuan Chang Batam (Indonesia) is the only new name of round 27 with a sign of US buyers for foam balls: PU skin foam balls to GSM Sales and BSN Sports, 2021 to 2023. No link to AndyMark or FIRST. | LIKELY (search snippet) |
+| Meerut has approximately 10 rugby ball sellers that were not in the list (Gujral Industries, G & A International, Gama, Pioneer and others). Sialkot has 4 (Fidaq Sports, Pentagon Industries, Khalid Overseas, Khason). | CONFIRMED (list pages) |
+| The name check of the lanes did not treat "&" and "AND" as the same. The judge found and removed the duplicates. Round 28 uses one common name check for all lanes. | CONFIRMED |
+
+**Scan result of the round 27 names:** the scan started on 2026-12-09 at 10:48 UTC and takes approximately 5 hours (3 seconds between requests). The result comes into this section when the scan is complete. Until then, the result of round 27 is "names only".
+
+Judgement of the judge: one more name round adds more than 10% to the count of relevant makers (LIKELY), but it adds much less than 1 percentage point to the chance to find the piece (GUESS). I started round 28 nevertheless, because the instruction is to go through each supplier.
+
+Steps for a person: no new necessary step. Optional: in a browser, use the province filter of made-in-china.com (scripts are not permitted to use it) for "rugby ball", "american football" and "pu foam rugby" in Jiangxi, Hebei and Zhejiang.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -1394,7 +1535,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 1,235 companies after round 24 (1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 have a public record page (scan of 2026-12-09). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 4,006 companies after round 27 (merged 2026-12-09; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 and 27 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
