@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-09 14:38
+Made (UTC): 2026-12-09 19:55
 
-Records compared: 8790
+Records compared: 11379
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -160,8 +160,11 @@ A high score is a correlation. It is not a proof.
 | 24 | WEAK | 14 | 42 | 2026-09-13 | SUN WING MING DONGGUAN TOYS CO LTD | No Record | PO XXXXXXXX PLASTIC TOYS SKIBIDI TOILET MYST ERY SURPRISE TO | Yantian, China > Houston, Texas | MAEU272954283 | importkey |
 | 24 | WEAK | 7 | 85 | 2026-09-29 | SPORTING SYNDICATE INTERNATIONAL P | THE SOCCER WALL COMPANY | OTHERS SPORTS GOODS: TRAINING CONE // HS CODE : 95069190, 42 | Jawaharlal Nehrul, > New York/Newark  | HLCUBO1260823976 | importkey |
 | 24 | WEAK | 14 | 42 | 2026-12-02 | JUST PLAY HK LIMITED | No Record | PLASTIC TOYS TOYS (OTHER, OTHER, OTHER TOYS) VENDOR STYLE :  | Yantian, China > Houston, Texas | MEDUAKQ48896 | importkey |
+| 23 | WEAK | 17 | 30 | 2026-08-07 | LUDHRA OVERSEAS | No Record | HS CODE42029100 10 POCKET TOP GRAIN LEATHER ELECTRICIAN TOOL | Jawaharlal Nehrul, > New York, New Yo | CMDUAMC2557183 | importkey |
+| 23 | WEAK | 17 | 30 | 2026-08-28 | LUDHRA OVERSEAS | No Record | HS CODE42029100 LEATHER TOOL POUCH 10 POCKET LEATHER ELECTRI | Jawaharlal Nehrul, > New York/Newark  | HLCUBO12606COCH4 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-09-03 | JINAN DEMEIJIA MACHINERY CO LTD | No Record | PU SPRAY MACHINE ISOCYANATE SPRAY GUN 9PKGS=2 PLT(8DRUMS)+1W | Ching Tao, China > Long Beach, Cali | CMDUQGD3309099 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-09-04 | HARMONO SPORTS GOODS CAMBODIA CO | No Record | WILSON TENNIS RACKETS | Vung Tau, Vietnam > Long Beach, Cali | MAEU274217379 | importkey |
+| 23 | WEAK | 18 | 30 | 2026-09-18 | TIDE INTERNATIONAL CO LTD | No Record | MUNG BEAN STARCH MUNG BEAN STARCH HEBEI PROVINCE ORIGINAL DR | Ching Tao, China > Los Angeles, Cal | EGLV140657368756 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-10-18 | TIANJIN LUCKY TOY CO LTD | No Record | PLUSH PILLOWS THCDOC COLLECT | Dagu/Tanggu, China > Los Angeles, Cal | MAEU802560380 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-10-24 | HUIZHOU DOUBLE STAR SPORTS GOODS C | No Record | HTS#9506400000 PO#XXXXXXXX JOOLA INSIDE 13 - PROFESSIONAL MD | Hai Phong, Vietnam > Los Angeles, Cal | MEDUAHU23702 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-10-25 | BIGFUN LEISURE TOYS SPORTS VIETNA | No Record | BOP COMBO SHIPPER LOAD AND COUNT | Hai Phong, Vietnam > Los Angeles, Cal | HDMUHANM34593100 | importkey |
@@ -181,6 +184,7 @@ A high score is a correlation. It is not a proof.
 | 23 | WEAK | 18 | 30 | 2026-12-03 | CAN SPORTS VIETNAM CO LTD | No Record | 954 PRS-PAIR OF GRD SCHOOL UNSX FOOTWEAR DESC : DIAMOND CLUT | All Other Viet Nam > Long Beach, Cali | ZIMUHCM880907067 | importkey |
 | 22 | WEAK | 22 | 22 | 2026-09-26 | SHAO GUAN EARLY LIGHT INTERNATIONA | No Record | HTS#9503000073 PO#XXXXXXXX TONKA STEEL CLASSI CS 4X4 PICKUP  | Yantian, China > Long Beach, Cali | MEDUAAT24964 | importkey |
 | 22 | WEAK | 10 | 48 | 2026-10-02 | KING CHOU MARINE TECHNOLOGY CO LTD | No Record | 102 P'KGS = 102 BALES NYLON GOLF BARRIER NET , NYLON BASEBAL | All Other Viet Nam > Tampa, Florida | ZIMUHCM80665481 | importkey |
+| 22 | WEAK | 16 | 30 | 2026-10-24 | LUDHRA OVERSEAS | No Record | HS CODE42029100 11 POCKET SUEDE LEATHER TOOL BAG 10 POCKET L | Jawaharlal Nehrul, > Charleston, Sout | CMDUAMC2611443 | importkey |
 | 22 | WEAK | 16 | 30 | 2026-11-24 | NINGBO EVER GREAT TOY CULTURE TECH | No Record | PO#XXXXX 2410CTNS LOT#300130 4800-4/100PC 4P K ENTERTAINMENT | Ning Bo, China > New York/Newark  | MAEU277042121 | importkey |
 | 22 | WEAK | 16 | 30 | 2026-11-24 | NINGBO EVER GREAT TOY CULTURE TECH | No Record | PO#XXXXX 820CTNS LOT#301344 4800-4/ 100PC 4PK ENTERTAINMENT  | Ning Bo, China > New York/Newark  | MAEU277041733 | importkey |
 | 22 | WEAK | 16 | 30 | 2026-11-24 | NINGBO EVER GREAT TOY CULTURE TECH | No Record | PO#XXXXX 7590CTNS LOT#300127/300128/300129/30 0130 4800-4/10 | Ning Bo, China > New York/Newark  | MAEU277042035 | importkey |
@@ -206,10 +210,6 @@ A high score is a correlation. It is not a proof.
 | 21 | WEAK | 11 | 42 | 2026-11-13 | CHUNG HOP PLASTIC PRODUCTS FACTORY | No Record | PLASTIC TOYS 1.(NO SWPM) 2.H.S.CODE9503 00. 3 .MARKET CODE U | Busan, South Korea > New York/Newark  | MAEU276044985 | importkey |
 | 21 | WEAK | 11 | 42 | 2026-11-19 | DANU INTERNATIONAL LIMITED | No Record | PLUSH TOYS PO# XXXXXXXXX, W-9703117, W-974181 1, W-9741814,  | All Other Viet Nam > Savannah, Georgi | ZIMUHCM80690094 | importkey |
 | 21 | WEAK | 11 | 42 | 2026-11-21 | HANGZHOU BRIGHT RUBBER PLASTIC PRO | No Record | RUBBER SEALS | Yangshan, China > New York, New Yo | YMJAE237088096 | importkey |
-| 21 | WEAK | 29 | 15 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | WHEELCHAIR WHEELCHAIR XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Shanghai, China > Savannah, Georgi | CMDUCHN4113275 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-12-03 | SEAMASTER GLOBAL FORWARDING HK LI | No Record | COFFEE TABLE THIS SHIPMENT CONTAINS NO SOLID WOOD PACKING M | Ning Bo, China > Tampa, Florida | COSU9510376130 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-12-03 | SEAMASTER GLOBAL FORWARDING HK LI | No Record | CADDY9 PAPR1 UR9 SPONGE BRUSH | Ning Bo, China > Tampa, Florida | COSU9510465180 | importkey |
-| 20 | WEAK | 13 | 30 | 2026-08-19 | JIANGXI AYRTTER MASS TRANSFER TECH | No Record | METAL RANDOM PACKING | Shanghai, China > Houston, Texas | COSU6506172420 | importkey |
 
 ## Cause of each score (top 25 records)
 

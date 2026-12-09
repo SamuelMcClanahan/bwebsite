@@ -1560,7 +1560,14 @@ Other new facts:
 
 The 30 names for a first look (all new in the list, scanned first): Jalandhar: Sunny Overseas, Gupta Nets, Rugby Export (India), Goodwin Sports, Samson Sports Industries, Bonny International, World Of Sports. Meerut: Kaviya Overseas, M/S Dadu India. Delhi: Enkay India Rubber (rugby bladders). Sialkot: Ravine International, Sialkot Ball Makers, Colosnal Enterprises (weak source), Roza Sports (weak source). China, American football or rugby balls: Wuxi Hollot International, Huisheng Sports Equipment (Xiamen), Ningbo Yinzhou Shigao Sports Goods (possibly the same company as a listed name), Superstar Gift & Toys (Jinhua), Shantou Zigotech, Vano Industrial. Hollow vinyl or PU rugby shapes: Granddragon Plastic Toy, Guangzhou Xiyaa Polymer, Ningbo Fubin Arts and Crafts. PU foam rugby and football shapes: Guangzhou N-Nice Promotions, Fuzhou Bison, Ningbo Bright Promotion, The Meeting Point, Shenzhen Aodelai Manufacturing (custom integral-skin PU), Dongguan Yuexin Packing Material, Guangzhou Tomas Crafts.
 
-**Scan result of the round 28 names:** the scan starts when the scan of the round 27 names is complete (never two scans together). The result comes into this section then. Until then, the result of round 28 is "names only".
+**Scan result of the round 28 names (complete on 2026-12-09 at 19:07 UTC):** no row fits a game piece lot. Counts: 827 names, 198 with a public record page, 61 with shipments in the season (from 2026-06), 3 with a hidden buyer.
+
+| Row type | What the rows show |
+|---|---|
+| Hidden buyer (3 names) | Tide International (mung bean starch), Ludhra Overseas (leather tool pouches), Shandong SDBalls (steel balls). None is a sport ball. |
+| India to Norfolk | Kayempee Foods to Just Candy LLC (gumballs, 2026-11-24). Named buyer. Not relevant. |
+| Ball text with a named buyer | Qufu Guanda Sports to Ball Bounce and Sport (play balls, rubber basketballs); Qufu Kato to Basic Fun ("basketball/football/playground ball/soccer"); Shenzhen Mingli Toys to Mid Minnesota Entertainment (PU foam pumpkins). These are known brand buyers. None is AndyMark, FIRST, ASF Global or Solitaire. |
+Limits: the page of a company shows only its 5 newest rows, and a company without a page has no public US sea record under this name.
 
 Judgement of the judge: more name rounds add names, but they add much less than 1 percentage point to the chance to find the piece (GUESS). The main tests stay the same: the Census file of 2027-01-07 (India lines 9506.62 and 9503 to the Norfolk district), the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09. I started round 29 nevertheless (the skipped rows, the lists that are not read to the end, more Jalandhar and Sialkot sellers, and a critic that looks for methods that no round used), because the instruction is to go through each supplier.
 
@@ -1635,7 +1642,14 @@ The second reading shows that the old stop rule ("5 pages with no new name") was
 
 **The 30 names for a first look (scanned first):** Jalandhar: Chawla Sports Industries, H.K. Derpet Sports, P. G. Sports Mfg. Co. (American football), Hansraj India (possibly a unit of a listed company), Abhishek II Abhishek, Kingsway International (customised inflatable balls), Goldeneye Inflatables & Advertising, Jai Ambay Enterprises. Meerut: Bhala International, SAG Sports, PEP International, HRS Rubber And Sports (bladders in custom shapes). Sialkot: GR & Son's Enterprises, Sagufa Industries. Mumbai: Scrum. China, rugby or American football balls: Nanjing Jinteng Rubber & Plastic Trading, Sanjin International (Ningbo), Shanghai Junchao Make Ball, Tianjin Yuanyang Sporting Goods, Nanjing Sanying Sporting Ware, Superstar Sporting Goods (Nanjing), Hongze Country Wuhuan Balls Factory, Dongguan Chashan Optimum Sports Factory, Dongguan Hongbu Sport Goods, Changzhou Animate Toy, Shantou Chenghai Youzhi Toy Factory. Custom hollow or PU shapes: Hebei Erye Rubber and Plastic, Xiamen Steady Plastic Mold, Shenzhou City Sanshi Rubber, Guangzhou Troy Balloon.
 
-**Scan result of the round 29 names:** the scan of the names of rounds 28 and 29 starts when the scan of the round 27 names is complete. The result comes into this section then. Until then, the result of round 29 is "names only".
+**Scan result of the round 29 names (complete on 2026-12-09 at 19:07 UTC):** no row fits a game piece lot. Counts: 1,348 names, 461 with a public record page, 122 with shipments in the season, 4 with a hidden buyer.
+
+| Row type | What the rows show |
+|---|---|
+| Hidden buyer (4 names) | Shandong Jinchi (forged steel balls), Solehre Brothers (boxing accessories, to Houston), Ali Trading (martial arts goods, to Houston), Libermann International (gloves). None is an inflatable ball. |
+| To Norfolk | Leisure Export Worldwide to Combat Brands (boxing equipment, from Mundra, 2026-10-06); Tempo Enterprises (Pakistan) to Prophet Corporation (volleyballs and synthetic footballs, 2026-10-06); Huizhou Lesheng to Bouncyband (inflatable 48 in "peapods", 2026-09-29). All buyers are named. |
+| Inflatable text with a named buyer | Wuzhi County Bei Bei Te Toy to Toy Factory LLC ("inflatable toy", 3 rows); Freedom Gifts to HBI Innovations (inflatable cones). Not relevant. |
+Limits: the page of a company shows only its 5 newest rows, and a company without a page has no public US sea record under this name.
 
 **Judgement of the judge: one more name round is not worth its cost.** Three name rounds (27 to 29) added approximately 3,400 names, and no name gave a sign of the buyer. The lists with rugby shapes are covered to approximately 87% or more. The tests that can decide are not name tests: the Census file of 2027-01-07, the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09. I do not start a round 30 for names. A small follow-up job read the 8 open list tails and made the cheap checks that the critic left open (results in the tables above). It gave 45 more names (33 relevant; mostly fitness, golf and toy balls; `"added": "round 30"` in `suppliers.json`), and no sign of the piece. On these tails, 432 of 477 relevant companies (91%) were in the list before.
 
@@ -1692,7 +1706,14 @@ Other sources: the exhibitor list of the India sports goods fair 2026 (approxima
 
 Other corrections: the name check does not find a district name against a city name (Fenghua Hi Star and Ningbo Hi Star are LIKELY one company), "Sporting" against "Sports", and short names with dots. Thus the counts of new names of rounds 26 to 31 can hold a few duplicates.
 
-**Scan result of the round 31 names:** they are in the scan of the names of rounds 28 to 31, which started on 2026-12-09 after the scan of the round 27 names. The most relevant names (the new Jalandhar names first) are scanned first. The result comes into this section then.
+**Scan result of the names of rounds 30 and 31 (complete on 2026-12-09 at 19:07 UTC):** no row fits a game piece lot. Counts: round 30: 45 names, 17 with a page, 6 with season shipments, 0 hidden buyers. Round 31: 291 names, 53 with a page, 10 with season shipments, 0 hidden buyers.
+
+| Row | What it shows |
+|---|---|
+| An Maizo Worldwide to Combat Brands | Mundra to Norfolk, 2026-09-22, "general exercising equipment". Named buyer (boxing goods). |
+| Richter Engineering to Rugby Imports | 2026-09-11, "rugby training machine". Named buyer. |
+| Uma International to Rugby Imports | Named buyer. This is the usual US rugby trade, not a custom lot. |
+Limits: the page of a company shows only its 5 newest rows, and a company without a page has no public US sea record under this name.
 
 **Judgement of the judge:** in rounds 26 to 31, no name gave a sign of the buyer. The tests that can decide stay the same: the Census file of 2027-01-07, the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09.
 
@@ -1759,7 +1780,7 @@ New sites on the do-not-try list: kompass.com (405), ensun.io (429), downloads.u
 
 **Judgement of the judge:** the China and Taiwan gaps are not closed. But in rounds 26 to 32, no name gave a sign of the buyer. The tests that can decide stay the same: the Census file of 2027-01-07, the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09.
 
-**Scan result of the round 32 names:** the scan of these 214 names starts when the scan of the names of rounds 28 to 31 is complete (never two scans together). The 29 most relevant names are first. The result comes into this section then.
+**Scan result of the round 32 names (complete on 2026-12-09 at 19:55 UTC):** no row fits a game piece lot. Counts: 214 names, 51 with a public record page, 8 with shipments in the season, 0 with a hidden buyer. The rows with the highest score are plush toys (Shanghai Cheeron), a mould and sample parts (Long New Plastic Steel Mold to 21st Century Plastics), boot scrubbers, exercise equipment (C2P Taiwan) and swim wear. No row is to Norfolk. No row has ball text. Limits: the page of a company shows only its 5 newest rows, and a company without a page has no public US sea record under this name.
 
 ### 0.32 Round 33: can a network of all free facts confirm or deny the lead? (2026-12-09)
 
