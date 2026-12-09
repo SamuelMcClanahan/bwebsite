@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 7 search rounds with skeptic checks: approximately 57% that this is the BIOCORE piece, and approximately 54% that the container of 2026-11-09 is for AndyMark. My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 9 search rounds with skeptic checks: approximately 57% that this is the BIOCORE piece, and approximately 52% that the container of 2026-11-09 is for AndyMark (section 0.6). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -204,6 +204,67 @@ Corrections after round 7:
 - A search result says that 54 of 140 AndyMark shipments are "from India" (Volza). The page cannot be read. The meaning is not known. It is not used as evidence.
 
 State of the search: the judges of rounds 6 and 7 say that the public trade data is dry for now. New data will come from the automatic poll (a second lot of the maker to ASF Global, a row from the maker to FIRST, a pump or needle product at AndyMark) and from the dated sources in section 0.3.
+
+### 0.6 Rounds 8 and 9, and the maker's catalog (2026-12-09)
+
+**Round 8: larger list for the mass scan.** 7 search agents and 1 completeness critic made lists of possible makers and freight agents. `suppliers.json` grew from 368 to 997 companies.
+
+| Group | New companies |
+|---|---|
+| Ball makers in India (Jalandhar, Meerut) | 120 |
+| Ball makers in Pakistan, Thailand, Vietnam, Cambodia, Indonesia, Malaysia, Sri Lanka | 79 |
+| Makers in China and Hong Kong (balls, foam shapes, molded plastic, plush) | 129 |
+| Makers in Taiwan | 99 |
+| Origin agents of ASF Global | 41 |
+| US and Canadian middle companies | 97 |
+| Additions of the critic (Australia, Europe, Japan, sourcing agents, pet toy molders) | 62 |
+
+- No page that the agents read names ASF Global or AndyMark together with one of these makers. (CONFIRMED for the pages read)
+- Second try at India export data sites (Panjiva public pages, ximpex, voleba, connect2india, eximguru and others): the buyer of shipping bill 6932765 was not found. Web searches for the invoice number, the order number, the container number and the maker's export code gave no result. (CONFIRMED)
+- The US bill spelling of the maker has an error: "SPORTING SYNDICATE INTERNATONAL PVT". The scan list has this spelling now.
+- The scan result is in `data/SUPPLIER_SCAN.md` and section 6.
+
+**Round 9: is the Norfolk container for a retail client of ASF Global?** The round was stopped before its end. 2 search agents and 1 skeptic had completed their work. There was no final judge.
+
+| Fact | Level | Effect on the lead |
+|---|---|---|
+| The web site of ASF (asflogistics.com) shows the logos of Dollar Tree and Family Dollar as customers. Other customers: Havertys, Raymour and Flanigan, Lenzing. The logo block is from 2023. | CONFIRMED (logos); LIKELY (client in 2026) | Minus. A large retailer with its head office near Norfolk is a client of ASF. |
+| "Outdoors by Design" is a trademark of Family Dollar. Bills to ASF from China show goods with "OBD" and "IBD" in the text. | LIKELY | Minus. The retailer's freight does go through ASF. |
+| 134 rows to ASF were read. 11 have retail text. All 11 are from China or South Korea, and none arrived at Norfolk. The sample has only the newest rows. | CONFIRMED | Small plus. |
+| No row from India (agent Solitaire) has retail text. The retail rows use order numbers with 8 digits ("P/O NO. 63252505"). The Norfolk lot has "PO T32636". | CONFIRMED | Plus. The order number is not in the retailer's format. |
+| The Family Dollar import guide of 2023 sends freight from India through Savannah, not Norfolk. | CONFIRMED (2023 guide) | Plus. |
+| No football or rugby ball "Made in India" was found at Family Dollar, Dollar Tree, Dollar General, Five Below, Walmart or Target. No public link between the maker and a discount retailer. | CONFIRMED (not found) | Plus. |
+| Norfolk has no BNSF rail service. An empty container at BNSF Omaha thus moved inland first. That agrees better with a buyer in the Midwest (Indiana) than with a retailer warehouse in Virginia. | LIKELY | Small plus. |
+| Dollar General has a warehouse in Blair, Nebraska (near Omaha). No link to ASF or to makers in Jalandhar was found. | CONFIRMED | No change. |
+
+Estimates of the 3 agents for "the container is AndyMark's": 51%, 52%, 53%. I use approximately 52% (before: 54%). (GUESS)
+
+**The maker's catalog (found by the user on 2026-12-09; I read the public product data of sportsgoodsindia.com).**
+
+| Product | Weight | Construction |
+|---|---|---|
+| Senior Trainer Rugby Ball (size 5) | 440 g ± 20 g | Rubber skin (50% synthetic, 50% natural), 3 fabric layers, latex bladder, hand stitched, pimple grip |
+| Guk Match Rugby Ball (made for the brand Rhino) | 450 g ± 10 g | 4 fabric layers, latex bladder, hand stitched |
+| Rugby Match Ball | 455 g ± 5 g | Hand stitched, latex bladder |
+| Midi Rugby Ball | 200 g ± 10 g | 2 fabric layers, latex bladder, 75% recycled rubber |
+| Mini Rugby Ball | 120 g ± 5 g | 2 fabric layers, latex bladder, 75% recycled rubber |
+
+- The catalog text says the mini ball is 8 in and the midi ball is 12 in. These numbers are not reliable (a midi ball of other makers is approximately 9 in long). (CONFIRMED text; GUESS for the true size)
+- These are standard products. No page shows a ball for AndyMark or FIRST. (CONFIRMED)
+- The products "Kids Foam Rugby Ball" (added 2026-01-08) are foam footballs with "MADE IN CHINA" on the photo. The maker resells them. They are not the lead. (CONFIRMED)
+- The sample record of 2025-12-09 says "SIZE: 5". The catalog shows that the maker also has 2 smaller classes. The production ball can be a different class than the sample. (GUESS)
+
+Number of balls that agree with the billed box weights of the US checkout (section 2.1), for each size class. I used a box weight of 1 lb. (GUESS)
+
+| Class | Mass of 1 ball | Kit box (5 to 10 lb) | 1/5 field box (11 to 19 lb) | Price of 1 ball at $169 for 1/5 field |
+|---|---|---|---|---|
+| Size 5 | 0.45 kg | 4 to 9 balls | 10 to 18 balls | $9 to $17 |
+| Midi | 0.20 kg | 9 to 20 balls | 23 to 41 balls | $4 to $7 |
+| Mini | 0.12 kg | 15 to 34 balls | 38 to 68 balls | $2.50 to $4.40 |
+
+- The box weights do not tell the class. All 3 classes are possible.
+- The holding rule (section 2.2: a robot holds more than 1 piece only when the piece is approximately 10 in or smaller) agrees better with a midi ball or a mini ball than with a size 5 ball (approximately 11.5 in long). The sample record says size 5. This is an open contradiction.
+- **Test with the Census file of 2027-01-07:** divide the kilograms by the count. Approximately 0.45 kg for each ball = size 5. Approximately 0.20 kg = midi. Approximately 0.12 kg = mini.
 
 ## 1. Facts about the piece
 
