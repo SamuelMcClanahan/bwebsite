@@ -1,6 +1,6 @@
 # Census detail watch (10-digit import file)
 
-Written: 2026-12-09 00:26 UTC. Months in the store: 202506 to 202610.
+Written: 2026-12-09 00:28 UTC. Months in the store: 202506 to 202610.
 
 One line is one 10-digit code, one country, one district of entry and one district of unlading. "Entries" is the number of customs entries in the line.
 
@@ -14,6 +14,7 @@ How to read a line here (round 6 judge, 2026-12-09):
 - The same code with entry Norfolk, Charleston or Savannah: a buyer at the east coast. Against AndyMark.
 - The same code with entry Minneapolis (with Omaha) or St. Louis (with Kansas City): a buyer near Omaha. Against AndyMark.
 - Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately $2.75 for each ball: this is a regular importer (most likely Champro Sports). It is not the lot.
+- A ball code with entry Boston and 8,000 pieces or more in 1 or 2 entries: possibly FIRST's own lot for the kits (in 2025 FIRST's lot of 40,000 FUEL entered at Boston in the same month as AndyMark's first lot; 40,000 for approximately 3,700 teams agrees with the kit of 10). Pieces divided by 3,700 gives the kit count.
 - Pieces divided by 681 cartons gives the balls in each carton. Value divided by pieces gives the price for each ball.
 
 ## 2. Control: FUEL lots of AndyMark and FIRST (Taiwan, code 9503, 1 entry)

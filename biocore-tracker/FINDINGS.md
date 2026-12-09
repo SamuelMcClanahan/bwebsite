@@ -171,6 +171,8 @@ The test that can decide before kickoff: the Census 10-digit file for November 2
 | Code 9506.62.40.40, entry Minneapolis (includes Omaha) or St. Louis (includes Kansas City) | A buyer near Omaha. Against AndyMark. |
 | Code 9506.62.40.80 (soccer balls), entry Chicago, $2.75 each | The regular importer. Not the lot. |
 
+A second test in the same file: FIRST's own lot. In 2025, FIRST got its own lot of the 2026 piece under its own name (bills of 2025-11-12, Macro Giant to FIRST; Census line of November 2025: entry Boston, 40,000 pieces, which agrees with a kit of 10 for approximately 3,700 teams). In 2026, FIRST's name is visible (bill of 2026-11-19, field management system), but no ball lot for FIRST is visible to 2026-12-09. (CONFIRMED) Possible reasons: the kit lot comes later, or it comes through AndyMark, or it came by air. If a ball line from India with entry at Boston is in the November or December file, the pieces divided by approximately 3,700 teams gives the kit count. The script gives an alert for such a line. The poll reads FIRST's pages on ImportKey: a row from the maker to FIRST is a proof of the lead.
+
 The judge of round 6 says that the search in trade data is almost dry. The sources that remain are in the table of section 0.3 ("What is still missing").
 
 ## 1. Facts about the piece

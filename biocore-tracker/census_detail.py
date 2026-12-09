@@ -169,6 +169,9 @@ def flags(rows: list[dict]) -> list[dict]:
         elif r["de"] in ("35", "45") and r["du"] == "14":
             score += 10
             why.append("entry " + DIST.get(r["de"], r["de"]) + ": a buyer near Omaha or Kansas City, against AndyMark")
+        if r["de"] == "04":
+            score += 25
+            why.append("entry Boston: FIRST's own lot of the 2026 piece entered at Boston in November 2025; pieces divided by approximately 3,700 teams gives the kit count")
         if r["cards"] <= 2 and r["qty"] >= 8000:
             score += 30
             why.append("1 or 2 entries with 8,000 pieces or more")
@@ -205,6 +208,7 @@ def write_report(rows: list[dict]) -> list[dict]:
           "- The same code with entry Norfolk, Charleston or Savannah: a buyer at the east coast. Against AndyMark.",
           "- The same code with entry Minneapolis (with Omaha) or St. Louis (with Kansas City): a buyer near Omaha. Against AndyMark.",
           "- Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately $2.75 for each ball: this is a regular importer (most likely Champro Sports). It is not the lot.",
+          "- A ball code with entry Boston and 8,000 pieces or more in 1 or 2 entries: possibly FIRST's own lot for the kits (in 2025 FIRST's lot of 40,000 FUEL entered at Boston in the same month as AndyMark's first lot; 40,000 for approximately 3,700 teams agrees with the kit of 10). Pieces divided by 3,700 gives the kit count.",
           "- Pieces divided by 681 cartons gives the balls in each carton. Value divided by pieces gives the price for each ball."]
     L += ["", "## 2. Control: FUEL lots of AndyMark and FIRST (Taiwan, code 9503, 1 entry)", "",
           "| Month | Code | Entry | Unlading | Entries | Pieces | Value USD | kg by sea |", "|---|---|---|---|---|---|---|---|"]
