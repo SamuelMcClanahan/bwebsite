@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 13 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.10). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 13 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.11). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -500,6 +500,32 @@ Corrections (my statements that were wrong or too strong):
 - Section 8: "The ImportKey India data stops at 2026-02-28" was checked only for the maker's page.
 
 Price logic with the India statistics (GUESS): the 2025 FUEL lot had a customs value of $2.00 for each ball, and the kit price was $5.80 for each ball. That is a factor of 2.9. The September 2026 excess has approximately $5.3 for each ball. With a factor of 2.2 to 2.9, the store price is $12 to $15 for each ball, and a kit of $70 has 4 to 6 balls. This agrees with a large ball (size 4 or 5), not with a mini ball.
+
+### 0.11 Round 12: other makers, countries and lanes (2026-12-09)
+
+4 lanes (Taiwan makers; China, Vietnam and Cambodia; Pakistan and other makers in India; the order number format), a skeptic for each, 1 judge.
+
+**Result: no competing maker, country or lane is visible.** Estimates of the judge: piece 56%, container is AndyMark's 50% (GUESS, no change).
+
+| Lane | Result | Level |
+|---|---|---|
+| Taiwan | 23 maker and forwarder pages were read on 2026-12-09. No new bill. Macro Giant (maker of the 2026 piece) has no row after 2026-02-03. No Taiwan row from 2026-08-01 has consignee ASF GLOBAL. No text names AndyMark, Kokomo, AM-5901 or BIOCORE. | CONFIRMED |
+| China, Vietnam, Cambodia | The ASF rows from 2026-08-01 are furniture, medical goods, garden hose, baby goods, retail plastics and plush toys. No ball text. | CONFIRMED |
+| India and Pakistan | Each large ball lot names its buyer. Only 3 rows have 300 or more cartons and a forwarder as consignee: the Norfolk lot, a furniture lot, and a sportswear lot. No second ball lot. | CONFIRMED |
+| Order number `PO T32636` | The owner of the format is not known. Other bills from Solitaire to ASF have 6-digit or 10-digit numbers without a letter. The test is neutral. | CONFIRMED (rows) |
+
+Best competing candidate: a Taiwan lot that is not visible, approximately 8% (GUESS). It would be in the unread bills of the Taiwan forwarder (International Freight Services to ASF GLOBAL, third and fourth quarter of 2026) or on the C H Robinson Taiwan lane. No goods text supports it. It is only a gap in the visible data.
+
+Limits of this round: the open pages show only the 5 newest rows of each company. The local data has approximately 0.3% of ASF's traffic from China, Vietnam and Cambodia.
+
+Corrections and additions:
+
+- Section 5: the second page of the Taiwan forwarder (`international-freight-services-taiw`) has many more shipments with hidden buyers than I wrote (2026: August 32, September 60, October 39, November 18). The unread Taiwan pool is larger.
+- Section 0, row 5 and section 3: the tracker data says that C H Robinson Taiwan issued the 2025 FUEL house bills. My row 5 said ASF Ningbo. Round 13 found no source for my statement. The tracker now polls the C H Robinson Taiwan page too.
+- Section 0.6: the address in Mobile, Alabama is on 1 ASF row only. It is possibly an ASF office. It does not show where retail goods go.
+- Round 6: the Voit lot of 358 cartons is 1 bill, not 2 lots.
+
+Step for a person (best test of the Taiwan candidate): with a free ImportYeti account, read the bills from International Freight Services to ASF GLOBAL in the third and fourth quarter of 2026. Write down the goods text and the kilograms.
 
 ## 1. Facts about the piece
 

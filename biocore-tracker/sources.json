@@ -327,7 +327,12 @@
     {
      "slug": "international-freight-services-taiw",
      "role": "forwarder",
-     "note": "Second IFS page (CXNC and OOCL lane). Low chance. Look for ASF GLOBAL or an AM- number."
+     "note": "Second IFS page (CXNC and OOCL lane). It has many shipments with hidden buyers (2026: Aug 32, Sep 60, Oct 39, Nov 18). Look for ASF GLOBAL or an AM- number."
+    },
+    {
+     "slug": "c-h-robinson-freight-services-taiw",
+     "role": "forwarder",
+     "note": "C H Robinson Taiwan. The tracker data says that it issued 2025 FUEL house bills (to FIRST, and to AndyMark through Ningbo). Added after round 12. Look for FIRST, AndyMark, Kokomo, balls, or a hidden buyer with a ball text."
     },
     {
      "slug": "macro-giant-enterprises",
