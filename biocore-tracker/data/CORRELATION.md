@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-09 22:24
+Made (UTC): 2026-12-09 23:21
 
-Records compared: 11480
+Records compared: 11507
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -64,6 +64,7 @@ A high score is a correlation. It is not a proof.
 | 30 | WEAK | 22 | 42 | 2026-08-19 | HUIZHOU KIDTOYS CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX BATTAT PLAY CIRCL E SINGING TEAPO | Yantian, China > Norfolk, Virgini | MEDUYE521321 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-09-26 | SHAO GUAN EARLY LIGHT INTERNATIONA | No Record | HTS#9503000073 PO#XXXXXXXX LITTLEST PET SHOP DELUXE HOLIDAY  | Yantian, China > Long Beach, Cali | MEDUAFT42466 | importkey |
 | 30 | WEAK | 31 | 30 | 2026-10-28 | TIANJIN GANGHANG SUPPLY | ASF GLOBAL LLC | GLASS VASE & GLASS CANDLE HOLDER PO XXXXX/13366 SELF FILING  | Ning Bo, China > Savannah, Georgi | HLCUTS12607BQSF7 | importkey |
+| 30 | WEAK | 21 | 42 | 2026-11-09 | TAIZHOU LINFENG OUTDOOR PRODUCTS C | No Record | CARRIER SO. 202655177460 HTS# 9503.00.0073 DE SCRIPTION: PLA | Shanghai, China > Long Beach, Cali | MEDUAIG11204 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-11-24 | MATTEL BANGKOK LIMITED | No Record | INVOICE NBR 562478 8080 CARTONS ( 68040 PCS ) DIE CAST CARST | Yantian, China > Los Angeles, Cal | MAEU279203344 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-11-24 | MATTEL BANGKOK LIMITED | No Record | INVOICE NBR 562477 10228 CARTONS ( 209740 PCS ) DIE CAST CAR | Yantian, China > Los Angeles, Cal | MAEU279203250 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-11-24 | MATTEL BANGKOK LIMITED | No Record | INVOICE NBR 562479 7857 CARTONS ( 69548 PCS ) DIE CAST CARST | Yantian, China > Los Angeles, Cal | MAEU279203652 | importkey |
@@ -77,6 +78,7 @@ A high score is a correlation. It is not a proof.
 | 29 | WEAK | 18 | 48 | 2026-07-14 | BUILD RAY ENTERPRISE CO LTD | No Record | FREE STANDING BALLET BAR MULTI-FUNCTIONAL EXERCISE BAR FREE  | Taibei, China > Oakland, Califor | WHLC001GX24232 | importkey |
 | 29 | WEAK | 18 | 48 | 2026-08-24 | KSK VIETNAM COMPANY LIMITED | No Record | BASEBALL GLOVES HTS 420321 | Vung Tau, Vietnam > Los Angeles, Cal | MAEU273970740 | importkey |
 | 29 | WEAK | 18 | 48 | 2026-09-17 | PT INKO JAVA | No Record | "SHIPPER_DESCRIPTION" (BASEBALL GLOVES) - "HT SCD_DESCRIPTIO | Singapore, Singapo > Los Angeles, Cal | ONEYJKTG61341303 | importkey |
+| 29 | WEAK | 11 | 74 | 2026-09-20 | M P WORLD POLYMER CO LTD | No Record | RUBBER FOAM TOYS . . | Laem Chabang, Thai > New York/Newark  | ZIMUBKK80469408 | importkey |
 | 29 | WEAK | 18 | 48 | 2026-10-20 | VOLVIK INC | No Record | GOLF BALL | Busan, South Korea > Los Angeles, Cal | HDMUSELM00863600 | importkey |
 | 29 | WEAK | 28 | 30 | 2026-12-04 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | BABY CARE PRODUCTS: 3PC TOOL TTH SET NEU S/C:XXXXXXXXXXXXXXX | Shekou, China > Mobile, Alabama | CMDUSHZ8683117 | importkey |
 | 28 | WEAK | 26 | 30 | 2026-06-18 | REAL LOCKS SECURITY CO LTD | No Record | LOCKS HS CODE= 8301.60 23 PALLETS = 1011 CT NS ALSO NOTIFY=  | Taibei, China > Los Angeles, Cal | WHLC001GX19956 | importkey |
@@ -92,6 +94,7 @@ A high score is a correlation. It is not a proof.
 | 28 | WEAK | 26 | 30 | 2026-12-03 | QINGDAO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | PORTABLE OXYGEN CONCENTRATOR AND SPARE PARTS S/C:26-1563 NAC | Busan, South Korea > Savannah, Georgi | CMDUQGD3558406 | importkey |
 | 28 | WEAK | 26 | 30 | 2026-12-03 | EUROMAR S R L | ASF GLOBAL LLC | FURNITURE (CHAIR PARTS) INVOICE XXXXXX PO XXXXXXXXXX | Salerno, Italy > Savannah, Georgi | HLCUGOA2610ASLR8 | importkey |
 | 28 | WEAK | 26 | 30 | 2026-12-03 | EUROMAR S R L | ASF GLOBAL LLC | FURNITURE (CHAIR PARTS) INVOICE XXXXXX PO XXXXXXXXXX+4010064 | Salerno, Italy > Savannah, Georgi | HLCUGOA2610ASFL4 | importkey |
+| 27 | WEAK | 11 | 64 | 2026-07-10 | M P WORLD POLYMER CO LTD | No Record | RUBBER FOAM TOYS PO. 151332 RBR-01(P)-Z CF5821 ROLLER BAR HS | Laem Chabang, Thai > New York/Newark  | HDMUBKKM80731600 | importkey |
 | 27 | WEAK | 18 | 42 | 2026-08-24 | GENIUS WIN VIETNAM RUBBER PLASTIC  | No Record | MOBY WATERFALL RINSER BLUE, SLC PULL - PLAY SENSORY TOY, FAR | Vung Tau, Vietnam > Los Angeles, Cal | MAEU273921920 | importkey |
 | 27 | WEAK | 17 | 42 | 2026-09-29 | SATISH TOY MANUFACTURING LLP | No Record | GIRAFFE GOAL TOY YELLOW | Jawaharlal Nehrul, > New York/Newark  | HLCUBO12607DASA0 | importkey |
 | 27 | WEAK | 17 | 42 | 2026-09-29 | SATISH TOY MANUFACTURING LLP | No Record | GIRAFFE GOAL TOY PINK | Jawaharlal Nehrul, > New York/Newark  | HLCUBO12607DASB2 | importkey |
@@ -207,9 +210,6 @@ A high score is a correlation. It is not a proof.
 | 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | BATTAT CLASSIC SCOOP & TOSS PLAYSET 4 PIECE S CATCH & THROW  | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
 | 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | LI'L WOODZEEZ BUSHYTAILS SQUIRREL FAMILY SET OF 4 COLLECTIBL | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
 | 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | LI'L WOODZEEZ WOODLAND SCHOOLHOUSE DOLLHOUSE PLAYSET WITH 1  | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | LI'L WOODZEEZ SLOTHINGTON SLOTH FAMILY 4 PIE CES SET WITH ST | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
-| 21 | WEAK | 11 | 42 | 2026-11-13 | CHUNG HOP PLASTIC PRODUCTS FACTORY | No Record | PLASTIC TOYS 1.(NO SWPM) 2.H.S.CODE9503 00. 3 .MARKET CODE U | Busan, South Korea > New York/Newark  | MAEU276044985 | importkey |
-| 21 | WEAK | 11 | 42 | 2026-11-19 | DANU INTERNATIONAL LIMITED | No Record | PLUSH TOYS PO# XXXXXXXXX, W-9703117, W-974181 1, W-9741814,  | All Other Viet Nam > Savannah, Georgi | ZIMUHCM80690094 | importkey |
 
 ## Cause of each score (top 25 records)
 
