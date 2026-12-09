@@ -1476,7 +1476,7 @@ What the rows with a hidden buyer contain (all from 2026-08-01):
 | Hangzhou Kudo Outdoors | wooden paddles | No |
 | WP Sports (Cambodia) | equipment division text, suits | No |
 | Can Sports Vietnam | softball footwear | No |
-| Welfull Group (Hangzhou) | text fully masked; 1,505 cartons; Yantian to Long Beach; 2026-12-01; bill ONEYSZPGY9048300 | Below 1% (GUESS): the company makes camping furniture, the port is not Norfolk and the date is too late for a 2027-01-09 kickoff by a small margin only |
+| Welfull Group (Hangzhou) | text fully masked; 1,505 cartons; Yantian to Long Beach; 2026-12-01; bill ONEYSZPGY9048300 | Below 1% (GUESS): the company makes camping furniture and the port is not Norfolk |
 
 The one row from India to Norfolk: Sports And Sports International (Meerut) to Litania Sports Group, "CAST IRON SHOT", 2026-11-19. The buyer is named and the goods are athletics shots. It is not the piece.
 
