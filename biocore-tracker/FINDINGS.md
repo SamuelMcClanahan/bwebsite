@@ -374,7 +374,7 @@ Search keys used for the Norfolk order: master bill `CMDUCEI0349988`, container 
 - ImportKey's public ASF Global page shows the Norfolk row directly: arrival 2026-11-09, 681 cardboard cartons, invoice `SSI/26-27/EX5464` dated 2026-09-15, shipping bill `6932765` dated 2026-09-17, HS `95066940`, PO `T32636`, container `FSCU8311034`, IEC `ABDCS2600K`, SCAC `ASFN`, freight collect, Mundra to Norfolk. It does not show weight or notify-party text. (CONFIRMED)
 - ImportInfo returns 2 records for exact master bill `CMDUCEI0349988`, but both rows are masked and contain no manifest link. The page then reported that the daily free search limit was exceeded. Weight and notify party are still unknown. (CONFIRMED)
 - ImportYeti's public supplier report identifies the 2 nearby exporter bills more precisely than the earlier reading: The Soccer Wall Company, 2026-09-29, house bill `MFSRUS025887`, 3,541 kg and 279 packages, training cones; Indesco Rhino, 2026-09-30, house bill `CUIASPD130926224` on master `CMDUAMC2595499`, 2,026 kg and 195 packages, "Inflatable Ball Synthetic Rubber Rug Ball". Neither is the Norfolk order for the timing, package-count and route reasons in section 0.8. (CONFIRMED)
-- The full ImportYeti bill pages and CSV downloads require a free account. The next manual lookup is `CMDUCEI0349988` after signing in, followed by other SOLITAIRE LOGISTIC to ASF GLOBAL bills from September to December 2026. A second lot would strengthen the lead.
+- The full ImportYeti bill pages and CSV downloads require an account. **Corrected 2026-12-09 (report of the user): the full bill pages of ImportYeti need a PAID account, not a free account. This step is closed. The weight of the bill can now come only from the ICEGATE Manifest Details search (free, official), from the US Census file of 2027-01-07 (kilograms of the line), or from FOIA Request D.** The next manual lookup is `CMDUCEI0349988` after signing in, followed by other SOLITAIRE LOGISTIC to ASF GLOBAL bills from September to December 2026. A second lot would strengthen the lead.
 
 ### 0.9 Round 11 (validation tests), India government statistics, detailed models (2026-12-09)
 
@@ -534,7 +534,7 @@ Corrections and additions:
 - Section 0.6: the address in Mobile, Alabama is on 1 ASF row only. It is possibly an ASF office. It does not show where retail goods go.
 - Round 6: the Voit lot of 358 cartons is 1 bill, not 2 lots.
 
-Step for a person (best test of the Taiwan candidate): with a free ImportYeti account, read the bills from International Freight Services to ASF GLOBAL in the third and fourth quarter of 2026. Write down the goods text and the kilograms.
+Step for a person (best test of the Taiwan candidate; **closed 2026-12-09: ImportYeti needs a paid account**): with an ImportYeti account, read the bills from International Freight Services to ASF GLOBAL in the third and fourth quarter of 2026. Write down the goods text and the kilograms.
 
 ### 0.12 Round 14: evidence outside the trade records (2026-12-09)
 
@@ -977,7 +977,7 @@ Limits (GUESS for all 2027 counts): if the US customs value of the India ball is
 - `census_watch.py`: correct name for code 950619; India score only for the ball codes 950662 and 950669; a list of examined lines (new report section 3); the column "Best earlier kg" has a clear name.
 - `tracker.py`: when the BIOCORE listing changes and a variant title starts with a number (as "10 (Qty in Kit of Parts)" in 2026), the alert gives the count and its reading.
 
-**Steps for a person (no change, in sequence of value):** (1) weight of bill CMDUCEI0349988 on ImportYeti (approximately 10 kg for each carton = approximately 20 size 5 balls; 17 to 22 kg = dense packing); (2) ICEGATE Manifest Details: site INMUN1, event SDM, bill `CEI0349988`, then `CMDUCEI0349988`, then event SCX; (3) the 3 Wayback copies of the am-5901 listing and the copy of the FIRST post of 2026-10-14; (4) the Taiwan customs portal (GA30) in a browser; (5) on 2027-01-07 the Census files; (6) at kickoff (2027-01-09) the variant titles of am-5901.
+**Steps for a person (no change, in sequence of value):** (1) weight of bill CMDUCEI0349988 (approximately 10 kg for each carton = approximately 20 size 5 balls; 17 to 22 kg = dense packing). **Corrected 2026-12-09: ImportYeti needs a paid account, thus it is not a source for this. The free sources are step (2) and the Census file of 2027-01-07;** (2) ICEGATE Manifest Details: site INMUN1, event SDM, bill `CEI0349988`, then `CMDUCEI0349988`, then event SCX; (3) the 3 Wayback copies of the am-5901 listing and the copy of the FIRST post of 2026-10-14; (4) the Taiwan customs portal (GA30) in a browser; (5) on 2027-01-07 the Census files; (6) at kickoff (2027-01-09) the variant titles of am-5901.
 
 ## 1. Facts about the piece
 
@@ -1109,7 +1109,7 @@ The tracker cannot do these with ordinary script access. `data/REPORT.md` has th
 
 The 3 steps in section 0 come first. Then:
 
-1. **ImportYeti**: open `https://www.importyeti.com/supplier/international-freight-services`, open the customer ASF Global, and read each bill from July 2026 to today. The user read ImportYeti on 2026-12-08 and found nothing there.
+1. **ImportYeti**: open `https://www.importyeti.com/supplier/international-freight-services`, open the customer ASF Global, and read each bill from July 2026 to today. The user read ImportYeti on 2026-12-08 and found nothing there. The public pages only: the full bill pages need a paid account (report of the user, 2026-12-09).
 2. **ImportGenius** (free account): search the marks for `AM-5901`, `AM5901`, `"ANDYMARK ITEM"`, `BIOCORE`, `KK-AM59`, from 2026-06-01.
 3. **ImportInfo**: open `https://www.importinfo.com/andymark-inc` and look for rows after 2026-02-03.
 4. **Panjiva** (account): notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL.

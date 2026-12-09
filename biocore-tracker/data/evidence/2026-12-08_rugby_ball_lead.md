@@ -61,7 +61,7 @@ ImportInfo exact-bill search: https://www.importinfo.com/search?master_bol_numbe
 
 > Displaying Results 1 - 2 of 2. Both rows are masked. No manifest link is present. Daily Free Search Limit Exceeded.
 
-Thus the Norfolk weight and notify party remain unverified. The full ImportYeti bill page and recent-shipments CSV both require a free account.
+Thus the Norfolk weight and notify party remain unverified. The full ImportYeti bill page and recent-shipments CSV both require a free account. Corrected 2026-12-09: they require a paid account.
 
 FIRST text on the piece. Page: https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements
 
