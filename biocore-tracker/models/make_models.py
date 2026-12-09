@@ -9,6 +9,8 @@ Use:
     python make_models.py                       # the 3 standard models + compare.png
     python make_models.py --name rugby_midi_wide --length 215 --diameter 134 --profile midi
     python make_models.py --check               # read the files back, print the checks
+    python make_models.py --only rugby_size4 rugby_size3   # some standard models only
+    (For seams, valve and tip bumps use make_detail.py.)
 
 Parameters of one model: length (mm), diameter (mm), profile (name).
 
@@ -76,12 +78,20 @@ MODELS = {
                        label="Midi (size 2)"),
     "rugby_mini": dict(length=160.0, diameter=89.0, profile="mini", mass_g=120,
                        label="Mini (size 1)"),
+    # Sizes 4 and 3: no photo of the maker. The size-5 profile shape is scaled to
+    # the published length and diameter (Gilbert / Sports Ball Shop / W Rugby).
+    "rugby_size4": dict(length=275.0, diameter=175.0, profile="size5", mass_g=375,
+                        label="Size 4 (size-5 profile, scaled)"),
+    "rugby_size3": dict(length=255.0, diameter=171.0, profile="size5", mass_g=320,
+                        label="Size 3 (size-5 profile, scaled)"),
 }
+# Source of mass_g when it is not the maker's text (picture label only).
+MASS_SOURCE = {"rugby_size4": "other makers", "rugby_size3": "other makers"}
 REFERENCE_CIRCLE_MM = 150.0   # 2026 game piece: 5.91 in foam ball
 
 # Colours (fixed order, text always in the text ink).
 INK, INK2, GRID = "#191919", "#666666", "#d9d9d9"
-SERIES = ["#257de0", "#f47230", "#00b894"]
+SERIES = ["#257de0", "#f47230", "#00b894", "#8e5bd0", "#d64f8c"]
 
 
 def coeffs(profile):
@@ -317,7 +327,8 @@ def draw_model(path, name, length, diameter, profile, mass_g=None, label=None):
         "Surface                %6.0f cm2" % (p["area"] / 100),
     ]
     if mass_g:
-        lines.append("Mass (maker text)      %6.0f g" % mass_g)
+        src = MASS_SOURCE.get(name, "maker text")
+        lines.append(("Mass (%s)" % src).ljust(23) + "%6.0f g" % mass_g)
     fig.text(0.655, 0.43, "\n".join(lines), color=INK, fontsize=9.5, family="monospace",
              va="top", linespacing=1.45)
     fig.text(0.03, 0.02, "80 % and 90 %: positions at 80 % and 90 % of the half length, measured "
@@ -408,6 +419,7 @@ def main():
     ap.add_argument("--mass", type=float, default=None, help="mass in g (text on the picture)")
     ap.add_argument("--outdir", default=HERE)
     ap.add_argument("--check", action="store_true", help="read the files back, print the checks")
+    ap.add_argument("--only", nargs="+", choices=sorted(MODELS), help="make only these standard models")
     a = ap.parse_args()
     os.makedirs(a.outdir, exist_ok=True)
     if a.name:
@@ -415,6 +427,8 @@ def main():
             sys.exit("--name needs --length and --diameter")
         todo = {a.name: dict(length=a.length, diameter=a.diameter, profile=a.profile,
                              mass_g=a.mass, label="custom")}
+    elif a.only:
+        todo = {k: MODELS[k] for k in a.only}
     else:
         todo = MODELS
     for name, m in todo.items():
@@ -424,7 +438,7 @@ def main():
         res = check_one(name, m["length"], m["diameter"], m["profile"], a.outdir)
         res["properties"] = properties(m["length"], m["diameter"], m["profile"])
         print(json.dumps(res, indent=1))
-    if not a.name and not a.check:
+    if not a.name and not a.only and not a.check:
         draw_compare(os.path.join(a.outdir, "compare.png"))
 
 

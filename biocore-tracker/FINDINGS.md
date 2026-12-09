@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 10 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece, and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 and 0.7). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 11 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece, and approximately 50 to 55% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.9). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -57,7 +57,7 @@ What the lead says about the piece:
 
 - Shape: rugby ball (oval, 2 pointed ends). Inflatable. (CONFIRMED from the sample text, if the piece is this ball.)
 - Construction: for this maker, a "synthetic rubber" rugby ball has 4 stitched panels. Each panel is a rubber sheet with a pimple grip surface on layers of fabric. Inside is a rubber bladder. It is not a one-piece molded ball. The buyer can select the grip pattern and the colour. (CONFIRMED for the maker's catalog; LIKELY for the piece.)
-- Size: the sample text says "CUSTOMSIED SIZE: 5-". The text is complete: the maker ends each record with "SIZE:5-". A standard size 5 ball is 280 to 300 mm long (approximately 11 to 12 in), 185 to 197 mm wide (approximately 7.5 in), 400 to 450 g. "Customised" means that a property is different from the standard (colour, print, grip, weight or pressure). The production ball can be different from the sample. (LIKELY: size 5 class.)
+- Size: the sample text says "CUSTOMSIED SIZE: 5-". The text is complete. Corrected in round 11: the maker writes the true size on each line ("SIZE:1-" for a small ball in its bill 1137180). Thus "SIZE: 5" is most likely a true size 5 (70 to 75%, GUESS). A standard size 5 ball is 280 to 300 mm long (approximately 11 to 12 in), 185 to 197 mm wide (approximately 7.5 in), 400 to 450 g. "Customised" means that a property is different from the standard (colour, print, grip, weight or pressure). The production ball can be different from the sample. (LIKELY: size 5 class.)
 - Colour: possibly yellow (logo colour HEX F7E326). (GUESS)
 - Count in the container: 681 cartons. The usual export pack in Jalandhar is 50 balls without air in one carton; 25 to 100 also occur. 681 cartons of 50 balls fill one 40 ft high cube container. Estimate: 17,000 to 34,000 balls. (GUESS) Corrected in round 6: a rugby lot of a US distributor has approximately 20 balls in each carton (731 cartons, 14,510 balls). New estimate: approximately 13,600 balls.
 - Kit and field count from the prices, if the price for each ball is equal in the two packs ($169 / $70 = 2.41$). Solutions: 5 in the kit and 12 in 1/5 field ($14 each, field 60); or 7 and 17 ($10 each, field 85); or 12 and 29 ($5.83 each, field 145). Approximately 3,700 teams with 5 balls each need 18,500 balls. That agrees with one container of 17,000 to 34,000 balls. (GUESS)
@@ -75,7 +75,7 @@ How to get the proof:
 1. India export data (the best step, a person must do it): a site such as Volza, Seair or Eximpedia, query exporter SPORTING SYNDICATE INTERNATIONAL, shipping bill 6932765 of 2026-09-17, or buyer ANDYMARK. India does not hide names. The row gives the buyer, the count and the unit price. These sites refuse scripts.
 2. ImportKey India pages (automatic, in the poll): the data ends 2026-02-28 now. When it passes September 2026, the row of shipping bill 6932765 will show the buyer.
 3. The November 2026 Census files (publication 2027-01-07): `census_detail.py` reads the 10-digit file and looks for the line from India with unlading at Norfolk. It gives the count and the value for each ball. `census_watch.py` reads the state file.
-4. CMA CGM tracking is no longer useful: the container is in a new cycle, and the site shows only the current cycle.
+4. CMA CGM tracking by container number is no longer useful: the container is in a new cycle. Corrected in round 11: a person can still search by the bill number `CEI0349988` on cma-cgm.com. That can show the final place of delivery.
 
 ### 0.2 New data point (2026-12-08): typed shipping weights on AndyMark's Sydney listing
 
@@ -320,7 +320,7 @@ Size class, if the lead is correct (round 10 judge):
 
 | Class | Estimate | Reason |
 |---|---|---|
-| Size 5 or near (280 to 300 mm long) | 35% | The sample text says "SIZE: 5". But the maker ends many records with this text. |
+| Size 5 or near (280 to 300 mm long) | 35% | The sample text says "SIZE: 5". (My reason "the maker ends many records with this text" was wrong. See section 0.9 for the new table.) |
 | Size 4 (approximately 270 mm) | 12% | Easier for a robot. No direct evidence. |
 | Size 3 (approximately 255 mm) | 7% | No evidence. |
 | Midi (size 2, approximately 215 mm, 200 g) | 22% | Standard product of the maker. Agrees with the holding history. One container then covers most of the season. |
@@ -366,6 +366,89 @@ A browser session of the user read these sites. My scripts did not read them. Th
 - New number: the Indesco Rhino lot has $2{,}026 / 195 = 10.4$ kg for each carton. With approximately 0.5 kg for each size 5 ball with packing, that is approximately 20 balls in each carton. This agrees with the estimate of 20 balls for each carton (section 0.4). (GUESS: the lot can contain other goods.)
 - Open: the weight of the Norfolk bill. ImportYeti shows the kilograms of a bill. Weight divided by 681 gives the kilograms for each carton: approximately 10 kg = size 5 at 20 in a carton; the count for midi or mini is then 45 or 75 in a carton. A very low weight (3 to 5 kg) is a sign of a small or light ball.
 - Trademo data stops at March 2026 (user's reading).
+
+### 0.9 Round 11 (validation tests), India government statistics, detailed models (2026-12-09)
+
+Round 11 had 5 test lanes, a skeptic for each, 1 judge and 1 completeness critic. **No lane refuted the lead. No lane proved it.** Piece estimate: 56% (GUESS).
+
+**New data source: India government export statistics** (DGCI&S, `tradestat.commerce.gov.in`; public page, no login, no captcha). It gives the count and the value for each 8-digit code, month and country. It has no exporter names. The new script `india_stats.py` reads it; the table is in `data/INDIA_STATS.md`.
+
+Rugby balls (code 95066940) from India to the USA (CONFIRMED, I read the saved pages again):
+
+| Month | Balls | Value (Rs. crore) | Rs. for each ball |
+|---|---|---|---|
+| September 2025 | 6,273 | 0.22 | approximately 350 |
+| December 2024 | 38,984 | 1.32 | approximately 339 |
+| December 2025 | 15,923 | 0.55 | approximately 345 |
+| August 2026 | 7,496 | | |
+| **September 2026** | **53,556** | **2.60** | **approximately 485** |
+
+- September 2026 is the month of the shipping bill of the Norfolk lot (2026-09-17). It is the largest month in the data that was read: 8.5 times September 2025. The value for each ball is approximately 40% above the usual level. (CONFIRMED numbers. The link to the Norfolk lot is LIKELY: the statistics have no names.)
+- **Against a low-price retail lot:** a lot of 13,600 or more balls at $1 to $2 each in September would pull the month's value for each ball below the usual Rs. 340. The value went up. Thus the Norfolk lot is not a low-price lot, or a second large high-value lot left in the same month. (LIKELY) This is a minus for the Family Dollar and Dollar Tree idea.
+- **Count in the container:** let the lot have $N$ balls at price $p$, and all other balls of the month the usual Rs. 340. Then $N\,(p - 340) \approx 7.8 \times 10^{6}$. Solutions: $N = 13{,}600$ at Rs. 912 (approximately $9.5); $N = 22{,}000$ at Rs. 700 ($7.4); $N = 30{,}000$ at Rs. 600 ($6.3); $N = 47{,}000$ at Rs. 505 ($5.3). (GUESS: other makers' lots are in the same month. Savi's lot of 14,510 balls, arrival Savannah 2026-11-19, possibly has a September shipping bill too.)
+- A custom ball at $5 to $7 from the maker gives 22,000 to 47,000 balls, thus 32 to 68 balls in each carton, not 20. The weight of the bill decides: approximately 10 kg for each carton = 20 size 5 balls; approximately 25 to 30 kg = 50 to 68 size 5 balls; approximately 15 kg = 68 midi balls.
+- **Test before kickoff:** the statistics for October 2026 come approximately in the middle of December. A second high month supports the lead ("more lots must come"). The script reads it.
+
+**New step for a person: the public page of India customs (ICEGATE).** Free, no login, approximately 5 minutes. It shows the count of packages, the gross weight, the FOB value and the port of discharge of a shipping bill. It does not show the buyer.
+
+1. Open `https://foservices.icegate.gov.in/#/public-enquiries/document-status/ds-shipping-bill` (menu: icegate.gov.in > Services > Enquiry > Public Enquiries 2.0 > Document Status > Shipping Bill).
+2. Test first with the known AndyMark air sample: location `INDEL4`, shipping bill `7708508`, date `09-12-2025`. Write down FOB, Total Package, Gross Weight.
+3. Then: location `INMUN1` (Mundra Sea), shipping bill `6932765`, date `17-09-2026`. If there is no record, try `INLDH6`, `INJUC6`, `INQRH6`, `INQRP6` from the list.
+4. Write down: IEC (expected ABDCS2600K), Port of Discharge (expected Norfolk), Total Package (expected 681), Gross Weight, FOB. Look at the tab "EGM Status" for the container number (expected FSCU8311034).
+5. Result: gross weight divided by 681 gives the kilograms for each carton (ball class and count). FOB divided by the count gives the price for each ball: $5 or more agrees with a custom ball; $3 or less is against it.
+
+The script must not send this form (the page has a bot check). A person can use it.
+
+Other results of round 11:
+
+| Test | Result | Level |
+|---|---|---|
+| "SIZE: 5" text | It is a true size. The maker writes "SIZE:1-" for a small ball in the same data. The sample ball was a size 5 ball (70 to 75%). | LIKELY |
+| Back-test with past games | The price ratio $169/70 = 2.41$ gives a full field of approximately 12 to 13 times the kit count. 2025 ALGAE (large inflatable ball) had 9. 2026 FUEL had 50. This points to a large piece with a low count. | LIKELY |
+| Past prices | 2022 CARGO $12 each, 2025 ALGAE $9 each. A kit of $70 with balls of $9 to $12 gives 6 to 9 balls. | CONFIRMED prices, GUESS count |
+| FIRST's 2026 report | Heavier test balls "came with a safety risk due to their weight". FIRST selected 200 g, then 215 g. This is a small minus for a 450 g ball and a plus for a 200 g midi ball. | CONFIRMED text |
+| Count and capacity | The test cannot tell the class. Firm result: one season needs approximately $15{,}000 \times k$ balls for a kit count $k$. More lots must come if the lead is correct. | LIKELY |
+| Competing lot | No competing lot of 10,000 or more pieces is visible. Open weak candidates: the Sporting King lot (Taiwan, hidden buyer, 1,331 cartons) and unread bills of the Taiwan forwarder in the fourth quarter. | CONFIRMED (what was read) |
+| Reference lot | Savi to World Rugby Shop (2026-11-19): 731 cartons, 14,510 pieces, 6,030 kg net. That is 19.85 pieces and 8.25 kg for each carton. | CONFIRMED |
+
+Size class, if the lead is correct (round 11 judge, before the India statistics; GUESS):
+
+| Class | Estimate |
+|---|---|
+| Size 5 | 45% |
+| Size 4 | 15% |
+| Size 3 | 8% |
+| Midi | 24% |
+| Mini | 8% |
+
+Corrections from round 11 (my statements that were wrong):
+
+- Section 0.1: "the maker ends each record with SIZE:5-" was wrong. Corrected there.
+- Section 0.7: the note that the "SIZE 5" print on the Midi photo "makes the contradiction smaller" was too strong. The print is artwork. The customs text comes from the invoice line.
+- Section 0.7: the count ratio is 2.41 to 2.68, not 2.44 to 2.69.
+- Section 0.7, container logic: "one container is not sufficient" is correct only for the season. For a small kit count (4 or less) one container of 13,600 balls covers all kits.
+- Section 2.1: if the 5 to 10 lb box holds 2 kits, the kit counts from box weight are half. The kit ranges are conditional.
+- Section 6: the Sporting King lot is an open weak candidate, not "Not AndyMark (LIKELY)". Corrected there.
+- Section 0.6, price test: a premium match rugby ball also costs $5 to $10. A high price supports the lead. It does not prove it.
+
+**Detailed CAD models** (second model agent, folder `models/`):
+
+- New smooth models: size 4 ($275 \times 175$ mm) and size 3 ($255 \times 171$ mm). They use the size 5 shape with a scale factor (GUESS).
+- Detail models for all 5 classes (`*_detail.step`, `.stl`, `.png`): 4 panels with seam grooves (1.5 mm wide, 0.7 mm deep), a valve recess (8 mm), a seam bump at each tip. All detail dimensions are GUESS. Each STEP file is one valid solid.
+- `make_detail.py`: makes a model for any length, diameter and profile. `ENVELOPE.md`: design table (girth, tube size, roller gap, count in a 28 in frame, stack pitch) with formulas. `robot_fit.png`, `drawing_size5.png`, `drawing_midi.png`.
+- The models are also in a private Onshape document of the user ("Rugby ball models (size study)").
+
+Design table (best estimate; all counts are GUESS):
+
+| Class | $L \times D$ (mm) | Mass (g) | Volume (L) | Roller gap (mm) | Balls in a 28 in square, flat / on end |
+|---|---|---|---|---|---|
+| Size 5 | $290 \times 185$ | 440 to 455 | 5.14 | 139 to 166 | 7 / 12 |
+| Size 4 | $275 \times 175$ | 360 to 390 | 4.36 | 131 to 158 | 8 / 16 |
+| Size 3 | $255 \times 171$ | 300 to 340 | 3.86 | 128 to 154 | 10 / 16 |
+| Midi | $215 \times 119$ | 190 to 210 | 1.47 | 89 to 107 | 18 / 30 |
+| Mini | $160 \times 89$ | 115 to 125 | 0.61 | 67 to 80 | 32 / 63 |
+
+Rounds 12 (other makers and countries), 13 (audit of the evidence chain) and 14 (evidence outside the trade records) started on 2026-12-09.
 
 ## 1. Facts about the piece
 
@@ -456,7 +539,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 | Company | Record | Result |
 |---|---|---|
-| Sporting King (Taiwan) | 2026-11-18, Kaohsiung > Tacoma, 1,331 cartons, ONEYTPEG87645700 | Not AndyMark (LIKELY). The carrier tracking shows rail to Columbus, Ohio, and a container of 12,659 kg. |
+| Sporting King (Taiwan) | 2026-11-18, Kaohsiung > Tacoma, 1,331 cartons, ONEYTPEG87645700 | Open weak candidate (approximately 5%, GUESS). Corrected in round 11: "Not AndyMark (LIKELY)" was too strong. It comes from one tracking note (rail to Columbus, Ohio; 12,659 kg) that was not read again. |
 | Build Ray Enterprise (Taiwan) | 2026-11-17, Kaohsiung > Los Angeles, text masked "... SET", EGLV003601341738 | Not AndyMark (LIKELY). Its hidden buyer was there in July 2026 too, for ballet bars. The company makes exercise equipment. |
 | Bigfun (Vietnam) | retail toys | Not the piece. |
 
@@ -501,7 +584,8 @@ The 3 steps in section 0 come first. Then:
 2. **ImportGenius** (free account): search the marks for `AM-5901`, `AM5901`, `"ANDYMARK ITEM"`, `BIOCORE`, `KK-AM59`, from 2026-06-01.
 3. **ImportInfo**: open `https://www.importinfo.com/andymark-inc` and look for rows after 2026-02-03.
 4. **Panjiva** (account): notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL.
-5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. The chance of an answer before kickoff is less than 10%.
+0. **India customs public page (ICEGATE)**: the steps are in section 0.9. Free, no login, approximately 5 minutes.
+5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. Request D (the Norfolk bill) is the most useful one. The chance of an answer before kickoff is less than 10%.
 
 ## 10. Limits
 

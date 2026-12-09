@@ -144,6 +144,10 @@ The values are near to each other. The mass does not show which diameter is corr
 | `rugby_size5.step`, `.stl`, `.png` | Size 5, $290 \times 185$ mm, profile `size5` |
 | `rugby_midi.step`, `.stl`, `.png` | Midi, $215 \times 119$ mm, profile `midi` |
 | `rugby_mini.step`, `.stl`, `.png` | Mini, $160 \times 89$ mm, profile `mini` |
+| `rugby_size4.step`, `.stl`, `.png` | Size 4, $275 \times 175$ mm. Profile `size5`, scaled (no photo of a size 4 ball) |
+| `rugby_size3.step`, `.stl`, `.png` | Size 3, $255 \times 171$ mm. Profile `size5`, scaled (no photo of a size 3 ball) |
+| `<name>_detail.step`, `.stl`, `.png` | Detail models of the 5 classes: 4 seam grooves, valve recess, tip bumps (`make_detail.py`, sizes are GUESSES) |
+| `ENVELOPE.md`, `robot_fit.png`, `drawing_size5.png`, `drawing_midi.png` | Robot design study (`make_study.py`) |
 | `compare.png` | The 3 outlines at the same scale, and a circle of 150 mm (the 2026 foam ball, 5.91 in) |
 | `make_models.py` | The generator |
 
@@ -212,5 +216,5 @@ The maximum is less than 1% of the length for all models. For the midi and the m
 - **Not in the model:** valve, seams, seam bumps at the tips, grip pimples (approximately 0.5 to 1 mm), the 4-panel shape (the cross section is round within 1.3%).
 - **The ball is inflatable.** It changes shape under load and with pressure. A rigid model does not show this.
 - **Size labels of the maker are not reliable.** The photo of the Midi ball shows the print "SIZE 5" in the logo. The catalog lengths (8 in, 12 in) do not agree with the standard sizes.
-- **Sizes 4 and 3** have no model. Use `make_models.py` with the dimensions of section 2 and the profile `size5`.
+- **Sizes 4 and 3** have no photo. Their models use the size-5 profile, scaled to the dimensions of section 2.
 - Sites that refused the request (HTTP 403) and were not read: networldsports.co.uk, gilbertrugby.co.za. The Rhino page (`rhino.direct`) has no dimensions in its text.
