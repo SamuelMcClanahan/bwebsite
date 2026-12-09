@@ -186,7 +186,7 @@ Estimate after round 7: rugby-shape ball 57%, round inflatable ball from a diffe
 | FIRST's blog of 2026-08-26: before 2026, AndyMark only distributed pieces "already selected and sourced by FIRST". For 2026, FIRST made a request for proposals (from approximately October 2024) and selected AndyMark as supplier. "For the 2027 Season, we have again partnered with AndyMark". | CONFIRMED | AndyMark is the direct buyer from the factory in 2026 and 2027. A row "maker to AndyMark" is the pattern to expect. |
 | FIRST's pre-order post of 2026-06-08: the element is "a custom item manufactured overseas with properties specific to BIOCORE"; "We have done a similar process for BIOCORE". | CONFIRMED | Agrees with a custom ball from a factory in a different country. |
 | AndyMark's FUEL report: "Round 0" samples in different weights went to AndyMark. The first samples from the production tools arrived in early June 2025. Pre-orders opened 5 weeks later (2025-07-09). The first sea lot arrived 2025-10-29. FIRST inspected 3,318 balls of a production batch in Manchester, New Hampshire. | CONFIRMED | Gives the time pattern below. |
-| Makers of past ball pieces (named in the game manuals): 2025 ALGAE "custom made for FIRST by Baden Sports"; 2022 CARGO "custom modified for FIRST by Flaghouse"; 2020 Flaghouse; 2019 Sportime; 2017, 2016, 2012 Gopher; 2026 Macro Giant. | CONFIRMED | All are makers of sports goods. A sports ball maker agrees with the history. No past piece came from India, and no past piece was oval. |
+| Makers of past ball pieces (named in the game manuals): 2025 ALGAE "custom made for FIRST by Baden Sports"; 2022 CARGO "custom modified for FIRST by Flaghouse"; 2020 Flaghouse; 2019 Sportime; 2017, 2016, 2012 Gopher; 2026 Macro Giant. (Corrected in round 23: only the 2026 link is a factory link, and it comes from trade records. The other names are sellers or brands. The factory of the 2025 Baden ball is not named in a public source.) | CONFIRMED | All are makers of sports goods. A sports ball maker agrees with the history. No past piece came from India, and no past piece was oval. |
 
 Time pattern, 2026 season against the lead for 2027:
 
@@ -796,7 +796,7 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 
 6 lanes, 6 skeptics, 1 judge. Full result: scratchpad file `round18_result.json` (not in the repository). All estimates are GUESS.
 
-**Result: no visible lot competes with the India rugby-shape ball lead.** The effect on the lead is neutral. A search that finds no competing lot does not prove the lead, because the largest gaps (Taiwan, China, AndyMark's hidden house bills) are not visible in public data.
+**Result: no visible lot competes with the India rugby-shape ball lead.** The effect on the lead is neutral. A search that finds no competing lot does not prove the lead, because the largest gaps (Taiwan, China, AndyMark's hidden house bills) are not visible in public data. (Corrected in round 23: "not visible in bill-of-lading data" is the correct statement. The US Census file of 2027-01-07 and the Taiwan customs portal, which a person must use, can still show such a lot.)
 
 | Lane | What was read | Result | Level |
 |---|---|---|---|
@@ -825,9 +825,9 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 | Fact | Level |
 |---|---|
 | ASF GLOBAL uses Norfolk often (furniture, yarn, fabric, aircraft parts, fertilizer from 2026-09-01). Thus the port of Norfolk gives no sign of the buyer. | CONFIRMED |
-| The game manuals name sellers, not factories, for most past pieces: Gopher (2012, 2016, 2017), Wham-O (2013), Sportogo (2014), Sportime (2019), Flaghouse (2020 to 2023), no maker (2024), Baden "custom made for FIRST" (2025), "custom made" with no maker (2026). | CONFIRMED |
+| The game manuals name sellers, not factories, for most past pieces: Gopher (2012, 2016, 2017), Wham-O (2013), Sportogo (2014), Sportime (2019), Flaghouse (2020 to 2023), no maker (2024; Gopher Sport is a reported seller of the 2024 NOTE, not its maker), Baden "custom made for FIRST" (2025), "custom made" with no maker (2026). | CONFIRMED |
 | ImportKey has export-side data for 23 countries only. China, Taiwan and Thailand are not in the list. A row "maker to AndyMark" from those countries cannot show there. | CONFIRMED |
-| The India data on ImportKey still ends on 2026-02-28 (maker page, AndyMark page). | CONFIRMED |
+| The India data on ImportKey still ends on 2026-02-28 (maker page, AndyMark page). Added in round 23: this is the newest row on any India page. Many India maker pages end in 2024 or 2025. | CONFIRMED |
 | One ImportKey bill number can be a master bill for more than one supplier (example CMDUNGP4226648). | CONFIRMED |
 | The Wayback Machine has 3 copies of the AndyMark am-5901 listing that nobody read: `.json` feed of 2026-07-01, `.js` feed of 2026-08-06, product page of 2026-08-29. It has a copy of the FIRST pre-order post of 2026-10-14 (community.firstinspires.org). | CONFIRMED (availability data only) |
 | This environment cannot read web.archive.org. A direct request and the fetch tool were refused. I did not try a different route. A person must open the copies. | CONFIRMED |
@@ -839,9 +839,9 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 - Section 7, candidate 4: "No bill on the Taiwan lane ... other than floor tiles" is true only for the pair International Freight Services to ASF GLOBAL. IFS has other visible bills in the window (tools, hose, oil seals) and hidden rows.
 - Header: the container estimate is approximately 50%. The value 45% was older than the India statistics.
 
-**What is covered now:** all 199 saved hidden-buyer records, one by one; 1,046 supplier names (approximately 811 pages with rows); all sellers and makers of the pieces of 2012 to 2026; all 23 export-country data sets for AndyMark and FIRST.
+**What is covered now:** all 199 saved hidden-buyer records, one by one; 1,046 supplier names (approximately 811 pages with rows; 1,213 names after round 23, section 0.23); all sellers and makers of the pieces of 2012 to 2026; all 23 export-country data sets for AndyMark and FIRST.
 
-**What public data cannot show:** the export side of China, Taiwan and Thailand; AndyMark's house bills (confidential from 2026-02-01); rows after the 5 newest on each page; air freight to the USA; India rows after 2026-02-28.
+**What public data cannot show:** the export side of China, Taiwan and Thailand; AndyMark's house bills (confidential from 2026-02-01); rows after the 5 newest on each page (added in round 23: the header of each page gives the carton count of the newest lot, "Latest Cargo N CTN"; the scan now records it); air freight to the USA; India rows after 2026-02-28.
 
 **Steps for a person (new):**
 

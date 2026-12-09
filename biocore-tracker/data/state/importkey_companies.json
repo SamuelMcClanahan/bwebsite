@@ -78,6 +78,32 @@
     "df639fd11149a503"
    ]
   },
+  "asf-asia-shanghai-limited": {
+   "chart": {
+    "Apr 2026": "60",
+    "Aug 2026": "59",
+    "Dec 2025": "60",
+    "Dec 2026": "23",
+    "Feb 2026": "49",
+    "Jan 2026": "141",
+    "Jul 2026": "66",
+    "Jun 2026": "60",
+    "Mar 2026": "57",
+    "May 2026": "31",
+    "Nov 2026": "97",
+    "Oct 2026": "88",
+    "Sep 2026": "74"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "0149992aeb1b8a1b",
+    "1b9fd4c0654478f9",
+    "3c1b426fc9758334",
+    "8a33197dbd96cba7",
+    "908463121aae8fb9"
+   ]
+  },
   "asf-asia-shanghai-limited-ningbo": {
    "chart": {
     "Apr 2026": "72",
@@ -155,6 +181,57 @@
     "7d8b21a20efa557b"
    ]
   },
+  "baden-sports-inc": {
+   "chart": {
+    "Apr 2026": "13",
+    "Aug 2026": "11",
+    "Dec 2025": "9",
+    "Feb 2026": "16",
+    "Jan 2026": "11",
+    "Jul 2026": "12",
+    "Jun 2026": "24",
+    "Mar 2026": "23",
+    "May 2026": "16",
+    "Nov 2026": "15",
+    "Oct 2026": "12",
+    "Sep 2026": "14"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "83ca6ad85aef03f4",
+    "a604d447c4912425",
+    "cc72b1aa38a104f3",
+    "dc293e916796fe8d",
+    "dc300b961cc21ef6"
+   ]
+  },
+  "bhalla-international": {
+   "chart": {
+    "Apr 2026": "3",
+    "Aug 2026": "78",
+    "Dec 2025": "2",
+    "Dec 2026": "1",
+    "Feb 2026": "75",
+    "Jan 2026": "1",
+    "Jul 2026": "104",
+    "Jun 2026": "102",
+    "Mar 2026": "3",
+    "May 2026": "76",
+    "Nov 2026": "199",
+    "Oct 2026": "86",
+    "Sep 2026": "2"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "0abf17f9b07fa1bc",
+    "31e59034706696ca",
+    "5cdb9b47fd6bd394",
+    "8cb71ea2220bfdfd",
+    "f8422eaafeee579a"
+   ]
+  },
   "build-ray-enterprise-co-ltd": {
    "chart": {
     "Jul 2026": "1",
@@ -165,6 +242,53 @@
    "seen": [
     "66aedf35c0c94d18",
     "dfb8f0585f2e5144"
+   ]
+  },
+  "c-h-robinson-freight-services-taiw": {
+   "chart": {
+    "Apr 2026": "26",
+    "Aug 2026": "42",
+    "Dec 2025": "24",
+    "Dec 2026": "14",
+    "Feb 2026": "15",
+    "Jan 2026": "32",
+    "Jul 2026": "73",
+    "Jun 2026": "79",
+    "Mar 2026": "37",
+    "May 2026": "32",
+    "Nov 2026": "21",
+    "Oct 2026": "25",
+    "Sep 2026": "36"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "2e6e9c2fbb21c003",
+    "4745e7d2199dc055",
+    "5a273803f74ac265",
+    "d107cd013f709e61",
+    "e3eac1b6821e3504"
+   ]
+  },
+  "continental-chemical-ind-co-ltd": {
+   "chart": {
+    "Apr 2026": "2",
+    "Dec 2025": "2",
+    "Feb 2026": "1",
+    "Jan 2026": "3",
+    "Jul 2026": "1",
+    "Mar 2026": "1",
+    "May 2026": "1",
+    "Nov 2026": "3",
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "254ab614e6e45e34",
+    "28c075d83d93b4a2",
+    "6751a5f6fc1f492b",
+    "f0ea542004b4fea0"
    ]
   },
   "cosmic-express-corp": {
@@ -191,6 +315,20 @@
     "921235aaff3428ed",
     "ac6d97c0449a53ec",
     "b5c6a8dc9f8c99ec"
+   ]
+  },
+  "dongguan-city-jiaheng-toys-co-ltd": {
+   "chart": {
+    "Feb 2026": "1",
+    "Sep 2025": "1",
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Sep 2026",
+   "seen": [
+    "6bab8e781aafd3af",
+    "7cd1d1387d47e76e",
+    "e479bab3d867c55a"
    ]
   },
   "first-law": {
@@ -297,6 +435,16 @@
     "960846db52fab8f2"
    ]
   },
+  "indesco-rhino": {
+   "chart": {
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Sep 2026",
+   "seen": [
+    "cd95ae3c12cb15d7"
+   ]
+  },
   "international-freight-services": {
    "chart": {
     "Apr 2026": "4",
@@ -385,6 +533,69 @@
     "ed23cfefd375a963"
    ]
   },
+  "leader-premiums-limited": {
+   "chart": {
+    "Aug 2026": "7",
+    "Dec 2025": "5",
+    "Dec 2026": "1",
+    "Feb 2026": "8",
+    "Jan 2026": "8",
+    "Jul 2026": "17",
+    "Jun 2026": "8",
+    "Mar 2026": "11",
+    "May 2026": "10",
+    "Nov 2026": "10",
+    "Oct 2026": "11",
+    "Sep 2026": "14"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "0b2d8f1172f35797",
+    "20a8d5382bed0cee",
+    "91f2142566ddd505",
+    "b71895ea62c77ad2",
+    "fadd150b8761d7b3"
+   ]
+  },
+  "lively-technology-co-ltd": {
+   "chart": {
+    "Apr 2022": "1",
+    "Apr 2026": "1",
+    "Aug 2020": "1",
+    "Aug 2021": "4",
+    "Aug 2022": "1",
+    "Dec 2020": "1",
+    "Dec 2022": "5",
+    "Dec 2024": "1",
+    "Feb 2026": "1",
+    "Jan 2020": "1",
+    "Jan 2023": "1",
+    "Jan 2025": "1",
+    "Jul 2022": "2",
+    "Jul 2023": "2",
+    "Jul 2024": "1",
+    "Jun 2020": "1",
+    "Mar 2022": "1",
+    "May 2020": "1",
+    "May 2021": "1",
+    "May 2022": "2",
+    "May 2024": "1",
+    "Nov 2021": "1",
+    "Oct 2021": "1",
+    "Oct 2022": "1",
+    "Oct 2023": "1"
+   },
+   "init": true,
+   "last_month": "Apr 2026",
+   "seen": [
+    "111a5ea6c8c8b846",
+    "4ca63c3fd409ebe4",
+    "96fc0314558de46f",
+    "9982cf3b2e6bec1c",
+    "b07e9a144087dcc9"
+   ]
+  },
   "macro-giant-enterprises": {
    "chart": {
     "Nov 2025": "4"
@@ -426,6 +637,12 @@
     "df639fd11149a503"
    ]
   },
+  "nanchang-horse-sporting-goods-co-ltd": {
+   "chart": {},
+   "init": true,
+   "last_month": "",
+   "seen": []
+  },
   "ningbo-gaosheng-mechanical-electri": {
    "chart": {
     "Aug 2020": "2",
@@ -440,6 +657,28 @@
     "3107ffce871ac4ec",
     "aaac8b4cabbd50bf",
     "ad340cbcfd08eb3b"
+   ]
+  },
+  "prophet-corporation-dba-gopher-spor": {
+   "chart": {
+    "Aug 2026": "1",
+    "Dec 2025": "1",
+    "Dec 2026": "109",
+    "Feb 2026": "2",
+    "Jan 2026": "1",
+    "Jun 2026": "1",
+    "Nov 2026": "1",
+    "Oct 2026": "1",
+    "Sep 2026": "1"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "26e76a5fc4a2a940",
+    "5f183699901bcc28",
+    "6e25dfb49d2c1ba6",
+    "7114c762e2633a29",
+    "8d1c8e8fd7c8a96f"
    ]
   },
   "rainbow-hardware-co-ltd": {
@@ -470,6 +709,58 @@
     "6f6a9ad2f4aeba8d",
     "7681fb7e3f291da8",
     "c6f7edeeefd676a7"
+   ]
+  },
+  "school-specialty-llc": {
+   "chart": {
+    "Apr 2026": "54",
+    "Aug 2026": "18",
+    "Dec 2025": "1",
+    "Dec 2026": "3",
+    "Feb 2026": "33",
+    "Jan 2026": "12",
+    "Jul 2026": "14",
+    "Jun 2026": "33",
+    "Mar 2026": "37",
+    "May 2026": "43",
+    "Nov 2026": "14",
+    "Oct 2026": "17",
+    "Sep 2026": "14"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "52dffd654b1e387e",
+    "843f8d3caaf198bd",
+    "ca7a53bbbb5b458b",
+    "cffa9624fb00532f",
+    "fa9396b42e0c9b10"
+   ]
+  },
+  "seven-seas-freight-sdn-bhd": {
+   "chart": {
+    "Apr 2026": "71",
+    "Aug 2026": "26",
+    "Dec 2025": "34",
+    "Dec 2026": "3",
+    "Feb 2026": "42",
+    "Jan 2026": "69",
+    "Jul 2026": "24",
+    "Jun 2026": "34",
+    "Mar 2026": "48",
+    "May 2026": "43",
+    "Nov 2026": "26",
+    "Oct 2026": "59",
+    "Sep 2026": "47"
+   },
+   "init": true,
+   "last_month": "Dec 2026",
+   "seen": [
+    "3a5ab2098ba23d6e",
+    "48c436a94e4fadc5",
+    "8af1962ed9a2ad00",
+    "da102b48d3c23ed2",
+    "e0cf0d09ec971b29"
    ]
   },
   "seven-shield-ltd": {
@@ -542,6 +833,31 @@
     "f8558a959da51528"
    ]
   },
+  "solitaire-logistic-pvt-ltd": {
+   "chart": {
+    "Apr 2026": "5",
+    "Aug 2026": "5",
+    "Dec 2025": "31",
+    "Feb 2026": "5",
+    "Jan 2026": "8",
+    "Jul 2026": "1",
+    "Jun 2026": "4",
+    "Mar 2026": "1",
+    "May 2026": "9",
+    "Nov 2026": "7",
+    "Oct 2026": "6",
+    "Sep 2026": "5"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "2a0ec7aa10a1f142",
+    "47f202cabce76d18",
+    "9a66eee2d384d871",
+    "d4d3776117030663",
+    "ef398d60bb24709f"
+   ]
+  },
   "sporting-syndicate-international": {
    "chart": {
     "Apr 2022": "1",
@@ -572,7 +888,57 @@
     "bd7d15591534226b",
     "efcdc1502e063a6c"
    ]
+  },
+  "sporting-syndicate-international-pv": {
+   "chart": {
+    "Feb 2026": "1",
+    "Jun 2026": "1",
+    "Sep 2026": "2"
+   },
+   "init": true,
+   "last_month": "Sep 2026",
+   "seen": [
+    "08b777c811dec883",
+    "cd95ae3c12cb15d7",
+    "f25cb35088e6c239",
+    "fb467e30f9eae6a2"
+   ]
+  },
+  "sporting-syndicate-intl-pvt-ltd": {
+   "chart": {
+    "Aug 2025": "1",
+    "Dec 2023": "3",
+    "Dec 2024": "2",
+    "Feb 2023": "1",
+    "Jul 2025": "2",
+    "Jun 2024": "2",
+    "Mar 2025": "1",
+    "Mar 2026": "2",
+    "May 2023": "1",
+    "May 2025": "1",
+    "Nov 2025": "1",
+    "Oct 2024": "1"
+   },
+   "init": true,
+   "last_month": "Mar 2026",
+   "seen": [
+    "1929f6ce93d405a6",
+    "745ab444e5eb1cbf",
+    "b6304f2f7ed7f53c",
+    "f6589de20fa12b7b",
+    "ffb11a8002908554"
+   ]
+  },
+  "taiwan-butyl-co-ltd": {
+   "chart": {
+    "Jul 2017": "1"
+   },
+   "init": true,
+   "last_month": "Jul 2017",
+   "seen": [
+    "445ddac894ce1e98"
+   ]
   }
  },
- "last_ok": "2026-12-08T22:24:37Z"
+ "last_ok": "2026-12-09T07:36:42Z"
 }

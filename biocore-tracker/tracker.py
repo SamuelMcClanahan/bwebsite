@@ -685,6 +685,8 @@ def h_importkey(src: dict, run: Run) -> None:
     n_new = n_err = 0
     DATA.mkdir(exist_ok=True)
     for c in src["companies"]:
+        if isinstance(c, str):              # a bare page name in sources.json
+            c = {"slug": c}
         slug, role = c["slug"], c.get("role", "supplier")
         url = f"https://importkey.com/i/{slug}"
         r = fetch(url)

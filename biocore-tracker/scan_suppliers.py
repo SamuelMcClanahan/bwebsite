@@ -49,7 +49,8 @@ def slug_variants(name: str, given: str = "") -> list[str]:
 
 def scan_one(c: dict, prof: dict, ts: str) -> dict:
     res = {"name": c["name"], "role": c.get("role", ""), "country": c.get("country", ""),
-           "products": c.get("products", ""), "scanned": ts, "found": False}
+           "products": c.get("products", ""), "scanned": ts, "found": False,
+           "given_slug": c.get("importkey_slug", "")}
     for slug in slug_variants(c["name"], c.get("importkey_slug", "")):
         r = tracker.fetch(f"https://importkey.com/i/{slug}")
         if r.blocked:
@@ -61,6 +62,9 @@ def scan_one(c: dict, prof: dict, ts: str) -> dict:
         if not rows and not chart:
             continue
         res.update({"found": True, "slug": slug, "url": f"https://importkey.com/i/{slug}", "chart": chart})
+        # the page header gives the carton count of the newest shipment ("Latest Cargo N CTN")
+        m = re.search(r'Latest Cargo</div>\s*<div class="value">\s*([\d,]+)\s*CTN', r.text)
+        res["latest_cartons"] = int(m.group(1).replace(",", "")) if m else None
         season = sum(int(chart.get(m, 0) or 0) for m in SEASON)
         prev = sum(int(chart.get(m, 0) or 0) for m in PREV)
         all2026 = {m: v for m, v in chart.items() if m.endswith("2026")}
@@ -84,6 +88,8 @@ def scan_one(c: dict, prof: dict, ts: str) -> dict:
             sig += 10
         sig += min(30, hidden * 15)
         sig += best // 2
+        if hidden and (res["latest_cartons"] or 0) >= 600:
+            sig += 15                           # a large newest lot and a hidden buyer in the season
         if c.get("role") in ("us_importer", "forwarder", "distributor") and season > 50:
             sig = min(sig, best // 2 + 10)      # a large importer always has activity
         res["signal"] = min(100, sig)
@@ -116,7 +122,9 @@ def main() -> int:
     results = []
     for i, c in enumerate(companies):
         prev = old.get(c["name"])
-        if prev and not a.all and prev.get("scanned", "") > cutoff:
+        renamed = (prev and not prev.get("found") and c.get("importkey_slug")
+                   and prev.get("given_slug", "") != c["importkey_slug"])   # a corrected page name
+        if prev and not a.all and not renamed and prev.get("scanned", "") > cutoff:
             results.append(prev)
             continue
         res = scan_one(c, prof, ts)
@@ -147,13 +155,14 @@ def main() -> int:
          f"Companies in the list: {len(results)}. Companies with a public import-record page: {len(found)}.", "",
          "**Signal** is high when a company has shipments to the US in Aug 2026 to Jan 2027 that it did not "
          "have one year before, when the buyer is hidden, or when a record agrees with AndyMark's pattern.", "",
-         "| Signal | Company | Role | Aug-Jan 2026/27 | Aug-Jan 2025/26 | Hidden buyers | Best record score | Months of 2026 |",
-         "|---|---|---|---|---|---|---|---|"]
+         "| Signal | Company | Role | Aug-Jan 2026/27 | Aug-Jan 2025/26 | Hidden buyers | Best record score | Cartons of the newest lot | Months of 2026 |",
+         "|---|---|---|---|---|---|---|---|---|"]
     for r in found:
         months = ", ".join(f"{m.split()[0]}:{v}" for m, v in sorted(
             r.get("months_2026", {}).items(), key=lambda kv: dt.datetime.strptime(kv[0], "%b %Y")))
         L.append(f"| {r.get('signal', 0)} | [{r['name'][:44]}]({r['url']}) | {r.get('role', '')} | {r.get('season_2026', 0)} | "
-                 f"{r.get('season_2025', 0)} | {r.get('hidden_buyers', 0)} | {r.get('best_score', 0)} | {months} |")
+                 f"{r.get('season_2025', 0)} | {r.get('hidden_buyers', 0)} | {r.get('best_score', 0)} | "
+                 f"{r.get('latest_cartons') or ''} | {months} |")
     L += ["", "## Newest records of the 25 companies with the highest signal", ""]
     for r in found[:25]:
         L.append(f"### {r['name']} (signal {r.get('signal', 0)})")
@@ -164,7 +173,10 @@ def main() -> int:
                      f"{rec['origin_port'][:20]} > {rec['us_port'][:20]} | {rec['bol']} | score {sc['combined']}")
         L.append("")
     missing = [r["name"] for r in results if not r.get("found")]
-    L += ["## Companies with no public import-record page", "", ", ".join(missing) or "None."]
+    L += ["## Companies with no public import-record page", "",
+          "No page was found under the names that the scan tried. This does not prove that the company has "
+          "no US shipments: the name in the customs data can be different.", "",
+          ", ".join(missing) or "None."]
     OUT_MD.write_text("\n".join(L) + "\n")
     correlate.write_report()
     print(f"\nReport: {OUT_MD}")
