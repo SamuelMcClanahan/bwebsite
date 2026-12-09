@@ -134,6 +134,10 @@ def main() -> int:
         if res.get("error"):
             print("stopped:", res["error"])
             break
+        if (i + 1) % 20 == 0:       # save the progress, so that a stop does not lose the work
+            part = {r["name"] for r in results}
+            OUT_JSON.write_text(json.dumps(results + [old[n] for n in old if n not in part],
+                                           indent=1, ensure_ascii=False))
     done = {r["name"] for r in results}
     results += [old[n] for n in old if n not in done]
     OUT_JSON.write_text(json.dumps(results, indent=1, ensure_ascii=False))
