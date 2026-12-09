@@ -80912,8 +80912,9 @@
   "role": "maker",
   "country": "Cambodia, Phnom Penh",
   "products": "sporting goods; shipper to Franklin Sports",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "fairdon-cambodia-limited",
   "url": "https://importkey.com/i/fairdon-cambodia-limited",
   "chart": {
@@ -80993,6 +80994,7 @@
    "Dec 2024": "1",
    "Jan 2025": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -81010,7 +81012,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fairdon-cambodia-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 17,
@@ -81040,7 +81042,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fairdon-cambodia-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 16,
@@ -81070,7 +81072,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fairdon-cambodia-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81100,7 +81102,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fairdon-cambodia-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 18,
@@ -81129,7 +81131,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fairdon-cambodia-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 17,
@@ -81156,16 +81158,18 @@
   "role": "maker",
   "country": "Cambodia, Phnom Penh",
   "products": "footballs and sports balls (small, about 40 staff)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "PT GLOBAL WAY INDONESIA",
   "role": "maker",
   "country": "Indonesia, Madiun (East Java)",
   "products": "thermo-bonded footballs (adidas Al Rihla), soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "pt-global-way-indonesia",
   "slug": "pt-global-way-indonesia",
   "url": "https://importkey.com/i/pt-global-way-indonesia",
   "chart": {
@@ -81183,6 +81187,7 @@
    "Oct 2026": "8",
    "Nov 2026": "5"
   },
+  "latest_cartons": 1167,
   "season_2026": 18,
   "season_2025": 48,
   "months_2026": {
@@ -81212,7 +81217,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pt-global-way-indonesia",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81245,7 +81250,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pt-global-way-indonesia",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81277,7 +81282,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pt-global-way-indonesia",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81310,7 +81315,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pt-global-way-indonesia",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81343,7 +81348,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pt-global-way-indonesia",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81373,30 +81378,34 @@
   "role": "maker",
   "country": "Indonesia",
   "products": "match and PVC footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "RUBASIA RUBBERTECH INDUSTRIES SDN BHD",
   "role": "maker",
   "country": "Malaysia",
   "products": "natural rubber balls (toy and industrial)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "CEYTRA PVT LTD",
   "role": "maker",
   "country": "Sri Lanka",
   "products": "moulded and extruded rubber products (balls not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "ceytra-pvt-ltd",
   "url": "https://importkey.com/i/ceytra-pvt-ltd",
   "chart": {
    "Jul 2026": "1",
    "Aug 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -81417,7 +81426,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ceytra-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81448,7 +81457,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ceytra-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81475,14 +81484,16 @@
   "role": "maker",
   "country": "Sri Lanka",
   "products": "baseballs, sports balls (EDB registered exporter)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "skyline-baseball-pvt-ltd",
   "url": "https://importkey.com/i/skyline-baseball-pvt-ltd",
   "chart": {
    "May 2026": "2",
    "Jun 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -81503,7 +81514,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/skyline-baseball-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81533,7 +81544,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/skyline-baseball-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81563,7 +81574,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/skyline-baseball-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81593,7 +81604,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/skyline-baseball-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81623,7 +81634,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/skyline-baseball-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81650,21 +81661,24 @@
   "role": "maker",
   "country": "China, Dingyuan, Anhui",
   "products": "rubber balls incl. American football and rugby",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "JINXIAN ANT SPORTING PRODUCTS CO LTD",
   "role": "maker",
   "country": "China, Jinxian, Jiangxi",
   "products": "machine-stitched and synthetic leather American footballs, rugby",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "jinxian-ant-sporting-products",
   "url": "https://importkey.com/i/jinxian-ant-sporting-products",
   "chart": {
    "Mar 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -81682,7 +81696,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jinxian-ant-sporting-products",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81709,8 +81723,9 @@
   "role": "maker",
   "country": "China, Jiangyin, Jiangsu",
   "products": "American football (glow in dark), sports balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "jiangyin-mingde-sports-goods-co-ltd",
   "url": "https://importkey.com/i/jiangyin-mingde-sports-goods-co-ltd",
   "chart": {
@@ -81741,6 +81756,7 @@
    "Jul 2024": "2",
    "Sep 2024": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -81758,7 +81774,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jiangyin-mingde-sports-goods-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81790,7 +81806,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jiangyin-mingde-sports-goods-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81822,7 +81838,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jiangyin-mingde-sports-goods-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81853,7 +81869,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jiangyin-mingde-sports-goods-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81886,7 +81902,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jiangyin-mingde-sports-goods-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -81914,8 +81930,9 @@
   "role": "maker",
   "country": "China, Dongguan, Guangdong",
   "products": "American footballs, soccer balls, volleyballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "JIANGYIN HONGJIAN STATIONERY AND SPORTS GOODS CO LTD",
@@ -82008,16 +82025,18 @@
   "role": "maker",
   "country": "China, Jiangxi",
   "products": "rugby balls, American football, soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "YIWU SHUANGSHI SPORTING GOODS CO LTD",
   "role": "maker",
   "country": "China, Yiwu, Zhejiang",
   "products": "rugby balls, American footballs, soccer, volleyball",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "yiwu-shuangshi-sporting-goods-co-l",
   "url": "https://importkey.com/i/yiwu-shuangshi-sporting-goods-co-l",
   "chart": {
@@ -82035,6 +82054,7 @@
    "Sep 2024": "1",
    "Apr 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -82054,7 +82074,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/yiwu-shuangshi-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82084,7 +82104,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/yiwu-shuangshi-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82114,7 +82134,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/yiwu-shuangshi-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82145,7 +82165,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/yiwu-shuangshi-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82175,7 +82195,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/yiwu-shuangshi-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82203,8 +82223,9 @@
   "role": "maker",
   "country": "China, Ningbo, Zhejiang",
   "products": "footballs, soccer, basketball, volleyball",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "ningbo-victeam-sporting-goods-co-l",
   "url": "https://importkey.com/i/ningbo-victeam-sporting-goods-co-l",
   "chart": {
@@ -82217,6 +82238,7 @@
    "Jun 2026": "5",
    "Aug 2026": "2"
   },
+  "latest_cartons": 219,
   "season_2026": 2,
   "season_2025": 57,
   "months_2026": {
@@ -82239,7 +82261,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ningbo-victeam-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82271,7 +82293,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ningbo-victeam-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82303,7 +82325,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ningbo-victeam-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82333,7 +82355,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ningbo-victeam-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82363,7 +82385,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ningbo-victeam-sporting-goods-co-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82390,54 +82412,61 @@
   "role": "maker",
   "country": "China, Henan",
   "products": "rugby balls, sports balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "YIWU WEIBU SPORTS GOODS FACTORY",
   "role": "maker",
   "country": "China, Yiwu, Zhejiang",
   "products": "PVC machine-sewn football, rugby, playground balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "YIWU MIK SPORTS PRODUCTS FACTORY",
   "role": "maker",
   "country": "China, Yiwu, Zhejiang",
   "products": "machine-sewn PVC balls incl. rugby",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "XINCHANG SHAXI TOWN AOLISHI BALL MANUFACTORY",
   "role": "maker",
   "country": "China, Xinchang, Shaoxing, Zhejiang",
   "products": "machine-sewn footballs, rugby balls, beach balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "YIWU JITE SPORTS PRODUCTS CO LTD",
   "role": "maker",
   "country": "China, Yiwu, Zhejiang",
   "products": "PVC/PU/TPU high-foam footballs, rugby",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "ELITE INTERNATIONAL LTD",
   "role": "trading_company",
   "country": "China, Jiangsu",
   "products": "footballs, American footballs, basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "elite-international-ltd",
   "slug": "elite-international-ltd",
   "url": "https://importkey.com/i/elite-international-ltd",
   "chart": {
    "Apr 2026": "1",
    "Aug 2026": "1"
   },
+  "latest_cartons": 202,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -82458,7 +82487,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/elite-international-ltd",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82490,7 +82519,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/elite-international-ltd",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82518,13 +82547,15 @@
   "role": "trading_company",
   "country": "China, Wuxi, Jiangsu",
   "products": "American football, rugby, soccer, LED balls, bladders",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "wuxi-threeding-international",
   "url": "https://importkey.com/i/wuxi-threeding-international",
   "chart": {
    "May 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -82544,7 +82575,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/wuxi-threeding-international",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82572,29 +82603,33 @@
   "role": "maker",
   "country": "China, Nanjing, Jiangsu",
   "products": "soccer, American football, rugby, playground balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "TELAMON SPORTS GOODS SHANGHAI CO LTD",
   "role": "maker",
   "country": "China, Shanghai",
   "products": "sports goods incl. rugby balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SHANGHAI HONGBIN INTERNATIONAL CO LTD",
   "role": "trading_company",
   "country": "China, Shanghai",
   "products": "PU foam stress balls and shapes",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "shanghai-hongbin-international-co-l",
   "url": "https://importkey.com/i/shanghai-hongbin-international-co-l",
   "chart": {
    "Dec 2024": "6"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -82612,7 +82647,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/shanghai-hongbin-international-co-l",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82640,16 +82675,18 @@
   "role": "trading_company",
   "country": "China, Zhejiang",
   "products": "PU toys, inflatable beach balls, promo gifts",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "IPETOY PET PRODUCT MANUFACTURE CO LTD",
   "role": "maker",
   "country": "China, Guangdong",
   "products": "natural rubber, PVC, TPR, latex pet toys",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "ipetoy-pet-product-manufacture",
   "url": "https://importkey.com/i/ipetoy-pet-product-manufacture",
   "chart": {
@@ -82667,6 +82704,7 @@
    "Mar 2024": "1",
    "Jun 2024": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -82684,7 +82722,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ipetoy-pet-product-manufacture",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82715,7 +82753,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ipetoy-pet-product-manufacture",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82746,7 +82784,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ipetoy-pet-product-manufacture",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82776,7 +82814,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ipetoy-pet-product-manufacture",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82806,7 +82844,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ipetoy-pet-product-manufacture",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -82833,8 +82871,9 @@
   "role": "maker",
   "country": "China, Dongguan, Guangdong",
   "products": "PU self-skin and slow rebound foam, PU rugby stress balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "FUZHOU DACHION IMPORT AND EXPORT CO LTD",
@@ -83022,13 +83061,15 @@
   "role": "maker",
   "country": "China, Quanzhou, Fujian",
   "products": "promo gifts, toys, PU stress items",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "quanzhou-lucky-star-light-industria",
   "url": "https://importkey.com/i/quanzhou-lucky-star-light-industria",
   "chart": {
    "Jan 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {
@@ -83048,7 +83089,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/quanzhou-lucky-star-light-industria",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83074,8 +83115,9 @@
   "role": "maker",
   "country": "China, Ningbo, Zhejiang",
   "products": "kids sports toys, beach balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "pin-international-ningbo-ltd",
   "slug": "pin-international-ningbo-ltd",
   "url": "https://importkey.com/i/pin-international-ningbo-ltd",
   "chart": {
@@ -83091,6 +83133,7 @@
    "Oct 2026": "3",
    "Nov 2026": "1"
   },
+  "latest_cartons": 1408,
   "season_2026": 10,
   "season_2025": 2,
   "months_2026": {
@@ -83119,7 +83162,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pin-international-ningbo-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83149,7 +83192,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pin-international-ningbo-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83180,7 +83223,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pin-international-ningbo-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83210,7 +83253,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pin-international-ningbo-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83240,7 +83283,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pin-international-ningbo-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83268,16 +83311,18 @@
   "role": "maker",
   "country": "China, Huizhou, Guangdong",
   "products": "PVC inflatable products, floats",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "DONGGUAN YUANFENG HARDWARE PLASTIC PRODUCTS CO LTD",
   "role": "maker",
   "country": "China, Dongguan, Guangdong",
   "products": "EVA foam balls, EVA toys",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "dongguan-yuanfeng-hardware-plastic",
   "url": "https://importkey.com/i/dongguan-yuanfeng-hardware-plastic",
   "chart": {
@@ -83301,6 +83346,7 @@
    "Aug 2025": "1",
    "Mar 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {
@@ -83320,7 +83366,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-yuanfeng-hardware-plastic",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83350,7 +83396,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-yuanfeng-hardware-plastic",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83380,7 +83426,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-yuanfeng-hardware-plastic",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83410,7 +83456,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-yuanfeng-hardware-plastic",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83440,7 +83486,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-yuanfeng-hardware-plastic",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83467,8 +83513,9 @@
   "role": "maker",
   "country": "China, Dongguan, Guangdong",
   "products": "EVA foam products and toys",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "dongguan-xinjifu-plastic-products",
   "url": "https://importkey.com/i/dongguan-xinjifu-plastic-products",
   "chart": {
@@ -83476,6 +83523,7 @@
    "May 2025": "1",
    "Nov 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {},
@@ -83493,7 +83541,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-xinjifu-plastic-products",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83524,7 +83572,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-xinjifu-plastic-products",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83555,7 +83603,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-xinjifu-plastic-products",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83583,21 +83631,24 @@
   "role": "maker",
   "country": "China, Dongguan, Guangdong",
   "products": "EVA foam sports products, custom shapes",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "DONGGUAN GUANGFA RUBBER PRODUCTS CO LTD",
   "role": "maker",
   "country": "China, Dongguan, Guangdong",
   "products": "NBR and EVA foam products and toys",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "dongguan-guangfa-rubber-products-co",
   "slug": "dongguan-guangfa-rubber-products-co",
   "url": "https://importkey.com/i/dongguan-guangfa-rubber-products-co",
   "chart": {
    "Nov 2026": "1"
   },
+  "latest_cartons": 16,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -83617,7 +83668,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dongguan-guangfa-rubber-products-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 11,
@@ -83645,16 +83696,18 @@
   "role": "maker",
   "country": "China, Jinhua, Zhejiang",
   "products": "squeeze toys, stress balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "JINHUA JINFENG TOYS CO LTD",
   "role": "maker",
   "country": "China, Jinhua, Zhejiang",
   "products": "TPR puffer balls, squeeze toys (ships to Schylling)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "jinhua-jinfeng-toys-co-ltd",
   "slug": "jinhua-jinfeng-toys-co-ltd",
   "url": "https://importkey.com/i/jinhua-jinfeng-toys-co-ltd",
   "chart": {
@@ -83671,6 +83724,7 @@
    "Oct 2026": "83",
    "Nov 2026": "98"
   },
+  "latest_cartons": 1549,
   "season_2026": 257,
   "season_2025": 18,
   "months_2026": {
@@ -83700,7 +83754,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jinhua-jinfeng-toys-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83732,7 +83786,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jinhua-jinfeng-toys-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83764,7 +83818,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jinhua-jinfeng-toys-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83796,7 +83850,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jinhua-jinfeng-toys-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83828,7 +83882,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jinhua-jinfeng-toys-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83857,22 +83911,25 @@
   "role": "maker",
   "country": "China, Yiwu, Zhejiang",
   "products": "TPR squeeze toys, soft toys",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "NINGBO HONGMENG INDUSTRY AND TRADE CO LTD",
   "role": "trading_company",
   "country": "China, Ningbo, Zhejiang",
   "products": "TPR squeeze balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "ningbo-hongmeng-industry-and-trade",
   "url": "https://importkey.com/i/ningbo-hongmeng-industry-and-trade",
   "chart": {
    "Feb 2025": "2",
    "Mar 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -83890,7 +83947,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ningbo-hongmeng-industry-and-trade",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83921,7 +83978,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ningbo-hongmeng-industry-and-trade",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -83952,7 +84009,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ningbo-hongmeng-industry-and-trade",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,

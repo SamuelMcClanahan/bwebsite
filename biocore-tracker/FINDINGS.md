@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 37 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.37). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 37 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.38). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1681,7 +1681,7 @@ What this means: more possible makers are outside the list than I said. This rai
 
 **Lane 1: Taiwan.** 15 sources or searches that rounds 23 and 26 did not use (taiwantrade search results, allproducts.com, a 2016 test report of the Taiwan standards office, the CENS sports ball article, manufacturers.com.tw, the yellow pages iyp.com.tw, ExportHub search results, the Taiwan stand list of the Nuremberg toy fair). 10 new relevant names: Maxocean Corporation (butyl ball bladders), Kuan Show International (toy balls, sewn soccer ball), Pro-Megasport International (Taichung; handballs, playground balls), Nice-Ring Trading (Kaohsiung; squeeze balls), Perco, Chang Hong Worldwide, Taiwan Sunbanker, Pinbua, Sun Peter, Kingstar K.Y. Industries (country not confirmed for the last two). No new name makes custom PU foam shapes or oval balls. The gaps are small trading companies and small makers for the home market with Chinese names only (5 in the 2016 test report). The site taiwantrade.com needs a browser program; the lane used search results only. Its public sitemap lists 2,886 supplier pages.
 
-**Lane 2: China, directories that are independent of made-in-china.com.** Bossgoo (87 list pages), TradeKey (68), en.yiwugo.com (44; the Yiwu market, which lists booth names, thus not a fair test: 6 of 251 in the list). 256 new relevant names (102 makers, 154 traders); 284 more names were not relevant (pet toys, magnets, clothing, gym balls) and are not in the list. New sellers of rugby or American football shapes: Jiangxi Feima Sports Goods, Xiamen Gala Sporting Goods, Hightop Synthetic Leather, Shanghai Gravim Industrial, Shanghai Yunhua Industry, Yiwu Zhenghe Sports, Dongguan Li Ming, Huahui Sports Product (possibly a listed company), Ningbo Trendfrom, Ningbo Fengya, Spot25. The Bossgoo lists for rugby ball, american football and foam football are not read to the end (8 pages each). Refused or not usable: exporthub.com, diytrade.com, en.china.cn, alibaba showroom pages, ecplaza.net, ecvv.com, toocle.com, hisupplier.com. No public exhibitor list of the Canton Fair, the Nuremberg toy fair, Toy Fair New York, FSB or PPAI was found.
+**Lane 2: China, directories that are independent of made-in-china.com.** Bossgoo (87 list pages), TradeKey (68), en.yiwugo.com (44; the Yiwu market, which lists booth names, thus not a fair test: 6 of 251 in the list). 256 new relevant names (102 makers, 154 traders); 284 more names were not relevant (pet toys, magnets, clothing, gym balls) and are not in the list. New sellers of rugby or American football shapes: Jiangxi Feima Sports Goods, Xiamen Gala Sporting Goods, Hightop Synthetic Leather, Shanghai Gravim Industrial, Shanghai Yunhua Industry, Yiwu Zhenghe Sports, Dongguan Li Ming, Huahui Sports Product (possibly a listed company), Ningbo Trendfrom, Ningbo Fengya, Spot25. The Bossgoo lists for rugby ball, american football and foam football are not read to the end (8 pages each). Refused or not usable: exporthub.com, diytrade.com, en.china.cn, alibaba showroom pages, ecplaza.net, ecvv.com, toocle.com, hisupplier.com. No public exhibitor list of the Canton Fair, the Nuremberg toy fair, Toy Fair New York, FSB or PPAI was found. (Corrected in round 36, section 0.38: the Nuremberg list is public; the others refuse this project's agent.)
 
 **Lane 3: India and Pakistan.** The member list of the Sports Goods Export Promotion Council (sportsgoodsindia.org) was read with a browser program: 405 members. 66 sell balls or bladders; 43 were in the list (65%). Jalandhar: 46 ball sellers, 29 in the list. Meerut: 16, 12 in the list.
 
@@ -2099,6 +2099,90 @@ The saved data has no Macro Giant row and no row with AndyMark's name after 2026
 
 **What the tracker watches next:** a new ship-date sentence on the page; a real weight or count in the product data; a new row from the maker's forwarder to ASF Global; the goods text of the 6 hidden ASF rows; the Census file (2027-01-07); the box size post (approximately 2027-01-06).
 
+### 0.38 Round 36: Taiwan sources in Chinese and trade fair exhibitor lists (2026-12-09)
+
+Question: round 34 said that the rest of the field is (a) Taiwan firms that have only a Chinese name or no export listing and (b) China firms on sources that refuse this project. Round 36 tested two source types that no round read in full. 2 search lanes, 2 skeptics, 1 judge. Full result: scratchpad file `round36_result.json` (not in the repository).
+
+**Result: no sign of AndyMark, FIRST, a robot competition, or a custom oval or seed-shape ball for a US buyer** (CONFIRMED for the material that was read). The estimates do not change (56% and approximately 32%, GUESS).
+
+**What was read**
+
+| Lane | Source | Volume | Relevant companies met | In the list | New |
+|---|---|---|---|---|---|
+| Taiwan | iyp.com.tw (yellow pages in Chinese), 8 categories, 181 new list pages; with round 32: approximately 1,390 firms | 5 categories to the last page; 3 categories stopped at page 40 | 13 that are independent of the list (judge's strict count) | 8 (62%; interval 36 to 82%) | 5 |
+| Taiwan | web66.com.tw, rubber products list, 9 pages | 116 rows; timeout on page 10, stopped | 0 | | |
+| Taiwan | 1111.com.tw, 1 industry page | approximately 100 names, no product data | 0 | | |
+| Taiwan | Member lists of the toy, rubber, plastics and synthetic leather associations | no public list found | | | |
+| Taiwan | 35 search queries in Chinese and English | | 12 | 10 | 2 (weak) |
+| Fairs | Spielwarenmesse Nuremberg, 2027 edition (list as of 2026-12-09): China 426, Hong Kong 166, India 50, Thailand 9, Pakistan 3, Vietnam 2 | 656 entries | 27 | 20 (74%; interval 55 to 87%) | 7 |
+| Fairs | Mega Show Hong Kong 2026, category and keyword views, 29 detail pages | 64 names | 11 | 2 or 3 (18 to 27%) | 8 or 9 |
+| Fairs | Canton Fair, FSB Cologne, Toy Fair New York, PPAI, SuperZoo, Global Pet Expo, China Sport Show, ASD | not read: robots.txt disallows Anthropic agents (Canton Fair, FSB, the mapyourshow.com hosts), HTTP 500 on robots.txt (China Sport Show), HTTP 403 (ASD) | | | |
+
+Limits of these tests:
+
+- 230 of the 426 China entries and 78 of the 166 Hong Kong entries of the Nuremberg list have no product text. Their relevance could not be judged.
+- Sellers of rugby or American football shapes: 1 met (Mittal Sports, Jaipur, India; new). No China or Hong Kong entry with text names these shapes ($n = 0$). Thus round 36 gives no test of the China oval-shape coverage.
+- The Mega Show read was a filtered read, not the full list.
+
+**New names:** 37 rows after removal of duplicates. The judge classed 22 as relevant (17 makers, 5 traders) and 15 as not relevant (general rubber part shops, foam sheet sellers, a leather material seller, toy firms that show no products). The 22 relevant names are in `suppliers.json` (`"added": "round 36"`), which now holds 6,813 companies. The 7 Taiwan names have an English name that is a guess (from the web domain or the sound of the Chinese name); thus they have no record page name.
+
+Most relevant new names:
+
+- Mittal Sports (Jaipur; maker since 1925; rugby balls, roto-moulded balls, PU soft balls).
+- Yuh Tzer 育澤 (Changhua; moulded PU foam with self-skin, the same process family as the 2026 piece; main products are seats and car parts).
+- Minfone 名風 (Taichung; self-skin PU moulding, parts for sports equipment). It is possibly the same firm as the listed MING FENG PLASTIC CO LTD. This is not resolved.
+- Cheng Jhen 誠振 (Changhua; blow-moulded hollow plastic toys and sports goods).
+- Yiwu Spark (footballs, basketballs, volleyballs), Ningbo Topp Gifts (stress balls; US gift buyers), Flash Sales Products (Hong Kong; promotional goods to customer requirements), JOYTOY Industrial (Taiwan; stress balls), M&P World Polymer (Bangkok; rubber foam toys).
+
+**Field size by capture and recapture (GUESS).** Taiwan broad class, iyp.com.tw against taiwantrade.com: $n_1 = 15$, $n_2 = 218$, $m = 4$, thus $\hat N = \frac{16 \times 219}{5} - 1 \approx 700$ (range approximately 240 to 1,160). This agrees with round 34 (535 to 659). No pair of sources is valid for the China oval shapes in this round.
+
+**Coverage after round 36 (GUESS). These numbers replace the table of section 0.35.**
+
+| Class | Coverage of the list | Range | Before |
+|---|---|---|---|
+| China and Hong Kong sellers of rugby and American football shapes | approximately 50% | 30 to 65% | no change (no new test) |
+| China and Hong Kong, broad class (balls, inflatables, stress toys, pet toys) | approximately 55% | 35 to 75% | not measured (fairs: 16 of 28) |
+| Taiwan, broad class | approximately 55% | 40 to 70% | 60% (45 to 70%) |
+| Taiwan, narrow class (balls, inflatables, foam toys, squeeze and pet toys) | approximately 70% | 55 to 85% | no change |
+
+The weak group is the promotional traders of stress balls and inflatable goods from China and Hong Kong (Mega Show: approximately 25% in the list).
+
+**Corrections of earlier sections**
+
+- Section 0.30 said: "No public exhibitor list of the Canton Fair, the Nuremberg toy fair, Toy Fair New York, FSB or PPAI was found." That is wrong for Nuremberg: its list is public and has a country filter. The lists of Toy Fair New York and PPAI are on mapyourshow.com, and the robots.txt of that host disallows this project's agent. The Canton Fair and FSB disallow it too.
+- Section 0.35 said that the unreached Taiwan field is "Taiwan firms with only a Chinese name and no export listing". Round 36 read approximately 1,390 such firms and found only 5 new relevant ones. Thus most of the unreached Taiwan field is on sources that refuse this project (104.com.tw, findcompany.com.tw, twincn.com, taiwan-yellowpages.com.tw), not on Chinese pages that it can read.
+- The lane report had 3 errors that the skeptic and the judge corrected: "Spielwarenmesse 2026" is the 2027 edition; "1,480 unique listings" is approximately 1,390; the lane's coverage test of 30% used relevance labels that were too wide (the strict count gives 62%).
+
+**Verdict of the judge**
+
+- After rounds 23 to 36, the permitted sources can add approximately 3 to 5% more of the relevant field (range 1 to 10%), and approximately 0% of the China oval-shape field.
+- Approximately 45 to 50% of the China oval-shape field and 30 to 45% of the Taiwan broad class are only on sources that refuse this project.
+- A further name round is not justified. The missing datum is the buyer of the Norfolk lot, not a maker name. 14 name rounds gave 0 signs of a buyer.
+- Round 38 (in work) completes the 3 sources that round 36 did not read to the end, so that the statement "all permitted lists are read to the end" becomes true.
+
+**Rule breaches and grey areas of the lanes (I gave the rules; the breaches are my responsibility):**
+
+| Lane | What occurred | Class |
+|---|---|---|
+| Taiwan | robots.txt was requested on 2 guessed association host names (toy.org.tw, tppia.org.tw; no connection). | Grey area |
+| Taiwan | List pages of iyp.com.tw were opened by the direct address with a page number (the form of the site's own pager links). | Grey area (same as round 34) |
+| Fairs | 3 page loads followed a redirect to a new host before the robots.txt of that host was read. For 2 hosts the file was read after and permits all. For toyassociation.org it was not read (1 page load). | Near breach |
+| Fairs | 5 detail requests had a damaged address (a script error); 2 detail pages were loaded twice. | Small error |
+| Fairs | In the page of the Nuremberg list, the click that opens a menu came 1 to 1.5 seconds before the click that loads data. | Near the 6-second rule |
+
+No lane opened a site of the do-not-try list, logged in, solved a captcha or tried a refused site a second time. New sites on the do-not-try list: 104.com.tw, findcompany.com.tw (HTTP 403 on robots.txt), twincn.com (empty answer), web66.com.tw (timeout), tw.bizin.asia, yes123.com.tw, toy.org.tw, tppia.org.tw, yuhtzer.com.tw (no connection), taiwan-yellowpages.com.tw, cantonfair.org.cn, fsb-cologne.com, all mapyourshow.com hosts (robots.txt disallows Anthropic agents), sportshow.com.cn (HTTP 500), asdonline.com (HTTP 403), toyassociation.org (robots.txt not read), fbfh.trade.gov.tw (the exporter register has a captcha).
+
+**Scan result of the 22 round 36 names (side scan on 2026-12-09, approximately 22:46 to 22:50 UTC, 9 seconds between requests because the main scan ran at the same time):** no row fits a game piece lot. Counts: 22 names, 8 with a public record page, 4 with shipments in the season, 2 with a hidden buyer.
+
+| Row type | What the rows show |
+|---|---|
+| Hidden buyer: Taizhou Linfeng Outdoor Products | 2026-11-09, Long Beach, "PLASTIC TOYS", US code 9503.00.0073 (toys for children of 3 to 12 years), 610 cartons, order number masked. The company makes play tents and ball pools; its buyer in March 2026 was a retail chain (Ross). Not a fit (LIKELY): a retail toy code, West Coast port, no link to AndyMark's forwarders. Estimate that this is the piece: below 1% (GUESS). |
+| Hidden buyer: M&P World Polymer (Bangkok) | "RUBBER FOAM TOYS" to Newark on 2026-07-10 (text names a "roller bar") and 2026-09-20, 225 cartons. The same hidden buyer line exists through all of 2026 (2 to 3 rows in January, February, April, June) and the 2025 season had more rows (4) than the 2026 season (2). A regular trade, not a new lot. Estimate: below 1% (GUESS). |
+| Named buyers | JOYTOY: stress balls to Harry D Koenig (last row 2025-11). Swiftech: bounce houses to Inflatable Impressions. Shanghai Binboo: inflatable toys to Big T Toys and Sports. Yangzhou D King: plush toys. Zhejiang Defeng: inflatable mats. Ningbo Topp Gifts: last row 2022. |
+| No page | Mittal Sports, Yiwu Spark, Flash Sales Products, Shenzhen Jinqi, Jinhua Hongwei, Fungram Balloons, Nanjing Xinzhen, and all 7 Taiwan names (their English names are guesses, so "no page" is weak evidence for them). |
+
+No row is to Norfolk. No row shows AndyMark, FIRST, ASF Global or Solitaire. The scan data of these 22 names goes into `data/supplier_scan.json` with the next full scan.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -2182,7 +2266,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 6,791 companies after round 34 (merged 2026-12-09; 6,731 after round 32; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 34 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 6,813 companies after round 36 (merged 2026-12-09; 6,791 after round 34; 6,731 after round 32; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 34 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
