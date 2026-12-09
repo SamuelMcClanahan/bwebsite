@@ -43,7 +43,8 @@ URL = "https://www.census.gov/trade/downloads/20{yy}/Merch/im_m/IMDB{yy}{mm}.ZIP
 COUNTRY = {"5330": "India", "5830": "Taiwan", "5700": "China", "5350": "Pakistan"}
 DIST = {"01": "Portland ME", "04": "Boston", "10": "New York", "11": "Philadelphia", "13": "Baltimore",
         "14": "Norfolk", "16": "Charleston", "17": "Savannah", "27": "Los Angeles", "39": "Chicago",
-        "41": "Cleveland (with Indianapolis)", "53": "Houston", "35": "Minneapolis", "20": "New Orleans"}
+        "41": "Cleveland (with Indianapolis)", "53": "Houston", "35": "Minneapolis (with Omaha, Des Moines)", "45": "St. Louis (with Kansas City)",
+        "20": "New Orleans (with Memphis)"}
 HS_NAME = {"9506624040": "footballs", "9506624080": "soccer balls", "9506628020": "basketballs",
            "9506628040": "volleyballs", "9506628060": "inflatable balls, other",
            "9506696020": "balls, other (not inflatable)", "9506694000": "hollow balls, not inflatable",
@@ -159,9 +160,15 @@ def flags(rows: list[dict]) -> list[dict]:
         if r["du"] == "14":
             score += 40
             why.append("unlading Norfolk")
-        if r["de"] in ("39", "41", "14"):
+        if r["de"] in ("39", "41"):
+            score += 20
+            why.append("entry " + DIST.get(r["de"], r["de"]) + ": agrees with AndyMark")
+        elif r["de"] in ("14", "16", "17") and r["du"] == "14":
             score += 10
-            why.append("entry " + DIST.get(r["de"], r["de"]))
+            why.append("entry " + DIST.get(r["de"], r["de"]) + ": a buyer at the east coast, against AndyMark")
+        elif r["de"] in ("35", "45") and r["du"] == "14":
+            score += 10
+            why.append("entry " + DIST.get(r["de"], r["de"]) + ": a buyer near Omaha or Kansas City, against AndyMark")
         if r["cards"] <= 2 and r["qty"] >= 8000:
             score += 30
             why.append("1 or 2 entries with 8,000 pieces or more")
@@ -193,6 +200,12 @@ def write_report(rows: list[dict]) -> list[dict]:
             L.append(f"| {r['score']} | {r['ym']} | {r['hs']} {HS_NAME.get(r['hs'], '')} | {DIST.get(r['de'], r['de'])} | {DIST.get(r['du'], r['du'])} | {r['cards']} | {r['qty']:,} | {r['val']:,} | {per(r['val'], r['qty'])} | {r['ves_kg']:,} | {per(r['ves_kg'], r['qty'], 3)} | {r['why']} |")
     else:
         L.append("No line with a score of 50 or more. The Norfolk lot arrived on 2026-11-09. It will be in the file of November or December 2026.")
+    L += ["", "How to read a line here (round 6 judge, 2026-12-09):", "",
+          "- Code 9506624040 (footballs; importers of rugby balls use this code), entry Chicago or Cleveland, unlading Norfolk, 1 or 2 entries, 8,000 to 34,000 pieces: the lot is most likely AndyMark's. No such line from India was at Norfolk from June 2025 to October 2026.",
+          "- The same code with entry Norfolk, Charleston or Savannah: a buyer at the east coast. Against AndyMark.",
+          "- The same code with entry Minneapolis (with Omaha) or St. Louis (with Kansas City): a buyer near Omaha. Against AndyMark.",
+          "- Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately $2.75 for each ball: this is a regular importer (most likely Champro Sports). It is not the lot.",
+          "- Pieces divided by 681 cartons gives the balls in each carton. Value divided by pieces gives the price for each ball."]
     L += ["", "## 2. Control: FUEL lots of AndyMark and FIRST (Taiwan, code 9503, 1 entry)", "",
           "| Month | Code | Entry | Unlading | Entries | Pieces | Value USD | kg by sea |", "|---|---|---|---|---|---|---|---|"]
     for r in rows:

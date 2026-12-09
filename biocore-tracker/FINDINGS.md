@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 5 search rounds with skeptic checks: approximately 57% that this is the BIOCORE piece, and approximately 58% that the container of 2026-11-09 is for AndyMark. My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 6 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece, and approximately 53% that the container of 2026-11-09 is for AndyMark. My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -59,7 +59,7 @@ What the lead says about the piece:
 - Construction: for this maker, a "synthetic rubber" rugby ball has 4 stitched panels. Each panel is a rubber sheet with a pimple grip surface on layers of fabric. Inside is a rubber bladder. It is not a one-piece molded ball. The buyer can select the grip pattern and the colour. (CONFIRMED for the maker's catalog; LIKELY for the piece.)
 - Size: the sample text says "CUSTOMSIED SIZE: 5-". The text is complete: the maker ends each record with "SIZE:5-". A standard size 5 ball is 280 to 300 mm long (approximately 11 to 12 in), 185 to 197 mm wide (approximately 7.5 in), 400 to 450 g. "Customised" means that a property is different from the standard (colour, print, grip, weight or pressure). The production ball can be different from the sample. (LIKELY: size 5 class.)
 - Colour: possibly yellow (logo colour HEX F7E326). (GUESS)
-- Count in the container: 681 cartons. The usual export pack in Jalandhar is 50 balls without air in one carton; 25 to 100 also occur. 681 cartons of 50 balls fill one 40 ft high cube container. Estimate: 17,000 to 34,000 balls. (GUESS)
+- Count in the container: 681 cartons. The usual export pack in Jalandhar is 50 balls without air in one carton; 25 to 100 also occur. 681 cartons of 50 balls fill one 40 ft high cube container. Estimate: 17,000 to 34,000 balls. (GUESS) Corrected in round 6: a rugby lot of a US distributor has approximately 20 balls in each carton (731 cartons, 14,510 balls). New estimate: approximately 13,600 balls.
 - Kit and field count from the prices, if the price for each ball is equal in the two packs ($169 / $70 = 2.41$). Solutions: 5 in the kit and 12 in 1/5 field ($14 each, field 60); or 7 and 17 ($10 each, field 85); or 12 and 29 ($5.83 each, field 145). Approximately 3,700 teams with 5 balls each need 18,500 balls. That agrees with one container of 17,000 to 34,000 balls. (GUESS)
 - Holding limit: 2 or 3. In 2022 robots held 2 balls of 9.5 in. (GUESS)
 - A robot of the 2026 size can hold 3 to 8 balls of this size. Thus "more than 1" is possible. (LIKELY)
@@ -141,6 +141,37 @@ What is still missing, and the source that will give it:
 | Count and value of the Norfolk lot | Census 10-digit file, November 2026 (`census_detail.py`) | 2027-01-07 |
 | Box size and weight of the kit | FIRST blog post "Just a few days until Kickoff" (source `first_kickoff_blog`) | approximately 2027-01-05 |
 | Shape, size, photo, holding limit | AndyMark product page and the game manual | 2027-01-09 |
+
+### 0.4 Results of round 6 (2026-12-09, 5 tests of the buyer of the container, skeptics, 1 final judge)
+
+Question of round 6: is the Norfolk container (681 cartons, arrival 2026-11-09) AndyMark's? Result: no proof and no refutation. The estimate goes from 58% to 53%. The estimate for the piece goes from 57% to 55%. (GUESS for the numbers.)
+
+| Test | Result | Level | Effect |
+|---|---|---|---|
+| Census base rate (10-digit file, June 2025 to October 2026) | No lot with the football code (9506.62.40.40; rugby ball importers use this code) from India was unladen at Norfolk in 17 months. | CONFIRMED | Small plus: the container is not part of a regular flow of a known rugby importer. |
+| Regular importers | The rugby ball lots at Savannah are World Rugby Shop (Alabama): maker Savi International, approximately 730 cartons and 14,500 to 16,900 balls for each lot, own name on the bills. The soccer ball lot at Norfolk with entry at Chicago (September 2026, $2.75 each) is most likely Champro Sports (Illinois): maker Soccer International, own name on the bill. | CONFIRMED (bills), LIKELY (match with Census) | These 2 are not the owner. But 681 cartons is a usual size for a commercial rugby lot: approximately 20 balls in each carton, thus approximately 13,600 balls. My range of 17,000 to 34,000 balls was too high. |
+| Route | Solitaire Logistic is the general agent of ASF Global in India (179 of 195 visible rows go to ASF). 30 Solitaire rows go to Norfolk (yarn, cotton fabric). ASF Global LLC had 13,653 shipments in 12 months. | CONFIRMED | Minus: the route and the port do not point to AndyMark. Earlier rounds gave them too much weight. |
+| House bill test | The data site shows no house bill for the sports lot. But it shows no house bill for the other lots of this route. No control lot is available. | CONFIRMED | Neutral. |
+| Empty container at Omaha | A delivery to Indiana returns the empty container at Indianapolis or Chicago. Carriers move empty containers from Chicago to Omaha for farm exports in the autumn. A buyer near Omaha is also possible. No buyer near Omaha with a link to this maker or to ASF was found. | LIKELY | Small minus (approximately 5 points). |
+| Other buyers | No public record gives a different buyer. Candidates and estimates: unknown ASF client with hidden name 30%; unknown buyer near Omaha, Kansas City or Minneapolis 7%; US Rugby Foundation (a buyer of this maker, school kits, ships through Los Angeles) 4%; FIRST itself 2%; Champro 2%; World Rugby Shop 1%; other rugby importers 1%. | GUESS | AndyMark stays the best single candidate (53%). |
+| Other data sites | Trademo, Flexport Atlas, 52wmb, TradeAtlas and the CMA CGM schedule refuse scripts. No second lot of the maker is on the allowed pages (newest rows 2026-11-22 to 2026-12-04). | CONFIRMED | Neutral. |
+| Time pattern | The first AndyMark sea lot of the 2026 piece arrived 2025-11-24. The Norfolk lot arrived 2026-11-09. The two dates are 6 to 9 weeks before the kickoff of each season. | CONFIRMED | Small plus. |
+
+Corrections after round 6:
+
+- Count in the container: approximately 13,600 balls (range 8,000 to 20,000) is now the best estimate. With approximately 3,700 teams this gives 2 to 5 balls for each team from this container, if the container is the only one. Thus: the kit count is small, or FIRST's kit lot came in a different shipment that is not visible.
+- The port Norfolk is not a sign of a buyer in the Midwest.
+
+The test that can decide before kickoff: the Census 10-digit file for November 2026 (publication 2027-01-07). `census_detail.py` reads it automatically. Reading rule:
+
+| Line in the file (India, unlading Norfolk) | Meaning |
+|---|---|
+| Code 9506.62.40.40, entry Chicago (or Cleveland, which includes Indianapolis), 1 or 2 entries | Most likely AndyMark's lot. The line gives the count and the price for each ball. |
+| Code 9506.62.40.40, entry Norfolk, Charleston or Savannah | A buyer at the east coast. Against AndyMark. |
+| Code 9506.62.40.40, entry Minneapolis (includes Omaha) or St. Louis (includes Kansas City) | A buyer near Omaha. Against AndyMark. |
+| Code 9506.62.40.80 (soccer balls), entry Chicago, $2.75 each | The regular importer. Not the lot. |
+
+The judge of round 6 says that the search in trade data is almost dry. The sources that remain are in the table of section 0.3 ("What is still missing").
 
 ## 1. Facts about the piece
 

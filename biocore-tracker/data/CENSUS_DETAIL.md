@@ -1,12 +1,20 @@
 # Census detail watch (10-digit import file)
 
-Written: 2026-12-09 00:09 UTC. Months in the store: 202506 to 202610.
+Written: 2026-12-09 00:26 UTC. Months in the store: 202506 to 202610.
 
 One line is one 10-digit code, one country, one district of entry and one district of unlading. "Entries" is the number of customs entries in the line.
 
 ## 1. Possible rugby ball lot (India, from October 2026)
 
 No line with a score of 50 or more. The Norfolk lot arrived on 2026-11-09. It will be in the file of November or December 2026.
+
+How to read a line here (round 6 judge, 2026-12-09):
+
+- Code 9506624040 (footballs; importers of rugby balls use this code), entry Chicago or Cleveland, unlading Norfolk, 1 or 2 entries, 8,000 to 34,000 pieces: the lot is most likely AndyMark's. No such line from India was at Norfolk from June 2025 to October 2026.
+- The same code with entry Norfolk, Charleston or Savannah: a buyer at the east coast. Against AndyMark.
+- The same code with entry Minneapolis (with Omaha) or St. Louis (with Kansas City): a buyer near Omaha. Against AndyMark.
+- Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately $2.75 for each ball: this is a regular importer (most likely Champro Sports). It is not the lot.
+- Pieces divided by 681 cartons gives the balls in each carton. Value divided by pieces gives the price for each ball.
 
 ## 2. Control: FUEL lots of AndyMark and FIRST (Taiwan, code 9503, 1 entry)
 
@@ -46,9 +54,9 @@ No line with a score of 50 or more. The Norfolk lot arrived on 2026-11-09. It wi
 | 202609 | 9506624080 soccer balls | Norfolk | Norfolk | 1 | 1,142 | 5,927 | 5.19 | 0 | 1,880 |
 | 202609 | 9506624080 soccer balls | Chicago | Norfolk | 4 | 13,200 | 36,300 | 2.75 | 0 | 5,209 |
 | 202609 | 9506624080 soccer balls | Cleveland (with Indianapolis) | Cleveland (with Indianapolis) | 1 | 7,319 | 5,453 | 0.75 | 508 | 0 |
-| 202609 | 9506628060 inflatable balls, other | Minneapolis | Norfolk | 2 | 1,011 | 16,068 | 15.89 | 0 | 1,543 |
+| 202609 | 9506628060 inflatable balls, other | Minneapolis (with Omaha, Des Moines) | Norfolk | 2 | 1,011 | 16,068 | 15.89 | 0 | 1,543 |
 | 202609 | 9506628060 inflatable balls, other | Cleveland (with Indianapolis) | Cleveland (with Indianapolis) | 3 | 1,380 | 21,500 | 15.58 | 880 | 0 |
-| 202609 | 9506696020 balls, other (not inflatable) | Minneapolis | Norfolk | 1 | 282 | 5,216 | 18.50 | 0 | 501 |
+| 202609 | 9506696020 balls, other (not inflatable) | Minneapolis (with Omaha, Des Moines) | Norfolk | 1 | 282 | 5,216 | 18.50 | 0 | 501 |
 | 202609 | 9506696020 balls, other (not inflatable) | Chicago | New York | 1 | 3,040 | 6,056 | 1.99 | 0 | 381 |
 | 202610 | 9506628060 inflatable balls, other | Cleveland (with Indianapolis) | Cleveland (with Indianapolis) | 1 | 700 | 5,866 | 8.38 | 240 | 0 |
 
