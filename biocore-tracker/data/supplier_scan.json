@@ -165330,5 +165330,2745 @@
   "signal": 0,
   "best_score": 0,
   "hidden_buyers": 0
+ },
+ {
+  "name": "DAYANG SPORT INSTRUMENT CO LTD",
+  "role": "maker",
+  "country": "China, Dongguan",
+  "products": "Amer Sports \"Ball Sports\" finished goods (Wilson brand: balls, gloves, bats, bags, rackets). US buyer: WILSON SPORTING GOODS CO (Amer Sports)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "dayang-sport-instrument-co-ltd",
+  "slug": "dayang-sport-instrument-co-ltd",
+  "url": "https://importkey.com/i/dayang-sport-instrument-co-ltd",
+  "chart": {
+   "Dec 2021": "1",
+   "Mar 2022": "1",
+   "Dec 2022": "1",
+   "Feb 2023": "2",
+   "Apr 2023": "1",
+   "May 2023": "1",
+   "Dec 2023": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-12-09",
+     "shipper": "DAYANG SPORT INSTRUMENT CO LTD",
+     "consignee": "DICK MARTIN SPORTS",
+     "description": "SPORTING GOODS - BASEBALLS",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU2725806180",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dayang-sport-instrument-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DICK MARTIN SPORTS)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-12-07",
+     "shipper": "DAYANG SPORT INSTRUMENT CO LTD",
+     "consignee": "DICK MARTIN SPORTS",
+     "description": "SPORTING GOODS - BASEBALLS",
+     "origin_port": "Yantian, China",
+     "us_port": "New York, New York",
+     "hs_code": "",
+     "bol": "OOLU2725806180",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dayang-sport-instrument-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DICK MARTIN SPORTS)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-05-18",
+     "shipper": "DAYANG SPORT INSTRUMENT CO LTD",
+     "consignee": "DICK MARTIN SPORTS INC",
+     "description": "SPORTING GOODS - BASEBALLS - SOFTBALLS",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU8893539590",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dayang-sport-instrument-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DICK MARTIN SPORTS INC)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-04-18",
+     "shipper": "DAYANG SPORT INSTRUMENT CO LTD",
+     "consignee": "DICK MARTIN SPORTS INC",
+     "description": "SPORTING GOODS - BASEBALLS",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU8893220200",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dayang-sport-instrument-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DICK MARTIN SPORTS INC)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-02-04",
+     "shipper": "DAYANG SPORT INSTRUMENT CO LTD",
+     "consignee": "DICK MARTIN SPORTS INC",
+     "description": "SPORTING GOODS - BASEBALLS - SOFTBALLS - FOO TBALLS",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU8892677260",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dayang-sport-instrument-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DICK MARTIN SPORTS INC)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "JIUJIANG NALSON SPORTS CO LTD",
+  "role": "maker",
+  "country": "China, Huai An",
+  "products": "Amer Sports \"Ball Sports\" finished goods (Wilson brand: balls, gloves, bats, bags, rackets). US buyer: WILSON SPORTING GOODS CO (Amer Sports); TARGET CORP (owned brands or importer of record)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "jiujiang-nalson-sports-co-ltd",
+  "slug": "jiujiang-nalson-sports-co-ltd",
+  "url": "https://importkey.com/i/jiujiang-nalson-sports-co-ltd",
+  "chart": {
+   "Feb 2018": "2",
+   "Mar 2018": "2",
+   "Jun 2018": "1",
+   "Jul 2018": "2",
+   "Aug 2018": "1",
+   "Sep 2018": "1",
+   "Oct 2018": "1",
+   "Nov 2019": "4",
+   "May 2023": "1",
+   "Jul 2023": "10",
+   "Jul 2024": "2",
+   "Aug 2025": "1",
+   "Dec 2025": "7"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 8,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-12-14",
+     "shipper": "JIUJIANG NALSON SPORTS CO LTD",
+     "consignee": "JPMORGAN CHASE BANK N A",
+     "description": "AMERICAN FOOTBALL",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6435950550",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jiujiang-nalson-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (JPMORGAN CHASE BANK N A)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-08-30",
+     "shipper": "JIUJIANG NALSON SPORTS CO LTD",
+     "consignee": "MOLTEN U S A INC",
+     "description": "ATHLETIC SPORT BALLS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "ONEYSHAFM8231700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jiujiang-nalson-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MOLTEN U S A INC)",
+      "AM +3: origin port shanghai",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-07-14",
+     "shipper": "JIUJIANG NALSON SPORTS CO LTD",
+     "consignee": "MOLTEN U S A INC",
+     "description": "BASKETBALL",
+     "origin_port": "Shanghai, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "HDMUSHAZ12613000",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jiujiang-nalson-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MOLTEN U S A INC)",
+      "AM +3: origin port shanghai",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-07-27",
+     "shipper": "JIUJIANG NALSON SPORTS CO LTD",
+     "consignee": "LOGO BRANDS INC",
+     "description": "FOOTBALL BASKETBALL",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "CMDUNGP0353570",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jiujiang-nalson-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (LOGO BRANDS INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-07-07",
+     "shipper": "JIUJIANG NALSON SPORTS CO LTD",
+     "consignee": "LOGO BRANDS INC",
+     "description": "FOOTBALL",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "CMDUNGP0315736",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jiujiang-nalson-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (LOGO BRANDS INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "RAOPING STRONG SPORTS COMPANY LIMITED",
+  "role": "maker",
+  "country": "China, Rao ping",
+  "products": "Amer Sports \"Ball Sports\" finished goods (Wilson brand: balls, gloves, bats, bags, rackets). US buyer: WILSON SPORTING GOODS CO (Amer Sports)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "raoping-strong-sports-company-limit",
+  "slug": "raoping-strong-sports-company-limit",
+  "url": "https://importkey.com/i/raoping-strong-sports-company-limit",
+  "chart": {
+   "Feb 2021": "1",
+   "Jul 2022": "1",
+   "Mar 2024": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-04-01",
+     "shipper": "DONGGUAM AOXING A V EQUIPMENT CO",
+     "consignee": "COMPANY",
+     "description": "PROJECTION SCREEN",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MAEU237075332",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/raoping-strong-sports-company-limit",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (COMPANY)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-04-01",
+     "shipper": "FUJIAN NANPING GREEN PINE CHEMICAL",
+     "consignee": "COMPANY",
+     "description": "ISOBORNEOL IMO CLASS:4.1 UN NO.1325",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MAEU235740881",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/raoping-strong-sports-company-limit",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (COMPANY)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-03-24",
+     "shipper": "CHAMPEAU INCORPORATED",
+     "consignee": "RAOPING STRONG SPORTS COMPANY LIMIT",
+     "description": "HARD MAPLE SQUARES",
+     "origin_port": "Gooch Island, BC, Canada",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "COSU6378014310",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/raoping-strong-sports-company-limit",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (RAOPING STRONG SPORTS COMPANY LIMIT)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-07-30",
+     "shipper": "J M CHAMPEAU INCORPORATED",
+     "consignee": "RAOPING STRONG SPORTS COMPANY LIMIT",
+     "description": "HARD MAPLE SQUARES",
+     "origin_port": "Gooch Island, BC, Canada",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "COSU6337090590",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/raoping-strong-sports-company-limit",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (RAOPING STRONG SPORTS COMPANY LIMIT)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-02-18",
+     "shipper": "J M CHAMPEAU INCORPORATED",
+     "consignee": "RAOPING STRONG SPORTS COMPANY LIMIT",
+     "description": "HARD MAPLE",
+     "origin_port": "Gooch Island, BC, Canada",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "COSU6288954890",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/raoping-strong-sports-company-limit",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (RAOPING STRONG SPORTS COMPANY LIMIT)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SPROTT SPORTS CO LTD",
+  "role": "maker",
+  "country": "Cambodia, Sihanoukville",
+  "products": "Amer Sports \"Ball Sports\" finished goods (Wilson brand: balls, gloves, bats, bags, rackets). US buyer: WILSON SPORTING GOODS CO (Amer Sports)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "sprott-sports-co-ltd",
+  "slug": "sprott-sports-co-ltd",
+  "url": "https://importkey.com/i/sprott-sports-co-ltd",
+  "chart": {
+   "Jan 2026": "2",
+   "Feb 2026": "1",
+   "Mar 2026": "3",
+   "May 2026": "1",
+   "Jun 2026": "1",
+   "Aug 2026": "2",
+   "Sep 2026": "1",
+   "Oct 2026": "1",
+   "Nov 2026": "1"
+  },
+  "latest_cartons": 990,
+  "season_2026": 5,
+  "season_2025": 2,
+  "months_2026": {
+   "Jan 2026": "2",
+   "Feb 2026": "1",
+   "Mar 2026": "3",
+   "May 2026": "1",
+   "Jun 2026": "1",
+   "Aug 2026": "2",
+   "Sep 2026": "1",
+   "Oct 2026": "1",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-11",
+     "shipper": "SPROTT SPORTS CO LTD",
+     "consignee": "DICK S SPORTING GOODS INC",
+     "description": "BASEBALLS HTS: 950669",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York, New York",
+     "hs_code": "HTS: 950669",
+     "bol": "ZIMUPKH8308246",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sprott-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 68,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DICK S SPORTING GOODS INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-29",
+     "shipper": "SPROTT SPORTS CO LTD",
+     "consignee": "PRONINE SPORTS LTD",
+     "description": "BASEBALLS AND SOFTBALLS HS CODE : 95066900 . .",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Long Beach, California",
+     "hs_code": "HS CODE : 95066900",
+     "bol": "MEDUPN948724",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sprott-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 48,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PRONINE SPORTS LTD)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-17",
+     "shipper": "SPROTT SPORTS CO LTD",
+     "consignee": "PRONINE SPORTS LTD",
+     "description": "BASEBALLS AND SOFTBALLS HS CODE : 95066900 .",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Long Beach, California",
+     "hs_code": "HS CODE : 95066900",
+     "bol": "MEDUPN914957",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sprott-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 48,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PRONINE SPORTS LTD)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-09",
+     "shipper": "SPROTT SPORTS CO LTD",
+     "consignee": "MARUCCI SPORTS LLC",
+     "description": "BASEBALLS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "WHLC120GA06450",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sprott-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 48,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MARUCCI SPORTS LLC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-07",
+     "shipper": "SPROTT SPORTS CO LTD",
+     "consignee": "DICK S SPORTING GOODS INC",
+     "description": "BASEBALLS HTS: 950669",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HTS: 950669",
+     "bol": "ONEYPNHG09266400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sprott-sports-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 68,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DICK S SPORTING GOODS INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "ZHEJIANG ODEAR SPORTS GOODS CO LTD",
+  "role": "maker",
+  "country": "China, Dongyang",
+  "products": "Amer Sports \"Ball Sports\" finished goods (Wilson brand: balls, gloves, bats, bags, rackets). US buyer: WILSON SPORTING GOODS CO (Amer Sports)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "zhejiang-odear-sports-goods-co-ltd",
+  "slug": "zhejiang-odear-sports-goods-co-ltd",
+  "url": "https://importkey.com/i/zhejiang-odear-sports-goods-co-ltd",
+  "chart": {
+   "Dec 2025": "3",
+   "Jan 2026": "1",
+   "Mar 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 2,
+  "season_2025": 4,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Mar 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-09-04",
+     "shipper": "ZHEJIANG ODEAR SPORTS GOODS CO LTD",
+     "consignee": "BABOLAT VS NORTH AMERICA INC",
+     "description": "TENNIS BALL PO XXXXXXX",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "CMDUNGP4020793",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/zhejiang-odear-sports-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 48,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BABOLAT VS NORTH AMERICA INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-02",
+     "shipper": "ZHEJIANG ODEAR SPORTS GOODS CO LTD",
+     "consignee": "BALD EAGLE MERCHANDISING INC",
+     "description": "TENNIS BALL THIS SHIPMENT CONTAINS NO SOLID WOOD PACKING MATERIALS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "YMJAW232686274",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/zhejiang-odear-sports-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 48,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BALD EAGLE MERCHANDISING INC)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-16",
+     "shipper": "ZHEJIANG ODEAR SPORTS GOODS CO LTD",
+     "consignee": "BALD EAGLE MERCHANDISING INC",
+     "description": "TENNIS BALL",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "EGLV143650006471",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/zhejiang-odear-sports-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BALD EAGLE MERCHANDISING INC)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-30",
+     "shipper": "ZHEJIANG ODEAR SPORTS GOODS CO LTD",
+     "consignee": "BABOLAT VS NORTH AMERICA INC",
+     "description": "TENNIS BALL",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6440836750",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/zhejiang-odear-sports-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BABOLAT VS NORTH AMERICA INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-12-26",
+     "shipper": "ZHEJIANG ODEAR SPORTS GOODS CO LTD",
+     "consignee": "BABOLAT VS NORTH AMERICA INC",
+     "description": "TENNIS BALL PO",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6437080710",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/zhejiang-odear-sports-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BABOLAT VS NORTH AMERICA INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "ACODE SPORTING GOODS CO LTD",
+  "role": "maker",
+  "country": "Vietnam, BAC TAN UYEN",
+  "products": "adidas licensees factory, category Gear (adidas Gear includes balls). US buyer: ADIDAS (consignee ADIDAS INTERNATIONAL TRADE AG / adidas America); ENI JR286 INC",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "acode-sporting-goods-co-ltd",
+  "slug": "acode-sporting-goods-co-ltd",
+  "url": "https://importkey.com/i/acode-sporting-goods-co-ltd",
+  "chart": {
+   "Nov 2025": "1",
+   "Dec 2025": "11",
+   "Jan 2026": "5",
+   "Feb 2026": "5",
+   "Mar 2026": "14",
+   "Apr 2026": "8",
+   "May 2026": "9",
+   "Jun 2026": "10",
+   "Jul 2026": "16",
+   "Aug 2026": "14",
+   "Sep 2026": "7",
+   "Oct 2026": "6",
+   "Nov 2026": "1"
+  },
+  "latest_cartons": 135,
+  "season_2026": 28,
+  "season_2025": 17,
+  "months_2026": {
+   "Jan 2026": "5",
+   "Feb 2026": "5",
+   "Mar 2026": "14",
+   "Apr 2026": "8",
+   "May 2026": "9",
+   "Jun 2026": "10",
+   "Jul 2026": "16",
+   "Aug 2026": "14",
+   "Sep 2026": "7",
+   "Oct 2026": "6",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-11",
+     "shipper": "ACODE SPORTING GOODS CO LTD",
+     "consignee": "EVERLAST SPORTS MANUFACTURING CORP",
+     "description": "MOUTHGUARD HTS: 9506996080",
+     "origin_port": "unknown, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "HTS: 9506996080",
+     "bol": "ZIMUHCM80688342",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/acode-sporting-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (EVERLAST SPORTS MANUFACTURING CORP)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-28",
+     "shipper": "ACODE SPORTING GOODS CO LTD",
+     "consignee": "EVERLAST SPORTS MANUFACTURING CORP",
+     "description": "MOUTHGUARD HTS: 9506996080",
+     "origin_port": "unknown, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "HTS: 9506996080",
+     "bol": "ZIMUHCM80682808",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/acode-sporting-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (EVERLAST SPORTS MANUFACTURING CORP)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-27",
+     "shipper": "ACODE SPORTING GOODS CO LTD",
+     "consignee": "EVERLAST SPORTS MANUFACTURING CORP",
+     "description": "MOUTHGUARD HTS: 9506996080",
+     "origin_port": "unknown, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "HTS: 9506996080",
+     "bol": "ZIMUHCM80688342",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/acode-sporting-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (EVERLAST SPORTS MANUFACTURING CORP)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-25",
+     "shipper": "ACODE SPORTING GOODS CO LTD",
+     "consignee": "SHOCK DOCTOR DBA UNITED SPORTS BRAN",
+     "description": "SPORTING PROTECTORS",
+     "origin_port": "All Other Viet Nam Ports, Vietnam",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYSGNGX1496500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/acode-sporting-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SHOCK DOCTOR DBA UNITED SPORTS BRAN)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-19",
+     "shipper": "ACODE SPORTING GOODS CO LTD",
+     "consignee": "TOTAL BRAND DEVELOPMENT LLC",
+     "description": "CARTONS STC = 1 PALLET SPORTING PROTECTORS PO#: XXXXX CY/CY H.S CODES, 6307.90.9891 AND 9506.99.1500 11 CTNS = 1 PALLET",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYSGNGS1002600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/acode-sporting-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TOTAL BRAND DEVELOPMENT LLC)",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "LANSHAN SHENGYUE TOYS INDUSTRIAL CO LTD",
+  "role": "maker",
+  "country": "China, Yongzhou",
+  "products": "Target Tier 1 factory; product type not given (name suggests toys / sporting goods: GUESS). US buyer: TARGET CORP (owned brands or importer of record)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "lanshan-shengyue-toys-industrial-co",
+  "slug": "lanshan-shengyue-toys-industrial-co",
+  "url": "https://importkey.com/i/lanshan-shengyue-toys-industrial-co",
+  "chart": {
+   "Jul 2026": "5",
+   "Oct 2026": "2"
+  },
+  "latest_cartons": 3839,
+  "season_2026": 2,
+  "season_2025": 0,
+  "months_2026": {
+   "Jul 2026": "5",
+   "Oct 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-26",
+     "shipper": "LANSHAN SHENGYUE TOYS INDUSTRIAL CO",
+     "consignee": "RAVENSBURGER NORTH AMERICA INC",
+     "description": "WOODEN AND PLASTIC TOYS",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUAHR65967",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lanshan-shengyue-toys-industrial-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RAVENSBURGER NORTH AMERICA INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-26",
+     "shipper": "LANSHAN SHENGYUE TOYS INDUSTRIAL CO",
+     "consignee": "RAVENSBURGER NORTH AMERICA INC",
+     "description": "STARTER TRAVEL TRAIN SET (FSC 100)/BLUEY TRA IN SET FSC 100/SPACE EXPLORATION SET FSC 100 /RAIL & ROAD LOADING SET (FSC 100)/CASTLE S ET (DISNEY",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUAHR65967",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lanshan-shengyue-toys-industrial-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RAVENSBURGER NORTH AMERICA INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-28",
+     "shipper": "LANSHAN SHENGYUE TOYS INDUSTRIAL CO",
+     "consignee": "RAVENSBURGER NORTH AMERICA INC",
+     "description": "WOODEN AND PLASTIC TOYS",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MEDUXY189540",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lanshan-shengyue-toys-industrial-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 32,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RAVENSBURGER NORTH AMERICA INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-28",
+     "shipper": "LANSHAN SHENGYUE TOYS INDUSTRIAL CO",
+     "consignee": "RAVENSBURGER NORTH AMERICA INC",
+     "description": "LIFT & LOAD RAILWAY SET (FSC 100)",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MEDUXY189540",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lanshan-shengyue-toys-industrial-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RAVENSBURGER NORTH AMERICA INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-28",
+     "shipper": "LANSHAN SHENGYUE TOYS INDUSTRIAL CO",
+     "consignee": "RAVENSBURGER NORTH AMERICA INC",
+     "description": "LIFT & LOAD RAILWAY SET (FSC 100)",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MEDUXY189540",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/lanshan-shengyue-toys-industrial-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RAVENSBURGER NORTH AMERICA INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SMARTBALL INC",
+  "role": "maker",
+  "country": "China, Jiujiang, Jiangxi",
+  "products": "sports balls. US buyer: BADEN SPORTS INC",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "smartball-inc",
+  "slug": "smartball-inc",
+  "url": "https://importkey.com/i/smartball-inc",
+  "chart": {
+   "Jan 2016": "3",
+   "Feb 2016": "1",
+   "Apr 2016": "1",
+   "May 2016": "3",
+   "Jun 2016": "3",
+   "Jul 2016": "1",
+   "Oct 2016": "1",
+   "Jan 2017": "10",
+   "Feb 2017": "3",
+   "Apr 2017": "1",
+   "Jun 2017": "2",
+   "Aug 2017": "2",
+   "Oct 2017": "1",
+   "Dec 2017": "1",
+   "Jun 2018": "2",
+   "Aug 2018": "1",
+   "Sep 2018": "1",
+   "Oct 2018": "1",
+   "Jan 2019": "12",
+   "Feb 2019": "6",
+   "May 2019": "4",
+   "Jul 2019": "1",
+   "Sep 2019": "2",
+   "Oct 2019": "1",
+   "Nov 2019": "1",
+   "Jan 2020": "1",
+   "Feb 2020": "1",
+   "Apr 2020": "1",
+   "Jun 2020": "2",
+   "Sep 2020": "9",
+   "Dec 2020": "2",
+   "Feb 2021": "6",
+   "Aug 2021": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2021-08-01",
+     "shipper": "SMARTBALL INC",
+     "consignee": "ADIDAS INTERNATIONAL TRADING AG",
+     "description": "GARMENTS HS CODE:950662",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE:950662",
+     "bol": "MEDUCE737464",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/smartball-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADIDAS INTERNATIONAL TRADING AG)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-02-02",
+     "shipper": "SMARTBALL INC",
+     "consignee": "ADIDAS INTERNATIONAL TRADING AG",
+     "description": "SOCCER BALLS9506624080 MEN'S 70%COTTON 30%REC YCLE COTTON KNITTED T-SHIRT P.O.NO.0126825838 HTS CODE:611020CUSTOMER NO.600000MEN'S 100%C OTTON KNITTED T-SHIRT P.O.NO.0126825852 HTS C ODE:611020CUSTOMER NO.600000 MEN'S 100%COTTON KNITTED T-SHIRT P.O.NO.0126679586 HTS CODE:6 11020CUSTOMER NO,600000 MEN'S 100%COTTON KNIT MEDU4102111 001 TED T-SHIRT P.O.NO.0126679396 HTS CODE:611020 CUSTOMER NO.600000",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HTS CODE:611020,HTS C ODE:611020,HTS CODE:6,HTS CODE:611020",
+     "bol": "MEDUC4368501",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/smartball-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADIDAS INTERNATIONAL TRADING AG)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-12-17",
+     "shipper": "SMARTBALL INC",
+     "consignee": "ADIDAS INTERNATIONAL TRADING AG",
+     "description": "SOCCER BALLS9506624080 PO NO.:0126690356 ART NO.:FS0363 SOCCER BALLS9506624080 PO NO.:0126 895555 ART NO.:FH7339",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MEDUZZ687621",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/smartball-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADIDAS INTERNATIONAL TRADING AG)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-09-30",
+     "shipper": "SMARTBALL INC",
+     "consignee": "MIKASA USA INC",
+     "description": "Football,Tetherball,DISPLAY BOX \"MIKASA\" BRAN D SPORTING GOODS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "CMDUNKHG004567",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/smartball-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MIKASA USA INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-06-13",
+     "shipper": "SMARTBALL INC",
+     "consignee": "MIKASA USA INC",
+     "description": "VOLLEYBALLS SOCCER BALLS TETHERBALLS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYSH9EN2306500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/smartball-inc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MIKASA USA INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GERU SPORT CO",
+  "role": "maker or trader",
+  "country": "not given on page (Asia LIKELY)",
+  "products": "top supplier of GOPHER SPORT (whose #1 product is Balls, other than golf balls and table-tennis balls, inflata); 52 shipments. US buyer: GOPHER SPORT. Possibly the same group as GERU STAR SPORT JSC (Vietnam), not proved.",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "geru-sport-co",
+  "slug": "geru-sport-co",
+  "url": "https://importkey.com/i/geru-sport-co",
+  "chart": {
+   "May 2020": "2",
+   "Jun 2020": "3",
+   "Aug 2020": "4",
+   "Sep 2020": "6",
+   "Nov 2020": "22",
+   "Dec 2020": "4",
+   "Jan 2021": "2",
+   "Mar 2021": "4",
+   "May 2021": "3",
+   "Jun 2021": "11",
+   "Jul 2021": "1",
+   "Aug 2021": "10",
+   "Dec 2021": "1",
+   "Jan 2022": "1",
+   "Mar 2022": "3",
+   "May 2022": "4",
+   "Jul 2022": "6",
+   "Aug 2022": "8",
+   "Sep 2022": "3",
+   "Oct 2022": "18",
+   "Nov 2022": "3",
+   "Jan 2023": "2",
+   "Feb 2023": "6",
+   "Mar 2023": "3",
+   "Apr 2023": "2",
+   "May 2023": "6",
+   "Jun 2023": "9",
+   "Aug 2023": "4",
+   "Sep 2023": "4",
+   "Nov 2023": "55",
+   "Dec 2023": "6",
+   "Jan 2024": "5",
+   "Feb 2024": "1",
+   "Mar 2024": "1",
+   "Apr 2024": "8",
+   "Jun 2024": "3",
+   "Jul 2024": "4",
+   "Aug 2024": "4",
+   "Oct 2024": "2",
+   "Nov 2024": "3",
+   "Jan 2025": "1",
+   "Apr 2025": "1",
+   "Sep 2025": "2",
+   "Apr 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 2,
+  "months_2026": {
+   "Apr 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-04-30",
+     "shipper": "GERU SPORT CO",
+     "consignee": "GOPHER SPORT",
+     "description": "SPORTING BALLS HS CODE",
+     "origin_port": "Yantian, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "OOLU2167478030",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/geru-sport-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GOPHER SPORT)",
+      "AM +4: origin port yantian",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-09-20",
+     "shipper": "GERU SPORT CO",
+     "consignee": "SCHOOL SPECIALTY LLC",
+     "description": "THE SPORTING BALLS",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU2310050642",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/geru-sport-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SCHOOL SPECIALTY LLC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-04-18",
+     "shipper": "GERU SPORT CO",
+     "consignee": "GOPHER SPORT",
+     "description": "SPORTING BALLS HS CODE 95066200",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "Seattle, Washington",
+     "hs_code": "HS CODE 95066200",
+     "bol": "COSU6409674410",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/geru-sport-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GOPHER SPORT)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-01-18",
+     "shipper": "GERU SPORT CO",
+     "consignee": "SCHOOL SPECIALTY LLC",
+     "description": "SPORTING BALLS . .",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUH8429415",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/geru-sport-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SCHOOL SPECIALTY LLC)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-11-05",
+     "shipper": "GERU SPORT CO",
+     "consignee": "GOPHER SPORT",
+     "description": "SPORTING BALLS HS CODE 95066200",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE 95066200",
+     "bol": "WHLC039EX83597",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/geru-sport-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GOPHER SPORT)",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "NINGBO YING KUN LEISURE PRODUCTS CO",
+  "role": "maker or trader",
+  "country": "not given on page (Asia LIKELY)",
+  "products": "Balls, other than golf balls and table-tennis balls, inflatable balls: 50 shipments to WILSON HUNT INTERNATIONAL LTD. US buyer: WILSON HUNT INTERNATIONAL LTD",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "ningbo-ying-kun-leisure-products-co",
+  "slug": "ningbo-ying-kun-leisure-products-co",
+  "url": "https://importkey.com/i/ningbo-ying-kun-leisure-products-co",
+  "chart": {
+   "Feb 2018": "3",
+   "May 2018": "3",
+   "Jun 2018": "2",
+   "Jul 2018": "2",
+   "Feb 2019": "1",
+   "Oct 2019": "1",
+   "Dec 2019": "4",
+   "Jan 2020": "3",
+   "Feb 2020": "1",
+   "Mar 2020": "1",
+   "Apr 2020": "1",
+   "Jul 2020": "1",
+   "Aug 2020": "1",
+   "Oct 2020": "1",
+   "Nov 2020": "1",
+   "Dec 2020": "7",
+   "Jan 2021": "4",
+   "Feb 2021": "4",
+   "Mar 2021": "3",
+   "Apr 2021": "2",
+   "May 2021": "9",
+   "Jun 2021": "2",
+   "Jul 2021": "4",
+   "Aug 2021": "3",
+   "Sep 2021": "10",
+   "Oct 2021": "5",
+   "Nov 2021": "1",
+   "Dec 2021": "13",
+   "Jan 2022": "28",
+   "Feb 2022": "16",
+   "Mar 2022": "4",
+   "Apr 2022": "5",
+   "May 2022": "3",
+   "Jun 2022": "7",
+   "Jul 2022": "5",
+   "Aug 2022": "3",
+   "Sep 2022": "2",
+   "Oct 2022": "9",
+   "Nov 2022": "3",
+   "Dec 2022": "2",
+   "Jan 2023": "3",
+   "Feb 2023": "1",
+   "Apr 2023": "2",
+   "May 2023": "5",
+   "Jun 2023": "2",
+   "Sep 2023": "1",
+   "Nov 2023": "3",
+   "Dec 2023": "1",
+   "Jan 2024": "3",
+   "Feb 2024": "2",
+   "May 2024": "1",
+   "Jun 2024": "2",
+   "Jul 2024": "2",
+   "Sep 2024": "1",
+   "Oct 2024": "2",
+   "Nov 2024": "8",
+   "Dec 2024": "1",
+   "Jan 2025": "4",
+   "Feb 2025": "1",
+   "Apr 2025": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-04-16",
+     "shipper": "NINGBO YING KUN LEISURE PRODUCTS CO",
+     "consignee": "WILSON HUNT DBA CHAMPRO",
+     "description": "TRAINING SCREENSTEEL BASKETBALL NETPOP-UP GOA LSOCCER SKILL TRAINER",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "YMJAW232597132",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ningbo-ying-kun-leisure-products-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WILSON HUNT DBA CHAMPRO)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP -20: description contains routine part word 'steel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-02-18",
+     "shipper": "NINGBO YING KUN LEISURE PRODUCTS CO",
+     "consignee": "WILSON HUNT DBA CHAMPRO",
+     "description": "TRAINING SCREENREPLACEMENT NETFLAG FOOTBALL B ELT",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "YMJAW232590647",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ningbo-ying-kun-leisure-products-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WILSON HUNT DBA CHAMPRO)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-01-30",
+     "shipper": "NINGBO YING KUN LEISURE PRODUCTS CO",
+     "consignee": "WILSON HUNT INTERNATIONAL LTD",
+     "description": "TRAINING SCREEN FLAG FOOTBALL BELT PROFESSI ONAL BALL RACK 9\" POLY BASEBALL PO#CY426355 , CY452763, CY480108 HARDWOOD COURT GRIP HARDWOOD COURT GRIP REPLACEMENT SHEET PO#CY4 93423 1661PACKAGES=1374CARTOSN + 287PACKAGES (3752PCS)",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV143451214324",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ningbo-ying-kun-leisure-products-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WILSON HUNT INTERNATIONAL LTD)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-01-18",
+     "shipper": "NINGBO YING KUN LEISURE PRODUCTS CO",
+     "consignee": "WILSON HUNT INTERNATIONAL LTD",
+     "description": "TRAINING SCREEN BALL CADDY TAPE MEASURES F IELD SCREEN WHEEL KIT PROFESSIONAL BALL RACK PO#CY426355, CY452763, CY480108 HARDWOOD COURT GRIP PO#CY493423",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "YMJAW232587013",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ningbo-ying-kun-leisure-products-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WILSON HUNT INTERNATIONAL LTD)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-01-12",
+     "shipper": "NINGBO YING KUN LEISURE PRODUCTS CO",
+     "consignee": "WILSON HUNT INTERNATIONAL LTD",
+     "description": "TRAINING SCREEN BALL CADDY PO#CY426355",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "YMJAW232585696",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ningbo-ying-kun-leisure-products-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (WILSON HUNT INTERNATIONAL LTD)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "JIANGXI ECO SPORTING GOODS CO LTD",
+  "role": "maker",
+  "country": "China, Nanchang, Jiangxi",
+  "products": "PVC rugby ball with custom logo or design, soccer ball, basketball, volleyball (made-in-china list page rugby-ball, page 5)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "jiangxi-eco-sporting-goods-co-ltd",
+  "slug": "jiangxi-eco-sporting-goods-co-ltd",
+  "url": "https://importkey.com/i/jiangxi-eco-sporting-goods-co-ltd",
+  "chart": {
+   "Feb 2023": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-02-17",
+     "shipper": "JIANGXI ECO SPORTING GOODS CO LTD",
+     "consignee": "SIMPLAY 3 COMPANY",
+     "description": "BASKETBALL SUIT",
+     "origin_port": "Yangshan, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYSH3AA6092400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/jiangxi-eco-sporting-goods-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SIMPLAY 3 COMPANY)",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "LINYI MATEX TRADING CO LTD",
+  "role": "trader",
+  "country": "China, Linyi, Shandong",
+  "products": "Rubber bladders, butyl bladders for soccer balls and footballs (made-in-china list page ball-bladder)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": false,
+  "given_slug": "linyi-matex-trading-co-ltd"
+ },
+ {
+  "name": "NANTONG TENGTAI SPORTING FITNESS CO LTD",
+  "role": "maker or trader",
+  "country": "China, Nantong, Jiangsu",
+  "products": "Weight Bench, Gym Ball, Power Rack, Home Gym, Yoga Mat, Slam Ball, Dumbbell, Kettlebell, Weight Plate, Barbell",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "nantong-tengtai-sporting-fitness-co",
+  "slug": "nantong-tengtai-sporting-fitness-co",
+  "url": "https://importkey.com/i/nantong-tengtai-sporting-fitness-co",
+  "chart": {
+   "Dec 2025": "4",
+   "Jan 2026": "3",
+   "Feb 2026": "4",
+   "Mar 2026": "5",
+   "Apr 2026": "4",
+   "May 2026": "2",
+   "Jun 2026": "4",
+   "Jul 2026": "5",
+   "Aug 2026": "6",
+   "Sep 2026": "1",
+   "Oct 2026": "4",
+   "Nov 2026": "3",
+   "Dec 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 15,
+  "season_2025": 7,
+  "months_2026": {
+   "Jan 2026": "3",
+   "Feb 2026": "4",
+   "Mar 2026": "5",
+   "Apr 2026": "4",
+   "May 2026": "2",
+   "Jun 2026": "4",
+   "Jul 2026": "5",
+   "Aug 2026": "6",
+   "Sep 2026": "1",
+   "Oct 2026": "4",
+   "Nov 2026": "3",
+   "Dec 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "NANTONG TENGTAI SPORTING FITNESS CO",
+     "consignee": "FLAMAN FITNESS",
+     "description": "WEIGHT BENCH/DUMBBELL RACK/FUNCTIONAL TRAINER/SPARE PART OF FUNCTIONAL TRAINER/WEIGHT PLATE HS: 950691",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HS: 950691",
+     "bol": "OOLU2338193640",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-tengtai-sporting-fitness-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FLAMAN FITNESS)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-15",
+     "shipper": "NANTONG TENGTAI SPORTING FITNESS CO",
+     "consignee": "E Y FITNESS SUPPLY CO LTD",
+     "description": "KETTLEBELL/WEIGHT PLATE/WRIST ROLLER/EXERCISE MAT/BALANCE BOARD/SPARE PART OF FUNCTIONAL TR AINER",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "EGLV145699114818",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-tengtai-sporting-fitness-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (E Y FITNESS SUPPLY CO LTD)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-15",
+     "shipper": "NANTONG TENGTAI SPORTING FITNESS CO",
+     "consignee": "E Y FITNESS SUPPLY CO LTD",
+     "description": "WEIGHT BENCH/FUNCTIONAL TRAINER/SPARE PART OF FUNCTIONAL TRAINER/EXERCISE MAT/KETTLEBELL/WE IGHT PLATE RACK/WRIST ROLLER/BATTLE ROPE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "EGLV145699114176",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-tengtai-sporting-fitness-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (E Y FITNESS SUPPLY CO LTD)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-15",
+     "shipper": "NANTONG TENGTAI SPORTING FITNESS CO",
+     "consignee": "E Y FITNESS SUPPLY CO LTD",
+     "description": "WEIGHT BENCH/FUNCTIONAL TRAINER/SPARE PART OF FUNCTIONAL TRAINER/EXERCISE MAT/KETTLEBELL/WE IGHT PLATE RACK/WRIST ROLLER/BATTLE ROPE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "EGLV145699114176",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-tengtai-sporting-fitness-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (E Y FITNESS SUPPLY CO LTD)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-20",
+     "shipper": "NANTONG TENGTAI SPORTING FITNESS CO",
+     "consignee": "E Y FITNESS SUPPLY CO LTD",
+     "description": "FLOOR MATS BUCKLES/WEIGHT VEST/WEIGHT BENCH/K ETTLEBELL/EXERCISE MAT/WEIGHT PLATE/SPARE PAR T OF FUNCTIONAL TRAINER/BOXING BAG/SPACESMART WALL-MOUNTED FUNCTIONAL TRAINER/ OLYMPIC BAR/ STANDARD SOLID CHROMED 7FT BAR/ REGULAR SOLID CURL BAR/SOFT PLYO BOX",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "EGLV145699114249",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-tengtai-sporting-fitness-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (E Y FITNESS SUPPLY CO LTD)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "TONIKER SPORT LLC",
+  "role": "maker or trader",
+  "country": "China, Hefei, Anhui",
+  "products": "Pickleball Paddle, Pickleball Ball, Beach Padel, Football Flags Belt, Padel Racket, Pickleball, Joola, Selkirk, Outdoor Pickleball, Indoor Pickleball",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": false,
+  "given_slug": "toniker-sport-llc"
+ },
+ {
+  "name": "NANJING PEGASUS RECREATION EQUIPMENT CO LTD",
+  "role": "maker",
+  "country": "China, Nanjing, Jiangsu",
+  "products": "Indoor Playground Equipment; Soft Play Equipment; Custom Inflatable Park; Trampoline Park",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "nanjing-pegasus-recreation-equipmen",
+  "slug": "nanjing-pegasus-recreation-equipmen",
+  "url": "https://importkey.com/i/nanjing-pegasus-recreation-equipmen",
+  "chart": {
+   "Dec 2025": "5",
+   "Jan 2026": "21",
+   "Feb 2026": "11",
+   "Mar 2026": "27",
+   "Apr 2026": "24",
+   "May 2026": "14",
+   "Jun 2026": "7",
+   "Jul 2026": "8",
+   "Aug 2026": "31",
+   "Sep 2026": "29",
+   "Oct 2026": "14",
+   "Nov 2026": "14",
+   "Dec 2026": "7"
+  },
+  "latest_cartons": null,
+  "season_2026": 95,
+  "season_2025": 26,
+  "months_2026": {
+   "Jan 2026": "21",
+   "Feb 2026": "11",
+   "Mar 2026": "27",
+   "Apr 2026": "24",
+   "May 2026": "14",
+   "Jun 2026": "7",
+   "Jul 2026": "8",
+   "Aug 2026": "31",
+   "Sep 2026": "29",
+   "Oct 2026": "14",
+   "Nov 2026": "14",
+   "Dec 2026": "7"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NANJING PEGASUS RECREATION EQUIPMEN",
+     "consignee": "UA ATTRACTIONS LLC",
+     "description": "SOFT PLAYGROUND EQUIPMENT",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIS75705",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nanjing-pegasus-recreation-equipmen",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UA ATTRACTIONS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NANJING PEGASUS RECREATION EQUIPMEN",
+     "consignee": "UA ATTRACTIONS LLC",
+     "description": "SOFT PLAYGROUND EQUIPMENT",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIS55624",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nanjing-pegasus-recreation-equipmen",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UA ATTRACTIONS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NANJING PEGASUS RECREATION EQUIPMEN",
+     "consignee": "UA ATTRACTIONS LLC",
+     "description": "SOFT PLAYGROUND EQUIPMENT",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIS75705",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nanjing-pegasus-recreation-equipmen",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UA ATTRACTIONS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NANJING PEGASUS RECREATION EQUIPMEN",
+     "consignee": "UA ATTRACTIONS LLC",
+     "description": "SOFT PLAYGROUND EQUIPMENT",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIS75705",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nanjing-pegasus-recreation-equipmen",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UA ATTRACTIONS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NANJING PEGASUS RECREATION EQUIPMEN",
+     "consignee": "UA ATTRACTIONS LLC",
+     "description": "SOFT PLAYGROUND EQUIPMENT",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIS55624",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nanjing-pegasus-recreation-equipmen",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UA ATTRACTIONS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "NANTONG SPLENDID SPORTING CO LTD",
+  "role": "maker or trader",
+  "country": "China, Nantong, Jiangsu",
+  "products": "Gym Bench, Power Rack, Functional Machine, Dumbbell, Kettlebell, Barbell, Foam Roller, Yoga Mat, Resistance Band, Slam Ball",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "nantong-splendid-sporting-co-ltd",
+  "slug": "nantong-splendid-sporting-co-ltd",
+  "url": "https://importkey.com/i/nantong-splendid-sporting-co-ltd",
+  "chart": {
+   "Dec 2024": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-12-29",
+     "shipper": "NANTONG SPLENDID SPORTING CO LTD",
+     "consignee": "IKEDDI FASHION INC",
+     "description": "TRAMPOLINE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "HDUJSLA24EC01635",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-splendid-sporting-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (IKEDDI FASHION INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "JIANGSU JIEWEI SPORTS FACILITIES CO LTD",
+  "role": "maker",
+  "country": "China, Jiangsu",
+  "products": "Gym Equipment; Outdoor Fitness Equipment; , Basketball Stand; Sports Equipment, Gym Machine",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": false,
+  "given_slug": "jiangsu-jiewei-sports-facilities-co"
+ },
+ {
+  "name": "DANYANG HUASHENG SPORTING GOODS CO LTD",
+  "role": "maker",
+  "country": "China, Danyang, Zhenjiang, Jiangsu",
+  "products": "Sporting goods (ball products not shown in snippet)",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": false,
+  "given_slug": "danyang-huasheng-sporting-goods-co"
+ },
+ {
+  "name": "GUANGDE HUAHAN FITNESS EQUIPMENT MANUFACTURING CO LTD",
+  "role": "maker",
+  "country": "China, Guangde, Xuancheng, Anhui",
+  "products": "PVC balls, gym balls, hopper balls; claims 35 million pcs per month",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "guangde-huahan-fitness-equipment-ma",
+  "slug": "guangde-huahan-fitness-equipment-ma",
+  "url": "https://importkey.com/i/guangde-huahan-fitness-equipment-ma",
+  "chart": {
+   "Jan 2025": "1",
+   "Jul 2025": "1",
+   "Jan 2026": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 2,
+  "months_2026": {
+   "Jan 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-01-30",
+     "shipper": "GUANGDE HUAHAN FITNESS EQUIPMENT MA",
+     "consignee": "KIMPEX INC",
+     "description": "BOAT FENDER",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "CMDUCHN2958783",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangde-huahan-fitness-equipment-ma",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (KIMPEX INC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-07-08",
+     "shipper": "GUANGDE HUAHAN FITNESS EQUIPMENT MA",
+     "consignee": "RUKKET LLC C O FBA",
+     "description": "WEIGHTED BASEBALL",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ZIMUSHH31772999",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangde-huahan-fitness-equipment-ma",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (RUKKET LLC C O FBA)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-01-17",
+     "shipper": "GUANGDE HUAHAN FITNESS EQUIPMENT MA",
+     "consignee": "KIMPEX INC",
+     "description": "BOAT FENDER",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "COSU6405367380",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangde-huahan-fitness-equipment-ma",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (KIMPEX INC)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "CHANGZHOU ROANON PLASTIC CO LTD",
+  "role": "maker",
+  "country": "China, Changzhou, Jiangsu",
+  "products": "PU foam: anti-fatigue mats, PU sports series, balance boards",
+  "scanned": "2026-12-09T09:26:14Z",
+  "found": true,
+  "given_slug": "changzhou-roanon-plastic-co-ltd",
+  "slug": "changzhou-roanon-plastic-co-ltd",
+  "url": "https://importkey.com/i/changzhou-roanon-plastic-co-ltd",
+  "chart": {
+   "Mar 2026": "1",
+   "Nov 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 1,
+  "season_2025": 0,
+  "months_2026": {
+   "Mar 2026": "1",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-13",
+     "shipper": "CHANGZHOU ROANON PLASTIC CO LTD",
+     "consignee": "FLOORTEX USA LLC",
+     "description": "ANTI-FATIGUE COMFORT MAT 41PKGS=41PLTS S.T.C",
+     "origin_port": "Shanghai, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "HLCUSHA2609FIVR8",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/changzhou-roanon-plastic-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FLOORTEX USA LLC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-07",
+     "shipper": "CHANGZHOU ROANON PLASTIC CO LTD",
+     "consignee": "FLOORTEX USA LLC",
+     "description": "ANTI-FATIGUE COMFORT MAT PKGS=PLTS S.T.C",
+     "origin_port": "Shanghai, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "HLCUSHA2601BMWZ4",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/changzhou-roanon-plastic-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T09:26:14Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLOORTEX USA LLC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port savannah",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
  }
 ]
