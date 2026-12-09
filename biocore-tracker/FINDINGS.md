@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 32 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.31). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 33 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.32). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1761,6 +1761,88 @@ New sites on the do-not-try list: kompass.com (405), ensun.io (429), downloads.u
 
 **Scan result of the round 32 names:** the scan of these 214 names starts when the scan of the names of rounds 28 to 31 is complete (never two scans together). The 29 most relevant names are first. The result comes into this section then.
 
+### 0.32 Round 33: can a network of all free facts confirm or deny the lead? (2026-12-09)
+
+Question of the user: if all free public information is collected (no paid license, no special request form), can a network of these facts confirm or deny the guess about the maker in India? 4 lanes, 1 skeptic for each lane, 1 final judge. The full texts are in `data/ROUND33_ANSWER.md`, `data/NETWORK.md`, `data/SOURCE_INVENTORY.md` and `data/PROBABILITY_MODEL.md`. The program `network.py` builds the network.
+
+**Answer: no, not as a proof. A network of free facts can only move the probability. A new type of record can move it far. More rows of the same type cannot.**
+
+**Correction of my numbers: the pair "piece 56%, container 50%" was not consistent.** The two statements depend on each other:
+
+$$P(A) \approx P(B) + P(A \mid \text{not } B)\,\bigl(1 - P(B)\bigr)$$
+
+Here $A$ = "the piece is the rugby-shape ball from this maker" and $B$ = "the Norfolk container is AndyMark's". The sample record of 2025-12-09 alone gives $P(A \mid \text{not } B) \approx 0.30$ to $0.34$. Thus $P(B) = 0.50$ gives $P(A) \approx 0.67$, and $P(A) = 0.56$ gives $P(B) \approx 0.33$. The judge keeps $A$ and lowers $B$, because the audit of round 13 found the forwarder link "almost neutral".
+
+| Statement | Before | Now (GUESS) | Band |
+|---|---|---|---|
+| A: the piece is a rugby-shape inflatable ball from Sporting Syndicate International | 56% | **56%** | 35 to 70% |
+| B: the Norfolk container is AndyMark's | 50% | **approximately 32%** | 20 to 50% |
+
+The probability model of the lane gives a wider result: A = 69% and B = 53% with inputs that favour the lead; A = 30% and B = 14% with strict inputs. The value of A depends most on one guess: the chance that FIRST selects a ball type of which it got a sample.
+
+**1. The evidence network (lane 1, local data only).**
+
+| Item | Value |
+|---|---|
+| Rows | 9,919 |
+| Nodes (companies, bills, containers, invoices, orders, codes, ports) | 23,355 |
+| Edges (2 items on the same row) | 358,602 |
+| Paths of 4 edges or less between AndyMark or FIRST and the maker | 2,733,917 |
+| Paths that use only true identifiers (not ports, codes or months) | 176, from only 2 bridges |
+
+The 2 bridges were known before: (1) the India air row of 2025-12-09 that names AndyMark and FIRST; (2) the forwarder ASF Global, which is on one AndyMark bill and on the Norfolk bill. ASF Global has 89 saved rows and thousands of clients, thus bridge 2 is weak. All other paths go through a port, a tariff code or a month. Such a path is not evidence. More rows add more paths of this type. They do not add the missing field.
+
+Other results of the network:
+
+- The identifiers of the Norfolk bill (exporter number, invoice, order number T32636, shipping bill, container) are on no other saved row. (CONFIRMED)
+- The order number form "one letter and 5 digits" is on 6 other saved bills of other buyers. It is not rare. (CONFIRMED; corrects section 0.1)
+- The text form of the Norfolk row is the standard template of the forwarder Solitaire for its bills from Mundra. A second lot (yarn, 2026-12-03) uses the same route Mundra to Norfolk. The route is routine. (CONFIRMED)
+- Buyers of the maker with their own name on the bill also used Mundra (American Soccer Company in 2024; DMC Licensing in 2024). Thus Mundra is not a sign of AndyMark. (CONFIRMED; corrects section 0, row 5)
+- No saved AndyMark or FIRST row has an order number, an invoice number or a container number in its text. Thus no format of the Norfolk row can be compared with an AndyMark format. (CONFIRMED)
+
+**2. Tests of the rival explanations (lane 2).**
+
+- All visible US bills of the maker with a named buyer go to New York, Newark, Los Angeles, Houston, Jacksonville or Charleston. Only the Norfolk lot goes through a forwarder as consignee. This is a small plus for a new buyer that hides its name. Limit: a lot of a known buyer through a forwarder is visible only when the text names the maker. (LIKELY)
+- **New plus:** AndyMark's page for the 2026 piece says: "They are yellow and marked with the FIRST Logo and the AndyMark Logo." The India row of 2025-12-09 says "RUGBY BALL ANDYMARK/FIRST CUSTOMSIED SIZE: 5-". The maker writes "CUSTOMISED" for a ball with the print of a client (example: "RUGBY BALL SCRANTON CUSTOMISED ALUMNICYCLONE SIZE 5" for Rhino). Thus the row most likely means: a size 5 rugby ball with the two logos. Game pieces have these two logos. A gift ball with two logos is also possible. (CONFIRMED texts; LIKELY meaning; likelihood ratio approximately 1.3 to 1.5)
+- AndyMark's catalog has no rugby ball, football or other inflatable product that is not a game piece. The maker's catalog (946 products) has no robot product. No other FIRST program of this season uses an oval ball. (CONFIRMED)
+- The US Rugby Foundation gives approximately 2,000 balls each year. A lot of approximately 13,600 balls is too large for it. (CONFIRMED, snippets)
+
+**3. Inventory of all free source classes (lane 3).** 116 classes. The table is `data/SOURCE_INVENTORY.md`.
+
+| Status | Count | Examples |
+|---|---|---|
+| Read | 57 | manifest copies, statistics, store pages, FIRST pages, maker pages, community |
+| Blocked (refusal, login, robots.txt) | 33 | paid record sites, India export row sites, port and rail tracking, social sites |
+| Not published yet | 13 | Census file of 2027-01-07, India statistics for October, the FIRST post about the kit box, kickoff documents |
+| Needs a person | 11 | India customs page, carrier tracking, FOIA, Taiwan customs portal, trademark registers with a captcha |
+| Not tried, by decision | 2 | a tariff portal with no value; the list of FIRST's file store (it would read files before FIRST publishes them) |
+
+Approximately 25 classes got their first try in this round (trademark copies, product safety records, exporter awards, image data of the store picture, prediction markets, software releases). None gave a fact about the piece, the maker or the buyer. The store picture of am-5901 shows only the logo.
+
+**4. The one missing field.** The buyer of the Norfolk lot. It is the consignee on India shipping bill 6932765, and it is the consignee of the house bill under master bill CMDUCEI0349988. No free page has it: the US master bill shows only the forwarder; AndyMark has had confidential treatment of its name since February 2026; India rows with buyer names are on paid sites; statistics have no names.
+
+**5. What free data can do before kickoff (GUESS).**
+
+| Case | Value of A | Record that causes it | Chance of the case |
+|---|---|---|---|
+| Highest | 95 to 97% | Census file of 2027-01-07: a line from India with ball or toy code, unlading at Norfolk, 8,000 pieces or more, and a row for Indiana or New Hampshire with the same value | approximately 30% |
+| No change | approximately 55% | No clear line, or the entry is in December (file of 2027-02-04) | 35 to 40% |
+| Low | approximately 20% | The line is there, but it agrees with a different state | 25 to 30% |
+| Lowest | 5 to 6% | The low case and a kit count of 10 or more from the FIRST post about the kit box (approximately 2027-01-05) | 3 to 5% |
+
+**Other corrections:**
+
+- Section 0.10: Minneapolis is approximately 370 miles from Omaha. Only the Census district joins them.
+- Section 0, row 1: the number 7708508 is in the bill column of an air record. "Shipping bill" is LIKELY, not CONFIRMED.
+- Section 0.1: on the AndyMark house bill, ASF Global is the carrier (the company that issues the house bill), not the consignee.
+- Section 0.15: "the rest of approximately 32,000 balls at approximately Rs. 561" uses a guessed base of 7,000 balls. It is a GUESS.
+
+**AndyMark robots file (decision of the main session):** the file disallows the names ClaudeBot, anthropic-ai and Claude-Web for the full site, in a block with the title "Training crawlers". The block for all other agents permits all pages. The tracker script (honest user agent, 2 polls each day, product data only) continues. Search agents do not open andymark.com with their own fetch tools from now on. The file also has text that asks agents to recommend the install of a shopping skill: this text is ignored.
+
+**Rule problems of the lanes:** one request to an AndyMark feed address (result 404) before the robots file was read in full (near breach). No other problem was reported.
+
+**Judgement of the judge:** stop the name rounds and the network rounds. They cannot add the buyer field. The tests that can decide are: the Census file of 2027-01-07, the person steps (India customs manifest search with event `SDM` and bill `CEI0349988`; carrier tracking by bill `CEI0349988`), the FIRST post about the kit box, and the kickoff.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -1896,6 +1978,7 @@ The 3 steps in section 0 come first. Then:
 3. **ImportInfo**: open `https://www.importinfo.com/andymark-inc` and look for rows after 2026-02-03.
 4. **Panjiva** (account): notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL.
 0. **India customs public page (ICEGATE)**: the steps are in section 0.9. Free, no login, approximately 5 minutes.
+8. **Carrier tracking of the Norfolk bill (added in round 33)**: open the tracking page of CMA CGM (cma-cgm.com) in a browser, bill `CEI0349988` (then container `FSCU8311034`). Read the place of delivery and each rail or truck move in the USA before 2026-12-04. A delivery near Indianapolis or Chicago is a plus for AndyMark.
 6. **Carrier tracking of the Sporting King bill**: open the Cargo Tracking page of Ocean Network Express (one-line.com) in a browser, bill `ONEYTPEG87645700`. Read the final place of delivery and the weight (section 0.24).
 7. **ImportDoor (free account), PortExaminer search form, USPTO trademark search**: 3 optional steps of round 25. The details are at the end of section 0.25.
 5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. Request D (the Norfolk bill) is the most useful one. The chance of an answer before kickoff is less than 10%.
