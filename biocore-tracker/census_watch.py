@@ -43,6 +43,11 @@ UA = "biocore-tracker/1.0 (automated hobby script; two polls per day)"
 URL = "https://www.census.gov/trade/downloads/20{yy}/state_imp/hs6_m/ISTHSM{yy}{mm}.ZIP"
 STATES = ("IN", "NH")
 STATE_NAME = {"IN": "Indiana (AndyMark)", "NH": "New Hampshire (FIRST)"}
+# Round 24: Ohio has 2 buyers that are alternatives to AndyMark. Net World Sports (London, Ohio) brings rugby balls
+# from India through Norfolk. Sports Imports (Columbus area) is the probable buyer of the Sporting King lot from Taiwan.
+# Only the codes below are kept for Ohio, in a second store. Ohio lines are not in the "new lines" table.
+EXTRA_STORE = OUT_DIR / "state_oh.csv.gz"
+EXTRA_STATES = {"OH": ("9503", "9506", "5608")}
 COUNTRY = {"5830": "Taiwan", "5700": "China", "5820": "Hong Kong", "5520": "Vietnam", "5490": "Thailand",
            "5570": "Malaysia", "5600": "Indonesia", "5350": "Pakistan", "5330": "India", "5800": "South Korea",
            "5880": "Japan", "5550": "Cambodia", "5650": "Philippines", "5380": "Bangladesh", "5420": "Sri Lanka"}
@@ -77,32 +82,37 @@ def month_add(m: str, n: int = 1) -> str:
 def load() -> dict:
     """{(state, country, hs6, yyyymm): {val, air_val, air_kg, ves_val, ves_kg}}"""
     d: dict = {}
-    if not STORE.exists():
-        return d
-    with gzip.open(STORE, "rt") as f:
-        for line in f:
-            p = line.rstrip("\n").split(",")
-            if len(p) != 9 or p[0] == "hs6":
-                continue
-            d[(p[2], p[1], p[0], p[3])] = dict(val=int(p[4]), air_val=int(p[5]), air_kg=int(p[6]),
-                                               ves_val=int(p[7]), ves_kg=int(p[8]))
+    for store in (STORE, EXTRA_STORE):
+        if not store.exists():
+            continue
+        with gzip.open(store, "rt") as f:
+            for line in f:
+                p = line.rstrip("\n").split(",")
+                if len(p) != 9 or p[0] == "hs6":
+                    continue
+                d[(p[2], p[1], p[0], p[3])] = dict(val=int(p[4]), air_val=int(p[5]), air_kg=int(p[6]),
+                                                   ves_val=int(p[7]), ves_kg=int(p[8]))
     return d
 
 
 def parse_line(raw: bytes):
-    """One fixed-width row of the Census file -> csv text, or None."""
-    if raw[10:12].decode("latin1") not in STATES:
+    """One fixed-width row of the Census file -> ("main" or "extra", csv text), or None."""
+    st = raw[10:12].decode("latin1")
+    extra = st in EXTRA_STATES and raw[0:4].decode("latin1") in EXTRA_STATES[st]
+    if st not in STATES and not extra:
         return None
     s = raw.decode("latin1")
     n = lambda a, b: int(s[a:b].strip() or 0)
     val, air_val, air_kg, ves_val, ves_kg = n(18, 33), n(48, 63), n(63, 78), n(78, 93), n(93, 108)
     if not (val or air_val or ves_val or ves_kg or air_kg):
         return None   # the row has year-to-date numbers only
-    return f"{s[0:6]},{s[6:10]},{s[10:12]},{s[12:18]},{val},{air_val},{air_kg},{ves_val},{ves_kg}\n"
+    return ("extra" if extra else "main",
+            f"{s[0:6]},{s[6:10]},{s[10:12]},{s[12:18]},{val},{air_val},{air_kg},{ves_val},{ves_kg}\n")
 
 
-def ingest(month: str) -> str:
-    """Download one monthly file. Return 'ok', 'not published' or an error text."""
+def ingest(month: str, only_extra: bool = False) -> str:
+    """Download one monthly file. Return 'ok', 'not published' or an error text.
+    only_extra: keep only the rows of the extra states (to fill the second store for old months)."""
     url = URL.format(yy=month[2:4], mm=month[4:6])
     with tempfile.TemporaryDirectory() as tmp:
         z = Path(tmp) / "m.zip"
@@ -114,20 +124,34 @@ def ingest(month: str) -> str:
         if code != "200" or not z.exists() or z.stat().st_size < 1_000_000:
             return f"HTTP {code} {p.stderr.strip()[:100]}"
         un = subprocess.Popen(["unzip", "-p", str(z)], stdout=subprocess.PIPE)
-        rows = []
+        rows, extra = [], []
         for raw in un.stdout:
             if raw[12:18].decode("latin1") != month:
                 continue
             r = parse_line(raw)
             if r:
-                rows.append(r)
+                (extra if r[0] == "extra" else rows).append(r[1])
         un.wait()
     if not rows:
         return "no rows for this month in the file"
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    with gzip.open(STORE, "at") as f:   # a new gzip member for each month
-        f.writelines(rows)
+    if not only_extra:
+        with gzip.open(STORE, "at") as f:   # a new gzip member for each month
+            f.writelines(rows)
+    with gzip.open(EXTRA_STORE, "at") as f:
+        f.writelines(extra or [f"hs6,cty,st,{month},0,0,0,0,0\n"])   # the marker line says: this month was read
     return "ok"
+
+
+def extra_months() -> set:
+    out = set()
+    if EXTRA_STORE.exists():
+        with gzip.open(EXTRA_STORE, "rt") as f:
+            for line in f:
+                p = line.split(",")
+                if len(p) == 9:
+                    out.add(p[3])
+    return out
 
 
 def find_new_lines(d: dict, months: list[str]) -> list[dict]:
@@ -137,7 +161,7 @@ def find_new_lines(d: dict, months: list[str]) -> list[dict]:
     keys = {(s, c, h) for (s, c, h, _m) in d}
     out = []
     for s, c, h in keys:
-        if c not in COUNTRY:
+        if c not in COUNTRY or s not in STATES:      # Ohio lines have their own table (section 1c)
             continue
         get = lambda m, f: d.get((s, c, h, m), {}).get(f, 0)
         best_old_kg = max([get(m, "ves_kg") for m in old] or [0])
@@ -213,6 +237,23 @@ def write_report(d: dict) -> list[dict]:
             g = lambda m, f: d.get((s, "5330", h, m), {}).get(f, 0)
             L.append(f"| {s} from India {h}, sea kg | " + " | ".join(f"{g(m, 'ves_kg'):,}" for m in last12) + " |")
             L.append(f"| {s} from India {h}, all modes USD | " + " | ".join(f"{g(m, 'val'):,}" for m in last12) + " |")
+    xm = extra_months()
+    L += ["", "## 1c. Ohio lines: buyers that are alternatives to AndyMark", "",
+          "Net World Sports (London, Ohio) brings rugby balls from India (maker Wintex) through Norfolk in its own name. "
+          "Sports Imports (Columbus area, Ohio) is the probable buyer of the Sporting King lot of 2026-11-18 from Taiwan (nets, code group 5608; sports goods). "
+          "Reading for the November 2026 file: if the India ball weight at Norfolk shows here and not under Indiana or New Hampshire, "
+          "the Norfolk container (681 cartons) belongs to an Ohio buyer and not to AndyMark. "
+          "The Ohio line for sports goods from Taiwan (950699) has approximately 2,000 to 58,000 kg in each month, thus a lot of 12,659 kg "
+          "(the Sporting King lot) is usual there: the line agrees with an Ohio buyer, but it cannot prove one. "
+          f"Months with Ohio data: {min(xm) if xm else 'none'} to {max(xm) if xm else 'none'}.", "",
+          "| Line | " + " | ".join(m[2:4] + "-" + m[4:] for m in last12) + " |", "|---|" + "---|" * len(last12)]
+    for cty, h in (("5330", "950662"), ("5330", "950669"), ("5350", "950662"), ("5830", "560811"), ("5830", "560819"),
+                   ("5830", "950699"), ("5830", "950669"), ("5830", "950300")):
+        g = lambda m, f: d.get(("OH", cty, h, m), {}).get(f, 0)
+        if not any(g(m, "val") for m in last12):
+            continue
+        L.append(f"| OH from {COUNTRY[cty]} {h}, sea kg | " + " | ".join(f"{g(m, 'ves_kg'):,}" if m in xm else "?" for m in last12) + " |")
+        L.append(f"| OH from {COUNTRY[cty]} {h}, all modes USD | " + " | ".join(f"{g(m, 'val'):,}" if m in xm else "?" for m in last12) + " |")
     new = find_new_lines(d, months)
     L += ["", f"## 2. Lines that are new from {FIRST_NEW_MONTH[:4]}-{FIRST_NEW_MONTH[4:]}", "",
           "Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlier month or more. "
@@ -236,9 +277,15 @@ def write_report(d: dict) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--report", action="store_true", help="write the report only")
+    ap.add_argument("--backfill-extra", action="store_true", help="read the old months again for the extra states (Ohio)")
     a = ap.parse_args()
     d = load()
     got = []
+    if a.backfill_extra:
+        have = extra_months()
+        for m in sorted({k[3] for k in d if k[0] in STATES} - have):
+            print(f"census {m} (Ohio rows): {ingest(m, only_extra=True)}", flush=True)
+        d = load()
     if not a.report:
         months = sorted({k[3] for k in d})
         nxt = month_add(months[-1]) if months else "202501"
@@ -254,6 +301,12 @@ def main() -> int:
             d = load()
     new = write_report(d)
     for m in got:
+        for cty, h in (("5330", "950662"), ("5330", "950669"), ("5830", "560811"), ("5830", "560819"), ("5830", "950699")):
+            x = d.get(("OH", cty, h, m), {})
+            old_kg = max([v["ves_kg"] for k, v in d.items() if k[:3] == ("OH", cty, h) and k[3] < m] or [0])
+            if x.get("ves_kg", 0) >= 4000 and x["ves_kg"] >= 2 * max(old_kg, 1):
+                print(f"ALERT census: Ohio line {COUNTRY[cty]} {h} in {m}: {x['ves_kg']:,} kg by sea, {x['val']:,} USD "
+                      f"(largest earlier month {old_kg:,} kg). An Ohio buyer, not AndyMark. Read data/CENSUS.md section 1c.")
         hits = [r for r in new if r["month"] == m and r["score"] >= 50]
         print(f"ALERT census: new month {m} is in. {len(hits)} new lines with a score of 50 or more. Read data/CENSUS.md.")
         for r in hits[:10]:

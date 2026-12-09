@@ -326,6 +326,57 @@ def h_onshape(src: dict, run: Run) -> None:
     run.set_health(src, "ok", f"{n} new documents")
 
 
+def h_head(src: dict, run: Run) -> None:
+    """Public file URLs that do not exist yet (HTTP 404). One HEAD request for each URL in the active period.
+    Reports the first time a file is there, and each new Last-Modified time. For a small ZIP file it reads the
+    list of file names (the names are readable when the content is encrypted). It never tries a password."""
+    import tempfile
+    import zipfile
+    today = now()[:10]
+    if today < src.get("active_from", "0000-00-00") or today > src.get("active_to", "9999-99-99"):
+        return run.set_health(src, "ok", f"not active (active {src.get('active_from', '')} to {src.get('active_to', '')})")
+    st = load_state(src["id"])
+    seen = st.setdefault("urls", {})
+    n_there = 0
+    for url in src["urls"]:
+        host = urllib.parse.urlsplit(url).netloc
+        wait = HOST_DELAY_S - (time.time() - _last_hit.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            p = subprocess.run(["curl", "-sS", "-I", "-L", "-m", "30", "-A", UA, url], capture_output=True, timeout=45)
+            head = p.stdout.decode(errors="replace")
+        except Exception as e:
+            head = ""
+            run.set_health(src, "error", f"{type(e).__name__} on {url}")
+        _last_hit[host] = time.time()
+        codes = re.findall(r"^HTTP/\S+ (\d{3})", head, re.M)
+        code = int(codes[-1]) if codes else 0
+        size = (re.findall(r"(?im)^content-length:\s*(\d+)", head) or ["?"])[-1]
+        modified = (re.findall(r"(?im)^last-modified:\s*(.+?)\s*$", head) or [""])[-1]
+        old = seen.get(url, {})
+        if code == 200:
+            n_there += 1
+            if old.get("code") != 200 or old.get("modified") != modified:
+                detail = f"size: {size} bytes\nLast-Modified: {modified}\nstatus before: {old.get('code', 'not read')}"
+                if url.lower().endswith(".zip") and size.isdigit() and int(size) <= 5_000_000:
+                    with tempfile.TemporaryDirectory() as tmp:      # the file is not kept
+                        z = Path(tmp) / "f.zip"
+                        subprocess.run(["curl", "-sS", "-L", "-m", "120", "-A", UA, "-o", str(z), url], capture_output=True, timeout=140)
+                        try:
+                            names = [f"{i.filename} ({i.file_size:,} bytes, {i.date_time[0]}-{i.date_time[1]:02d}-{i.date_time[2]:02d})"
+                                     for i in zipfile.ZipFile(z).infolist()]
+                            detail += "\nfiles in the ZIP (names only; no password was tried):\n" + "\n".join(names[:40])
+                        except Exception as e:
+                            detail += f"\nthe file list was not readable: {type(e).__name__}"
+                run.emit(src, "file_posted", f"FIRST file is public: {url.rsplit('/', 1)[-1]} ({size} bytes, {modified})", url, detail,
+                         bonus=int(src.get("change_bonus", 70)))
+        seen[url] = {"code": code, "size": size, "modified": modified, "ts": run.ts}
+    save_state(src["id"], st)
+    if run.health.get(src["id"], {}).get("status") != "error":
+        run.set_health(src, "ok", f"{len(src['urls'])} URLs, {n_there} exist")
+
+
 def h_discourse_topic(src: dict, run: Run) -> None:
     """One Discourse topic. Reads each new post in full and scores it."""
     base = src["base"].rstrip("/")
@@ -824,7 +875,7 @@ HANDLERS = {
     "page": h_page, "discourse_search": h_discourse_search, "discourse_topic": h_discourse_topic,
     "feed": h_feed, "sitemap": h_sitemap, "json": h_json, "manual": h_manual,
     "shopify_catalog": h_shopify_catalog, "file": h_file, "importkey": h_importkey, "discourse_latest": h_discourse_latest,
-    "vessels": h_vessels, "onshape": h_onshape,
+    "vessels": h_vessels, "onshape": h_onshape, "head": h_head,
 }
 
 

@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 23 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.23). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 24 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.24). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -772,7 +772,7 @@ Official sources: `https://foservices.icegate.gov.in/#/public-enquiries/availabl
 
 Meaning: the absence of a second lot is weak evidence. With dense packing (scenario A of section 0.15) one container holds the full rest of September (approximately 32,000 balls), and no second container is necessary. With 20 balls in each carton (scenario B) more lots must come. This corrects the line in section 0.7 ("No second lot before the end of January 2027 is a minus for the lead"): that is true only in scenario B.
 
-Estimate of the second-lot picture: one dense container is the full sea order 35%; a later lot arrives from the middle of December to January 25%; a second lot is in the USA now among hidden rows 20%; other lots went by air or with a different forwarder or buyer name 20%.
+Estimate of the second-lot picture: one dense container is the full sea order 35%; a later lot arrives from the middle of December to January 25%; a second lot is in the USA now among hidden rows 20% (corrected in round 24: approximately 15%); other lots went by air or with a different forwarder or buyer name 20%.
 
 **Question 2: is there a sign that the piece is inflatable and rugby-shape? None, for or against.**
 
@@ -1116,7 +1116,7 @@ New facts:
 | The header of each record page gives the carton count of the newest lot ("Latest Cargo N CTN"). The rows give no weight. | CONFIRMED |
 | A record page with 0 rows means that the page name did not agree with a company. It does not mean that the company has no US shipments. | LIKELY |
 | "THE IMPORT INCHARGE" on the India rows of New Jullundur Sports (air lots of rugby balls to New York, January and February 2026) is a placeholder on 317 of 340 rows. It does not hide one special buyer. | CONFIRMED |
-| The record page `s-s-worldwide-inc` is a company for amusement rides, not the school sports seller S&S Worldwide. That buyer was not covered. | CONFIRMED |
+| The record page `s-s-worldwide-inc` is a company for amusement rides, not the school sports seller S&S Worldwide. That buyer was not covered. (Round 24: the correct page is `ss-worldwide`; it shows no ball lot in the season.) | CONFIRMED |
 
 Coverage of the supplier list after round 23 (all GUESS, from the judge):
 
@@ -1134,7 +1134,7 @@ Candidate records after round 23 (chance that each is the source of the piece, G
 
 | Record | Percent |
 |---|---|
-| Sporting King, 2026-11-18, 1,331 cartons, Kaohsiung to Tacoma, hidden buyer, bill ONEYTPEG87645700 | 5% (no change) |
+| Sporting King, 2026-11-18, 1,331 cartons, Kaohsiung to Tacoma, hidden buyer, bill ONEYTPEG87645700 | 5% (no change). Corrected in round 24: approximately 1% (section 0.24). |
 | Build Ray, masked "... SET", 2026-11-17 | 2% |
 | Hidden rows of C.H. Robinson Taiwan (inside the hidden Taiwan lot, 7%) | 2% |
 | Siam Ball to School Specialty (2026-10-03); Wuxi Cidsen to Baden (2026-11-30); Sparkling Industrial foam ball to Bald Eagle (2026-08-16); New Jullundur air rugby rows | 1% each |
@@ -1165,6 +1165,107 @@ Corrections to earlier sections after round 23 (made in the text):
 - Section 0.18: "not visible in public data" is now "not visible in bill-of-lading data"; the India data end date is the newest row on any India page; Gopher Sport is a reported seller of the 2024 piece, not its maker; the page header gives the carton count of the newest lot.
 
 Steps for a person (no change): the India customs manifest search (section 0.9 and 0.14), the Taiwan customs portal, the tracking page of the Sporting King bill, the Census file of 2027-01-07.
+
+### 0.24 Round 24: the open items (Sporting King lot, hidden forwarder rows, leftovers, history of leaks) (2026-12-09)
+
+Question of round 24: can the items that stay open after 23 rounds be closed with public data? 4 search lanes, 1 skeptic for each lane, 1 final judge.
+
+**Result: 3 of the 4 items are closed as far as public data permits. No new record fits a game piece lot.** New estimates (GUESS): rugby-shape ball from India 56% (before: 55%); the Norfolk container is AndyMark's 50% (no change); hidden Taiwan lot 5% (before: 7%); hidden China lot 4%.
+
+**Item 1: the Sporting King lot (bill ONEYTPEG87645700, 1,331 cartons, Kaohsiung to Tacoma, 2026-11-18, hidden buyer). Now approximately 1% (range 0.5 to 2%, GUESS). Before: 5%.**
+
+| Fact | Level |
+|---|---|
+| Sporting King (Taichung) makes nets, floor plates for net posts, coach boxes, ball carts, pickleball sets, rope and parts for swim lane lines. No source shows that it makes balls. | CONFIRMED (goods); LIKELY (no balls) |
+| Its largest US buyer on the record page is Competitor Swim (Columbus, Ohio). A second buyer is Sports Imports (Columbus area, net systems for volleyball; visible rows from 2023-12 to 2024-05; a search snippet says 140 records to April 2026). The one tracking note gave rail to Columbus, Ohio. | CONFIRMED (pages); LIKELY (snippet) |
+| On this bill the maker is the shipper on a carrier bill. AndyMark's Taiwan lane shows International Freight Services to ASF GLOBAL. | LIKELY |
+| Freight for Kokomo, Indiana uses the rail ramps at Chicago (or Indianapolis). Columbus is east of Indiana. | LIKELY |
+| The weight does not decide: $12{,}659 / 1{,}331 \approx 9.5$ kg for each carton. The 2026 FUEL lot had $9{,}870 / 940 = 10.5$ kg for each carton. | LIKELY |
+| The tracking note (Columbus, 12,659 kg) was not read again. The tracking page of the carrier needs a browser. | CONFIRMED |
+
+Most probable buyer: Sports Imports, approximately 50% (GUESS). Refuted by the skeptic: "Sports Imports used Tacoma for Sporting King goods" (its visible rows came through Long Beach and Newark).
+
+**Item 2: the rows that the record pages do not show. Not closed. It cannot be closed with public script access.**
+
+| Fact | Level |
+|---|---|
+| ImportKey loads the rows of its other views from `api.importkey.com`. The robots.txt of that host disallows all paths. Thus no permitted method shows more than the 5 newest rows of a page. Scripts and agents must not call that host. | CONFIRMED (robots.txt, page scripts); LIKELY (no other method) |
+| The 8 forwarder pages did not change. No new row. | CONFIRMED |
+| Page "ASF GLOBAL" (exact name): August 4 rows, September 1, October 4, November 4. All 4 November rows are visible. 3 October rows and all August and September rows are hidden. | CONFIRMED |
+| International Freight Services: all 7 rows of October 2026 are hidden. Its ports panel shows Shanghai (17) and Savannah (22), thus its rows are not all on the Kaohsiung lane. | CONFIRMED |
+| The 3 Solitaire names have approximately 70 hidden rows in October and November 2026. Many go to Uber Freight. | CONFIRMED (chart numbers against saved rows) |
+| In the saved rows from 2026-08-01, the 62 different bills with an ASF consignee include only 1 sports bill: the Norfolk lot (CMDUCEI0349988). 4 are toy or foam bills for retail buyers. 6 have fully masked text. | CONFIRMED |
+
+Estimate: a second sports lot of the Norfolk buyer is in the USA now among hidden rows: approximately 15% (GUESS; section 0.17 said 20%). Only the Census file of 2027-01-07, the India customs search by a person, or the FOIA request can close this item.
+
+**Item 3: leftovers of round 23. Closed.** 71 pages read. No page names AndyMark, FIRST, ASF, IFS or Solitaire. No custom ball lot. 22 companies added to the list.
+
+| Fact | Level |
+|---|---|
+| Net World Sports OH (London, Ohio) brings rugby balls and netballs from India (maker Wintex) through Mundra to Norfolk on Hapag-Lloyd bills in its own name (2026-09-08, 2026-11-07). Its Pakistan lots are larger: 4,458 balls to Norfolk on 2026-08-15; 361 cartons (approximately 6,100 balls) on 2026-12-03. | CONFIRMED |
+| Net World Sports as the buyer of the Norfolk container (681 cartons): approximately 4% (GUESS). For: same lane (Mundra to Norfolk), a buyer of rugby balls. Against: a different maker (Wintex), a different carrier, and its bills show its own name. | GUESS |
+| World Rugby Shop's lot of 2026-11-19 (731 cartons, 14,510 balls) used the same carrier as the Norfolk lot (CMA CGM). Maker (Savi), port (Savannah), consignee name, invoice and shipping bill are different. It is not the Norfolk lot. | CONFIRMED |
+| No US rugby importer fits the Norfolk lot better than AndyMark. | GUESS |
+| The page `ss-worldwide` is the school supply seller S&S Worldwide. It shows no ball lot in the season. (Section 0.23 said that this buyer was not covered. That is closed now.) | CONFIRMED |
+| ZHEJIANG AOLI IMPORT AND EXPORT CO ships sofas. It is most likely not the export arm of the Aolishi ball factory. | LIKELY |
+
+**Item 4: how the piece of past seasons became public before kickoff. Closed.**
+
+| Season | First public sign before the official reveal | Level |
+|---|---|---|
+| 2015 | An AndyMark store page showed the tote by accident approximately 1 month before kickoff. | LIKELY (the memory of forum users; no date) |
+| 2017 | A CAD company published the field model some hours to 1 day before kickoff. | LIKELY |
+| 2018 | A screenshot of the field model was passed around 30 to 60 minutes before the broadcast. FIRST wrote on 2018-08-03: "there has been a persistent issue with the system: game leaks". It ended the field builder program for kickoff sites. | CONFIRMED (blog); LIKELY (screenshot) |
+| 2016, 2019, 2020, 2024 | No leak of the piece found. | LIKELY |
+| 2025 | FIRST said on purpose, 100 days before kickoff: 2 pieces; piece 2 is "manufactured overseas with properties specific to REEFSCAPE". That piece was ALGAE, an inflatable ball of 16 in. | CONFIRMED |
+| 2026 | FIRST opened pre-orders 185 days before kickoff ("custom item manufactured overseas"). Users found the maker in import records 73 days before kickoff. | CONFIRMED |
+
+What this means for 2027:
+
+- **No public sign before approximately 2027-01-05 is the usual condition. It is not evidence against the lead.** (LIKELY)
+- The words "manufactured overseas with properties specific to" were used for an inflatable ball (2025) and for a foam ball (2026). The words do not tell the material. (CONFIRMED)
+- The inflatable ALGAE of 2025 came in the kit box deflated (LIKELY: a 16 in ball does not go into a box of 8 in height). No kit checklist of 2023 to 2026 had a pump or a needle line. Thus "no pump in the store" is not evidence against an inflatable piece.
+- The size and weight of the Season Specific box is a weak test. FIRST gave it 2 to 3 days before kickoff: 2025 approximately $23 \times 11 \times 8$ in, 8 lb (2 ALGAE deflated, 2 CORAL, a radio); 2026 approximately $18.25 \times 12 \times 11$ in, 8 lb (10 FUEL). The 2027 box also holds a new controller (Systemcore). A box of 8 lb agrees with foam and with deflated balls.
+- The supplier field of the kit checklist never named the factory (2023 Flaghouse, 2024 and 2025 FIRST, 2026 AndyMark).
+- AndyMark made the single-piece variant and the field-part variant of the 2026 piece at 12:01 Eastern time on kickoff day.
+- In 2025, FIRST posted the encrypted piece drawings (`2025ScoringElements.zip`) 2 days before kickoff. The list of file names in that ZIP is readable with no password (2 drawings, STEP files of 16,862 and 10,972 bytes). In 2026 it did not post this file early.
+
+**Watch list from now to kickoff (new polls are marked NEW):**
+
+| Period | Source | What to look for |
+|---|---|---|
+| Now to 2027-01-09 | AndyMark product feeds (in the poll) | A changed weight, an image, new variants. Variants with a count at 12:01 Eastern time on 2027-01-09. |
+| Now to 2027-01-08 | FIRST Kit of Parts page and kickoff blog (in the poll) | "size and weight tbd" changes to numbers. A weak test. |
+| Middle of December | India export statistics, October 2026 (`india_stats.py`) | A large month at a high price for rugby balls to the USA points to a second lot. |
+| 2026-12-28 to 2027-01-12 | NEW: FIRST file store, 4 file addresses (encrypted manual, Team Update 00, `2027ScoringElements.zip`) | The file is there (time only). For the ZIP: the number of drawings and the file sizes. The tracker never tries a password. |
+| 2027-01-07 | Census November files (`census_watch.py`, `census_detail.py`) | India ball line with unlading at Norfolk and the state row: Indiana = AndyMark; New Hampshire = FIRST; NEW: Ohio = Net World Sports. NEW: the Ohio rows are in the data now (months 2025-01 to 2026-10). The Ohio line for sports goods from Taiwan (950699) has approximately 2,000 to 58,000 kg in each month. A lot of 12,659 kg is usual there, thus this line agrees with an Ohio buyer of the Sporting King lot but cannot prove one. The Ohio line for inflatable balls from India (950662) is small (largest month: 562 kg by sea). A jump of some thousand kg there in November 2026 points to an Ohio buyer of the Norfolk container. |
+| 2027-01-05 to 2027-01-12 | NEW: FIRST file store, 2 addresses of the kit checklist | The line "Game Piece": name, part number, count. |
+| 2027-01-07 to 2027-01-09 | NEW: Chief Delphi topic 521731 (tracker only, permitted path) | Shipping notices with box size and weight. A weak test. |
+| 2027-01-09, morning | NEW: catalogs of West Coast Products and The Thrifty Bot | New intake or hopper products give the size of the piece. |
+| Each day | Record pages of the forwarders (in the poll); NEW: Net World Sports | A new row. |
+
+**Changes in the tracker:**
+
+- `tracker.py`: new source type `head` (one HEAD request for each file address in its active period; reports the first time a file is there; reads the file name list of a small ZIP; never tries a password).
+- `sources.json`: 62 sources. New: 2 file store sources, 2 vendor catalogs, 1 forum topic, the Net World Sports page (43 company pages).
+- `census_watch.py`: a second store for Ohio rows (codes 9503, 9506, 5608) and report section 1c. `census_detail.py`: the state match reads Ohio too.
+- `suppliers.json`: 1,235 companies (22 new). 933 have a public record page. Scan of the 22: no candidate.
+
+Corrections to earlier sections after round 24:
+
+- Section 6 and section 0.23: the Sporting King lot is approximately 1%, not 5%.
+- Section 0.17: "a second lot is in the USA now among hidden rows" is approximately 15%, not 20%.
+- Sections 0.19 and 0.20: the hidden Taiwan lot is approximately 5%, not 7%.
+- Section 0.6: "small" is true only for the India rugby line of Net World Sports. Its Pakistan lots are 4,458 and approximately 6,100 balls.
+- Section 0.3, box size: the box test is weak (see above).
+- One lane text of round 24 said that the tracker has 62 sources before the changes. It had 57. This was my error in the task text.
+
+Steps for a person (the full list is in section 9):
+
+1. Carrier tracking page of Ocean Network Express (one-line.com, Cargo Tracking), bill `ONEYTPEG87645700`: read the final place of delivery and the weight. Columbus, Ohio closes the Sporting King lot. Kokomo, Joliet or Indianapolis opens it again.
+2. India customs manifest search (sections 0.14 and 0.16): no change.
+3. Taiwan customs portal in a browser: no change.
+4. Optional, costs money, the user's decision only: an order of the $70 kit before 2026-12-31 gives the box weight and size of the shipment on approximately 2027-01-07. The test is weak.
 
 ## 1. Facts about the piece
 
@@ -1249,13 +1350,13 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 1,213 companies after round 23 (1,046 after round 18; 997 after round 8; the first list had 241). 911 have a public record page (scan of 2026-12-09). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 1,235 companies after round 24 (1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 have a public record page (scan of 2026-12-09). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
 | Company | Record | Result |
 |---|---|---|
-| Sporting King (Taiwan) | 2026-11-18, Kaohsiung > Tacoma, 1,331 cartons, ONEYTPEG87645700 | Open weak candidate (approximately 5%, GUESS). Corrected in round 11: "Not AndyMark (LIKELY)" was too strong. It comes from one tracking note (rail to Columbus, Ohio; 12,659 kg) that was not read again. |
+| Sporting King (Taiwan) | 2026-11-18, Kaohsiung > Tacoma, 1,331 cartons, ONEYTPEG87645700 | Approximately 1% (GUESS; round 24, section 0.24; before: 5%). The maker makes nets and sports hardware, no balls (LIKELY). The maker is the shipper on a carrier bill; AndyMark's Taiwan lane shows IFS to ASF (LIKELY). Probable buyer: Sports Imports, a net system company near Columbus, Ohio (approximately 50%, GUESS). The tracking note (rail to Columbus, Ohio; 12,659 kg) was not read again: the carrier page needs a browser. |
 | Build Ray Enterprise (Taiwan) | 2026-11-17, Kaohsiung > Los Angeles, text masked "... SET", EGLV003601341738 | Not AndyMark (LIKELY). Its hidden buyer was there in July 2026 too, for ballet bars. The company makes exercise equipment. |
 | Bigfun (Vietnam) | retail toys | Not the piece. |
 
@@ -1301,10 +1402,12 @@ The 3 steps in section 0 come first. Then:
 3. **ImportInfo**: open `https://www.importinfo.com/andymark-inc` and look for rows after 2026-02-03.
 4. **Panjiva** (account): notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL.
 0. **India customs public page (ICEGATE)**: the steps are in section 0.9. Free, no login, approximately 5 minutes.
+6. **Carrier tracking of the Sporting King bill**: open the Cargo Tracking page of Ocean Network Express (one-line.com) in a browser, bill `ONEYTPEG87645700`. Read the final place of delivery and the weight (section 0.24).
 5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. Request D (the Norfolk bill) is the most useful one. The chance of an answer before kickoff is less than 10%.
 
 ## 10. Limits
 
+- The record pages show only the 5 newest rows of a company. The data service behind the other views (`api.importkey.com`) disallows all paths in its robots.txt. Scripts and agents must not call it (round 24).
 - Air freight is not in the public sea records.
 - A new maker with a new forwarder and a new route would not agree with the pattern. The tracker scores each record on 2 axes to catch such a case, but a low score is possible.
 - The store's shipping prices possibly come from typed weights, not from true weights.

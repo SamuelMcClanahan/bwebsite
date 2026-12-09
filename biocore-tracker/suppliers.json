@@ -8809,6 +8809,177 @@
    "products": "Squeeze stress balls (HKTDC listing), science and slime kits",
    "added": "round 23",
    "importkey_slug": "xinxiang-alpha-manufacturing-ltd"
+  },
+  {
+   "name": "NATSPO INDUSTRIES PRIVATE LIMITED",
+   "country": "India (Partapur, Meerut)",
+   "role": "maker/exporter",
+   "products": "sports goods, hockey balls, goal posts, rebounders, garments",
+   "added": "round 24",
+   "importkey_slug": "natspo-industries-private-limited"
+  },
+  {
+   "name": "NATIONAL SPORTS",
+   "country": "India (Meerut)",
+   "role": "maker/exporter",
+   "products": "sports goods and garments; buyers BSN Sports, Champion Sports (rows to 2024)",
+   "added": "round 24",
+   "importkey_slug": "national-sports"
+  },
+  {
+   "name": "CORNERSTONE INVESTMENTS HOLDINGS PTE LTD",
+   "country": "Singapore",
+   "role": "trading company",
+   "products": "educational items, neoprene balls and soft kick balls (to Palos Sports 2022), plastic fossil parts",
+   "added": "round 24",
+   "importkey_slug": "cornerstone-investments-holdings"
+  },
+  {
+   "name": "WUHAN PAKCARE BIO TECHNOLOGY CO LTD",
+   "country": "China (Wuhan)",
+   "role": "promo maker/exporter",
+   "products": "hot/cold packs, push pop balls, fidget toys",
+   "added": "round 24",
+   "importkey_slug": "wuhan-pakcare-bio-technology-co-ltd"
+  },
+  {
+   "name": "NINGBO CSTAR IMPRINT E COMMERCE CO",
+   "country": "China (Ningbo)",
+   "role": "promo trading company",
+   "products": "cups, hand sanitizer, promo goods",
+   "added": "round 24",
+   "importkey_slug": "ningbo-cstar-imprint-e-commerce-co"
+  },
+  {
+   "name": "NINGBO CSTAR IMP EXP CO LTD",
+   "country": "China (Ningbo)",
+   "role": "promo trading company",
+   "products": "vacuum cups, toys, stationery (rows to 2023)",
+   "added": "round 24",
+   "importkey_slug": "ningbo-cstar-imp-exp-co-ltd"
+  },
+  {
+   "name": "DYNAC XIAMEN SPORTS CO LTD",
+   "country": "China (Xiamen)",
+   "role": "maker",
+   "products": "baseballs (buyers Rawlings, Easton, BSN, Spalding)",
+   "added": "round 24",
+   "importkey_slug": "dynac-xiamen-sports-co-ltd"
+  },
+  {
+   "name": "CHUEN HING ATHLETIC APPLIANCES TRADING CO LTD",
+   "country": "Seychelles/China (ships from Xiamen)",
+   "role": "maker/trader",
+   "products": "softballs and baseballs (Spalding, Wilson)",
+   "added": "round 24",
+   "importkey_slug": "chuen-hing-athletic-appliances"
+  },
+  {
+   "name": "REEMA GROUP OF COMPANIES",
+   "country": "Pakistan (Sialkot; ships Karachi)",
+   "role": "maker/exporter",
+   "products": "soccer balls, mini balls, handballs, goalkeeper gloves",
+   "added": "round 24",
+   "importkey_slug": "reema-group-of-companies"
+  },
+  {
+   "name": "VOTEC TRADING COMPANY",
+   "country": "Pakistan",
+   "role": "exporter",
+   "products": "soccer/sports balls (rows to 2025)",
+   "added": "round 24",
+   "importkey_slug": "votec-trading-company"
+  },
+  {
+   "name": "TIANJIN CHANGWEI IMPORT EXPORT CO LTD",
+   "country": "China (Tianjin)",
+   "role": "exporter",
+   "products": "football practice items (only buyer Net World Sports)",
+   "added": "round 24",
+   "importkey_slug": "tianjin-changwei-import-export-co"
+  },
+  {
+   "name": "CORTINA GLOBAL CORP",
+   "country": "Taiwan (Taipei)",
+   "role": "trading company",
+   "products": "hockey sets, sporting goods for Franklin and Bauer",
+   "added": "round 24",
+   "importkey_slug": "cortina-global-corp"
+  },
+  {
+   "name": "LIMITED EDITION INC",
+   "country": "Taiwan (Taipei)",
+   "role": "trading company",
+   "products": "craft and hobby items; top supplier of SS Worldwide (1,484)",
+   "added": "round 24",
+   "importkey_slug": "limited-edition-inc"
+  },
+  {
+   "name": "WELLPOWER SPORTING GOODS CO LTD",
+   "country": "China (Dongguan)",
+   "role": "maker",
+   "products": "sports medicine products, mouth guards, rugby headguards",
+   "added": "round 24",
+   "importkey_slug": "wellpower-sporting-goods-co-ltd"
+  },
+  {
+   "name": "INTERMED ASIA LTD",
+   "country": "Hong Kong",
+   "role": "trading company",
+   "products": "plastic puzzle cubes; Prime Resources supplier",
+   "added": "round 24",
+   "importkey_slug": "intermed-asia-ltd"
+  },
+  {
+   "name": "ACTILAND",
+   "country": "China (Beijing)",
+   "role": "trading company",
+   "products": "Nasco supplier (657); page gave HTTP 520",
+   "added": "round 24",
+   "importkey_slug": "actiland"
+  },
+  {
+   "name": "WINGART INTERNATIONAL HONGKONG CO LTD",
+   "country": "Hong Kong",
+   "role": "trading company",
+   "products": "art toy sets, paints, crayons for SS Worldwide",
+   "added": "round 24"
+  },
+  {
+   "name": "NET WORLD SPORTS OH LLC",
+   "country": "USA (London, Ohio)",
+   "role": "us_importer",
+   "products": "sports equipment; rugby and netballs from Wintex (Mundra to Norfolk); soccer balls from Reema",
+   "added": "round 24",
+   "importkey_slug": "net-world-sports-oh-llc"
+  },
+  {
+   "name": "NET WORLD SPORTS LTD",
+   "country": "UK (Wrexham)",
+   "role": "parent/exporter",
+   "products": "sports equipment to its US unit via Southampton to Norfolk",
+   "added": "round 24"
+  },
+  {
+   "name": "PROTIME SPORTS INC",
+   "country": "USA",
+   "role": "us_importer",
+   "products": "soccer balls and goalkeeper gloves from Reema (Pakistan)",
+   "added": "round 24"
+  },
+  {
+   "name": "XIAMEN ASON PRODUCTS CO LTD",
+   "country": "China (Xiamen)",
+   "role": "promo exporter",
+   "products": "cooler bags, umbrellas (HIT, Ariel)",
+   "added": "round 24"
+  },
+  {
+   "name": "GROWTH SONIC LIMITED",
+   "country": "Hong Kong",
+   "role": "promo trading company",
+   "products": "promo goods for HIT (plastic pipe, cases, sunscreen)",
+   "added": "round 24"
   }
  ]
 }

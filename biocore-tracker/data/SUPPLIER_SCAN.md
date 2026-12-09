@@ -1,8 +1,8 @@
 # Supplier scan
 
-Made (UTC): 2026-12-09T07:38:45Z
+Made (UTC): 2026-12-09T08:09:02Z
 
-Companies in the list: 1213. Companies with a public import-record page: 911.
+Companies in the list: 1235. Companies with a public import-record page: 933.
 
 **Signal** is high when a company has shipments to the US in Aug 2026 to Jan 2027 that it did not have one year before, when the buyer is hidden, or when a record agrees with AndyMark's pattern.
 
@@ -135,6 +135,9 @@ Companies in the list: 1213. Companies with a public import-record page: 911.
 | 40 | [NINGBO SEW STAR INTL TRADING CO](https://importkey.com/i/ningbo-sew-star-int-l-trading) | trading company | 3 | 0 | 0 | 0 |  | Feb:1, Mar:1, Apr:2, May:1, Sep:3 |
 | 40 | [YANGZHOU ROUND TOY CO LTD](https://importkey.com/i/yangzhou-round-toy-co-ltd) | maker | 1 | 0 | 0 | 0 | 100 | Aug:1 |
 | 40 | [THONG NHAT RUBBER COMPANY LTD](https://importkey.com/i/thong-nhat-rubber-company-ltd) | maker | 4 | 0 | 0 | 0 |  | Mar:2, Apr:2, Jun:1, Aug:2, Oct:1, Nov:1 |
+| 40 | [TIANJIN CHANGWEI IMPORT EXPORT CO LTD](https://importkey.com/i/tianjin-changwei-import-export-co) | exporter | 19 | 0 | 0 | 0 | 1218 | Jun:3, Jul:5, Aug:3, Sep:2, Oct:7, Nov:7 |
+| 40 | [INTERMED ASIA LTD](https://importkey.com/i/intermed-asia-ltd) | trading company | 1 | 0 | 0 | 0 |  | Sep:1 |
+| 40 | [GROWTH SONIC LIMITED](https://importkey.com/i/growth-sonic-limited) | promo trading company | 701 | 0 | 0 | 0 | 2471 | Apr:45, May:82, Jun:134, Jul:159, Aug:216, Sep:238, Oct:101, Nov:106, Dec:40 |
 | 31 | [SOLITAIRE LOGISTIC PVT LTD](https://importkey.com/i/solitaire-logistic-pvt-ltd) | forwarder | 23 | 39 | 0 | 43 |  | Jan:8, Feb:5, Mar:1, Apr:5, May:9, Jun:4, Jul:1, Aug:5, Sep:5, Oct:6, Nov:7 |
 | 30 | [SOLITAIRE LOGISTIC PRIVATE LIMITED](https://importkey.com/i/solitaire-logistic-private-limited) | origin forwarder | 48 | 36 | 0 | 41 |  | Jan:19, Feb:10, Mar:15, Apr:18, May:23, Jun:22, Jul:23, Aug:11, Sep:17, Oct:5, Nov:14, Dec:1 |
 | 27 | [QINGDAO KEYUN LOGISTICS CO LTD](https://importkey.com/i/qingdao-keyun-logistics-co-ltd) | forwarder | 151 | 59 | 0 | 35 |  | Jan:40, Feb:30, Mar:31, Apr:40, May:21, Jun:9, Jul:18, Aug:10, Sep:28, Oct:77, Nov:31, Dec:5 |
@@ -271,6 +274,11 @@ Companies in the list: 1213. Companies with a public import-record page: 911.
 | 25 | [WONDERFUL ENTERPRISE CO LTD](https://importkey.com/i/wonderful-enterprise-co-ltd) | maker/trader | 45 | 7 | 0 | 0 | 42 | Jan:5, Feb:5, Mar:3, Apr:5, May:1, Jun:9, Jul:5, Aug:14, Sep:16, Oct:10, Nov:4, Dec:1 |
 | 25 | [DONGGUAN FITCOLOR TOYS MANUFACTURER](https://importkey.com/i/dongguan-fitcolor-toys-manufacturer) | maker | 18 | 3 | 0 | 0 | 253 | Jan:1, Feb:5, Mar:2, Apr:2, Jun:2, Jul:2, Aug:3, Sep:6, Oct:7, Nov:2 |
 | 25 | [HOPSTECH INDUSTRIES LTD](https://importkey.com/i/hopstech-industries-ltd) | trading company | 52 | 2 | 0 | 0 | 879 | Apr:1, Jun:3, Jul:2, Aug:44, Sep:7, Nov:1 |
+| 25 | [NATSPO INDUSTRIES PRIVATE LIMITED](https://importkey.com/i/natspo-industries-private-limited) | maker/exporter | 18 | 4 | 0 | 0 |  | Jan:1, Feb:3, Apr:2, May:2, Jun:1, Jul:4, Aug:4, Sep:2, Oct:7, Nov:4, Dec:1 |
+| 25 | [NINGBO CSTAR IMPRINT E COMMERCE CO](https://importkey.com/i/ningbo-cstar-imprint-e-commerce-co) | promo trading company | 184 | 58 | 0 | 0 | 169 | Jan:28, Feb:39, Mar:46, Apr:10, May:26, Jun:56, Jul:57, Aug:36, Sep:50, Oct:56, Nov:39, Dec:3 |
+| 25 | [CORTINA GLOBAL CORP](https://importkey.com/i/cortina-global-corp) | trading company | 49 | 12 | 0 | 0 | 262 | Jan:5, Feb:4, Mar:3, Apr:5, May:6, Jun:10, Jul:10, Aug:16, Sep:13, Oct:8, Nov:10, Dec:2 |
+| 25 | [WELLPOWER SPORTING GOODS CO LTD](https://importkey.com/i/wellpower-sporting-goods-co-ltd) | maker | 6 | 1 | 0 | 0 | 2262 | Mar:1, May:16, Jun:7, Jul:7, Aug:1, Sep:2, Nov:3 |
+| 25 | [XIAMEN ASON PRODUCTS CO LTD](https://importkey.com/i/xiamen-ason-products-co-ltd) | promo exporter | 51 | 28 | 0 | 0 | 1105 | Jan:19, Feb:16, Mar:23, Apr:28, May:36, Jun:18, Jul:14, Aug:13, Sep:10, Oct:10, Nov:16, Dec:2 |
 | 24 | [SEVEN SEAS FREIGHT SDN BHD](https://importkey.com/i/seven-seas-freight-sdn-bhd) | forwarder | 161 | 103 | 0 | 28 |  | Jan:69, Feb:42, Mar:48, Apr:71, May:43, Jun:34, Jul:24, Aug:26, Sep:47, Oct:59, Nov:26, Dec:3 |
 | 24 | [EUROMAR S R L](https://importkey.com/i/euromar-s-r-l) | forwarder | 88 | 23 | 0 | 28 |  | Jan:7, Feb:2, Mar:7, Apr:3, May:8, Jun:11, Jul:10, Aug:18, Sep:18, Oct:19, Nov:29, Dec:4 |
 | 23 | [NINGBO KEYUN LOGISTICS CO LTD](https://importkey.com/i/ningbo-keyun-logistics-co-ltd) | forwarder | 82 | 48 | 0 | 27 |  | Jan:12, Feb:5, Mar:8, Apr:3, May:7, Jun:14, Jul:2, Aug:19, Sep:14, Oct:18, Nov:17, Dec:14 |
@@ -482,6 +490,12 @@ Companies in the list: 1213. Companies with a public import-record page: 911.
 | 10 | [NEW SUCCESS HIGH-TECH LTD](https://importkey.com/i/new-success-high-tech-ltd) | maker | 5 | 4 | 0 | 0 | 1266 | Jan:3, Feb:1, Mar:1, May:1, Jun:2, Jul:1, Aug:1, Oct:3, Nov:1 |
 | 10 | [WENZHOU TELOON IMP EXP CO LTD](https://importkey.com/i/wenzhou-teloon-imp-exp-co-ltd) | trading company | 7 | 5 | 0 | 0 | 209 | Jan:3, Feb:2, Apr:2, May:1, Jun:2, Aug:1, Sep:2, Oct:2, Nov:2 |
 | 10 | [NEEU VIETNAM INDUSTRIAL CO LTD](https://importkey.com/i/neeu-vietnam-industrial-co-ltd) | maker | 86 | 66 | 0 | 0 | 1100 | Jan:29, Feb:24, Mar:20, Apr:13, May:18, Jun:28, Jul:13, Aug:40, Sep:1, Oct:20, Nov:25 |
+| 10 | [WUHAN PAKCARE BIO TECHNOLOGY CO LTD](https://importkey.com/i/wuhan-pakcare-bio-technology-co-ltd) | promo maker/exporter | 12 | 12 | 0 | 0 | 1378 | Jan:4, Feb:4, Mar:3, Apr:3, May:4, Jun:2, Jul:5, Aug:2, Sep:3, Oct:3, Nov:3, Dec:1 |
+| 10 | [REEMA GROUP OF COMPANIES](https://importkey.com/i/reema-group-of-companies) | maker/exporter | 3 | 2 | 0 | 0 | 230 | Jan:1, May:1, Jun:1, Jul:1, Aug:1, Sep:2 |
+| 10 | [LIMITED EDITION INC](https://importkey.com/i/limited-edition-inc) | trading company | 14 | 13 | 0 | 0 | 1234 | Jan:5, Feb:4, Mar:1, Apr:3, May:1, Jun:2, Jul:2, Aug:6, Sep:4, Oct:2, Nov:2 |
+| 10 | [NET WORLD SPORTS OH LLC](https://importkey.com/i/net-world-sports-oh-llc) | us_importer | 112 | 21 | 0 | 0 | 53 | Jan:12, Feb:19, Mar:20, Apr:16, May:15, Jun:33, Jul:27, Aug:33, Sep:16, Oct:31, Nov:26, Dec:6 |
+| 10 | [NET WORLD SPORTS LTD](https://importkey.com/i/net-world-sports-ltd) | parent/exporter | 5 | 13 | 0 | 0 |  | Jan:8, Feb:4, Mar:2, Apr:1, May:2, Jun:16, Jul:5, Aug:4, Sep:1 |
+| 10 | [PROTIME SPORTS INC](https://importkey.com/i/protime-sports-inc) | us_importer | 6 | 7 | 0 | 0 |  | Jan:5, Feb:2, Mar:2, Apr:1, May:3, Jun:4, Jul:3, Aug:2, Sep:2, Oct:1, Nov:1 |
 | 9 | [REMO SPORTS](https://importkey.com/i/remo-sports) | maker | 0 | 0 | 0 | 19 |  | Jun:1 |
 | 0 | [MACRO GIANT ENTERPRISES CO LTD](https://importkey.com/i/macro-giant-enterprises-co-ltd) | maker | 0 | 11 | 0 | 0 |  | Jan:4, Feb:2 |
 | 0 | [FLAGHOUSE INC](https://importkey.com/i/flaghouse-inc) | us_importer | 0 | 0 | 0 | 0 |  |  |
@@ -919,6 +933,14 @@ Companies in the list: 1213. Companies with a public import-record page: 911.
 | 0 | [SUPER FOAM VIETNAM CO LTD](https://importkey.com/i/super-foam-vietnam-co-ltd) | maker | 0 | 0 | 0 | 0 |  |  |
 | 0 | [HOA TU VIET NAM FOAM BRANCH OF ONE MEMBER CO](https://importkey.com/i/hoa-tu-viet-nam-foam-branch-of) | maker | 0 | 5 | 0 | 0 |  | Jan:3 |
 | 0 | [INDUSTRIAS VOIT S A DE C V](https://importkey.com/i/industrias-voit-s-a-de-c-v) | maker | 0 | 0 | 0 | 0 |  | Jul:1 |
+| 0 | [NATIONAL SPORTS](https://importkey.com/i/national-sports) | maker/exporter | 0 | 0 | 0 | 0 |  |  |
+| 0 | [CORNERSTONE INVESTMENTS HOLDINGS PTE LTD](https://importkey.com/i/cornerstone-investments-holdings) | trading company | 0 | 1 | 0 | 0 |  | Apr:1 |
+| 0 | [NINGBO CSTAR IMP EXP CO LTD](https://importkey.com/i/ningbo-cstar-imp-exp-co-ltd) | promo trading company | 0 | 0 | 0 | 0 |  |  |
+| 0 | [DYNAC XIAMEN SPORTS CO LTD](https://importkey.com/i/dynac-xiamen-sports-co-ltd) | maker | 0 | 0 | 0 | 0 |  |  |
+| 0 | [CHUEN HING ATHLETIC APPLIANCES TRADING CO LT](https://importkey.com/i/chuen-hing-athletic-appliances) | maker/trader | 0 | 0 | 0 | 0 |  |  |
+| 0 | [VOTEC TRADING COMPANY](https://importkey.com/i/votec-trading-company) | exporter | 0 | 1 | 0 | 0 |  |  |
+| 0 | [ACTILAND](https://importkey.com/i/actiland) | trading company | 0 | 1 | 0 | 0 |  |  |
+| 0 | [WINGART INTERNATIONAL HONGKONG CO LTD](https://importkey.com/i/wingart-international-hongkong-co-l) | trading company | 0 | 0 | 0 | 0 |  |  |
 
 ## Newest records of the 25 companies with the highest signal
 

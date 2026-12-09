@@ -256,12 +256,16 @@ def state_match(rows: list[dict]) -> list[str]:
     if not store.exists():
         return ["The state file store is not there. Run `python3 census_watch.py` first."]
     st = []
-    with gzip.open(store, "rt") as f:
-        for r in csv.reader(f):
-            if len(r) == 9 and r[1] == "5330" and r[0] in ("950662", "950669", "950300") and r[3] >= "202610":
-                st.append(dict(hs6=r[0], state=r[2], ym=r[3], val=int(r[4]), air_val=int(r[5]), ves_val=int(r[7]), ves_kg=int(r[8])))
+    # round 24: the second store has the Ohio rows (Net World Sports in Ohio is an alternative buyer)
+    for one in (store, ROOT / "data" / "census" / "state_oh.csv.gz"):
+        if not one.exists():
+            continue
+        with gzip.open(one, "rt") as f:
+            for r in csv.reader(f):
+                if len(r) == 9 and r[1] == "5330" and r[0] in ("950662", "950669", "950300") and r[3] >= "202610":
+                    st.append(dict(hs6=r[0], state=r[2], ym=r[3], val=int(r[4]), air_val=int(r[5]), ves_val=int(r[7]), ves_kg=int(r[8])))
     if not st:
-        return ["No India ball row for Indiana or New Hampshire from October 2026 in the state store (the November 2026 file comes approximately 2027-01-07)."]
+        return ["No India ball row for Indiana, New Hampshire or Ohio from October 2026 in the state store (the November 2026 file comes approximately 2027-01-07)."]
     L = ["| Month | State | Code (6 digits) | State value USD | State kg by sea | 10-digit line with the same value | Pieces | USD for each | kg for each | Reading |",
          "|---|---|---|---|---|---|---|---|---|---|"]
     for a in sorted(st, key=lambda a: (a["ym"], a["state"], a["hs6"])):
@@ -273,7 +277,8 @@ def state_match(rows: list[dict]) -> list[str]:
         for r in cand:
             unit = r["val"] / r["qty"] if r["qty"] else 0
             if r["qty"] >= 8000 and r["cards"] <= 2 and unit >= 3.5:
-                read = ("AndyMark's lot (Indiana)" if a["state"] == "IN" else "FIRST's kit lot (New Hampshire); pieces / 3,700 teams = kit count") + ": LIKELY"
+                read = {"IN": "AndyMark's lot (Indiana)", "NH": "FIRST's kit lot (New Hampshire); pieces / 3,700 teams = kit count",
+                        "OH": "a buyer in Ohio (Net World Sports), NOT AndyMark"}.get(a["state"], a["state"]) + ": LIKELY"
             elif unit and unit < 3.5:
                 read = "low price: a commercial lot, not the custom ball"
             else:

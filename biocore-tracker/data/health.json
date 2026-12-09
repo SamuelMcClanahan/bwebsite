@@ -71,6 +71,14 @@
   "ts": "2026-12-09T05:54:31Z",
   "url": ""
  },
+ "cd_topic_521731": {
+  "manual_steps": "",
+  "name": "Chief Delphi: topic 521731 (pre-order shipping notices: box size and weight; a weak test)",
+  "note": "100 new posts read, topic has 100",
+  "status": "ok",
+  "ts": "2026-12-09T08:08:18Z",
+  "url": ""
+ },
  "cd_topic_523601": {
   "manual_steps": "",
   "name": "Chief Delphi: WCP vendor release thread",
@@ -173,6 +181,22 @@
   "note": "0 new posts read, topic has 100",
   "status": "ok",
   "ts": "2026-12-08T22:17:36Z",
+  "url": ""
+ },
+ "first_blob_kop_checklists": {
+  "manual_steps": "",
+  "name": "FIRST file store: Kit of Parts checklists (the line 'Game Piece' gives the name, part number and count; posted on kickoff day)",
+  "note": "not active (active 2027-01-05 to 2027-01-12)",
+  "status": "ok",
+  "ts": "2026-12-09T08:08:18Z",
+  "url": ""
+ },
+ "first_blob_prekickoff": {
+  "manual_steps": "",
+  "name": "FIRST file store: encrypted game manual, Team Update 00, scoring element drawings (posted 2 to 7 days before kickoff in 2025 and 2026)",
+  "note": "not active (active 2026-12-28 to 2027-01-12)",
+  "status": "ok",
+  "ts": "2026-12-09T08:08:18Z",
   "url": ""
  },
  "first_blog_rss": {
@@ -407,6 +431,14 @@
   "ts": "2026-12-09T00:01:36Z",
   "url": ""
  },
+ "ttb_catalog": {
+  "manual_steps": "",
+  "name": "The Thrifty Bot catalog (new products on kickoff morning show the size of the piece)",
+  "note": "265 products, 0 new, 0 watched products changed",
+  "status": "ok",
+  "ts": "2026-12-09T08:08:18Z",
+  "url": ""
+ },
  "vessel_watch": {
   "manual_steps": "",
   "name": "Ships of the Kaohsiung to Los Angeles service that carried the 2026 game piece",
@@ -414,6 +446,14 @@
   "status": "ok",
   "ts": "2026-12-08T22:17:36Z",
   "url": "https://www.vesselfinder.com/vessels/details/9337468"
+ },
+ "wcp_catalog": {
+  "manual_steps": "",
+  "name": "West Coast Products catalog (new products on kickoff morning show the size of the piece)",
+  "note": "2297 products, 0 new, 0 watched products changed",
+  "status": "ok",
+  "ts": "2026-12-09T08:08:18Z",
+  "url": ""
  },
  "youtube_first_channel": {
   "manual_steps": "",

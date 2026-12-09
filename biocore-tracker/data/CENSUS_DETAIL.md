@@ -1,6 +1,6 @@
 # Census detail watch (10-digit import file)
 
-Written: 2026-12-09 05:54 UTC. Months in the store: 202506 to 202610.
+Written: 2026-12-09 08:11 UTC. Months in the store: 202506 to 202610.
 
 One line is one 10-digit code, one country, one district of entry and one district of unlading. "Entries" is the number of customs entries in the line.
 
@@ -113,7 +113,9 @@ How to read a line here (round 6 judge, 2026-12-09):
 
 The state decides the buyer: Indiana = AndyMark, New Hampshire = FIRST (a lot with AndyMark on the bill can be counted there too). A lot-size India ball line at Norfolk that matches no row of the two states has a different buyer.
 
-No India ball row for Indiana or New Hampshire from October 2026 in the state store (the November 2026 file comes approximately 2027-01-07).
+| Month | State | Code (6 digits) | State value USD | State kg by sea | 10-digit line with the same value | Pieces | USD for each | kg for each | Reading |
+|---|---|---|---|---|---|---|---|---|---|
+| 202610 | OH | 950300 | 744,735 | 105,251 | no single line (the state row is a sum of lines) | - | - | - | read section 3 for the month |
 
 Known lines that are not the piece (round 20): Taiwan 9506696020 with entry Cleveland at 14.60 USD each (July and August 2026, one Indiana importer); Taiwan 9506992800 (lacrosse sticks) with entry and unlading Cleveland, mode other.
 
