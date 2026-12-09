@@ -139,9 +139,26 @@ def write_report(store):
     # alert logic for the main code
     q = {k.split("|")[1]: v for k, v in store.items() if k.startswith(MAIN + "|") and k.endswith("|qty")}
     big = [ym for ym in sorted(q) if ym >= "2026-08" and q[ym] >= 25000]
+    # balance of September 2026: known lots are taken out, the rest is the part with no visible bill
+    bq, bv = store.get(MAIN + "|2026-09|qty"), store.get(MAIN + "|2026-09|inr_crore")
+    if bq and bv:
+        base_q, base_p = 7000, 470      # a usual small month (GUESS)
+        savi_q, savi_p = 14510, 326     # Savi to World Rugby Shop, shipping bill 6533227 of 2026-09-03 (count CONFIRMED, price LIKELY)
+        rq = bq - base_q - savi_q
+        rv = bv * 1e7 - base_q * base_p - savi_q * savi_p
+        lines += ["## Balance of September 2026 (rugby balls to the USA)", "",
+                  "| Part | Pieces | Rs. for each piece |", "|---|---|---|",
+                  "| Month total | %s | %.0f |" % (format(int(bq), ","), bv * 1e7 / bq),
+                  "| Usual small-month base (GUESS) | %s | %d |" % (format(base_q, ","), base_p),
+                  "| Savi lot for World Rugby Shop | %s | %d |" % (format(savi_q, ","), savi_p),
+                  "| Rest with no visible bill | %s | %.0f |" % (format(int(rq), ","), rv / rq), "",
+                  "The Norfolk container (681 cartons, shipping bill of 2026-09-17) is in the rest. Its count is not known.", ""]
+    flag = [ym for ym in sorted(q) if ym >= "2026-10" and q[ym] >= 10000
+            and store.get(MAIN + "|" + ym + "|inr_crore", 0) * 1e7 / q[ym] > 480]
     lines += ["## How to read this", "",
+              "- ALERT months (from 2026-10, 10,000 pieces or more at more than Rs. 480): %s." % (", ".join(flag) if flag else "none"),
               "- Rugby balls to the USA, August 2024 to August 2026: months with 19,000 pieces or more have Rs. 277 to 339 for each piece (large lots at a low price). Months with less than 11,000 pieces have Rs. 330 to 507.",
-              "- September 2026 has 53,556 pieces at Rs. 485: the largest month, and the only large month with a high price. This is the sign of a large lot of high-value balls.",
+              "- September 2026 has 53,556 pieces at Rs. 485: the largest month, and the only large month with a high price. Rs. 485 is also the usual level of the small months of 2026 (July Rs. 479, August Rs. 467). The balance above shows the high-value part.",
               "- A month with 25,000 pieces or more and more than Rs. 400 for each piece is a sign of a second such lot.",
               "- Months from 2026-08 with 25,000 pieces or more: %s." % (", ".join(big) if big else "none"),
               "- If the BIOCORE lead is correct, more lots must leave India in October to December 2026. A second high month supports the lead.",

@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 14 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.12). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 16 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.15). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -230,7 +230,7 @@ State of the search: the judges of rounds 6 and 7 say that the public trade data
 - No record of a new company names AndyMark, Kokomo or ASF Global as buyer (other than the known rows of the freight agent Solitaire). (CONFIRMED)
 - Records with a hidden buyer from August 2026: cricket equipment (Sanspareils Greenlands, India), a baseball set (Dongguan Guangfa), table tennis and pool tables (Huizhou Double Star), Amazon goods (Hangzhou Tianyuan), toys (Just Play). None is a game piece. (CONFIRMED)
 - Other makers in Jalandhar that sent rugby balls to the USA in autumn 2026, all with a named buyer: Wintex Exports to Net World Sports (Norfolk, 2026-09-08 and 2026-11-07), R K Mahajan Exports to Ruggers Inc (2026-09-20), Savi International to World Rugby Shop (Savannah, 736 cartons on 2026-08-22 and 731 cartons on 2026-11-19), Monilex Sports (2026-08-04). (CONFIRMED)
-- New fact for the Census test: the small monthly India line with entry Norfolk and unlading Norfolk (500 to 1,142 balls for each month) is most likely Net World Sports. Its lot of 2026-11-07 will be in the November file too. It is small and has entry Norfolk, so it is not the same as the Norfolk lot of 2026-11-09 (681 cartons). (LIKELY)
+- New fact for the Census test: the small monthly India line with entry Norfolk and unlading Norfolk (400 to 1,142 balls for each month; corrected in round 16) is most likely Net World Sports. Its lot of 2026-11-07 will be in the November file too. It is small and has entry Norfolk, so it is not the same as the Norfolk lot of 2026-11-09 (681 cartons). (LIKELY)
 
 **Round 9: is the Norfolk container for a retail client of ASF Global?** 3 search agents, 3 skeptics, 1 final judge. (The round was stopped one time and then continued.) The table below is the first, partial result. The final result and the corrections are after the table.
 
@@ -361,7 +361,7 @@ Round 11 (validation tests) started on 2026-12-09: public India customs enquiry 
 A browser session of the user read these sites. My scripts did not read them. The values are as the user reported them.
 
 - A search for the exporter name gives only 2 US bills in the period 2026-09-17 to 2026-12-08: The Soccer Wall Company (arrival 2026-09-29, 279 packages, 3,541 kg, training cones, other tariff codes) and Indesco Rhino (arrival 2026-09-30, 195 packages, 2,026 kg, bill CMDUAMC2595499, Nhava Sheva to New York, "Inflatable Ball Synthetic Rubber Rug Ball").
-- **Neither bill is the Norfolk order.** The Norfolk order has invoice date 2026-09-15 and shipping bill date 2026-09-17. A ship needs 4 to 6 weeks from India to the US east coast. A lot that arrived on 2026-09-30 left India before the invoice date. The package counts (195 and 279) and the ports also do not agree with 681 cartons from Mundra to Norfolk. (LIKELY, by logic)
+- **Neither bill is the Norfolk order.** The Norfolk order has invoice date 2026-09-15 and shipping bill date 2026-09-17. A ship needs 4 to 6 weeks from India to the US east coast. (Corrected in round 16: the time from shipping bill to US arrival in the saved bills is 37 to 77 days. Thus an August shipping bill is most likely for these 2 lots, and early September is not excluded.) A lot that arrived on 2026-09-30 left India before the invoice date. The package counts (195 and 279) and the ports also do not agree with 681 cartons from Mundra to Norfolk. (LIKELY, by logic)
 - Reason that the exporter search does not find the Norfolk order: on that bill the shipper is the forwarder SOLITAIRE LOGISTIC and the consignee is ASF GLOBAL. The maker's name is only in the goods text (invoice number and IEC). Search keys that find it: bill `CMDUCEI0349988`, container `FSCU8311034`, text `SSI/26-27/EX5464`, `6932765`, `ABDCS2600K`, or consignee `ASF GLOBAL` with shipper `SOLITAIRE LOGISTIC`.
 - New number: the Indesco Rhino lot has $2{,}026 / 195 = 10.4$ kg for each carton. With approximately 0.5 kg for each size 5 ball with packing, that is approximately 20 balls in each carton. This agrees with the estimate of 20 balls for each carton (section 0.4). (GUESS: the lot can contain other goods.)
 - Open: the weight of the Norfolk bill. ImportYeti shows the kilograms of a bill. Weight divided by 681 gives the kilograms for each carton: approximately 10 kg = size 5 at 20 in a carton; the count for midi or mini is then 45 or 75 in a carton. A very low weight (3 to 5 kg) is a sign of a small or light ball.
@@ -394,7 +394,7 @@ Rugby balls (code 95066940) from India to the USA (CONFIRMED, I read the saved p
 
 - September 2026 is the month of the shipping bill of the Norfolk lot (2026-09-17). It is the largest month in the data that was read: 8.5 times September 2025. The value for each ball is approximately 40% above the usual level. (CONFIRMED numbers. The link to the Norfolk lot is LIKELY: the statistics have no names.)
 - **Against a low-price retail lot:** a lot of 13,600 or more balls at $1 to $2 each in September would pull the month's value for each ball below the usual Rs. 340. The value went up. Thus the Norfolk lot is not a low-price lot, or a second large high-value lot left in the same month. (LIKELY) This is a minus for the Family Dollar and Dollar Tree idea.
-- **Count in the container:** let the lot have $N$ balls at price $p$, and all other balls of the month the usual Rs. 340. Then $N\,(p - 340) \approx 7.8 \times 10^{6}$. Solutions: $N = 13{,}600$ at Rs. 912 (approximately $9.5); $N = 22{,}000$ at Rs. 700 ($7.4); $N = 30{,}000$ at Rs. 600 ($6.3); $N = 47{,}000$ at Rs. 505 ($5.3). (GUESS: other makers' lots are in the same month. Savi's lot of 14,510 balls, arrival Savannah 2026-11-19, possibly has a September shipping bill too.)
+- **Count in the container (out of date, see section 0.15 for the corrected balance):** let the lot have $N$ balls at price $p$, and all other balls of the month the usual Rs. 340. Then $N\,(p - 340) \approx 7.8 \times 10^{6}$. Solutions: $N = 13{,}600$ at Rs. 912 (approximately $9.5); $N = 22{,}000$ at Rs. 700 ($7.4); $N = 30{,}000$ at Rs. 600 ($6.3); $N = 47{,}000$ at Rs. 505 ($5.3). (GUESS: other makers' lots are in the same month. Savi's lot of 14,510 balls, arrival Savannah 2026-11-19, possibly has a September shipping bill too.)
 - A custom ball at $5 to $7 from the maker gives 22,000 to 47,000 balls, thus 32 to 68 balls in each carton, not 20. The weight of the bill decides: approximately 10 kg for each carton = 20 size 5 balls; approximately 25 to 30 kg = 50 to 68 size 5 balls; approximately 15 kg = 68 midi balls.
 - **Correction after the full series (2026-12-09, my error):** I wrote "usual level Rs. 340". This is not correct for all months. The full series from August 2024 is in `data/INDIA_STATS.md`. It shows two types of month:
   - Large months (19,000 balls or more, 8 months): Rs. 277 to 339 for each ball. These are large lots of low-price balls.
@@ -658,6 +658,75 @@ With the same 3 inputs, a person can also try the public enquiries "SB in RBI-ED
 **Effect on the lead:** none. The filing location does not show the buyer. Piece estimate approximately 55%; container is AndyMark's approximately 45 to 50% (GUESS).
 
 **Rule that stays:** the tracker scripts do not send this form. The page has a hidden bot field (not a captcha). A person uses the form.
+
+### 0.15 Round 16: account of the September 2026 rugby balls (2026-12-09)
+
+4 lanes (account of the September lots; buyers of the earlier large months; all countries; price against ball type), 4 skeptics, 1 judge. Full result: scratchpad file `round16_result.json` (not in the repository). All estimates are GUESS.
+
+**New facts**
+
+| Fact | Level | Source |
+|---|---|---|
+| Savi International to World Rugby Shop: 731 cartons, 14,510 pieces, net 6,030 kg, shipping bill 6533227 of 2026-09-03, arrival Savannah 2026-11-19 (bill CMDUAMC2632556). This lot is in the September 2026 count. | CONFIRMED bill; LIKELY month | ImportKey pages of Savi and World Rugby Shop; `data/shipments.jsonl` |
+| Savi's lot of June 2026 (16,890 pieces, shipping bill of 2026-06-26) is 87% of India's June count (19,299 balls, Rs. 0.63 crore). Thus Savi's price is at most approximately Rs. 373 for each ball; Rs. 300 to 326 is likely. | LIKELY (arithmetic) | `data/INDIA_STATS.md`; Savi bill |
+| The earlier large low-price months are mainly Savi lots for World Rugby Shop (retail and club balls) and probably Rugby Imports (Rhode Island). No regular buyer takes 10,000 or more balls above approximately Rs. 420. | LIKELY | Saved bills; Census lines |
+| September 2026 is a peak for the USA only. World total: 387,250 balls (September 2025: 388,489). USA share: 13.8% of the count. In the 5 other months that were read, the USA share was 1.5 to 5.3%. | CONFIRMED | India statistics, all countries |
+| USA, January to September 2026: 125,715 balls. Same months of 2025: 133,513 (6% less in 2026). To the end of August, 2026 was 43% below 2025. | CONFIRMED | India statistics, year-to-date columns |
+| The USA price was high before September too: Rs. 479 in July 2026, Rs. 467 in August 2026. | CONFIRMED | `data/INDIA_STATS.md` |
+| The Netherlands got 23,846 rugby balls at approximately Rs. 897 each in September 2026. Thus a high-value lot is not special to the USA. | CONFIRMED | India statistics |
+| Exchange rate in the middle of September 2026: approximately Rs. 95.9 for 1 USD. Rs. 485 is approximately $5.05. | LIKELY | Reference rate archive (search snippets) |
+| Time from shipping bill to US arrival in the saved bills: 37 to 77 days (Norfolk container 53 days; Savi September lot 77 days). September lots can arrive as late as December. | CONFIRMED | ImportKey pages |
+| US Census values for India rugby balls are approximately 1.5 to 1.7 times the India export value. Do not compare Census dollars with India prices one to one. | LIKELY | Census file; India statistics |
+| Public asking prices in India: size 5 synthetic rugby ball Rs. 472 to 799 (home market, an upper limit); low-price training size 5 Rs. 185 to 350; midi and mini Rs. 100 to 250. | CONFIRMED (snippets) | IndiaMART, ExportersIndia |
+| Savi's one-container lots: 731 and 736 cartons, 19.85 and 22.9 balls and 8.25 and 9.3 kg for each carton. | CONFIRMED | Savi bills |
+| No rugby lot with an October 2026 shipping bill is visible. ImportKey shows only the 5 newest rows of a company. | CONFIRMED (visible rows only) | ImportKey pages |
+
+**Corrected balance of September 2026 (replaces the equation in section 0.9)**
+
+| Part | Balls | Value (Rs. crore) | Rs. for each ball |
+|---|---|---|---|
+| Month total | 53,556 | 2.60 | 485 |
+| Usual small-month base | approximately 7,000 | approximately 0.33 | 470 |
+| Savi lot for World Rugby Shop | 14,510 | approximately 0.47 | approximately 326 |
+| **Rest, not explained by a visible lot** | **approximately 32,000** | **approximately 1.80** | **approximately 561 (range 535 to 575)** |
+
+$$\frac{(2.60 - 0.33 - 0.47) \times 10^{7}}{32{,}046} \approx 561 \text{ Rs.} \approx 5.8 \text{ USD}$$
+
+- The rest of approximately 32,000 balls at approximately $5.6 to $6.0 is above each monthly USA average of the last 26 months. (LIKELY)
+- This price agrees with a stitched size 5 or size 4 ball of good quality, or a custom ball. It is too high for midi, mini, size 3 and low-price training balls. (LIKELY)
+
+**3 scenarios for the Norfolk container (681 cartons)**
+
+| Scenario | Content | Expected carton weight | Estimate |
+|---|---|---|---|
+| A | All of the rest: approximately 32,000 balls, 47 in each carton, approximately $185,000 | 17 to 22 kg | 35% |
+| B | Approximately 13,600 balls (20 in each carton) at approximately Rs. 560. Then approximately 18,000 more high-value balls are in lots that are hidden or not yet published. | 9 to 11 kg | 45% |
+| C | A low-price commercial lot. Then the hidden balls must cost approximately Rs. 730 each. | 9 to 11 kg | 20% |
+
+**Estimates after round 16 (GUESS)**
+
+- Piece is the custom rugby-shape ball from SSI: 55% (no change). Round inflatable from a different maker 12%; foam oval 10%; rigid plastic 8%; fabric 4%; other 11%.
+- The Norfolk container is a custom high-value lot: 55%. It is a high-value lot of some type (Rs. 480 or more for each ball): 65%. It is AndyMark's: 50% (no change).
+- Size, if the lead is correct: size 5 52%, size 4 25%, size 3 11%, midi 9%, mini 3%. This replaces the earlier split (size 5 45%, midi 24%, size 4 15%, size 3 8%, mini 8%). The midi share is lower because the price of the rest is far above a midi price.
+
+**Points against the lead**
+
+- The USA count for January to September 2026 is 6% below 2025. Thus a part of September is possibly usual orders that came late.
+- Rs. 485 is the usual USA level of 2026. Only the rest after the Savi lot (approximately Rs. 561) is high.
+- No buyer name is in the statistics.
+
+**Corrections of earlier text**
+
+- Section 0.9: "46,500 more balls at approximately Rs. 488" is replaced by "approximately 32,000 balls at approximately Rs. 561 after the Savi lot".
+- Section 0.9: "Savi's lot possibly has a September shipping bill too" is out of date. The date 2026-09-03 is on the bill.
+- Section 0.9: "approximately 40% above the usual level" is too strong. Rs. 485 is 40 to 75% above the large months, but it is the usual level of the small months of 2026.
+- Section 0.10, price logic: "$5.3 for each ball" becomes approximately $5.6 to $6.0.
+
+**Tests that decide (no change)**
+
+1. The weight of the Norfolk bill, or the gross weight and FOB value on the India customs page (section 0.14). 9 to 11 kg for each carton = scenario B or C. 17 to 22 kg = scenario A.
+2. India statistics for October 2026 (approximately the middle of December). The visible bills point to a small October. A large October with a high price shows hidden lots or a second lot.
+3. Census file for November 2026 (2027-01-07): the line with unlading at Norfolk. Approximately 13,600 pieces at 0.50 to 0.55 kg = scenario B. 27,000 to 32,000 pieces = scenario A. $3.5 or less for each piece = scenario C. Control: the Savannah line of November has the Savi lot (14,510 pieces).
 
 ## 1. Facts about the piece
 

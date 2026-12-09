@@ -127,10 +127,22 @@ A month shows 2 to 3 months after its end. `python3 india_stats.py` reads new mo
 | 2026-08 | 18,203 | 1.08 | 593 |
 | 2026-09 | 9,150 | 0.42 | 459 |
 
+## Balance of September 2026 (rugby balls to the USA)
+
+| Part | Pieces | Rs. for each piece |
+|---|---|---|
+| Month total | 53,556 | 485 |
+| Usual small-month base (GUESS) | 7,000 | 470 |
+| Savi lot for World Rugby Shop | 14,510 | 326 |
+| Rest with no visible bill | 32,046 | 561 |
+
+The Norfolk container (681 cartons, shipping bill of 2026-09-17) is in the rest. Its count is not known.
+
 ## How to read this
 
+- ALERT months (from 2026-10, 10,000 pieces or more at more than Rs. 480): none.
 - Rugby balls to the USA, August 2024 to August 2026: months with 19,000 pieces or more have Rs. 277 to 339 for each piece (large lots at a low price). Months with less than 11,000 pieces have Rs. 330 to 507.
-- September 2026 has 53,556 pieces at Rs. 485: the largest month, and the only large month with a high price. This is the sign of a large lot of high-value balls.
+- September 2026 has 53,556 pieces at Rs. 485: the largest month, and the only large month with a high price. Rs. 485 is also the usual level of the small months of 2026 (July Rs. 479, August Rs. 467). The balance above shows the high-value part.
 - A month with 25,000 pieces or more and more than Rs. 400 for each piece is a sign of a second such lot.
 - Months from 2026-08 with 25,000 pieces or more: 2026-09.
 - If the BIOCORE lead is correct, more lots must leave India in October to December 2026. A second high month supports the lead.
