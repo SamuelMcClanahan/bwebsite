@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 27 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.27). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 28 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.28). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1414,15 +1414,15 @@ The field `class` in `suppliers.json` shows the judge's class for each round 27 
 | China, by US ball volume | approximately 65% | approximately 65% (the new names are mostly small traders; none shows a US lot) |
 | Vietnam | approximately 45% (25 known, 30 new) | higher; not calculated |
 | Southeast Asia and Mexico together | 40 to 60% | - |
-| India: Jalandhar makers of rugby and inflatable balls | approximately 95% (32 of 33 rugby rows; 17 of 17 promotional ball rows; 30 of 30 netball rows) | approximately 95% |
+| India: Jalandhar makers of rugby and inflatable balls | approximately 95% (32 of 33 rugby rows; 17 of 17 promotional ball rows; 30 of 30 netball rows) (**corrected in round 28: too high; 68 to 70% on a second directory, see section 0.28**) | approximately 95% (**corrected: see section 0.28**) |
 | India: Meerut ball makers | approximately 30% (5 of 16 rugby rows; 4 of 16 soccer rows) | higher; round 28 searches this |
 | Pakistan: Sialkot ball makers | low (1 of 10 on the trade portal; 9 of 13 rugby makers in search results) | higher; round 28 searches this |
 
-**Correction of section 0.26 (my number there was too high):** section 0.26 says "China approximately 40% by count after round 26". The data of round 27 shows that the list had only 20 to 30% of the China sellers after round 26. An estimate of the full field: approximately $570 / 0.27 \approx 2{,}100$ relevant China sellers in public directories (range 1,900 to 3,300). This is a lower limit, because 26 keywords had more pages after page 20.
+**Correction of section 0.26 (my number there was too high):** section 0.26 says "China approximately 40% by count after round 26". The data of round 27 shows that the list had only 20 to 30% of the China sellers after round 26. An estimate of the full field: approximately $570 / 0.27 \approx 2{,}100$ relevant China sellers in public directories (range 1,900 to 3,300). This is a lower limit, because 26 keywords had more pages after page 20. (**Round 28: approximately 2,900, range 2,200 to 3,600; see section 0.28.**)
 
 **Correction of section 0.23:** the line "India and Pakistan makers of inflatable balls approximately 85 to 90%" is correct only for Jalandhar. For Meerut it was approximately 30%, and for Sialkot it was low. For India and Pakistan together the number before round 27 was approximately 50 to 60% (GUESS). The Jalandhar test is also weak in one way: round 8 used the same directories.
 
-What this means for the lead: the rugby-shape ball lead is from Jalandhar, and the Jalandhar list is nearly complete. Only 1 new Jalandhar rugby maker was found (Chopra Synthetic Rubber Udyog, which made training balls for Webb Ellis from 2007). Thus an unknown Jalandhar maker with a second, similar lot is not probable.
+What this means for the lead: the rugby-shape ball lead is from Jalandhar, and the Jalandhar list is nearly complete. Only 1 new Jalandhar rugby maker was found (Chopra Synthetic Rubber Udyog, which made training balls for Webb Ellis from 2007). Thus an unknown Jalandhar maker with a second, similar lot is not probable. (**Corrected in round 28: 7 more Jalandhar sellers of rugby or oval balls were found; see section 0.28.**)
 
 Status of the classes that round 26 named as thin:
 
@@ -1444,13 +1444,93 @@ Other new facts:
 |---|---|
 | PT Yuan Chang Batam (Indonesia) is the only new name of round 27 with a sign of US buyers for foam balls: PU skin foam balls to GSM Sales and BSN Sports, 2021 to 2023. No link to AndyMark or FIRST. | LIKELY (search snippet) |
 | Meerut has approximately 10 rugby ball sellers that were not in the list (Gujral Industries, G & A International, Gama, Pioneer and others). Sialkot has 4 (Fidaq Sports, Pentagon Industries, Khalid Overseas, Khason). | CONFIRMED (list pages) |
-| The name check of the lanes did not treat "&" and "AND" as the same. The judge found and removed the duplicates. Round 28 uses one common name check for all lanes. | CONFIRMED |
+| The name check of the lanes did not treat "&" and "AND" as the same. The judge found and removed the duplicates. Round 28 uses one common name check for all lanes. (**Round 28: this check did not find 18 names with a different spelling; see section 0.28.**) | CONFIRMED |
 
 **Scan result of the round 27 names:** the scan started on 2026-12-09 at 10:48 UTC and takes approximately 5 hours (3 seconds between requests). The result comes into this section when the scan is complete. Until then, the result of round 27 is "names only".
 
 Judgement of the judge: one more name round adds more than 10% to the count of relevant makers (LIKELY), but it adds much less than 1 percentage point to the chance to find the piece (GUESS). I started round 28 nevertheless, because the instruction is to go through each supplier.
 
 Steps for a person: no new necessary step. Optional: in a browser, use the province filter of made-in-china.com (scripts are not permitted to use it) for "rugby ball", "american football" and "pu foam rugby" in Jiangxi, Hebei and Zhejiang.
+
+### 0.28 Round 28: list pages after page 20, Meerut and Sialkot, foam balls in rugby shape (2026-12-09)
+
+Question of round 28: does one more round close the classes that round 27 left open? 4 search lanes, 1 skeptic for each lane, 1 final judge. The lanes collected names only.
+
+**Result: 827 new companies are in `suppliers.json` (4,833 in total). No lane, no skeptic and no second reading of the saved pages found a sign of AndyMark, FIRST, a robot competition, or a custom seed-shape or oval game ball for a US buyer in 2026. The estimates do not change** (rugby-shape ball from India 56%; the Norfolk container is AndyMark's 50%; all GUESS). The three open classes are smaller, but they are not closed.
+
+New names for each lane, after the removal of duplicates:
+
+| Lane | Sources | New names | Real makers (GUESS) |
+|---|---|---|---|
+| China sports balls, list pages after page 20 | 216 made-in-china list pages | 9 | 2 |
+| China foam and hollow plastic, list pages after page 20 | 340 made-in-china list pages | 87 | 47 |
+| Meerut, Sialkot, other India towns | ExportersIndia city pages (58), TradeIndia class pages (37), Pakistan Trade Portal, Sialkot chamber search | 326 | 161 |
+| Foam balls in rugby shape, promotional trade | search results, 3 ASI pages | 108 | 41 |
+| Rows that the lane programs skipped (found by the skeptics and the judge in the saved pages; no new request) | free member rows of made-in-china (147), TradeIndia rows (141), names of round 27 that did not come into the list (9) | 297 | 108 |
+| **Total** | | **827** | **359 (43%)** |
+
+The field `class` in `suppliers.json` shows the judge's class: "ball, foam or soft plastic" (745 names), "us_importer" (42 names), "other" (40 names).
+
+**Three defects that round 28 found in the earlier work (all are corrected in the data now, or are in work in round 29):**
+
+| Defect | Effect |
+|---|---|
+| The program that read the made-in-china list pages (rounds 27 and 28) skipped the rows of free members (link form `/showroom/<id>/`) and the rows where the site prints the search word in bold in the company name. It read 8,618 of 9,570 company rows of the foam lane in round 28. | The skipped rows of all saved pages hold approximately 705 relevant names. Only approximately 142 of them (20%) are in the list. Round 28 added 147 of them. Round 29 reads all saved pages again with a correct program. |
+| The filter of round 27 for "sports ball" used a pattern that also fits the word "Football" in "Football Jacket". | The counts of new relevant names in section 0.27 (356 and 1,046) are LIKELY too high. The names are in the list with their class. |
+| The program that read the TradeIndia pages kept at most 28 sellers for each page. The pages hold 19 to 59. | 141 relevant names were lost. The judge read the saved pages again and added them. |
+
+A fourth point is my mistake: the merge of round 27 did not put approximately 10 relevant ball sellers into the list (for example Ganzhou Besteam International, Cangzhou Shengwang Sports Goods, Beijing Set Sail Sports). Round 28 found them again. They are in the list now.
+
+**Corrections of section 0.27:**
+
+| Text in section 0.27 | Correct text |
+|---|---|
+| "Jalandhar makers of rugby and inflatable balls approximately 95%" | Too high. On TradeIndia, approximately 68 to 70% of the Jalandhar sellers of rugby or oval balls were in the list before round 28 (17 of 25). With the names of round 28, the sellers that the lanes met are approximately 95% in the list. |
+| "Only 1 new Jalandhar rugby maker was found ... an unknown Jalandhar maker with a second, similar lot is not probable." | Round 28 found 7 more Jalandhar sellers of rugby or oval balls that were not in the list: Sunny Overseas (rugby balls and bladders), Gupta Nets (rugby ball), Goodwin Sports (rugby trainer ball), Rugby Export (India) Pvt Ltd, Samson Sports Industries (bladders), World Of Sports, Bonny International (Australian football). An unknown second Jalandhar maker is a little more possible than section 0.27 says. No source shows such a maker with a US lot. |
+| "approximately 2,100 relevant China sellers" | Approximately 2,900 (range 2,200 to 3,600, GUESS). |
+| "China, by count, approximately 45% after round 27" | Approximately 50% (range 40 to 65%). The number of section 0.27 was in this range. |
+| "Meerut approximately 30%" | 46% of the relevant Meerut names that round 28 met were in the list before round 28 (66 of 144). |
+| "Round 28 uses one common name check for all lanes." | The common check did not find 18 names with a different spelling (for example "Nagory (India)" and "Nagory India"; "Kicker" and "Kicker Sports"). The judge found them. Round 29 uses a check that also compares the words of the names. |
+
+**Coverage after round 28 (GUESS):**
+
+| Group | In the list before round 28 | After round 28 |
+|---|---|---|
+| China, sports ball sellers on the list pages (rows of paying members) | 69% (168 of 243) | - |
+| China, foam sellers on the list pages (rows of paying members) | approximately 60% | - |
+| China, rows of free members on the list pages | approximately 20% (142 of 705) | approximately 40% |
+| China, promotional foam ball trade | 20 to 50% (the lane's count could not be made again by the skeptic) | - |
+| China, all together, by count | approximately 50% (range 40 to 65%) | approximately 60% (range 48 to 80%) |
+| India: Jalandhar sellers of rugby and oval balls | 68 to 70% | approximately 95% of the sellers met |
+| India: Meerut ball sellers (field: 250 to 350 sellers, with small traders) | 46% | 45 to 60% |
+| Pakistan: Sialkot ball makers | approximately 35% (11 of 34; the sample prefers companies with a web site) | 30 to 50%; the size of the field is not known |
+
+**Are the made-in-china lists read to the last page?** Not all.
+
+| Status | Keywords (last page) |
+|---|---|
+| Read to the end (the next page gave a redirect) | rugby-ball (32), football (67), volleyball (55), rubber-ball (30), pvc-ball (25), foam-football (23), pu-foam-ball (30), sponge-ball (67), pvc-inflatable-ball (26), vinyl-ball (24), plastic-hollow-ball (34), soft-ball-toy (67), pu-foam-toy (31), bean-bag (32), ball-pit-ball (21), eva-foam-toy (38), blow-molding-toy (23), pu-american-football (6), stress-football (12) |
+| The site LIKELY stops each list at page 67 | football, sponge-ball, soft-ball-toy can be longer than a script can read |
+| Stopped by the rule "5 pages with no new name" (the rule used the program that skipped rows, thus the stop is not proved) | basketball (64), playground-ball (25), laminated-ball (25), mini-ball (25), promotional-ball (25), stress-ball (32), foam-ball (60), polyurethane-foam-products (67), blow-molded-products (25), american-football-ball (7), rugby (5), pvc-football (5), rubber-football (21), foam-rugby (5), anti-stress-ball (5), squeeze-ball (13) |
+
+Round 29 reads the second group again with a correct program.
+
+Other new facts:
+
+| Fact | Level |
+|---|---|
+| Granddragon Plastic Toy (Dongguan) lists a "Vinyl Rugby Ball". This is a hollow vinyl oval, a rare product type in this search. Ningbo Fubin Arts and Crafts lists a "PU Glossy Ball, Rugby Shaped Toy". Guangzhou Xiyaa Polymer lists "PU Rugby". No source links them to a US buyer. | CONFIRMED (list rows) |
+| Foam balls in rugby and American football shape are a usual catalog product of the promotional trade (7 to 13 cm). Many makers. No source shows a custom foam oval or seed shape for a US buyer in 2026. | CONFIRMED (nothing found; this is not a proof of absence) |
+| Jeou Luh Enterprise / JoyLight (Taichung, in the list) says on its site that it opened a PU foam ball factory on Batam island in 2015. PT Yuan Chang Batam (section 0.27) is possibly its plant. | CONFIRMED for the company statement (search snippet); GUESS for the link |
+| Sites that refused in round 28 (not tried again): globalsources.com (429), tradewheel.com, b2c.com.pk and ec21.com (403), munichexhibitors.ispo.com (526). joylightsport.com: its robots.txt disallows Anthropic agents. | CONFIRMED |
+
+The 30 names for a first look (all new in the list, scanned first): Jalandhar: Sunny Overseas, Gupta Nets, Rugby Export (India), Goodwin Sports, Samson Sports Industries, Bonny International, World Of Sports. Meerut: Kaviya Overseas, M/S Dadu India. Delhi: Enkay India Rubber (rugby bladders). Sialkot: Ravine International, Sialkot Ball Makers, Colosnal Enterprises (weak source), Roza Sports (weak source). China, American football or rugby balls: Wuxi Hollot International, Huisheng Sports Equipment (Xiamen), Ningbo Yinzhou Shigao Sports Goods (possibly the same company as a listed name), Superstar Gift & Toys (Jinhua), Shantou Zigotech, Vano Industrial. Hollow vinyl or PU rugby shapes: Granddragon Plastic Toy, Guangzhou Xiyaa Polymer, Ningbo Fubin Arts and Crafts. PU foam rugby and football shapes: Guangzhou N-Nice Promotions, Fuzhou Bison, Ningbo Bright Promotion, The Meeting Point, Shenzhen Aodelai Manufacturing (custom integral-skin PU), Dongguan Yuexin Packing Material, Guangzhou Tomas Crafts.
+
+**Scan result of the round 28 names:** the scan starts when the scan of the round 27 names is complete (never two scans together). The result comes into this section then. Until then, the result of round 28 is "names only".
+
+Judgement of the judge: more name rounds add names, but they add much less than 1 percentage point to the chance to find the piece (GUESS). The main tests stay the same: the Census file of 2027-01-07 (India lines 9506.62 and 9503 to the Norfolk district), the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09. I started round 29 nevertheless (the skipped rows, the lists that are not read to the end, more Jalandhar and Sialkot sellers, and a critic that looks for methods that no round used), because the instruction is to go through each supplier.
+
+Steps for a person: no new necessary step. Optional: (1) in a browser, open the exhibitor profile files of ISPO Munich (the site refused scripts) and look for Sialkot or Jalandhar exhibitors with rugby or American football balls; (2) the province filter of made-in-china.com in a browser (section 0.27).
 
 ## 1. Facts about the piece
 
@@ -1535,7 +1615,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 4,006 companies after round 27 (merged 2026-12-09; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 and 27 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 4,833 companies after round 28 (merged 2026-12-09; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 28 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
