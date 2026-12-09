@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 9 search rounds with skeptic checks: approximately 57% that this is the BIOCORE piece, and approximately 52% that the container of 2026-11-09 is for AndyMark (section 0.6). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 9 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece, and approximately 50% that the container of 2026-11-09 is for AndyMark (section 0.6). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -224,7 +224,7 @@ State of the search: the judges of rounds 6 and 7 say that the public trade data
 - The US bill spelling of the maker has an error: "SPORTING SYNDICATE INTERNATONAL PVT". The scan list has this spelling now.
 - The scan result is in `data/SUPPLIER_SCAN.md` and section 6.
 
-**Round 9: is the Norfolk container for a retail client of ASF Global?** The round was stopped before its end. 2 search agents and 1 skeptic had completed their work. There was no final judge.
+**Round 9: is the Norfolk container for a retail client of ASF Global?** 3 search agents, 3 skeptics, 1 final judge. (The round was stopped one time and then continued.) The table below is the first, partial result. The final result and the corrections are after the table.
 
 | Fact | Level | Effect on the lead |
 |---|---|---|
@@ -237,7 +237,39 @@ State of the search: the judges of rounds 6 and 7 say that the public trade data
 | Norfolk has no BNSF rail service. An empty container at BNSF Omaha thus moved inland first. That agrees better with a buyer in the Midwest (Indiana) than with a retailer warehouse in Virginia. | LIKELY | Small plus. |
 | Dollar General has a warehouse in Blair, Nebraska (near Omaha). No link to ASF or to makers in Jalandhar was found. | CONFIRMED | No change. |
 
-Estimates of the 3 agents for "the container is AndyMark's": 51%, 52%, 53%. I use approximately 52% (before: 54%). (GUESS)
+Estimates of the first 3 agents for "the container is AndyMark's": 51%, 52%, 53%.
+
+**Final result of round 9 (judge):**
+
+| Buyer of the Norfolk container | Estimate |
+|---|---|
+| AndyMark | 50% (before: 54%) |
+| Family Dollar or Dollar Tree (retail client of ASF) | 9% |
+| Other ASF client with a hidden name | 25% |
+| Buyer near Omaha | 5% |
+| Others (US Rugby Foundation, FIRST, Champro, rugby importers) | 11% |
+
+| Piece | Estimate |
+|---|---|
+| Rugby-shape inflatable ball from this maker | 55% (before: 57%) |
+| Round inflatable ball from a different maker | 15% |
+| Foam oval or seed | 10% |
+| Rigid plastic seed or nut | 8% |
+| Fabric piece | 5% |
+| Other | 7% |
+
+All numbers are GUESS. The sample record of 2025-12-09 names AndyMark and FIRST. It stays valid if the container is not AndyMark's. Thus the estimate for the piece is higher than the estimate for the container.
+
+Corrections of the table above (the skeptics found 2 errors in it):
+
+- **Withdrawn:** the row "Norfolk has no BNSF rail service ... small plus". Family Dollar has warehouses in the Midwest too (Ashley, Indiana and Maquoketa, Iowa; CONFIRMED in its 2023 import guide). The empty container at Omaha is neutral between AndyMark and Family Dollar.
+- **Wrong as written:** the row "The Family Dollar import guide of 2023 sends freight from India through Savannah". The text is an exception for 2 warehouses only, and the guide is older than the work of ASF for this retailer. Effect: neutral.
+- "None of the retail rows arrived at Norfolk" is from a small sample (the newest 64 rows). The effect is very small.
+- "One order number and one product code" is not a sign of AndyMark. Family Dollar loads a container by order number and item too.
+- An American football from India would probably have the same India code as a rugby ball (95066940). (GUESS)
+- "No earlier lot of this maker through ASF" has no weight. Such a lot would show the freight agent as shipper, and only the 5 newest rows of the agent are visible.
+- New facts: the invoice numbers of the maker are one series for all buyers (EX2475 on 2023-09-08, EX3622 on 2024-10-11, EX5464 on 2026-09-15; approximately 80 to 90 invoices each month). The number gives no signal about the buyer. A lot of 610 cartons with rugby balls went from Mundra to DMC Licensing on 2024-11-26. Thus autumn lots of 600 to 700 cartons are normal business for this maker.
+- Price test for the India export row and for the Census file: a retail football is approximately $1 to $3 for each ball. A custom ball for FIRST is approximately $5 to $15.
 
 **The maker's catalog (found by the user on 2026-12-09; I read the public product data of sportsgoodsindia.com).**
 
