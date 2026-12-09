@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 33 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.32). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 33 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.33). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1842,6 +1842,34 @@ Approximately 25 classes got their first try in this round (trademark copies, pr
 **Rule problems of the lanes:** one request to an AndyMark feed address (result 404) before the robots file was read in full (near breach). No other problem was reported.
 
 **Judgement of the judge:** stop the name rounds and the network rounds. They cannot add the buyer field. The tests that can decide are: the Census file of 2027-01-07, the person steps (India customs manifest search with event `SDM` and bill `CEI0349988`; carrier tracking by bill `CEI0349988`), the FIRST post about the kit box, and the kickoff.
+
+### 0.33 The official KitBot shopping list of 2026-12-09 (read at the request of the user)
+
+Sources: the FRC blog post "2027 KitBot Shopping List" (FIRST staff, 2026-12-09), read through its copy in the Chief Delphi thread 526876 (15 posts), and the file `2027-kitbot-spacers.zip` that the blog post links (FIRST file store, last change 2026-12-09 14:29 GMT).
+
+**Facts (PROVEN, from the blog text and the file):**
+
+| Fact | Detail |
+|---|---|
+| Kickoff | "Only 31 more days until Kickoff" (2027-01-09). |
+| Spacers for the KitBot | Half-inch hex shaft spacers: 18 pieces of 2.465 in; 6 pieces of 0.103 in; 2 pieces each of 0.48 in, 0.729 in and 1.471 in. Total length approximately 50 in. |
+| Spacer file | 5 STL files, part numbers KB-27008 to KB-27012. Each spacer is 19.05 mm (0.75 in) across. The lengths agree with the blog text. |
+| Polycarbonate sheet | 24 in x 48 in, 3 mm, "used for protection above the foam of the bumpers", also sufficient for a panel above the electronics board. |
+| Other items | Plywood, foam noodles, fabric, corner brackets, screws, tape, paint. These are bumper materials. The list has no item that names the game piece. |
+
+**What the forum users say (not facts):**
+
+- Post 14 (the post that the user gave): "clearly it's milk crates again". This is a joke. It has no data.
+- Post 12: a user says that AndyMark shipping of the 1/5 field lot (am-5901_partial, $169) to California is only $27. I did not check this (the tracker does not call shipping-rate addresses).
+- Post 15: a user reads the spacer list as 6 axles with 4 wheels each (3 spacers of 2.465 in between the wheels of each axle; 6 short spacers for the 6 free axle ends).
+- Posts 11 and 13: a guess that the piece is heavy with sharp corners (a tote). The only base is the protection above the bumpers. Post 7 connects this protection with the new 2027 bumper rules, not with the piece.
+
+**What this means for the lead (GUESS):**
+
+1. 18 equal spacers of 2.465 in are the mark of roller axles with wheels. A roller mechanism moves a ball or a soft piece. It does not move a tote or a crate. This agrees with all ball candidates (oval or round). It does not separate the rugby shape from a round ball.
+2. With wheels 1 in wide, the wheel centres are approximately 3.5 in apart. The piece must be larger than approximately 4 to 5 in, or it falls between the wheels. A size 5 rugby ball (approximately 7.5 in across, approximately 11.5 in long) agrees. A small piece does not agree.
+3. If the shipping number of post 12 is true, the 1/5 field lot is a small and light box. This agrees with balls that ship without air, and it is against large foam or rigid pieces that ship at full volume. The number is not checked, and AndyMark can lower its shipping price, so the weight of this point is small (likelihood ratio approximately 1.2 for the inflatable classes).
+4. Effect: a small plus for the inflatable classes (approximately 2 to 3 points for the lead). No skeptic checked this, so the estimate of the header stays at 56% and approximately 32%. The piece is not proven.
 
 ## 1. Facts about the piece
 
