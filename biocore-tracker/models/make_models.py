@@ -134,8 +134,8 @@ def properties(length, diameter, profile, n=40001):
 # ---------------------------------------------------------------------------
 # Geometry output
 # ---------------------------------------------------------------------------
-def lathe_mesh(length, diameter, profile, n_ax=241, n_ang=180):
-    """Triangle mesh of the solid (vertices, faces). Used if cadquery is missing."""
+def lathe_mesh(length, diameter, profile, n_ax=161, n_ang=144):
+    """Triangle mesh of the solid (vertices, faces). Used for the STL files."""
     x, r = outline(length, diameter, profile, n_ax)
     ang = np.linspace(0, 2 * math.pi, n_ang, endpoint=False)
     verts = [(x[0], 0.0, 0.0)]
@@ -189,13 +189,22 @@ def mesh_stats(tri):
     return dict(bbox=[float(v) for v in (hi - lo)], volume=abs(vol), triangles=int(len(tri)))
 
 
-def build_solid(length, diameter, profile):
-    """cadquery solid: a spline of the outline, revolved about the X axis."""
+def build_solid(length, diameter, profile, n=81):
+    """cadquery solid: a spline of the outline, revolved about the X axis.
+
+    The spline parameter is the angle theta, with x = (L/2) sin(theta). With this
+    parameter the outline is smooth at the tips. The end tangents are exact:
+    dr/dtheta = (D/2) sqrt(c/2) at the tip, c = sum(2 k a_k). The tangent at a
+    tip is perpendicular to the axis, thus the tip is round and not a cone.
+    """
     import cadquery as cq
-    x, r = outline(length, diameter, profile, 81)
+    x, r = outline(length, diameter, profile, n)
+    th = np.linspace(-math.pi / 2, math.pi / 2, n)
+    c = sum(2 * k * ak for k, ak in enumerate(coeffs(profile), start=1))
+    v = diameter / 2.0 * math.sqrt(c / 2.0)
     pts = list(zip(x.tolist(), r.tolist()))
-    wp = (cq.Workplane("XY").moveTo(*pts[0])
-          .spline(pts[1:], tangents=[(0, 1), (0, -1)], includeCurrent=True)
+    wp = (cq.Workplane("XY")
+          .spline(pts, tangents=[(0, v), (0, -v)], parameters=th.tolist(), scale=False)
           .close())
     return wp.revolve(360, (0, 0, 0), (1, 0, 0))
 
@@ -207,11 +216,11 @@ def make_one(name, length, diameter, profile, mass_g=None, label=None, outdir=HE
         import cadquery as cq
         solid = build_solid(length, diameter, profile)
         cq.exporters.export(solid, base + ".step")
-        cq.exporters.export(solid, base + ".stl", tolerance=0.02, angularTolerance=0.05)
         done["step"] = base + ".step"
     except ImportError:
         print("NOTE: cadquery is not installed. No STEP file for %s. STL only." % name)
-        write_stl(base + ".stl", *lathe_mesh(length, diameter, profile))
+    # The STL mesh comes from the same outline: 160 x 144 segments, chord error < 0.05 mm.
+    write_stl(base + ".stl", *lathe_mesh(length, diameter, profile))
     done["stl"] = base + ".stl"
     draw_model(base + ".png", name, length, diameter, profile, mass_g, label)
     done["png"] = base + ".png"
@@ -241,7 +250,7 @@ def _shaded(ax, length, diameter, profile, color):
     rgb = np.array([int(color[i:i + 2], 16) / 255 for i in (1, 3, 5)])
     cols = 1 - (1 - rgb[None, :]) * 0.55 * np.ones((len(sh), 1))
     cols = cols * sh[:, None]
-    ax.add_collection3d(Poly3DCollection(tri, facecolors=cols, edgecolors="none"))
+    ax.add_collection3d(Poly3DCollection(tri, facecolors=cols, edgecolors=cols, linewidths=0.3))
     h = length / 2
     ax.set_xlim(-h, h); ax.set_ylim(-h, h); ax.set_zlim(-h, h)
     ax.set_box_aspect((1, 1, 1), zoom=1.55)
@@ -280,13 +289,14 @@ def draw_model(path, name, length, diameter, profile, mass_g=None, label=None):
     for tv, rv in ((0.8, p["r_at_80"]), (0.9, p["r_at_90"])):
         xv = tv * length / 2
         ax.plot([-xv, -xv], [-rv, rv], color=INK2, lw=0.8)
-        ax.text(-xv, rv + 0.015 * length, "d %.0f" % (2 * rv), ha="center", va="bottom",
-                color=INK2, fontsize=8)
+        up = tv == 0.9                         # 90 % label above, 80 % label below
+        ax.text(-xv, (rv + 0.02 * length) * (1 if up else -1), "%d %%" % round(tv * 100),
+                ha="right", va="bottom" if up else "top", color=INK2, fontsize=8)
     ax.set_aspect("equal")
     ax.set_xlim(-length / 2 - 0.10 * length, length / 2 + 0.26 * length)
     ax.set_ylim(yd - 0.08 * length, diameter / 2 + 0.12 * length)
     ax.set_axis_off()
-    ax3 = fig.add_axes([0.62, 0.42, 0.36, 0.50], projection="3d")
+    ax3 = fig.add_axes([0.63, 0.47, 0.34, 0.45], projection="3d")
     _shaded(ax3, length, diameter, profile, color)
     fig.text(0.03, 0.93, "%s  -  %s" % (name, label or profile), color=INK, fontsize=15,
              fontweight="bold")
@@ -300,15 +310,17 @@ def draw_model(path, name, length, diameter, profile, mass_g=None, label=None):
         "Girth, width           %6.0f mm   %5.2f in" % (p["girth_width"], p["girth_width"] / INCH),
         "Girth, end to end      %6.0f mm   %5.2f in" % (p["girth_long"], p["girth_long"] / INCH),
         "Tip to tip on surface  %6.0f mm   %5.2f in" % (p["seam"], p["seam"] / INCH),
-        "Tip radius (fit)       %6.1f mm" % p["tip_radius"],
+        "Diameter at 80 %%       %6.1f mm   %5.2f in" % (2 * p["r_at_80"], 2 * p["r_at_80"] / INCH),
+        "Diameter at 90 %%       %6.1f mm   %5.2f in" % (2 * p["r_at_90"], 2 * p["r_at_90"] / INCH),
+        "Tip radius (fit)       %6.1f mm   %5.2f in" % (p["tip_radius"], p["tip_radius"] / INCH),
         "Volume                 %6.2f L" % (p["volume"] / 1e6),
         "Surface                %6.0f cm2" % (p["area"] / 100),
     ]
     if mass_g:
         lines.append("Mass (maker text)      %6.0f g" % mass_g)
-    fig.text(0.655, 0.40, "\n".join(lines), color=INK, fontsize=9.5, family="monospace",
+    fig.text(0.655, 0.43, "\n".join(lines), color=INK, fontsize=9.5, family="monospace",
              va="top", linespacing=1.45)
-    fig.text(0.03, 0.02, "d 80 % and d 90 %: diameter at 80 % and 90 % of the half length "
+    fig.text(0.03, 0.02, "80 % and 90 %: positions at 80 % and 90 % of the half length, measured "
              "from the centre. All values are for the model, not for a measured ball.",
              color=INK2, fontsize=8.5)
     fig.savefig(path, facecolor="white")
