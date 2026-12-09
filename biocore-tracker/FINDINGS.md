@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 34 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.35). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 35 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.36). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1906,12 +1906,14 @@ Sources: the FRC blog post "2027 KitBot Shopping List" (FIRST staff, 2026-12-09)
 - Post 15: a user reads the spacer list as 6 axles with 4 wheels each (3 spacers of 2.465 in between the wheels of each axle; 6 short spacers for the 6 free axle ends).
 - Posts 11 and 13: a guess that the piece is heavy with sharp corners (a tote). The only base is the protection above the bumpers. Post 7 connects this protection with the new 2027 bumper rules, not with the piece.
 
-**What this means for the lead (GUESS):**
+**What this means for the lead (GUESS). Corrected after round 35 (section 0.36); my first text of this part had 3 errors:**
 
-1. 18 equal spacers of 2.465 in are the mark of roller axles with wheels. A roller mechanism moves a ball or a soft piece. It does not move a tote or a crate. This agrees with all ball candidates (oval or round). It does not separate the rugby shape from a round ball.
-2. With wheels 1 in wide, the wheel centres are approximately 3.5 in apart. The piece must be larger than approximately 4 to 5 in, or it falls between the wheels. A size 5 rugby ball (approximately 7.5 in across, approximately 11.5 in long) agrees. A small piece does not agree.
-3. The shipping number of post 12 ($27) is not new evidence. **Correction (same day): section 2.1 already holds checkout quotes for the same lot ($33.51 by FedEx Ground to zone 8), and the estimate already uses them.** The number of post 12 agrees with these quotes: the 1/5 field lot is a small and light box.
-4. Effect: the spacer list is a small plus for a piece that rollers can move (a ball). I first wrote "approximately 2 to 3 points for the lead"; a part of that came from point 3, which was counted before. The estimate of the header stays at 56% and approximately 32%. Round 35 checks the spacer geometry against the KitBots of earlier years, with a skeptic. The piece is not proven.
+1. The spacers fit a roller mechanism of the 2026 type. This is only a weak point against a tote or a rigid piece. (First text: "it does not move a tote or a crate". That was too strong.)
+2. The spacer arithmetic gives wheels 0.5 in wide and wheel centres 2.965 in apart. (First text: "wheels 1 in wide, centres approximately 3.5 in apart". That was wrong.) The limits for the piece are in section 0.36.
+3. The shipping number of post 12 ($27) is not new evidence. Section 2.1 already holds checkout quotes for the same lot ($33.51 by FedEx Ground to zone 8), and the estimate already uses them.
+4. Effect: none. (First text: "a small plus, approximately 2 to 3 points". Round 35 found that the spacers do not separate a rugby ball from a round ball or a foam ball.) The estimate of the header stays at 56% and approximately 32%. The piece is not proven.
+
+Other corrections of the table above: the bore of each spacer is a hex of 13.25 mm across the flats; the 1/2 in plywood is for the electronics board, not for the bumpers; FIRST corrected the post on 2026-12-09 at approximately 10:30 ET (bracket am-3233b, not am-3233a).
 
 ### 0.35 Round 34: the China and Taiwan supplier gaps, read to the last page (2026-12-09)
 
@@ -1989,6 +1991,60 @@ No lane opened a site of the do-not-try list. New sites on the do-not-try list: 
 | The most relevant new names | Yung Chin Chemical, Shen Kang, Fullswin, Taiwan Newangle, Xin Yue Boutique, Huizhou Lexiang: no public US sea record under these names. Lain Hong Shing Yeh: last row in 2021 (foam rollers). Puu-Jiuh: last row in 2019. Dongguan MHC: moulds to Prima Marketing (2026). |
 
 No row is to Norfolk. No row shows AndyMark, FIRST, ASF Global or Solitaire. Limits: the page of a company shows only its 5 newest rows, and a company without a page has no public US sea record under this name.
+
+### 0.36 Round 35: does the official KitBot list limit the piece? (2026-12-09)
+
+2 search lanes (KitBot geometry against the KitBots of 2024 to 2026; all official FIRST posts and pages from 2026-09-01 to 2026-12-09), 2 skeptics, 1 judge.
+
+**Answer: only a little. The lead does not change.**
+
+**The KitBots of earlier years (CONFIRMED from the official build instructions and drawings):**
+
+| Year | Piece | Roller layout | Loaded length of one shaft |
+|---|---|---|---|
+| 2024 | NOTE (foam ring) | No hex shafts. Two 4 in wheels on motors. | |
+| 2025 | CORAL (pipe) | 1 shaft, 5 wheels of 4 in (1 in wide), 2 in spacers | 17.75 in |
+| 2026 | FUEL (foam ball, 5.91 in) | 3 shafts, 4 wheels of 2 in (0.5 in wide) on each, 3 in spacers | 17.50 in |
+| 2027 | secret | Spacer list only (section 0.34) | see below |
+
+**The layout that fits the 2027 spacers (LIKELY):** 3 shafts, each with 5 wheels of 0.5 in width, 6 spacers of 2.465 in and 2 spacers of 0.103 in:
+
+$$2(0.103) + 6(2.465) + 5(0.5) = 17.496 \text{ in}$$
+
+This is equal to the 2026 length (17.50 in). It uses all 18 long spacers and all 6 short spacers. The drive base is the same as in 2026 (AM14U6, CONFIRMED from the kit post of 2026-11-12). The wheel centres are 2.965 in apart and the row of wheels is 12.36 in wide. Limit: the layout is not the only possible one (6 shafts with 4 wheels each is possible but less likely), and the wheel diameter and the plate gap of 2027 are not confirmed.
+
+**Limits for the piece from this layout (LIKELY to GUESS):**
+
+| Limit | Value | Base |
+|---|---|---|
+| Smallest ball (geometry) | approximately 3.1 in (78 mm) | Only if the wheels are 2 in, as in 2026 |
+| Smallest ball (practice) | approximately 4.5 to 5.0 in | From the 2026 KitBot only |
+| Largest size along the shaft | approximately 17.8 in | Only if the 2026 plate gap is used again |
+| Height of the opening | no limit | The spacers give no data |
+
+A size 5 rugby ball (approximately 11.4 in long, 7.3 to 7.8 in across) fits in the two directions. Sizes 4 and 3 fit also. A round ball of 5 to 17 in fits. A foam ball as in 2026 fits.
+
+**Likelihood ratios of the KitBot evidence (GUESS, after the skeptic corrections):** rugby ball 1.0; round inflatable ball 1.0; foam oval or seed 1.0; rigid plastic approximately 0.85; fabric approximately 0.8; other (totes, crates, rings) approximately 0.75 to 0.8. **The evidence does not separate the rugby ball from a round ball or a foam ball.** The calculated change is at most +2 to +3 points for the lead, which is smaller than the precision of the estimate. The two skeptics judged the evidence neutral. Decision of the judge: no change.
+
+**Official posts and pages from 2026-09-01 to 2026-12-09 (12 FRC blog posts, 2 rule previews, 6 season pages, 13 team emails): CONFIRMED results**
+
+- No official source gives the size, shape, material, weight or count of the piece. The only text about the piece is still "It contains BIOCORE Scoring Element(s)" (kit post of 2026-11-12).
+- The Kit of Parts page still says "size and weight tbd" for the Season Specific box.
+- The rule previews (2026-08-31 and 2026-10-22) say nothing about the piece, the frame, the height or the bumpers.
+- New in 2027: the KitBot list includes bumpers and a polycarbonate sheet "for protection above the foam of the bumpers". No list of 2024 to 2026 had this sheet. No official post explains it. It says nothing about the shape of the piece.
+- The 2027 list has no polycarbonate for the mechanism (2026 used it for the walls of the ball hopper) and no flaps. The meaning is not known (GUESS: a different mechanism above the rollers).
+
+**Consistency note of the judge:** the pair 56% and 32% needs $P(A \mid \text{not } B) = 0.353$, a little above the range 0.30 to 0.34 that section 0.32 gave. With 0.34 the pair is 56% and 33%. The difference is below the precision of the estimates. The header stays at "approximately 32%"; read it as 32 to 33%.
+
+**Grey areas of the lanes (no breach):** one lane downloaded a CAD file of 203.6 MB from a public FIRST link and read only drawings; the FIRST file host has no robots file (HTTP 400), and one lane continued with links that public FIRST pages give; the wheel widths come from search snippets only.
+
+**The next dated official sources (the tracker polls them 2 times each day):**
+
+| Date | Source | What it can give |
+|---|---|---|
+| approximately 2027-01-06 | FRC blog post "a few days until Kickoff" | Size and weight of the Season Specific box (2026: approximately 18.25 x 12 x 11 in, 8 lb). A real test between a ball without air (light, small) and foam or rigid pieces. |
+| 2027-01-07 | US Census file for November 2026 | The Norfolk line test of section 0.32. |
+| 2027-01-09 | Kickoff: game manual, KitBot instructions | The piece. |
 
 ## 1. Facts about the piece
 
