@@ -174,13 +174,13 @@ def flags(rows: list[dict]) -> list[dict]:
             why.append("entry " + DIST.get(r["de"], r["de"]) + ": agrees with AndyMark")
         elif r["de"] in ("14", "16", "17") and r["du"] == "14":
             score += 10
-            why.append("entry " + DIST.get(r["de"], r["de"]) + ": a buyer at the east coast, against AndyMark")
+            why.append("entry " + DIST.get(r["de"], r["de"]) + ": the usual entry for Norfolk goods (approximately 70% of the value); the state row decides (section 4)")
         elif r["de"] in ("35", "45") and r["du"] == "14":
             score += 10
             why.append("entry " + DIST.get(r["de"], r["de"]) + ": a buyer near Omaha or Kansas City, against AndyMark")
         if r["de"] == "04":
             score += 25
-            why.append("entry Boston: FIRST's own lot of the 2026 piece entered at Boston in November 2025; pieces divided by approximately 3,700 teams gives the kit count")
+            why.append("entry Boston: a kit lot of the 2026 piece entered at Boston in November 2025 (counted under New Hampshire); pieces divided by approximately 3,700 teams gives the kit count")
         if r["cards"] <= 2 and r["qty"] >= 8000:
             score += 30
             why.append("1 or 2 entries with 8,000 pieces or more")
@@ -220,7 +220,7 @@ def write_report(rows: list[dict]) -> list[dict]:
           "- A small India ball line with entry Norfolk and unlading Norfolk (500 to 1,200 balls each month): most likely Net World Sports (maker Wintex Exports). It is not the lot.",
           "- The same code with entry Minneapolis (with Omaha) or St. Louis (with Kansas City): a buyer near Omaha. Against AndyMark.",
           "- Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately 10,000 to 13,000 pieces at $2.75 for each ball: this is a regular importer (most likely Champro Sports). At the usual level it is not the lot.",
-          "- A ball code with entry Boston and 8,000 pieces or more in 1 or 2 entries: possibly FIRST's own lot for the kits (in 2025 FIRST's lot of 40,000 FUEL entered at Boston in the same month as AndyMark's first lot; 40,000 for approximately 3,700 teams agrees with the kit of 10). Pieces divided by 3,700 gives the kit count.",
+          "- A ball code with entry Boston and 8,000 pieces or more in 1 or 2 entries: possibly FIRST's own lot for the kits (in November 2025 a lot of 40,000 FUEL entered at Boston and was counted under New Hampshire; the bill of that lot shows AndyMark as consignee, and the kit of 10 is confirmed by AndyMark's listing, not by this line). Pieces divided by 3,700 gives the kit count.",
           "- Pieces divided by 681 cartons gives the balls in each carton. Value divided by pieces gives the price for each ball.",
           "- Kilograms divided by pieces gives the size class of the maker's catalog: approximately 0.50 to 0.55 kg = size 5, approximately 0.23 kg = midi, approximately 0.14 kg = mini (shipping weight, 1.16 times the ball weight)."]
     L += ["", "## 2. Control: FUEL lots of AndyMark and FIRST (Taiwan, code 9503, 1 entry)", "",
@@ -234,9 +234,48 @@ def write_report(rows: list[dict]) -> list[dict]:
         if r["cty"] == "5330" and r["hs"][:6] in ("950662", "950669") and r["ym"] in months[-6:] \
                 and (r["du"] == "14" or r["de"] in ("39", "41", "14")):
             L.append(f"| {r['ym']} | {r['hs']} {HS_NAME.get(r['hs'], '')} | {DIST.get(r['de'], r['de'])} | {DIST.get(r['du'], r['du'])} | {r['cards']} | {r['qty']:,} | {r['val']:,} | {per(r['val'], r['qty'])} | {r['air_kg']:,} | {r['ves_kg']:,} |")
+    L += ["", "## 4. State match: India ball rows of Indiana and New Hampshire, matched to the 10-digit lines by value", "",
+          "The state decides the buyer: Indiana = AndyMark, New Hampshire = FIRST (a lot with AndyMark on the bill can be counted there too). "
+          "A lot-size India ball line at Norfolk that matches no row of the two states has a different buyer.", ""] + state_match(rows)
+    L += ["", "Known lines that are not the piece (round 20): Taiwan 9506696020 with entry Cleveland at 14.60 USD each (July and August 2026, one Indiana importer); "
+          "Taiwan 9506992800 (lacrosse sticks) with entry and unlading Cleveland, mode other."]
     L += ["", "Limits: the file has no importer name and no state. Informal and courier entries are not in the file (thus an air sample does not show). The quantity unit can be a carton or a set: divide the kg by the quantity before you read a value for each piece. A line with mode \"other\" has no weight. The month is the month of the customs entry, which can be 1 to 5 weeks after the arrival of the ship.", ""]
     REPORT.write_text("\n".join(L), encoding="utf8")
     return fl
+
+
+def state_match(rows: list[dict]) -> list[str]:
+    """Round 20: the state file gives the state, this file gives pieces and districts.
+    Match India ball rows of Indiana and New Hampshire (from October 2026) to the 10-digit lines by exact value."""
+    store = ROOT / "data" / "census" / "state_in_nh.csv.gz"
+    if not store.exists():
+        return ["The state file store is not there. Run `python3 census_watch.py` first."]
+    st = []
+    with gzip.open(store, "rt") as f:
+        for r in csv.reader(f):
+            if len(r) == 9 and r[1] == "5330" and r[0] in ("950662", "950669") and r[3] >= "202610":
+                st.append(dict(hs6=r[0], state=r[2], ym=r[3], val=int(r[4]), air_val=int(r[5]), ves_val=int(r[7]), ves_kg=int(r[8])))
+    if not st:
+        return ["No India ball row for Indiana or New Hampshire from October 2026 in the state store (the November 2026 file comes approximately 2027-01-07)."]
+    L = ["| Month | State | Code (6 digits) | State value USD | State kg by sea | 10-digit line with the same value | Pieces | USD for each | kg for each | Reading |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
+    for a in sorted(st, key=lambda a: (a["ym"], a["state"], a["hs6"])):
+        cand = [r for r in rows if r["cty"] == "5330" and r["ym"] == a["ym"] and r["hs"][:6] == a["hs6"]
+                and (r["val"] == a["val"] or (a["ves_val"] and r["ves_val"] == a["ves_val"]))]
+        if not cand:
+            L.append(f"| {a['ym']} | {a['state']} | {a['hs6']} | {a['val']:,} | {a['ves_kg']:,} | no single line (the state row is a sum of lines) | - | - | - | read section 3 for the month |")
+            continue
+        for r in cand:
+            unit = r["val"] / r["qty"] if r["qty"] else 0
+            if r["qty"] >= 8000 and r["cards"] <= 2 and unit >= 3.5:
+                read = ("AndyMark's lot (Indiana)" if a["state"] == "IN" else "FIRST's kit lot (New Hampshire); pieces / 3,700 teams = kit count") + ": LIKELY"
+            elif unit and unit < 3.5:
+                read = "low price: a commercial lot, not the custom ball"
+            else:
+                read = "small lot or many entries: not a container lot"
+            L.append(f"| {a['ym']} | {a['state']} | {a['hs6']} | {a['val']:,} | {a['ves_kg']:,} | {r['hs']} {HS_NAME.get(r['hs'], '')}, entry {DIST.get(r['de'], r['de'])}, unlading {DIST.get(r['du'], r['du'])}, {r['cards']} entries | "
+                     f"{r['qty']:,} | {per(r['val'], r['qty'])} | {per(r['ves_kg'], r['qty'], 3)} | {read} |")
+    return L
 
 
 def month_add(m: str, n: int = 1) -> str:

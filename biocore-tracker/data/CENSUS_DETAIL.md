@@ -1,6 +1,6 @@
 # Census detail watch (10-digit import file)
 
-Written: 2026-12-09 03:28 UTC. Months in the store: 202506 to 202610.
+Written: 2026-12-09 05:19 UTC. Months in the store: 202506 to 202610.
 
 One line is one 10-digit code, one country, one district of entry and one district of unlading. "Entries" is the number of customs entries in the line.
 
@@ -17,7 +17,7 @@ How to read a line here (round 6 judge, 2026-12-09):
 - A small India ball line with entry Norfolk and unlading Norfolk (500 to 1,200 balls each month): most likely Net World Sports (maker Wintex Exports). It is not the lot.
 - The same code with entry Minneapolis (with Omaha) or St. Louis (with Kansas City): a buyer near Omaha. Against AndyMark.
 - Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately 10,000 to 13,000 pieces at $2.75 for each ball: this is a regular importer (most likely Champro Sports). At the usual level it is not the lot.
-- A ball code with entry Boston and 8,000 pieces or more in 1 or 2 entries: possibly FIRST's own lot for the kits (in 2025 FIRST's lot of 40,000 FUEL entered at Boston in the same month as AndyMark's first lot; 40,000 for approximately 3,700 teams agrees with the kit of 10). Pieces divided by 3,700 gives the kit count.
+- A ball code with entry Boston and 8,000 pieces or more in 1 or 2 entries: possibly FIRST's own lot for the kits (in November 2025 a lot of 40,000 FUEL entered at Boston and was counted under New Hampshire; the bill of that lot shows AndyMark as consignee, and the kit of 10 is confirmed by AndyMark's listing, not by this line). Pieces divided by 3,700 gives the kit count.
 - Pieces divided by 681 cartons gives the balls in each carton. Value divided by pieces gives the price for each ball.
 - Kilograms divided by pieces gives the size class of the maker's catalog: approximately 0.50 to 0.55 kg = size 5, approximately 0.23 kg = midi, approximately 0.14 kg = mini (shipping weight, 1.16 times the ball weight).
 
@@ -65,4 +65,12 @@ How to read a line here (round 6 judge, 2026-12-09):
 | 202609 | 9506696020 balls, other (not inflatable) | Chicago | New York | 1 | 3,040 | 6,056 | 1.99 | 0 | 381 |
 | 202610 | 9506628060 inflatable balls, other | Cleveland (with Indianapolis) | Cleveland (with Indianapolis) | 1 | 700 | 5,866 | 8.38 | 240 | 0 |
 
-Limits: the file has no importer name and no state. A lot of less than 2,500 USD is not in the file. The month is the month of the customs entry, which can be 1 to 5 weeks after the arrival of the ship.
+## 4. State match: India ball rows of Indiana and New Hampshire, matched to the 10-digit lines by value
+
+The state decides the buyer: Indiana = AndyMark, New Hampshire = FIRST (a lot with AndyMark on the bill can be counted there too). A lot-size India ball line at Norfolk that matches no row of the two states has a different buyer.
+
+No India ball row for Indiana or New Hampshire from October 2026 in the state store (the November 2026 file comes approximately 2027-01-07).
+
+Known lines that are not the piece (round 20): Taiwan 9506696020 with entry Cleveland at 14.60 USD each (July and August 2026, one Indiana importer); Taiwan 9506992800 (lacrosse sticks) with entry and unlading Cleveland, mode other.
+
+Limits: the file has no importer name and no state. Informal and courier entries are not in the file (thus an air sample does not show). The quantity unit can be a carton or a set: divide the kg by the quantity before you read a value for each piece. A line with mode "other" has no weight. The month is the month of the customs entry, which can be 1 to 5 weeks after the arrival of the ship.

@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 19 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.19). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 20 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.20). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -60,7 +60,7 @@ What the lead says about the piece:
 - Size: the sample text says "CUSTOMSIED SIZE: 5-". The text is complete. Corrected in round 11: the maker writes the true size on each line ("SIZE:1-" for a small ball in its bill 1137180). Thus "SIZE: 5" is most likely a true size 5 (70 to 75%, GUESS). A standard size 5 ball is 280 to 300 mm long (approximately 11 to 12 in), 185 to 197 mm wide (approximately 7.5 in), 400 to 450 g. "Customised" means that a property is different from the standard (colour, print, grip, weight or pressure). The production ball can be different from the sample. (LIKELY: size 5 class.)
 - Colour: possibly yellow (logo colour HEX F7E326). (GUESS)
 - Count in the container: 681 cartons. The usual export pack in Jalandhar is 50 balls without air in one carton; 25 to 100 also occur. 681 cartons of 50 balls fill one 40 ft high cube container. Estimate: 17,000 to 34,000 balls. (GUESS) Corrected in round 6: a rugby lot of a US distributor has approximately 20 balls in each carton (731 cartons, 14,510 balls). New estimate: approximately 13,600 balls.
-- Kit and field count from the prices, if the price for each ball is equal in the two packs ($169 / $70 = 2.41$). Solutions: 5 in the kit and 12 in 1/5 field ($14 each, field 60); or 7 and 17 ($10 each, field 85); or 12 and 29 ($5.83 each, field 145). Approximately 3,700 teams with 5 balls each need 18,500 balls. That agrees with one container of 17,000 to 34,000 balls. (GUESS)
+- Kit and field count from the prices, if the price for each ball is equal in the two packs ($169 / $70 = 2.41$). Solutions: 5 in the kit and 12 in 1/5 field ($14 each, field 60); or 7 and 17 ($10 each, field 85); or 12 and 29 ($5.83 each, field 145). Approximately 3,700 teams with 5 balls each need 18,500 balls. That agrees with one container of 17,000 to 34,000 balls. (GUESS) **Corrected in round 20 (section 0.20): the best estimate for a size 5 ball is now kit 4 (range 3 to 5), 1/5 field 10 (range 8 to 13), full field 50 (range 40 to 65), approximately $17.50 for each ball (GUESS). The source is the 2026 ratio of store price to customs value, not past shelf prices.**
 - Holding limit: 2 or 3. In 2022 robots held 2 balls of 9.5 in. (GUESS)
 - A robot of the 2026 size can hold 3 to 8 balls of this size. Thus "more than 1" is possible. (LIKELY)
 
@@ -130,7 +130,7 @@ Estimates of the piece, if H1 is correct (all GUESS):
 - Colour: yellow near HEX F7E326, 50%. Yellow with a second colour, 25%. A different colour, 25%.
 - Kit count: approximately 6 (range 5 to 8). 1/5 field: approximately 15 (range 12 to 20). Full field: approximately 75 (range 60 to 100).
 - Holding limit: approximately 3 (range 2 to 4).
-- Price for each ball: $70 / 6 \approx \$11.7$.
+- Price for each ball: $70 / 6 \approx \$11.7$. **Corrected in round 20 (section 0.20): the best estimate for a size 5 ball is now kit 4 (range 3 to 5), 1/5 field 10 (range 8 to 13), full field 50 (range 40 to 65), approximately $17.50 for each ball (GUESS). The source is the 2026 ratio of store price to customs value, not past shelf prices.**
 - If the Sydney weights (section 0.2) are accurate, the numbers change: kit 10 to 12, 1/5 field 45 to 50, approximately $6 each, and more than 1 container.
 
 What is still missing, and the source that will give it:
@@ -327,7 +327,7 @@ Size class, if the lead is correct (round 10 judge):
 | Mini (size 1, approximately 160 mm, 120 g) | 8% | Standard product. Far from the sample. |
 | Other custom size or shape | 16% | "Properties specific to BIOCORE" permits a changed size, weight or skin. The maker also has a moulded and thermobonded range. |
 
-Counts for each class (GUESS): size 5: kit 6 (4 to 9), 1/5 field 15 to 16, full field 75 to 80, holding limit 2 to 3, approximately $11.7 for each ball. Midi: kit approximately 12, 1/5 field approximately 30, approximately $5.8 each. Mini: kit approximately 20, 1/5 field approximately 50, approximately $3.5 each.
+Counts for each class (GUESS): size 5: kit 6 (4 to 9), 1/5 field 15 to 16, full field 75 to 80, holding limit 2 to 3, approximately $11.7 for each ball. Midi: kit approximately 12, 1/5 field approximately 30, approximately $5.8 each. Mini: kit approximately 20, 1/5 field approximately 50, approximately $3.5 each. **Corrected in round 20 (section 0.20): the best estimate for a size 5 ball is now kit 4 (range 3 to 5), 1/5 field 10 (range 8 to 13), full field 50 (range 40 to 65), approximately $17.50 for each ball (GUESS). The source is the 2026 ratio of store price to customs value, not past shelf prices.**
 
 Container logic: with size 5 and approximately 20 balls in each carton, the container has approximately $681 \times 20 = 13{,}600$ balls. One season needs approximately 60,000 to 70,000 balls (kits $3{,}700 \times 6 \approx 22{,}000$; team purchases approximately 20,000; event fields approximately 21,600). Thus one container is not sufficient for size 5. If the lead is correct, more lots must come (or the ball is a midi). **No second lot before the end of January 2027 is a minus for the lead.**
 
@@ -339,7 +339,7 @@ Corrections from round 10 (statements of mine that were wrong or too strong):
 - **Section 0.6:** the catalog text "8'' Mini / 12'' Midi" is not a straight length (12 in is longer than a size 5 ball). Do not use it.
 - **Section 0.1:** "It is not a one-piece molded ball" is weaker now. The catalog of 2025-11-26 lists "Moulded & Thermobonded" rugby balls. A stitched ball stays LIKELY. A ball without stitches is possible.
 - **Section 0.6:** "MADE IN CHINA on the photo" of the foam balls is LIKELY, not CONFIRMED, until the photo is read again.
-- **Price ratio:** in 2026 the larger pack was 1 to 10% cheaper for each piece. Thus the ratio of counts is between 2.44 and 2.69, not exactly 2.41.
+- **Price ratio:** in 2026 the larger pack was 1 to 10% cheaper for each piece. Thus the ratio of counts is between 2.44 and 2.69, not exactly 2.41. **Corrected in round 20: the lower end is 2.41 if the smaller 1/5 pack has no discount. The pair kit 5 and 1/5 field 12 stays possible.**
 - **Tariff line 9506.62.40.40 for a rugby ball** is LIKELY, not CONFIRMED.
 
 **3D models and dimensions** (folder `models/`, made by one agent from the maker's product photos and public size tables; no ball was measured by hand):
@@ -423,7 +423,7 @@ Other results of round 11:
 |---|---|---|
 | "SIZE: 5" text | It is a true size. The maker writes "SIZE:1-" for a small ball in the same data. The sample ball was a size 5 ball (70 to 75%). | LIKELY |
 | Back-test with past games | The price ratio $169/70 = 2.41$ gives a full field of approximately 12 to 13 times the kit count. 2025 ALGAE (large inflatable ball) had 9. 2026 FUEL had 50. This points to a large piece with a low count. | LIKELY |
-| Past prices | 2022 CARGO $12 each, 2025 ALGAE $9 each. A kit of $70 with balls of $9 to $12 gives 6 to 9 balls. | CONFIRMED prices, GUESS count |
+| Past prices | 2022 CARGO $12 each, 2025 ALGAE $9 each. A kit of $70 with balls of $9 to $12 gives 6 to 9 balls. **Corrected in round 20: $9.00 (ALGAE) and $4.30 (CUBE) are prices after the season; ALGAE cost $16.50 in its season (forum post). "2022 CARGO $12" is not in the feed today. The $6.90 item is a 13 in. kickball that AndyMark sells now, not a 2019 season price. Do not derive the kit count from these prices. Use section 0.20.** | GUESS |
 | FIRST's 2026 report | Heavier test balls "came with a safety risk due to their weight". FIRST selected 200 g, then 215 g. This is a small minus for a 450 g ball and a plus for a 200 g midi ball. | CONFIRMED text |
 | Count and capacity | The test cannot tell the class. Firm result: one season needs approximately $15{,}000 \times k$ balls for a kit count $k$. More lots must come if the lead is correct. | LIKELY |
 | Competing lot | No competing lot of 10,000 or more pieces is visible. Open weak candidates: the Sporting King lot (Taiwan, hidden buyer, 1,331 cartons) and unread bills of the Taiwan forwarder in the fourth quarter. | CONFIRMED (what was read) |
@@ -781,7 +781,7 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 | AndyMark has 1,976 products. 54 were made from 2026-09-01. None is a pump, needle, gauge, ball bag, net or a 2027 jig. The only BIOCORE products are am-5901 (US) and its Sydney copy. | CONFIRMED | AndyMark public product feed, 2026-12-09 |
 | West Coast Products, The Thrifty Bot and CTRE show no such product. | CONFIRMED | Their public pages |
 | 2022: the listing of the inflatable piece (CARGO, am-4600) said "shipped uninflated". FIRST gave the pressure (3.5 psi) 6 days after kickoff. Thus no accessory before kickoff is the usual condition. | CONFIRMED | FIRST Team Update 02 of 2022-01-14; AndyMark listing |
-| Past ball prices at AndyMark: 2022 CARGO $12; 2025 ALGAE $9; 2023 CUBE $4.30; 2019 CARGO $6.90. At $9 to $12 for each ball the $70 kit has approximately 6 to 8 balls. | CONFIRMED prices; GUESS count | AndyMark product feed |
+| Past ball prices at AndyMark: 2022 CARGO $12; 2025 ALGAE $9; 2023 CUBE $4.30; 2019 CARGO $6.90. At $9 to $12 for each ball the $70 kit has approximately 6 to 8 balls. **Corrected in round 20: $9.00 (ALGAE) and $4.30 (CUBE) are prices after the season; ALGAE cost $16.50 in its season (forum post). "2022 CARGO $12" is not in the feed today. The $6.90 item is a 13 in. kickball that AndyMark sells now, not a 2019 season price. Do not derive the kit count from these prices. Use section 0.20.** | GUESS | AndyMark product feed |
 | FIRST blog from 2026-11-01: 3 posts. Only the post of 2026-11-12 names the piece. It gives no count, size or inflation. | CONFIRMED | FIRST blog |
 | The maker shows no custom, robot or FIRST trace. Its public product list (946 products) got 4 new products from June to December 2026, all "Pro Match Balls" (most likely soccer). No rugby product was added after 2026-01-08. Items for one customer do not show in this list. | CONFIRMED | Maker's shop feed and site |
 | LinkedIn, Instagram, Facebook, Indeed and IndiaMART refused access after one try each. | CONFIRMED | Round 17 lane |
@@ -878,7 +878,7 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 
 - No Taiwan toy line with entry at Chicago looks like FUEL. The largest line of code 9503000071 has 2,504 pieces. (CONFIRMED)
 - This excludes only an early Taiwan lot. It corrects section 7, candidate 3: "No Taiwan lot in the Census data to October 2026" is weak evidence.
-- One new line: Taiwan, code 9506696020 (balls, not inflatable), entry and unlading in the Cleveland district (this district includes Indianapolis), August 2026, 1 entry, 6,720 pieces, $98,112 (approximately $14.60 each), mode "other" (not sea, not air), no weight. The state file shows Indiana for the same value. (CONFIRMED) At $14.60 customs value, a $70 kit has less than 2 pieces. That does not agree with "a robot holds more than 1, and the kit has more than that". Estimate that this line is the piece: approximately 2%. Round 20 examines this line.
+- One new line: Taiwan, code 9506696020 (balls, not inflatable), entry and unlading in the Cleveland district (this district includes Indianapolis), August 2026, 1 entry, 6,720 pieces, $98,112 (approximately $14.60 each), mode "other" (not sea, not air), no weight. The state file shows Indiana for the same value. (CONFIRMED) At $14.60 customs value, a $70 kit has less than 2 pieces. That does not agree with "a robot holds more than 1, and the kit has more than that". Estimate that this line is the piece: approximately 2%. **Round 20 (section 0.20) closed this line: it is a repeated product of one Indiana importer (a line of July 2026 has the same price of $14.60 each), the code is for balls that are not inflatable, and the price does not agree with the $70 kit. The estimate stays at 2%.**
 - India: the September rugby balls are not in the October US data. That is usual. Control: the Savi lot that arrived at Savannah on 2026-08-22 is in the August file (17,254 balls, $6.02 each). Thus the Norfolk lot will most likely show in the November file. (LIKELY)
 - Norfolk: India balls of code 9506.62 had 0 to 8,632 kg each month (4,116 kg in August 2026, 8,632 kg in September 2026, from known small importers). A lot of 5 to 10 t in November will show, but not as a clean line. (CONFIRMED)
 
@@ -897,6 +897,87 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 **Step for a person (new):** the Taiwan customs statistics portal (`portal.sw.nat.gov.tw`, function GA30) in a browser: exports to the United States by 11-digit code for 9503.00, 9506.62 and 9506.69. First the months 2025-09 to 2026-01 (the FUEL lots must show as approximately 39,480 pieces and 9,870 kg). Then 2026-08 to 2026-11. A line of the FUEL type in late 2026 is a competing Taiwan lot.
 
 **Changes in the tracker:** `census_detail.py` now keeps Taiwan, China and Vietnam lines with entry and unlading in the Cleveland district or the Chicago district (the store gets these lines from the next new month). The limits text of its report is corrected.
+
+### 0.20 Round 20: the Indiana line from Taiwan, a price model, AndyMark's lines in the Census data (2026-12-09)
+
+3 search lanes, 3 skeptics, 1 final judge. Result file of the run: `round20_result.json` (scratchpad). This section uses only the claims that the skeptics did not refute.
+
+**A. The Census line "Taiwan, 9506696020, entry and unlading Cleveland district, August 2026, 6,720 pieces, $98,112"**
+
+| Fact | Level |
+|---|---|
+| A line of July 2026 has the same code, Taiwan, entry district Cleveland (41), unlading Los Angeles (27), by vessel: 1 entry, 1,680 pieces, $24,528, 788 kg. That is exactly $14.60 for each piece, the same as in August. The gross weight is approximately 0.47 kg for each piece. | CONFIRMED |
+| $6{,}720 = 4 \times 1{,}680$. The Indiana state file shows the two lines. Thus August is the second lot of one product, most likely of one importer. | CONFIRMED (numbers); LIKELY (one importer) |
+| Full August record: rate provision 61 (dutiable), 1 entry, value for consumption = general value = $98,112, duty $14,619 (14.9%), charges $4,000, air value 0, vessel value 0. | CONFIRMED |
+| Census has 3 transport classes only: vessel, air, other. "Other" is truck, rail and similar. For a shipment over land, the port of unlading is the port of entry. Thus "41/41, other" agrees with a lot that came over the land border (through Canada or Mexico) by truck or rail. The file has no mode field. | CONFIRMED (definitions); LIKELY (reading) |
+| The round sum of $4,000 for charges is not a sign of a route through Canada. Lines by vessel have the same type of sum. | CONFIRMED |
+| Tariff code 9506.69.60.20 is "other" balls that are not inflatable (duty 4.9%, unit: number). Inflatable balls are in 9506.62. Thus this line is not the product of the India lead. | CONFIRMED (tariff text) |
+| Taiwan lacrosse sticks (9506992800) come into the Cleveland district in "other" mode in almost each quarter. A sports importer uses this route regularly. | CONFIRMED (lines); GUESS (importer) |
+| AndyMark's FUEL lots all had entry Chicago, unlading Los Angeles, vessel, $2.00 each. No line that can be related to FUEL used the Cleveland district or the "other" mode. This does not prove that AndyMark never uses that route. | CONFIRMED |
+| Importer: no public record gives the name. Guesses: Bauer / Cascade Maverik (Indianapolis warehouse) 15 to 20%; Escalade Sports (Evansville) 15%; AndyMark 5% (for any product); a different sports or fitness importer: the remainder. | GUESS |
+
+**Estimate that this line is the BIOCORE piece: 2% (GUESS). No change.** Effect on the India lead: none.
+
+**B. Price model**
+
+Data of 2026 (the piece FUEL):
+
+- AndyMark's listing today: "10 (Qty in Kit of Parts)" and "42 (1/12 of a Full Field)". Thus the kit had 10 and the full field had 504. (CONFIRMED)
+- Pre-order prices: kit $58, 1/6 field $438 (July 2025); $61 and $470 after 2025-09-16. The 1/6 field was 84 balls in 2 cartons. (LIKELY: forum users quote AndyMark.)
+- Customs value: $2.00 for each ball. (CONFIRMED) Store price divided by customs value: 2.9 to 3.05 in the kit, 2.6 to 2.8 in the 1/6 field. (LIKELY)
+- The larger pack was cheaper for each piece: factor $d \approx 0.90$ to $0.92$. (LIKELY)
+
+Model for 2027, with $k$ = kit count and $n$ = count in 1/5 field:
+
+$$\frac{n}{k}=\frac{169/70}{d}\in[2.41,\ 2.69],\qquad F=5n\approx(12\text{ to }13.4)\,k$$
+
+This rule is the same for each candidate. It does not give the size of the piece. FIRST's rules give $k \ge 3$ (a robot holds 2 or more, and the kit has more than that).
+
+| Candidate | Arithmetic | Kit count | Result |
+|---|---|---|---|
+| A: India ball, export value approximately $5.8 | $70 / ((2.6\text{ to }3.05) \times 5.8) \approx 4.0$ to $4.6$ | 4 (range 3 to 5); 1/5 field 10; field 50; approximately $17.50 each | Agrees. 10 flat balls of 0.45 kg with a box are 11 to 12 lb, inside the checkout range of 11 to 19 lb. 3,700 teams with 4 balls each need 14,800 balls: one container. |
+| B: Taiwan ball, customs value $14.60 | $70 / ((2.6\text{ to }3.05) \times 14.6) \approx 1.6$ to $1.8$ | less than 2 | Does not agree. A kit of 3 needs a markup of 1.31 on landed cost; 2026 had 2.2 to 2.3. |
+| C: foam ball, $2.00 as in 2026 | $70 / ((2.9\text{ to }3.05) \times 2) \approx 11.5$ to $12$ | 12; 1/5 field 30; field 150; approximately $5.83 each | Agrees too. But no foam lot is visible. |
+
+Limits (GUESS for all 2027 counts): if the US customs value of the India ball is 1.5 to 1.7 times the India export value (section 0.15), the kit count of candidate A goes down to 3 or 4. Price alone cannot separate A from C. **The kit count at kickoff decides: 3 to 5 supports the large inflatable ball; 11 to 13 supports a foam piece.** The typed weights of the Sydney listing (ratio 4.67) agree with no candidate; they are freight estimates (LIKELY).
+
+**C. AndyMark's lines in the Census data**
+
+| Fact | Level |
+|---|---|
+| Indiana, toys from Taiwan (950300) by sea: 22 to 23 tonnes in each of 2025-11, 2026-01 and 2026-02; 0 kg in 2026-08, 2026-09 and 2026-10. No Taiwan toy lot by sea to Indiana is visible in the autumn of 2026. | CONFIRMED |
+| No ball or toy line from Taiwan, India or Vietnam to Indiana has a jump in August to October 2026 that looks like a game piece lot. | CONFIRMED (data to October only) |
+| The Indiana line "India, 950619, August 2026" is not a ball. It is code 9506198080 (snow-ski equipment class): 132 units of approximately 121 kg each. The label "balls" in `data/CENSUS.md` was wrong. | CONFIRMED (line) |
+| India goods (codes 3926, 4016, 9503, 9506) that are unladed at Norfolk: approximately 70% of the value is entered at Norfolk, 10% at Chicago, 10 to 16% at Cleveland. | CONFIRMED |
+| India soccer balls with entry Chicago and unlading Norfolk ($2.75 each, most likely Champro) do not show in the Indiana state file. Thus entry at Chicago alone is not a sign of Indiana. Entry at Norfolk is not a strong sign against AndyMark. The state line decides. | CONFIRMED |
+| The Boston FUEL lot of November 2025 (the bill shows AndyMark as consignee) is counted under New Hampshire: vessel value $168,000 = 2 × $84,000. Thus a lot with AndyMark on the bill can be counted under FIRST's state. | CONFIRMED (numbers); LIKELY (link to the bill) |
+| The "5,706" in the `CENSUS.md` row for the Indiana Taiwan line was the largest sea weight (kg) in an earlier month. It was not the value one year before. My instruction text for round 20 read it as "the value one year before"; that was wrong. August 2025 had no row. | CONFIRMED |
+
+**What the November 2026 Census files (2027-01-07) must show:**
+
+- If the Norfolk container is AndyMark's: an India ball row (950662 or 950669) for **Indiana**, and a 10-digit India line with unlading Norfolk, 1 or 2 entries, 8,000 pieces or more, more than $3.5 for each piece.
+- If it is FIRST's kit lot: the same, but the state row is **New Hampshire**.
+- If the lot-size line at Norfolk matches no row of the two states: a different buyer.
+- The entry can also be in the December file (2027-02-04, after kickoff).
+
+**Corrections from round 20:**
+
+- My round 20 instruction text read the number 5,706 in `data/CENSUS.md` as a value of the year before. That was wrong (see the table above). The report column has a clear name now.
+- Sections 0, 0.3, 0.7, 0.9 and 0.17: the kit counts "5", "6 (5 to 8)" and "6 to 9" came from shelf prices after the season. The new best estimate is kit 4 (3 to 5). The notes are in those sections.
+- Section 0.4: the kit of 10 for FUEL is confirmed by AndyMark's listing text. It does not come from the Boston line.
+- One lane repeated the old claim "FIRST's own FUEL lot of 40,000 pieces entered at Boston". Section 0.12 corrected this before: that line is most likely AndyMark's Ningbo to Boston lot. The correction stays.
+- One lane gave wrong "other mode" values for Indiana toys from Taiwan (2025-01 and 2026-02). The correct values are $86,710 and $153,829. No conclusion changes.
+- The Sydney BIOCORE listing is still in AndyMark's feed (handle `sydney-biocore-frc-scoring-element-pre-order`).
+
+**Estimates after round 20 (all GUESS):** rugby-shape inflatable ball from SSI 55% (no change); round inflatable ball from a different maker 12%; foam oval 10%; rigid plastic 7% (before 8%); fabric 4%; other 12% (this includes a foam sphere of the FUEL type; a hidden Taiwan lot is 7%). Container is AndyMark's: 50% (no change).
+
+**Changes in the tracker:**
+
+- `census_detail.py`: new report section 4. It matches the India ball rows of Indiana and New Hampshire (from October 2026) to the 10-digit lines by exact value, and gives pieces, USD for each piece, kg for each piece and a reading.
+- `census_watch.py`: correct name for code 950619; India score only for the ball codes 950662 and 950669; a list of examined lines (new report section 3); the column "Best earlier kg" has a clear name.
+- `tracker.py`: when the BIOCORE listing changes and a variant title starts with a number (as "10 (Qty in Kit of Parts)" in 2026), the alert gives the count and its reading.
+
+**Steps for a person (no change, in sequence of value):** (1) weight of bill CMDUCEI0349988 on ImportYeti (approximately 10 kg for each carton = approximately 20 size 5 balls; 17 to 22 kg = dense packing); (2) ICEGATE Manifest Details: site INMUN1, event SDM, bill `CEI0349988`, then `CMDUCEI0349988`, then event SCX; (3) the 3 Wayback copies of the am-5901 listing and the copy of the FIRST post of 2026-10-14; (4) the Taiwan customs portal (GA30) in a browser; (5) on 2027-01-07 the Census files; (6) at kickoff (2027-01-09) the variant titles of am-5901.
 
 ## 1. Facts about the piece
 

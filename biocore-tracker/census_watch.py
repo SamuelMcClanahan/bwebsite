@@ -57,6 +57,12 @@ PIECE_CODES = {
     "4823": "other paper articles", "6702": "artificial flowers, leaves and fruit", "9404": "cushions and stuffed articles",
     "9403": "furniture", "7616": "other aluminium articles", "3925": "plastic building articles", "6116": "gloves",
 }
+# 6-digit codes inside a watched 4-digit group that are not a light game piece (round 20).
+HS6_NAME = {"950619": "snow-ski equipment (not a ball)", "950611": "snow-skis (not a ball)", "950612": "ski bindings (not a ball)"}
+# Lines that were examined and are not the piece. The text goes into the report and the score goes down.
+KNOWN = {("IN", "5830", "950669"): "examined in round 20: a repeated product of one Indiana importer (July 2026: 1,680 pieces, "
+                                   "August 2026: 6,720 pieces, 14.60 USD each, code 9506696020 = balls that are not inflatable). Not the piece (2%, GUESS)",
+         ("IN", "5330", "950619"): "examined in round 20: 132 units of approximately 121 kg each (code 9506198080, snow-ski equipment class). Not a ball"}
 FIRST_NEW_MONTH = "202607"   # lines are "new" if they start in or after this month
 FUEL_KG_PER_CONTAINER = 4935
 
@@ -153,9 +159,11 @@ def find_new_lines(d: dict, months: list[str]) -> list[dict]:
                 score += 30; why.append("origin Taiwan, as in 2026")
             elif c == "5700":
                 score += 12; why.append("origin China")
-            elif c == "5330" and h[:4] == "9506":
-                score += 40; why.append("origin India and a ball or sport code: the 2027 lead is a rugby ball from India")
-            if h[:4] in PIECE_CODES:
+            elif c == "5330" and h in ("950662", "950669"):
+                score += 40; why.append("origin India and a ball code: the 2027 lead is a rugby ball from India")
+            if h in HS6_NAME:
+                score -= 30; why.append(HS6_NAME[h])
+            elif h[:4] in PIECE_CODES:
                 score += 25; why.append("product code agrees with a light game piece")
             if h == "950300":
                 score += 20; why.append("same product code as the 2026 FUEL ball")
@@ -168,8 +176,10 @@ def find_new_lines(d: dict, months: list[str]) -> list[dict]:
                 score += 10; why.append(f"value {usd_kg:.1f} USD per kg (FUEL: 8.7)")
             if sea_new and kg and min(kg % FUEL_KG_PER_CONTAINER, FUEL_KG_PER_CONTAINER - kg % FUEL_KG_PER_CONTAINER) < 250 and kg > 4000:
                 score += 10; why.append("weight is near a multiple of one FUEL container (4,935 kg)")
+            if (s, c, h) in KNOWN:
+                score -= 40; why.append(KNOWN[(s, c, h)])
             out.append(dict(state=s, country=c, hs6=h, month=m, kg=kg, val=val, air_val=air_val, air_kg=air_kg,
-                            best_old_kg=best_old_kg, score=min(score, 100), why=why, mode="sea" if sea_new else ("air" if air_new else "other")))
+                            best_old_kg=best_old_kg, score=max(0, min(score, 100)), why=why, mode="sea" if sea_new else ("air" if air_new else "other")))
     out.sort(key=lambda r: (-r["score"], -r["kg"]))
     return out
 
@@ -194,7 +204,9 @@ def write_report(d: dict) -> list[dict]:
     L += ["", "## 1b. Lead lines: balls from India (codes 950662 inflatable balls, 950669 other balls)", "",
           "An Indian maker (Sporting Syndicate International) sent a rugby ball marked ANDYMARK/FIRST to AndyMark by air on 2025-12-09. "
           "A container of its rugby balls (681 cartons) came to AndyMark's forwarder at Norfolk on 2026-11-09. "
-          "That container must show here in the November or December 2026 month, for Indiana or New Hampshire.", "",
+          "That container must show here in the November or December 2026 month, for Indiana or New Hampshire. "
+          "Round 20: a lot with AndyMark's name on the bill can be counted under New Hampshire (the Boston FUEL lot of November 2025 was). Read the two states. "
+          "The district of entry is not a proof: approximately 70% of the India value that is unladed at Norfolk is entered at Norfolk. The state line decides.", "",
           "| Line | " + " | ".join(m[2:4] + "-" + m[4:] for m in last12) + " |", "|---|" + "---|" * len(last12)]
     for s in STATES:
         for h in ("950662", "950669"):
@@ -206,11 +218,17 @@ def write_report(d: dict) -> list[dict]:
           "Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlier month or more. "
           "Rule for air freight: 2,000 USD or more, 4 times the best earlier month, and a product code that agrees with a game piece. "
           "The score is a correlation. It is not a proof. Other importers in the same state can cause a line.", "",
-          "| Score | State | Origin | Code | Product class | Month | Mode | kg | USD | Best earlier kg | Why |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+          f"| Score | State | Origin | Code | Product class | Month | Mode | kg | USD | Largest sea kg in a month before {FIRST_NEW_MONTH[:4]}-{FIRST_NEW_MONTH[4:]} | Why |", "|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in new[:60]:
-        L.append(f"| {r['score']} | {r['state']} | {COUNTRY[r['country']]} | {r['hs6']} | {PIECE_CODES.get(r['hs6'][:4], '')} | "
+        L.append(f"| {r['score']} | {r['state']} | {COUNTRY[r['country']]} | {r['hs6']} | {HS6_NAME.get(r['hs6']) or PIECE_CODES.get(r['hs6'][:4], '')} | "
                  f"{r['month'][:4]}-{r['month'][4:]} | {r['mode']} | {r['kg'] or r['air_kg']:,} | {r['val']:,} | {r['best_old_kg']:,} | {'; '.join(r['why'])} |")
-    L += ["", f"Lines found: {len(new)}. The table shows the 60 with the highest score.", ""]
+    L += ["", f"Lines found: {len(new)}. The table shows the 60 with the highest score.", "",
+          "## 3. Lines that were examined and are not the piece", "",
+          "| State | Origin | Code | Month | USD | Result |", "|---|---|---|---|---|---|"]
+    for r in sorted(new, key=lambda r: r["month"]):
+        if (r["state"], r["country"], r["hs6"]) in KNOWN:
+            L.append(f"| {r['state']} | {COUNTRY[r['country']]} | {r['hs6']} | {r['month'][:4]}-{r['month'][4:]} | {r['val']:,} | {KNOWN[(r['state'], r['country'], r['hs6'])]} |")
+    L.append("")
     REPORT.write_text("\n".join(L) + "\n")
     return new
 
