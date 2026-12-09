@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 31 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.30). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 32 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.31). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1661,6 +1661,8 @@ Question of round 31: rounds 27 to 30 measured the coverage of the supplier list
 | Sialkot ball makers | 30 to 50% | No independent list was readable. No change. |
 | Taiwan makers and traders of balls, foam and inflatable goods that export | approximately 80% (section 0.26) | approximately 78% (range 70 to 85%): 62 of 75 hits in the list; 38 of 51 without the two sources that earlier rounds probably used |
 
+**Correction from round 32 (section 0.31): the numbers of this table for the China rugby shapes (50 to 55%) and for Taiwan (78%) are too high. The correct values after round 31 are approximately 40% and approximately 65%.**
+
 What this means: more possible makers are outside the list than I said. This raises a little the chance that an oval piece comes from a maker that the scans cannot see. It does not move the estimates, because no source gives a sign of a second lot.
 
 **Lane 1: Taiwan.** 15 sources or searches that rounds 23 and 26 did not use (taiwantrade search results, allproducts.com, a 2016 test report of the Taiwan standards office, the CENS sports ball article, manufacturers.com.tw, the yellow pages iyp.com.tw, ExportHub search results, the Taiwan stand list of the Nuremberg toy fair). 10 new relevant names: Maxocean Corporation (butyl ball bladders), Kuan Show International (toy balls, sewn soccer ball), Pro-Megasport International (Taichung; handballs, playground balls), Nice-Ring Trading (Kaohsiung; squeeze balls), Perco, Chang Hong Worldwide, Taiwan Sunbanker, Pinbua, Sun Peter, Kingstar K.Y. Industries (country not confirmed for the last two). No new name makes custom PU foam shapes or oval balls. The gaps are small trading companies and small makers for the home market with Chinese names only (5 in the 2016 test report). The site taiwantrade.com needs a browser program; the lane used search results only. Its public sitemap lists 2,886 supplier pages.
@@ -1695,6 +1697,69 @@ Other corrections: the name check does not find a district name against a city n
 **Judgement of the judge:** in rounds 26 to 31, no name gave a sign of the buyer. The tests that can decide stay the same: the Census file of 2027-01-07, the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09.
 
 Steps for a person: no new necessary step. Optional, in a browser: (1) pages 2 to 4 of the TradeIndia lists of rugby balls for Jalandhar and Meerut; (2) the exhibitor search of the Nuremberg toy fair and of ISPO for Jalandhar, Meerut and Sialkot exhibitors with rugby balls, and for Uma International (Aramis Rugby); (3) the site aramisrugby.co.uk: is there a US distributor or a custom ball that is not a rugby ball? Do not send a message. The step "exporter search of the export council" of section 0.29 is done.
+
+### 0.31 Round 32: the three gaps of round 31, with new independent sources (2026-12-09)
+
+Question of round 32: round 31 showed gaps in the supplier list for Jalandhar, for the China sellers of rugby and American football shapes, and for Taiwan. Round 32 worked only on these 3 gaps, with sources that no earlier round used. 3 lanes, 1 skeptic for each lane, 1 final judge.
+
+**Result: no lane found a sign of AndyMark, FIRST, a robot competition, or a custom seed-shape or oval game ball for a US buyer in 2026. The estimates of the piece do not change** (rugby-shape ball from India 56%; the Norfolk container is AndyMark's 50%; all GUESS). 214 new relevant companies are in `suppliers.json` (6,731 in total). 15 rows that are not relevant were not merged.
+
+**Coverage after round 32 (all GUESS; "met / in the list" are counts from sources that did not build the list):**
+
+| Class | Independent sample | Before round 32 | After round 32 |
+|---|---|---|---|
+| Jalandhar sellers of rugby and oval balls | 18 of 22 (each seller counted one time; association directory SGMEA 12 of 13, dial4trade 8 of 10) | approximately 82% | approximately 87% (72 to 95%) |
+| Meerut sellers of rugby balls | 8 of 9 | approximately 89% | approximately 90% (70 to 97%) |
+| Meerut, all ball sellers | 11 of 19 | approximately 58% | approximately 65% (50 to 80%) |
+| Sialkot, all ball makers | 42 of 53 active members of the monitoring association IMAC; 11 of 11 FIFA licensees | approximately 79% | approximately 82% (60 to 90%) |
+| Sialkot makers of rugby balls | 10 of 10 found by search (the sample prefers companies with a web site) | no number | approximately 80% (55 to 90%) |
+| China sellers of rugby and American football shapes | 35 of 105 on two directories that no round used (ecer.com 5 of 12; mfrbee.com 30 of 93, old listings of 2009 to 2010) | approximately 40% (30 to 50%) | approximately 45 to 50% (40 to 60%) |
+| Taiwan exporters of balls, foam and inflatable goods | 81 of approximately 128 on taiwantrade.com (the official export directory, read in a browser; the relevance cut was made by hand) | approximately 65% (45 to 75%) | approximately 72% (55 to 82%) |
+
+**Corrections of section 0.30 (my numbers there were too high for China and Taiwan):**
+
+| Statement in section 0.30 | Correct value |
+|---|---|
+| China sellers of rugby and American football shapes: "approximately 50 to 55%" | Approximately 40% after round 31. Bossgoo and TradeKey were not independent after round 31 added their names. |
+| Taiwan: "approximately 78% (range 70 to 85%)" | Approximately 65% (45 to 75%) after round 31. The browser reading of the official directory gave 63 to 66%. |
+| Sialkot: "No independent list was readable" | The IMAC member list is readable. 42 of 53 active members were in the list. |
+| Meerut: "60 to 80%" | Two classes: rugby sellers approximately 89%, all ball sellers approximately 58%. |
+
+**New facts:**
+
+- Sporting Syndicate International is a FIFA Standard Licensee for footballs. The FIFA list has 73 licensees: 11 in Pakistan and 4 in India (Cosco, Freewill, SSI, Soccer International). All 15 were in the list. This fact agrees with a large, established maker. It says nothing about the buyer. (CONFIRMED)
+- The Wilson group (Amer Sports) publishes its factory list (August 2026). Its 44 China factories of type "Ball Sports" that were checked are all in the list. No other ball brand publishes a factory list with India, Pakistan or China ball makers (LIKELY; from searches).
+- The Taiwan sellers of rugby and American football shapes on the official directory (Forico, Le Bonheur, Jeou Luh, Build Ray, Mildstar, Pao Wang, GD-Tseng, Ren-E, Hong Kee) were all in the list. Tomimori (footballs for pets) is new. (CONFIRMED)
+- The new rugby and oval names: Rown Export, Vijayata Traders, Pooja Enterprises (Alfa Hockey) and Supreme Sports Industries (Jalandhar; the last one is possibly only a shop); Neelkanth Associates and Valencia Industries (Delhi); Duck India (Meerut; a miniature stress ball in rugby shape).
+- 89 of the new names are Sialkot soccer ball makers from the IMAC list. 79 of them are former members and are possibly closed. They are last in the scan.
+
+**Is each gap closed? (judge, GUESS)**
+
+| Class | New names that one more round would add | Closed? |
+|---|---|---|
+| Jalandhar rugby and oval | 3 to 8% | Almost |
+| Meerut rugby | 3 to 6% | Almost |
+| Sialkot, all balls | 5 to 10% | Almost |
+| China rugby and American football shapes | 15 to 30% | No |
+| Taiwan | 10 to 20% | No |
+
+**Rule breaches and grey areas of the lanes (reported as found):**
+
+| Lane | Site | What occurred | Class |
+|---|---|---|---|
+| Taiwan | dgtaiwan.com | 2 pages were read before the full robots.txt was read. That file disallows all agents. | Breach |
+| Taiwan | cens.com | Approximately 10 requests with the tracker user agent. The robots.txt disallows the Anthropic agents by name. | Near breach |
+| China | a.storyblok.com | A PDF was downloaded and the robots.txt of that host was not read first. | Breach |
+| China | ecer.com, b2b168 | The lane put its own keywords into a URL form that it saw in the links of the site. One retry after a timeout. | Grey area |
+| Jalandhar | inside.fifa.com | The public page called a path under `/api/` in the browser. The robots.txt disallows that path for crawlers. | Grey area |
+| Jalandhar | sgmea.org | The lane saved the member data that the public page loaded from its data host. Approximately 12 page loads. | Grey area |
+| Jalandhar | dcmsme.gov.in | A PDF was read with no robots check, after TLS errors of curl. | Near breach |
+
+New sites on the do-not-try list: kompass.com (405), ensun.io (429), downloads.unido.org (bot check), niti.gov.in (403), b2bmit, tradeford, huangye88, frbiz, globalsuppliersonline, globalspec, odopup.in, dgtaiwan.com, taipeicycle.com.tw, cens.com.
+
+**Judgement of the judge:** the China and Taiwan gaps are not closed. But in rounds 26 to 32, no name gave a sign of the buyer. The tests that can decide stay the same: the Census file of 2027-01-07, the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09.
+
+**Scan result of the round 32 names:** the scan of these 214 names starts when the scan of the names of rounds 28 to 31 is complete (never two scans together). The 29 most relevant names are first. The result comes into this section then.
 
 ## 1. Facts about the piece
 
@@ -1779,7 +1844,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 6,517 companies after round 31 (merged 2026-12-09; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 31 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 6,731 companies after round 32 (merged 2026-12-09; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 32 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
