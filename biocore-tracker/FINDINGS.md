@@ -1536,7 +1536,7 @@ Steps for a person: no new necessary step. Optional: (1) in a browser, open the 
 
 Question of round 29: does it close what round 28 left open, and is there a method that no round used? 4 lanes, 1 skeptic for each lane, 1 final judge.
 
-**Result: 800 new companies from the lanes and 548 members of the Pakistan sports goods association are in `suppliers.json` (6,181 in total). No lane, no skeptic and no second reading found a sign of AndyMark, FIRST, a robot competition, or a custom seed-shape or oval game ball for a US buyer in 2026. The estimates do not change** (rugby-shape ball from India 56%; the Norfolk container is AndyMark's 50%; all GUESS). Round 29 closes most of the open items of round 28.
+**Result: 800 new companies from the lanes and 548 members of the Pakistan sports goods association are in `suppliers.json` (6,181 in total; 6,226 after the follow-up job at the end of this section). No lane, no skeptic and no second reading found a sign of AndyMark, FIRST, a robot competition, or a custom seed-shape or oval game ball for a US buyer in 2026. The estimates do not change** (rugby-shape ball from India 56%; the Norfolk container is AndyMark's 50%; all GUESS). Round 29 closes most of the open items of round 28.
 
 New names for each lane, after the removal of duplicates:
 
@@ -1576,7 +1576,8 @@ Limits of the number 2,470: the two samples come from the same keyword lists, th
 | Read to the end in round 29 (the next page gave a redirect) | american-football-ball (14), pvc-football (59), rubber-football (48), foam-rugby (5), pu-rugby-ball (5), anti-stress-ball (39), squeeze-ball (27), playground-ball (40), laminated-ball (26), blow-molded-products (37), vinyl-rugby-ball (1), inflatable-rugby-ball (2), machine-stitched-rugby-ball (1), afl-ball (2), pu-foam-rugby-ball (2), integral-skin-foam (6), self-skinning-foam (3), rotocasting-toy (1) |
 | Read to page 67, which is LIKELY the limit of the site | rugby, stress-ball, mini-ball, promotional-ball, foam-ball, basketball, polyurethane-foam-products (and football, sponge-ball, soft-ball-toy from round 28) |
 | Read to the end in rounds 27 and 28 | the lists in section 0.28 |
-| Still open | training-ball (page 5), beach-volleyball, eva-foam-ball, machine-stitched-ball, pu-ball, tpr-ball, beach-rugby-ball, toy-rugby-ball (page 3 each). A small follow-up job reads them to the end. |
+| Read to the end by the follow-up job (2026-12-09) | beach-volleyball (14), eva-foam-ball (22), machine-stitched-ball (7), pu-ball (13), tpr-ball (27), beach-rugby-ball (4), toy-rugby-ball (14). training-ball is read to page 67 (LIKELY the limit of the site; its tail has mostly fitness and golf balls). |
+| Still open | No list. Each keyword list is read to its end or to page 67. |
 
 The second reading shows that the old stop rule ("5 pages with no new name") was wrong for nearly all lists, because the old program skipped rows. But nearly all names in the tails are also on other keyword lists. Only 4 names were only in a tail.
 
@@ -1587,11 +1588,13 @@ The second reading shows that the old stop rule ("5 pages with no new name") was
 | The rule books of the two other FIRST programs of the same season | New fact (CONFIRMED): the LEGO League game is BIOGLOW, and "Seeds" are scored objects in it (mission 2 "Exploding Seeds", mission 14 "Seeds of Renewal"). The Tech Challenge game is BIOBUZZ presented by RTX, with "Pollen", plastic balls of approximately 3 inches. Source: `https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-rgr.pdf`, `https://www.firstinspires.org/first-canopy`. The seed theme was in this file before (section 0, the logo and the teaser). Thus the fact adds nearly nothing. It tells nothing about shape, size or material. |
 | Publications of Haas and the Gene Haas Foundation | Nothing about the piece. |
 | Catalogs and documents of REV and Swyft | No 2027 product. |
-| GitHub | 16 team repositories with the name BIOCORE; no data about the piece. The issue search failed (wrong query); the follow-up job does it again. |
+| GitHub | 16 team repositories with the name BIOCORE; no data about the piece. The follow-up job made the issue search again (8 searches): no issue or pull request names the piece or a 2027 field. The WPILib repository (main branch, 2026-12-08) has no 2027 field file; its newest field files are for 2026. (CONFIRMED) |
 | Public purchase orders and school board papers for am-5901 | Nothing. |
 | FIRST Store goods | Nothing. |
-| Pages of FIRST Australia and FIRST Wisconsin | Scripts build these pages; the fetch tool got only the titles. The follow-up job tries them with a browser program if their robots.txt permits. |
-| Podcasts and streams | Nothing (few searches). |
+| Pages of FIRST Australia and FIRST Wisconsin | Scripts build these pages. The follow-up job read them one time with a browser program (their robots.txt permits it). They have only the standard FIRST text. Nothing about the piece, the kit or shipping. (CONFIRMED) |
+| Podcasts and streams | Nothing, also after 5 more searches in the follow-up job (search results only). |
+| Reddit (r/FRC, r/FTC) | Its robots.txt disallows all agents, thus search results only (6 searches): no post about the piece or a leak. |
+| FIRST Robotics Competition blog, October to December 2026 | 6 posts. The only sentence about the piece is in the post of 2026-11-12, which section 0.12 has. No post tells about pre-orders or shipping of the piece. |
 | Carton arithmetic (681 cartons against the team count) | No new data; the result (factory master cartons) was in section 0.1. |
 | Not tried, low value before kickoff | product safety certificates (not public), Copyright Office (after publication), FCC (a ball has no radio), venue and field crew posts (after kickoff), animation vendor, vision models (after kickoff) |
 | Not possible | container inquiry at the port and the railways (needs a login) |
@@ -1600,9 +1603,9 @@ The second reading shows that the old stop rule ("5 pages with no new name") was
 
 **Scan result of the round 29 names:** the scan of the names of rounds 28 and 29 starts when the scan of the round 27 names is complete. The result comes into this section then. Until then, the result of round 29 is "names only".
 
-**Judgement of the judge: one more name round is not worth its cost.** Three name rounds (27 to 29) added approximately 3,400 names, and no name gave a sign of the buyer. The lists with rugby shapes are covered to approximately 87% or more. The tests that can decide are not name tests: the Census file of 2027-01-07, the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09. I do not start a round 30 for names. A small follow-up job reads the 8 open list tails and makes the cheap checks that the critic left open.
+**Judgement of the judge: one more name round is not worth its cost.** Three name rounds (27 to 29) added approximately 3,400 names, and no name gave a sign of the buyer. The lists with rugby shapes are covered to approximately 87% or more. The tests that can decide are not name tests: the Census file of 2027-01-07, the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09. I do not start a round 30 for names. A small follow-up job read the 8 open list tails and made the cheap checks that the critic left open (results in the tables above). It gave 45 more names (33 relevant; mostly fitness, golf and toy balls; `"added": "round 30"` in `suppliers.json`), and no sign of the piece. On these tails, 432 of 477 relevant companies (91%) were in the list before.
 
-Steps for a person: no new necessary step. Optional, in a browser: (1) pages 2 to 4 of the TradeIndia lists of rugby balls for Jalandhar and Meerut; (2) the exporter search of the Sports Goods Export Promotion Council (sportsgoodsindia.org, class inflatable balls), which refused scripts; (3) the BIOCORE pages of FIRST Australia and FIRST Wisconsin.
+Steps for a person: no new necessary step. Optional, in a browser: (1) pages 2 to 4 of the TradeIndia lists of rugby balls for Jalandhar and Meerut; (2) the exporter search of the Sports Goods Export Promotion Council (sportsgoodsindia.org, class inflatable balls), which refused scripts; (3) not necessary now: the BIOCORE pages of FIRST Australia and FIRST Wisconsin are read.
 
 ## 1. Facts about the piece
 
@@ -1687,7 +1690,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 6,181 companies after round 29 (merged 2026-12-09; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 29 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 6,226 companies after round 29 and its follow-up job (merged 2026-12-09; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 29 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
