@@ -1,6 +1,6 @@
 # Census watch: hidden imports in US trade statistics
 
-Made (UTC): 2026-12-09 08:11
+Made (UTC): 2026-12-09 10:21
 
 Data: US Census Bureau, State Imports by HS6, months 202501 to 202610. The next file (202611) comes approximately 5 weeks after the end of that month.
 
@@ -94,11 +94,11 @@ Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlie
 | 50 | IN | Taiwan | 761290 |  | 2026-08 | sea | 5,592 | 58,911 | 0 | origin Taiwan, as in 2026; the line did not exist before; value 10.5 USD per kg (FUEL: 8.7) |
 | 50 | NH | India | 482369 | other paper articles | 2026-10 | sea | 4,672 | 9,078 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | IN | Taiwan | 843691 |  | 2026-10 | sea | 3,891 | 43,616 | 0 | origin Taiwan, as in 2026; the line did not exist before; value 11.2 USD per kg (FUEL: 8.7) |
-| 50 | NH | Japan | 392390 | plastic packing articles | 2026-07 | air | 1 | 8,500 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | NH | Sri Lanka | 611691 | gloves | 2026-10 | air | 915 | 17,863 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
-| 50 | NH | Hong Kong | 392620 | other plastic articles (includes inflatable articles) | 2026-10 | air | 57 | 3,835 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
-| 50 | NH | Thailand | 950440 | game articles | 2026-10 | air | 1,328 | 5,854 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | NH | Cambodia | 420221 | bags and cases | 2026-07 | air | 249 | 9,740 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
+| 50 | NH | Hong Kong | 392620 | other plastic articles (includes inflatable articles) | 2026-10 | air | 57 | 3,835 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
+| 50 | NH | Japan | 392390 | plastic packing articles | 2026-07 | air | 1 | 8,500 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
+| 50 | NH | Thailand | 950440 | game articles | 2026-10 | air | 1,328 | 5,854 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 47 | NH | China | 840290 |  | 2026-08 | sea | 81,998 | 555,606 | 0 | origin China; New Hampshire is a small state: few other importers; the line did not exist before; value 6.8 USD per kg (FUEL: 8.7) |
 | 47 | NH | China | 853922 |  | 2026-09 | sea | 9,900 | 50,709 | 0 | origin China; New Hampshire is a small state: few other importers; value 5.1 USD per kg (FUEL: 8.7); weight is near a multiple of one FUEL container (4,935 kg) |
 | 47 | NH | China | 620899 |  | 2026-08 | sea | 9,742 | 193,106 | 0 | origin China; New Hampshire is a small state: few other importers; value 19.8 USD per kg (FUEL: 8.7); weight is near a multiple of one FUEL container (4,935 kg) |

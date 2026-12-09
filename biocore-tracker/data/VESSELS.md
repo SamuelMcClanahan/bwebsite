@@ -1,6 +1,6 @@
 # Vessel watch
 
-Read at 2026-12-08T22:17:36Z. Source: public pages of vesselfinder.com. Dates are UTC and come from the ship's radio signal (AIS).
+Read at 2026-12-09T10:17:42Z. Source: public pages of vesselfinder.com. Dates are UTC and come from the ship's radio signal (AIS).
 These ships are in the one weekly service that carried all known 2026 game piece shipments (Kaohsiung to Los Angeles).
 
 | Ship | IMO | Destination | Forecast arrival | Arrived at | Last port (left) |

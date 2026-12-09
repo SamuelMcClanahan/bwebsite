@@ -159,7 +159,10 @@ def html_to_lines(doc: str, keep_attrs: bool = True) -> list[str]:
     """Visible text of a page as clean lines. Also keeps JSON-LD blocks."""
     lines: list[str] = []
     for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', doc, re.S | re.I):
-        lines.append("[json-ld] " + re.sub(r"\s+", " ", m.group(1)).strip())
+        j = re.sub(r"\s+", " ", m.group(1)).strip()
+        # the shop writes a new "priceValidUntil" date each day: this is not a change of the page
+        j = re.sub(r'"priceValidUntil":\s*"[^"]*"', '"priceValidUntil": "(date)"', j)
+        lines.append("[json-ld] " + j)
     p = _TextExtractor(keep_attrs)
     try:
         p.feed(doc)
@@ -167,6 +170,8 @@ def html_to_lines(doc: str, keep_attrs: bool = True) -> list[str]:
         pass
     for raw in "".join(p.out).split("\n"):
         s = re.sub(r"\s+", " ", raw).strip()
+        if s.startswith("[link] //pinterest.com/pin/create/"):
+            continue        # a share button that the shop does not show on each load
         if s:
             lines.append(s)
     return lines
