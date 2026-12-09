@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 13 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.11). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 14 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.12). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -526,6 +526,36 @@ Corrections and additions:
 - Round 6: the Voit lot of 358 cartons is 1 bill, not 2 lots.
 
 Step for a person (best test of the Taiwan candidate): with a free ImportYeti account, read the bills from International Freight Services to ASF GLOBAL in the third and fourth quarter of 2026. Write down the goods text and the kilograms.
+
+### 0.12 Round 14: evidence outside the trade records (2026-12-09)
+
+4 lanes (community posts, FIRST's own lot, distributors and field clues, theme logic), a skeptic for each, 1 judge.
+
+**Result: there is very little public evidence outside the trade records. None of it gives the shape, the material or the size.** Judge: piece 54% (GUESS).
+
+| Lane | Result | Level |
+|---|---|---|
+| Community (Chief Delphi, 26 searches, 7 threads to 2026-12-09) | No leak, no photo, no label, no tracking number, no statement of FIRST or AndyMark staff. | CONFIRMED |
+| Community and the India record | No person has posted the India record. Searches for "jalandhar", "sporting syndicate" and "biocore rugby" give 0 posts. | CONFIRMED |
+| Community opinion | Most common guess: a "seed" in a football shape (from the logo). Some users say inflatable (reason: low shipping price). Some say foam or hard plastic. No guess has evidence. | CONFIRMED (posts) |
+| Teaser video | FIRST published "Get Ready to Grow with BIOCORE" on 2026-11-13 (YouTube `Ksc0ZJl8NqQ`). It shows birds that carry berries (3 carried, 4 dropped), a squirrel with nuts, a seed that drops into the logo, and a drone. Users read a holding limit of 3 or 4. The video shows no material and no size. | CONFIRMED (video), GUESS (meaning) |
+| FIRST documents | The kit blog of 2026-11-12 says that the Season Specific box contains "BIOCORE Scoring Element(s)". No size, no weight. The volunteer training file (revision 2026-12-03) has no role for ball inflation. | CONFIRMED |
+| AndyMark and distributors | The am-5901 listings did not change. No pump, needle or ball cart for 2027. The distributor pages in Mexico, Brazil, Israel, India and the EU give no weight, tariff code, origin or photo. | CONFIRMED |
+| FIRST's own lot | No lot of the piece under FIRST's name is visible from 2026-08-01 to 2026-12-09. FIRST's only import in 12 months is the field electronics lot of 2026-11-19. In 2025 the 2 kit lots were visible in the middle of November. | CONFIRMED |
+| Theme logic | Weak. The yellow oval of the logo has a ratio of $1.58$ (fill) or $1.41$ (with outline). Each rugby ball or American football is in this range. The only safe statement: the icon is not round. In 2025 and 2026 the logo icon did not show the piece. | CONFIRMED (measurement), GUESS (meaning) |
+
+What the missing FIRST lot means: in 2025, approximately 80,000 balls went to New Hampshire for the kits, in 2 lots that were visible in November. For 2027 no such lot is visible. Possible reasons: AndyMark's hidden bills, a part of the Norfolk container that goes on to New Hampshire, an air lot, or a late lot. This is neutral to a small minus.
+
+Corrections (my statements that were wrong or too strong):
+
+- **Section 0.4:** I wrote that the Census line of November 2025 with entry Boston (40,000 pieces) was FIRST's own lot and that it "agrees with a kit of 10". Most likely it was AndyMark's lot from Ningbo to Boston, delivered to Law Logistics in Merrimack, New Hampshire. FIRST's lot came through New York. The "kit of 10" logic from that line has no base. (LIKELY)
+- **Section 0.3:** the logo ratio "1.55 against 1.5 for a rugby ball" proves nothing. The ratio does not tell a rugby ball from an American football or a general oval.
+- **Section 0, row 7:** "The season theme speaks of seeds" is too strong. The brand guide names seed banks as 1 of 3 examples. "Seed" as the BIOCORE object is a GUESS.
+- **Section 0.5:** past pieces were not catalog items. FUEL and ALGAE were custom made. The correct pattern: each past piece was a simple geometric shape, never an oval and never a natural shape. This is a small minus for an oval ball.
+- **Section 0.1:** "FTC 2026-27 uses small plastic balls": the material is not stated. "Plastic" is a GUESS.
+- Section 0.2: AndyMark staff said on 2026-11-16 that the weights in its shipping system "may contain the packaging". This supports the reading that typed weights are not true weights.
+
+State after 14 rounds: the trade records, the statistics and the community are read as far as ordinary public access permits. The open tests are the steps for a person (section 0.9: India customs page; bill weight; India export row) and the dated sources (India statistics for October, Census file of 2027-01-07, FIRST blog before kickoff).
 
 ## 1. Facts about the piece
 
