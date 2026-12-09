@@ -45,7 +45,7 @@ DIST = {"01": "Portland ME", "04": "Boston", "10": "New York", "11": "Philadelph
         "14": "Norfolk", "16": "Charleston", "17": "Savannah", "27": "Los Angeles", "39": "Chicago",
         "41": "Cleveland (with Indianapolis)", "53": "Houston", "35": "Minneapolis (with Omaha, Des Moines)", "45": "St. Louis (with Kansas City)",
         "20": "New Orleans (with Memphis)"}
-HS_NAME = {"9506624040": "footballs", "9506624080": "soccer balls", "9506628020": "basketballs",
+HS_NAME = {"9506624040": "footballs (CBP ruling NY G86598: a rugby ball is a football; duty free)", "9506624080": "soccer balls", "9506628020": "basketballs",
            "9506628040": "volleyballs", "9506628060": "inflatable balls, other",
            "9506696020": "balls, other (not inflatable)", "9506694000": "hollow balls, not inflatable",
            "9503000071": "toys (FUEL code 1)", "9503000090": "toys (FUEL code 2)", "9503000073": "toys"}
@@ -153,9 +153,13 @@ def flags(rows: list[dict]) -> list[dict]:
             seen.setdefault((r["hs"], r["de"], r["du"]), set()).add(r["ym"])
             base.setdefault((r["hs"], r["de"], r["du"]), []).append((r["qty"], r["val"]))
     for r in rows:
-        if r["cty"] != "5330" or r["hs"][:6] not in ("950662", "950669") or r["ym"] < "202610":
+        if r["cty"] != "5330" or r["hs"][:6] not in ("950662", "950669", "950300") or r["ym"] < "202610":
             continue
+        if r["hs"][:6] == "950300" and not (r["du"] == "14" and r["cards"] <= 2 and r["qty"] >= 8000):
+            continue   # toy code: only a lot-size line at Norfolk is of interest
         score, why = 0, []
+        if r["hs"][:6] == "950300":
+            why.append("toy code: AndyMark's broker used toy codes (9503) for the 2026 foam ball; a rugby ball has code 9506624040 in CBP ruling NY G86598, thus this code is less likely (approximately 20%, GUESS)")
         if len(seen.get((r["hs"], r["de"], r["du"]), ())) >= 2:
             score -= 30
             why.append("regular line: the same code and districts were in 2 or more earlier months")
@@ -228,11 +232,12 @@ def write_report(rows: list[dict]) -> list[dict]:
     for r in rows:
         if r["cty"] == "5830" and r["hs"][:6] == "950300" and r["cards"] == 1 and r["qty"] in (39480, 40000):
             L.append(f"| {r['ym']} | {r['hs']} | {DIST.get(r['de'], r['de'])} | {DIST.get(r['du'], r['du'])} | 1 | {r['qty']:,} | {r['val']:,} | {r['ves_kg']:,} |")
-    L += ["", "## 3. India ball lines with unlading at Norfolk, or entry at Chicago or Cleveland, newest 6 months", "",
+    L += ["", "## 3. India ball lines with unlading at Norfolk, or entry at Chicago or Cleveland, and India toy lines of 5,000 pieces or more at Norfolk, newest 6 months", "",
           "| Month | Code | Entry | Unlading | Entries | Pieces | Value USD | USD for each | kg air | kg sea |", "|---|---|---|---|---|---|---|---|---|---|"]
     for r in sorted(rows, key=lambda r: (r["ym"], r["hs"], r["de"], r["du"])):
-        if r["cty"] == "5330" and r["hs"][:6] in ("950662", "950669") and r["ym"] in months[-6:] \
-                and (r["du"] == "14" or r["de"] in ("39", "41", "14")):
+        if r["cty"] == "5330" and r["ym"] in months[-6:] and (
+                (r["hs"][:6] in ("950662", "950669") and (r["du"] == "14" or r["de"] in ("39", "41", "14")))
+                or (r["hs"][:6] == "950300" and r["du"] == "14" and r["qty"] >= 5000)):
             L.append(f"| {r['ym']} | {r['hs']} {HS_NAME.get(r['hs'], '')} | {DIST.get(r['de'], r['de'])} | {DIST.get(r['du'], r['du'])} | {r['cards']} | {r['qty']:,} | {r['val']:,} | {per(r['val'], r['qty'])} | {r['air_kg']:,} | {r['ves_kg']:,} |")
     L += ["", "## 4. State match: India ball rows of Indiana and New Hampshire, matched to the 10-digit lines by value", "",
           "The state decides the buyer: Indiana = AndyMark, New Hampshire = FIRST (a lot with AndyMark on the bill can be counted there too). "
@@ -253,7 +258,7 @@ def state_match(rows: list[dict]) -> list[str]:
     st = []
     with gzip.open(store, "rt") as f:
         for r in csv.reader(f):
-            if len(r) == 9 and r[1] == "5330" and r[0] in ("950662", "950669") and r[3] >= "202610":
+            if len(r) == 9 and r[1] == "5330" and r[0] in ("950662", "950669", "950300") and r[3] >= "202610":
                 st.append(dict(hs6=r[0], state=r[2], ym=r[3], val=int(r[4]), air_val=int(r[5]), ves_val=int(r[7]), ves_kg=int(r[8])))
     if not st:
         return ["No India ball row for Indiana or New Hampshire from October 2026 in the state store (the November 2026 file comes approximately 2027-01-07)."]

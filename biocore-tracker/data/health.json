@@ -63,12 +63,12 @@
   "ts": "2026-12-08T22:17:36Z",
   "url": ""
  },
- "cd_search": {
+ "cd_topic_509619": {
   "manual_steps": "",
-  "name": "Chief Delphi searches",
-  "note": "128 new posts",
+  "name": "Chief Delphi: 2027 thread 509619",
+  "note": "89 new posts read, topic has 89",
   "status": "ok",
-  "ts": "2026-12-08T22:17:36Z",
+  "ts": "2026-12-09T05:54:31Z",
   "url": ""
  },
  "cd_topic_523601": {
@@ -149,6 +149,14 @@
   "note": "23 new posts read, topic has 23",
   "status": "ok",
   "ts": "2026-12-08T22:17:36Z",
+  "url": ""
+ },
+ "cd_topic_526863": {
+  "manual_steps": "",
+  "name": "Chief Delphi: KitBot tools thread 526863",
+  "note": "5 new posts read, topic has 5",
+  "status": "ok",
+  "ts": "2026-12-09T05:54:31Z",
   "url": ""
  },
  "cd_topic_predictions": {
@@ -263,6 +271,22 @@
   "ts": "2026-12-09T00:01:36Z",
   "url": "https://importkey.com/countries/india/sporting-syndicate-international-private-limited"
  },
+ "importkey_mexico_andymark": {
+  "manual_steps": "",
+  "name": "Mexico import records that name AndyMark (data to 2026-09-30 on 2026-12-09; newer rows show from approximately February 2027)",
+  "note": "1 lines",
+  "status": "ok",
+  "ts": "2026-12-09T05:54:31Z",
+  "url": "https://importkey.com/countries/mexico/andymark-inc"
+ },
+ "importkey_philippines_andymark": {
+  "manual_steps": "",
+  "name": "Philippines import records that name AndyMark (data to 2026-09-30 on 2026-12-09)",
+  "note": "3 lines",
+  "status": "ok",
+  "ts": "2026-12-09T05:54:31Z",
+  "url": "https://importkey.com/countries/philippines/andymark-inc"
+ },
  "manual_andymark_cart": {
   "manual_steps": "Put 1, 2, 3 and 5 partial field sets in the cart. Record the shipping price of each quantity to your ZIP code. A price step shows the box size and weight.",
   "name": "AndyMark cart shipping estimate",
@@ -350,6 +374,14 @@
   "status": "manual",
   "ts": "2026-12-08T22:17:36Z",
   "url": "https://www.importinfo.com/vessels"
+ },
+ "onshape_public_field": {
+  "manual_steps": "",
+  "name": "Onshape public documents: official 2027 field model (public on kickoff day in 2022, 2024, 2025 and 2026)",
+  "note": "0 new documents",
+  "status": "ok",
+  "ts": "2026-12-09T05:54:31Z",
+  "url": ""
  },
  "ssi_shop_catalog": {
   "manual_steps": "",

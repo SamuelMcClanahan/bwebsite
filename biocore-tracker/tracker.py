@@ -284,41 +284,46 @@ def h_page(src: dict, run: Run) -> None:
 
 
 def h_discourse_search(src: dict, run: Run) -> None:
-    """A search on a Discourse forum (Chief Delphi). Reports posts not seen before."""
-    base = src["base"].rstrip("/")
+    """Removed on 2026-12-09 (round 21). The robots.txt of Chief Delphi has "Disallow: /search" for all user agents.
+    The tracker must not call /search or /search.json. Use `discourse_topic` and `discourse_latest` sources only."""
+    run.set_health(src, "error", "not used: robots.txt of the forum disallows /search")
+
+
+def h_onshape(src: dict, run: Run) -> None:
+    """Public document search of Onshape (GET only). FIRST makes its field model there some days before kickoff
+    and makes it public on kickoff day. Reports documents of an official owner that were not seen before."""
     st = load_state(src["id"])
     seen = set(st.get("seen", []))
     first = "seen" not in st
-    total_new = 0
-    for q in src["queries"]:
-        url = f"{base}/search.json?q=" + urllib.parse.quote(q + " order:latest")
-        r = fetch(url)
-        if r.blocked:
-            return run.set_health(src, "blocked", f"HTTP {r.status}")
+    owner_re = src.get("owner_regex", r"^FIRST\b|FIRST @ PTC|AndyMark")
+    n = 0
+    for term in src["terms"]:
+        r = fetch("https://cad.onshape.com/api/v6/documents?q=" + urllib.parse.quote(term) + "&filter=4&limit=20",
+                  tries=1, headers={"Accept": "application/json"})
+        if r.blocked or r.status in (401, 403):
+            return run.set_health(src, "blocked", f"HTTP {r.status} (the search needs the session's Onshape access)")
         if not r.ok:
-            run.set_health(src, "error", f"HTTP {r.status} on query {q!r}")
+            run.set_health(src, "error", f"HTTP {r.status} on term {term!r}")
             continue
         try:
-            d = json.loads(r.text)
-        except Exception:
-            run.set_health(src, "error", f"bad JSON on query {q!r}")
+            items = json.loads(r.text).get("items", [])
+        except ValueError:
+            run.set_health(src, "error", f"no JSON for term {term!r}")
             continue
-        topics = {t["id"]: t for t in d.get("topics", [])}
-        for p in d.get("posts", []):
-            if p["id"] in seen:
+        for it in items:
+            did, owner = it.get("id", ""), (it.get("owner") or {}).get("name", "")
+            if not did or did in seen:
                 continue
-            seen.add(p["id"])
-            total_new += 1
-            t = topics.get(p.get("topic_id"), {})
-            link = f"{base}/t/{p.get('topic_id')}/{p.get('post_number', 1)}"
-            run.emit(src, "forum_post",
-                     f"[{q}] {t.get('title', '?')} (by {p.get('username')}, {p.get('created_at', '')[:10]})",
-                     link, strip_tags(p.get("blurb", "")), baseline=first)
-    st.update({"seen": sorted(seen)[-20000:], "last_ok": run.ts})
+            seen.add(did)
+            official = bool(re.search(owner_re, owner, re.I))
+            if official or not first:
+                n += 1
+                run.emit(src, "onshape_document", f"Onshape public document: {it.get('name')} (owner: {owner}, created {str(it.get('createdAt'))[:10]})",
+                         f"https://cad.onshape.com/documents/{did}", f"search term: {term}\nofficial owner: {official}",
+                         baseline=first and not official, bonus=70 if official else 4)
+    st["seen"] = sorted(seen)
     save_state(src["id"], st)
-    run.health.setdefault(src["id"], {})
-    if run.health[src["id"]].get("status") != "error":
-        run.set_health(src, "ok", f"{total_new} new posts")
+    run.set_health(src, "ok", f"{n} new documents")
 
 
 def h_discourse_topic(src: dict, run: Run) -> None:
@@ -817,7 +822,7 @@ HANDLERS = {
     "page": h_page, "discourse_search": h_discourse_search, "discourse_topic": h_discourse_topic,
     "feed": h_feed, "sitemap": h_sitemap, "json": h_json, "manual": h_manual,
     "shopify_catalog": h_shopify_catalog, "file": h_file, "importkey": h_importkey, "discourse_latest": h_discourse_latest,
-    "vessels": h_vessels,
+    "vessels": h_vessels, "onshape": h_onshape,
 }
 
 

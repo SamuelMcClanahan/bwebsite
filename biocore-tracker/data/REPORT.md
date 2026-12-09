@@ -1,6 +1,6 @@
 # BIOCORE tracker report
 
-Run time (UTC): 2026-12-09T00:01:36Z
+Run time (UTC): 2026-12-09T05:54:31Z
 
 ## 1. Alerts from this run (score 40 or more): 0
 
@@ -10,44 +10,120 @@ None.
 
 None.
 
-## 3. First-read items (a source was read for the first time): 2
+## 3. First-read items (a source was read for the first time): 28
 
 These items are not changes. The 40 with the highest score follow.
 
-- **[57]** `andymark_new_for_2027` First read of AndyMark collection 'New for 2027' (product list; 11 products on 2026-12-08) (1741 fields)  
-  <https://andymark.com/collections/new-for-2027/products.json?limit=250>  
-  watch words: am-5901, biocore, scoring element, kit of parts, pre-order
-  > products[0].created_at = 2026-06-03T10:20:50-04:00
-  > products[0].handle = biocore-frc-scoring-element-pre-order
-  > products[0].id = 8574924751020
-  > products[0].images[0].created_at = 2026-06-03T10:28:32-04:00
-  > products[0].images[0].height = 2000
-  > products[0].images[0].id = 42709141094572
-  > products[0].images[0].position = 1
-  > products[0].images[0].product_id = 8574924751020
-  > products[0].images[0].src = https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-5901.jpg?v=1780496914
-  > products[0].images[0].width = 2000
-  > products[0].options[0].name = Quantity
-  > products[0].options[0].position = 1
-  > products[0].options[0].values[0] = # included in the Kit of Parts
-  > 
-- **[47]** `stemos_br_am5901` First read of stemOS (Brazil distributor) am-5901 listing (weight, dimensions, images) (64 fields)  
-  <https://stemos.com.br/wp-json/wc/store/v1/products/26231>  
-  watch words: am-5901, biocore, distributor
-  > _links.collection[0].href = https://stemos.com.br/wp-json/wc/store/v1/products
-  > _links.related[0].embeddable = True
-  > _links.related[0].href = https://stemos.com.br/wp-json/wc/store/v1/products?related=26231&per_page=10
-  > _links.self[0].href = https://stemos.com.br/wp-json/wc/store/v1/products/26231
-  > _links.self[0].targetHints.allow[0] = GET
-  > attributes[0].has_variations = False
-  > attributes[0].id = 1
-  > attributes[0].name = Marca
-  > attributes[0].taxonomy = pa_marca
-  > attributes[0].terms[0].id = 138
-  > attributes[0].terms[0].name = AndyMark
-  > attributes[0].terms[0].slug = andymark
-  > categories[0].id = 58
-  > categories[0].link = https://stemos.com.br/categoria-produt
+- **[53]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #90 (by FRCAlum, 2026-11-09)  
+  <https://www.chiefdelphi.com/t/509619/90>  
+  watch words: biocore, scoring element, game piece, kickoff kit, pre-order, season specific box, football
+  > nvixty: it completely depends on whether or not there is a hold limit of 2+ FIRST has confirmed that the possession limit will be more than one: firstinspires.org Pre-Orders for 2027 Scoring Elements Pre-orders for 2027 BIOCORE scoring elements are now open! For the 2027 season: BIOCORE has one type of scoring element Robots will have a holding limit during the match (the holding limit is more than one) All teams will receive a quantity of scoring elements in the Kickoff Kit Season Specific Box greater than the holding limit No additional scoring elements will be available through FIRST Choice LINKS: https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements https
+- **[42]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #88 (by Skyehawk, 2026-10-30)  
+  <https://www.chiefdelphi.com/t/509619/88>  
+  watch words: game piece, inflate, football shape, seed, football
+  > Torrance: put the seeds back on the tree! Makes sense in the same way as "cover coral with plastic! " I generally agree with the coral orientation mechanism being translatable to a foam or inflated football shape. Especially if the max number a robot can hold is very low.
+- **[41]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #1 (by Moatazazaiza, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/1>  
+  watch words: game piece, hts, football, prolate
+  > With recent trends in FIRST Robotics Competition game design, it is reasonable to speculate about the possibility of an American football-shaped game piece appearing in a future season. From an engineering perspective, an American football presents several unique and compelling challenges. Its prolate spheroid geometry , asymmetric contact points, and tendency to rotate unpredictably would push teams to design more advanced intake, indexing, and shooting mechanisms compared to traditional spherical or flat game pieces. Such a game piece would naturally encourage: Compliant or adaptive intakes capable of handling multiple orientations Active centering systems using angled or sprung rollers Co
+- **[39]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #14 (by Kokobeans, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/14>  
+  watch words: game piece, rugby, football
+  > I bet a lot of inspiration could be taken from Robocon 2020. They used rugby balls, but they’re similar enough. I would expect FRC to be a bit more challenging than this game, but it does feature a couple challenges you could reasonably expect from a game using footballs. Cool robot Cool robot 2 LINKS: https://youtu.be/W4tmfo6UVHw?si=__2X47y0PDYi-z6t https://youtu.be/W4tmfo6UVHw?si=__2X47y0PDYi-z6t
+- **[39]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #21 (by grstex, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/21>  
+  watch words: game piece, rugby, football
+  > One reason why an American football will probably never be used is that it is just not very common outside of the United States. This. If you want a sports-based game object with an odd shape that is readily available and culturally relevant globally, then why not choose a rugby ball?
+- **[39]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #32 (by jtinnell23, 2026-01-01)  
+  <https://www.chiefdelphi.com/t/509619/32>  
+  watch words: game piece, rugby, football
+  > Considering the vast majority of FRC teams are US-based, one could argue the American football is more “culturally relevant” in this league than a rugby ball is. Cultural relevance aside, I don’t see any reason why using an American football would give US teams an unfair advantage. It’s definitely something I’d like to see as a game piece at some point. I’m sick and tired of spheres.
+- **[39]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #37 (by MARS_James, 2026-01-01)  
+  <https://www.chiefdelphi.com/t/509619/37>  
+  watch words: game piece, rugby, football
+  > TyJac42: FIRST would never do it because they don’t want a violent sport like football to be associated with FIRST . I am 99% this is just her opinion considering in 2016 we played a game all about sieging, storming and capturing a castle. That is a way more violent action than American Football could ever be. Also the “violent” part of American Football was pretty much what was replicated in 2014. Could the outlook have changed between 2014/2016 and 2020 sure but I doubt it is “violence” that has kept FIRST from using American Footballs or Rugby Balls.
+- **[36]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #85 (by chatterfang, 2026-10-30)  
+  <https://www.chiefdelphi.com/t/509619/85>  
+  watch words: biocore, game piece, football shape, seed, football
+  > I have no idea if this has been said already cause I didn’t read the whole thread but it would be really cool to try and pick and place an american football shaped “seed” for biocore as like replanting a forest or something
+- **[33]** `importkey_mexico_andymark` First snapshot of Mexico import records that name AndyMark (data to 2026-09-30 on 2026-12-09; newer rows show from approximately February 2027) (1 lines)  
+  <https://importkey.com/countries/mexico/andymark-inc>  
+  watch words: import record
+- **[33]** `importkey_philippines_andymark` First snapshot of Philippines import records that name AndyMark (data to 2026-09-30 on 2026-12-09) (3 lines)  
+  <https://importkey.com/countries/philippines/andymark-inc>  
+  watch words: import record
+- **[29]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #66 (by Electro, 2026-08-19)  
+  <https://www.chiefdelphi.com/t/509619/66>  
+  watch words: game piece, football, prolate
+  > If they are using custom manufacturing I think it’s highly unlikely it’ll be a normal shape, if it is a prolate spheroid, I doubt it’ll have the laces and knots and may be smooth and shorter.
+- **[28]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #65 (by Ladle, 2026-08-19)  
+  <https://www.chiefdelphi.com/t/509619/65>  
+  watch words: biocore, game piece, kit of parts, seed, football
+  > Not sure if anyone mentioned this, but I could see us getting a “seed” as the game piece next season, per the BIOCORE logo: image 122×111 12.6 KB It’s also not unreasonable considering the gamepiece details we have: There will be one kind There will be a hold limit greater than one (3 would be about the maximum I could see for a football-shaped piece) The game piece is custom-manufactured overseas (so probably not a basic leather football, likely a hard foam one if I were to guess) The kit of parts includes $70 worth of game pieces and contains more than the hold limit. A foam football can cost anywhere from $3-$10 a piece, meaning it’s not unreasonable to believe the kit of parts could incl
+- **[26]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #6 (by CEF, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/6>  
+  watch words: game piece, football shape, football
+  > Should point out that there is no one single American Football shape either in dimensions or inflation. Some balls are a little rounder on the ends, some are a little pointier. Considering the issues with slightly different texture on last year’s Algae, this would drive team nuts.
+- **[26]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #57 (by Drakxii, 2026-01-05)  
+  <https://www.chiefdelphi.com/t/509619/57>  
+  watch words: game piece, football shape, football
+  > One of the biggest problems I see with a football shaped game piece is how well footballs fly. Any football shaped game piece that can handle being picked up repeatably by an FRC is going be easily to shoot from one side of the field to the other with near pin-point accuracy. So you either end-up with a game like 2013 where robots just sit at loading stations tossing game pieces across the field continuously or a game full of restrictive rules on where you can shoot and/or lots of terrain that get in the way of shooting/viewing.
+- **[26]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #61 (by kitare102, 2026-01-10)  
+  <https://www.chiefdelphi.com/t/509619/61>  
+  watch words: game piece, hts, football
+  > Had some free time, designed a football shooter and named it the Tornado Launcher . It shoots these foam footballs. image 1600×1237 634 KB Goals Impart spin on the object using angled flywheels Figure out a low-resource-friendly way to implement said flywheels Ideally leveraging laser-cut plywood for prototyping and sheet metal vendors for the final implementation No custom CNC machined parts Complex geometry should be 3D-printable Have a solution for indexing the ball Notes on the CAD Due to the complexity of transmitting power between shafts at weird angles, I’ve chosen to use a one-motor-per-wheel solution for both the shooter and indexer. This requires more wires, controllers, and PDH sl
+- **[22]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #11 (by dak000, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/11>  
+  watch words: game piece, football, oval
+  > imo I don’t expect to see an ‘official‘ nfl football ever (kind of like we didn’t see an offical nba basketball, or MLS soccer ball), but I do expect to one day see an egg or oval shaped ball object as a game piece. Like above^ it seems a nerf style foam football might be a good compromise for FRC robot-scale interactions.. In that case I see the option of “scaled down“ football launchers to be even more viable, comboed with a fairly complicated intake/indexer (maybe even fully entrapped and centered like 1323 did with coral, rather than a passthrough style like 254/2056 etc..) Just my 2c. though
+- **[20]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #86 (by AgentSmith451, 2026-10-30)  
+  <https://www.chiefdelphi.com/t/509619/86>  
+  watch words: biocore, game piece, football
+  > Introducing the 2027 FRC Game, BIOCORE: Rebuilt Exactly the same as Rebuilt, but the Fuel is now football-shaped. Same yellow foam material.
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #3 (by Moatazazaiza, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/3>  
+  watch words: game piece, football
+  > most existing football throwing machines are not truly compatible with robotics applications . If we analyze current commercial football throwers, they rely heavily on large, fixed frames, high-inertia flywheels, and controlled human loading. These systems are designed for training environments—not for compact, mobile, weight-limited robots operating under dynamic conditions . When considering an actual robotic implementation, the problem becomes significantly more complex. Designing a shooter system that can: Consistently orient the football Control spin axis and spin rate Maintain repeatable exit velocity Handle variable entry angles from an intake system is non-trivial and represents a ma
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #8 (by Joe_Ross, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/8>  
+  watch words: game piece, football
+  > People have been talking about footballs as game pieces since at least 2002. 2002 game prediction contest!!! LINKS: https://www.chiefdelphi.com/t/2002-game-prediction-contest/28388
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #10 (by Ethan_Reed, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/10>  
+  watch words: game piece, football
+  > Footballs are a real “looks hard, is hard” challenge so I don’t think they would make a good game piece. LINKS: https://www.youtube.com/watch?v=tKHdL5qpUkw
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #13 (by MARS_James, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/13>  
+  watch words: game piece, football
+  > Hi I played Varsity American Football in High School and am very familiar with these machines as the designated “robo nerd” on the Football Team I actually took apart and put back together a few of these instead of paying athletic dues. There are several assumptions you are making about these machines and footballs in general that are kind of wrong. Moatazazaiza: most existing football throwing machines are not truly compatible with robotics applications . Correct you can not just buy one of these and slap it on a drive base however the general design of these (two wheels offset like 30-45 degrees) is the easiest way to receive consistent results although a 3 wheel style produces a rifling e
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #22 (by Charles24, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/22>  
+  watch words: game piece, football
+  > We found this dog toy in the shape of a football. Pet Supplies : Pet Chew Toys : JW Pet Hol-ee Football Dog Toy Puzzle Ball, Natural Rubber, Large (9 Inch Length), Colors May Vary : Amazon.com It is very compliant which would make it an interesting game piece. IMG_4193 1663×1993 404 KB IMG_4189 1505×1875 361 KB LINKS: https://a.co/d/hBIceGE https://www.chiefdelphi.com/uploads/default/original/4X/d/4/b/d4b5916e2f4fdbc9e718137269753b2b8772668d.jpeg https://www.chiefdelphi.com/uploads/default/d4b5916e2f4fdbc9e718137269753b2b8772668d #far-image #discourse-expand https://www.chiefdelphi.com/uploads/default/original/4X/2/9/7/29753223fcaa9d5622a7fcc5a54d934969a06942.jpeg https://www.chiefdelphi.com
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #25 (by Travis_Hoffman, 2025-12-31)  
+  <https://www.chiefdelphi.com/t/509619/25>  
+  watch words: game piece, football
+  > Dependent upon distance to target and height/width of target, there’s more than one way to propel a football to score points. FRC designing a game for relatively small targets requiring a spiral throw at distance - unlikely. FRC designing a “Breakaway meets Rapid React” style game with forgiving goal openings and kicker-style mechanisms - feasible. I think collection and staging of the game pieces in such a game would be achievable. And those who wanted to try and master accurate flywheel throws could still do it…provided it was done in a safe manner that didn’t send pointy foam projectiles into the stands at high speeds. The kicking GOAT (Lou “The Toe” Groza): LINKS: https://res.cloudinary.
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #28 (by kreeve, 2026-01-01)  
+  <https://www.chiefdelphi.com/t/509619/28>  
+  watch words: game piece, football
+  > Liu346: One reason why an American football will probably never be used is that it is just not very common outside of the United States They’ve used objects that are not used in any sports anywhere as game pieces. A foam football would be just another new shape to intake/shoot etc, wouldn’t need any American football knowledge to play the game.
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #29 (by Lil_Lavery, 2026-01-01)  
+  <https://www.chiefdelphi.com/t/509619/29>  
+  watch words: game piece, football
+  > Why must a football become a projectile to be considered as a game piece?
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #30 (by TyJac42, 2026-01-01)  
+  <https://www.chiefdelphi.com/t/509619/30>  
+  watch words: game piece, football
+  > I know someone who the led the game design committee for infinite recharge very well (was my calc teacher). Every time the subject of a football-inspired game piece comes up on the team she insists the FIRST would never do it because they don’t want a violent sport like football to be associated with FIRST .
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #36 (by CIRE42, 2026-01-01)  
+  <https://www.chiefdelphi.com/t/509619/36>  
+  watch words: game piece, football
+  > If anyone is curious to see how this might look, Blair Bunnybots this year used footballs as its game piece. They were foam, 7” long ones. The game forced teams to shoot at relatively short distances, so generating a spiral on the ball ended up being pretty unnecessary.
+- **[14]** `cd_topic_509619` Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game? #76 (by robocodepodcast, 2026-09-20)  
+  <https://www.chiefdelphi.com/t/509619/76>  
+  watch words: game piece, football
+  > I wanted to place a reply to this thread because most of my team is thinking that a football/lemon shaped game piece is more then likely going to be in the FRC game.
 
 ## 4. Alerts from the last 14 days
 
@@ -76,7 +152,7 @@ These items are not changes. The 40 with the highest score follow.
 | AndyMark collection 'New for 2027' (product list; 11 products on 2026-12-08) | ok | 1741 fields, 0 changed |
 | AndyMark sitemap (new pages and collections) | ok | 260 URLs, 0 new |
 | Chief Delphi: new topics and Rumor Mill | ok | 3 new topics |
-| Chief Delphi searches | ok | 128 new posts |
+| Chief Delphi: 2027 thread 509619 | ok | 89 new posts read, topic has 89 |
 | Chief Delphi: WCP vendor release thread | ok | 267 new posts read, topic has 267 |
 | Chief Delphi: FIRST Scoring Element Process Reflection | ok | 20 new posts read, topic has 20 |
 | Chief Delphi: Official Scorer role missing from 2027 volunteer roles | ok | 0 new posts read, topic has 10 |
@@ -87,6 +163,7 @@ These items are not changes. The 40 with the highest score follow.
 | Chief Delphi: 2027 thread 526167 | ok | 0 new posts read, topic has 75 |
 | Chief Delphi: 2027 thread 526343 | ok | 7 new posts read, topic has 7 |
 | Chief Delphi: 2027 thread 526822 | ok | 23 new posts read, topic has 23 |
+| Chief Delphi: KitBot tools thread 526863 | ok | 5 new posts read, topic has 5 |
 | Chief Delphi: 2027 Game Predictions BIOCORE | ok | 0 new posts read, topic has 587 |
 | Chief Delphi: [FRC Blog] Pre-Orders for 2027 Scoring Elements | ok | 0 new posts read, topic has 100 |
 | FIRST community blog (RSS) | ok | 5 items, 0 new |
@@ -101,6 +178,9 @@ These items are not changes. The 40 with the highest score follow.
 | ImportKey: import records of AndyMark and its known suppliers | ok | 25 company pages, 20 new shipment records, 0 page errors |
 | India export records that name AndyMark (India customs data, names are not hidden) | ok | 4 lines |
 | India export records of Sporting Syndicate International (maker of the ANDYMARK/FIRST rugby ball) | ok | 0 lines |
+| Mexico import records that name AndyMark (data to 2026-09-30 on 2026-12-09; newer rows show from approximately February 2027) | ok | 1 lines |
+| Philippines import records that name AndyMark (data to 2026-09-30 on 2026-12-09) | ok | 3 lines |
+| Onshape public documents: official 2027 field model (public on kickoff day in 2022, 2024, 2025 and 2026) | ok | 0 new documents |
 | Sporting Syndicate web shop sportsgoodsindia.com (new products; robot or FIRST words) | ok | 946 products, 0 new, 0 watched products changed |
 | stemOS (Brazil distributor) am-5901 listing (weight, dimensions, images) | ok | 64 fields, 0 changed |
 | Sporting Syndicate brand shop syncoshop.com (new products; robot or FIRST words) | ok | 399 products, 0 new, 0 watched products changed |
