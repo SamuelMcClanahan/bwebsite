@@ -370801,5 +370801,1387 @@
   "signal": 66,
   "best_score": 23,
   "hidden_buyers": 1
+ },
+ {
+  "name": "SHANGHAI JUNBOND BUILDING MATERIAL CO LTD",
+  "role": "trader",
+  "country": "China, Shanghai, Shanghai",
+  "products": "Polyurethane Foam, Silicone Sealant, Structural Adhesive, PU Sealant; sample listings: 750ml PU Foam Window and Door Installation One Component Expanding Polyurethane Foam / Chemical PU Foam Adhesive Sealant Closed Cell Mounting Polyurethane Foam / High Yield ",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "shanghai-junbond-building-material",
+  "slug": "shanghai-junbond-building-material",
+  "url": "https://importkey.com/i/shanghai-junbond-building-material",
+  "chart": {
+   "Aug 2023": "1",
+   "May 2024": "1",
+   "Aug 2024": "1",
+   "Jan 2025": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-01-18",
+     "shipper": "SHANGHAI JUNBOND BUILDING MATERIAL",
+     "consignee": "TREMEX CONSTRUCTION SUPPLIES INC",
+     "description": "SILICONE SEALANT 20PLTS=1159CTNS LOT:JH3 202 41210 \"THIS SHIPMENT CONTAINS NO SOLID WOOD PACKING MATERIALS\"",
+     "origin_port": "Yantian, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUHF995706",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-junbond-building-material",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (TREMEX CONSTRUCTION SUPPLIES INC)",
+      "AM +4: origin port yantian",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-08-31",
+     "shipper": "SHANGHAI JUNBOND BUILDING MATERIAL",
+     "consignee": "TREMEX CONSTRUCTION SUPPLIES INC",
+     "description": "SILICONE SEALANT CAULKING DISPENSER 20P LTS=1498CTNS",
+     "origin_port": "Yantian, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HLCUSZX2407DMSF0",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-junbond-building-material",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (TREMEX CONSTRUCTION SUPPLIES INC)",
+      "AM +4: origin port yantian",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-08-27",
+     "shipper": "SHANGHAI",
+     "consignee": "DOLLAR GENERAL",
+     "description": "DGH LINT ROLLER SEAWAY BILL HS CODE 4811412100 P/O 1ZLBD1 XX615-855-4000 XX615-855-4422 XXXASHTON CANAVAN",
+     "origin_port": "Shanghai, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE 4811412100",
+     "bol": "HLCUSHA2406GQWZ9",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-junbond-building-material",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DOLLAR GENERAL)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port savannah",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-08-27",
+     "shipper": "SHANGHAI",
+     "consignee": "DOLLAR GENERAL CORPORATION 100",
+     "description": "DGH AS SPONGE 3PK SEAWAY BILL HS CODE 6307909891 P/O 1ZR393 XXXASHTON CANAVAN XXX912-201-0202",
+     "origin_port": "Shanghai, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE 6307909891",
+     "bol": "HLCUSHA2406GQWY8",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-junbond-building-material",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DOLLAR GENERAL CORPORATION 100)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port savannah",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-05-17",
+     "shipper": "SHANGHAI JUNBOND BUILDING MATERIAL",
+     "consignee": "SSCLEAR GOOD INC",
+     "description": "DOWSIL SILICONE WEATHERPROOFING SEALANT BLUE TAPE",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Honolulu, Hawaii",
+     "hs_code": "",
+     "bol": "ONEYSH3SP1172600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-junbond-building-material",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SSCLEAR GOOD INC)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHANGHAI SHUODE BUILDING MATERIALS CO LTD",
+  "role": "trader",
+  "country": "China",
+  "products": "Polyurethane Foam, PU Foam, Silicone Sealant, Liquid Nail, PU SEALANT; sample listings: OEM Wholesale General Purpose Polyurethane Mounting Foam PU Foam / 500ml 750ml PU Polyurethane Low Expanding Foam Sealant Used Building Windows Doors / Fire Retardant Whole",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "shanghai-shuode-building-materials",
+  "slug": "shanghai-shuode-building-materials",
+  "url": "https://importkey.com/i/shanghai-shuode-building-materials",
+  "chart": {
+   "Aug 2024": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-08-06",
+     "shipper": "SHANGHAI SHUODE BUILDING MATERIALS",
+     "consignee": "ATTIC PROS INC",
+     "description": "BUILDING MATERIAL",
+     "origin_port": "All Other Peoples Republic of China Ports 57069 Amoy 57003, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "YMJAW302517933",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-shuode-building-materials",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ATTIC PROS INC)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GUNUO TIANJIN INDUSTRIAL CO LTD",
+  "role": "maker",
+  "country": "China",
+  "products": "PU Foam, Polyurethane Foam, Silicone Sealant, Acetic Sealant, PU Sealant; sample listings: Two Component Polyol Mdi Liquid Raw Material Chemical Insulation Polyurethane Foam / Gns Chinese Factory Good Quality Polyurethane Spray Foam Closed Cell PU Foam Chemica",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "gunuo-tianjin-industrial-co-ltd",
+  "slug": "gunuo-tianjin-industrial-co-ltd",
+  "url": "https://importkey.com/i/gunuo-tianjin-industrial-co-ltd",
+  "chart": {
+   "Aug 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 1,
+  "season_2025": 0,
+  "months_2026": {
+   "Aug 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-08-12",
+     "shipper": "GUNUO TIANJIN INDUSTRIAL CO LTD",
+     "consignee": "CREATIVE BUILDING SUPPLIES LTD",
+     "description": "SILICONE SEALANT .",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYTS6QO4249700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/gunuo-tianjin-industrial-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (CREATIVE BUILDING SUPPLIES LTD)",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GUANGDONG MAYDOS BUILDING MATERIALS LIMITED COMPANY",
+  "role": "maker",
+  "country": "China",
+  "products": "Emulsion Paint, Wood Paint, Floor Paint, Waterproof Coating; sample listings: Factory 750ml Polyurethane Foam Filler Espuma De Poliuretano Enspray PU Foam for Product Packaging / Free Sample Polyurethane Grout PU Foam 750ml Polyurethane Foam for Packaging / Hi",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "guangdong-maydos-building-materials",
+  "slug": "guangdong-maydos-building-materials",
+  "url": "https://importkey.com/i/guangdong-maydos-building-materials",
+  "chart": {
+   "Dec 2025": "1",
+   "Apr 2026": "1",
+   "Aug 2026": "3"
+  },
+  "latest_cartons": null,
+  "season_2026": 3,
+  "season_2025": 1,
+  "months_2026": {
+   "Apr 2026": "1",
+   "Aug 2026": "3"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-08-31",
+     "shipper": "GUANGDONG MAYDOS BUILDING MATERIALS",
+     "consignee": "LANDSCAPE VISION CORPORATION S A",
+     "description": "EMULSION PAINT HS CODE:3209909090 ADHESIVE HS CODE:3506919090 ALKYD PAINT HS CODE:3208909090 PVC ADHESIVE HS CODE:3506919090 FAX:008675727339097 PSN: ADHESIVES UN NUMBER: 1133 - IMDG CLASS: 3 - PG: II - CMAU7320090 001 FLASHPOINT: 0.5 C PSN: ADHESIVES UN NUMBER: 1133 - IMDG CLASS: 3 - PG: II - FLASHPOINT: 0 C PSN: PAINT UN NUMBER: 1263 - IMDG CLASS: 3 - PG: III - FLASHPOINT: 60 C",
+     "origin_port": "Puerto Cabello, Venezuala",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "HS CODE:3209909090,HS CODE:3506919090,HS CODE:3208909090,HS CODE:3506919090",
+     "bol": "CMDUGGZ2999099",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangdong-maydos-building-materials",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (LANDSCAPE VISION CORPORATION S A)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-31",
+     "shipper": "GUANGDONG MAYDOS BUILDING MATERIALS",
+     "consignee": "HEJ INVERSIONES 9182 C A",
+     "description": "CONTACT ADHESIVE HS CODE:3506919090 WHITE ADHESIVE HS CODE:3506990000 TEL: 02125720244 RIF: XXXXXXXXXXX PSN: ADHESIVES BMOU5651711 001 UN NUMBER: 1133 - IMDG CLASS: 3 - PG: II - FLASHPOINT: 0.5 C PSN: ADHESIVES UN NUMBER: 1133 - IMDG CLASS: 3 - PG: II - FLASHPOINT: 0.5 C",
+     "origin_port": "Puerto Cabello, Venezuala",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "HS CODE:3506919090,HS CODE:3506990000",
+     "bol": "CMDUGGZ2957857",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangdong-maydos-building-materials",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (HEJ INVERSIONES 9182 C A)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-31",
+     "shipper": "GUANGDONG MAYDOS BUILDING MATERIALS",
+     "consignee": "ARUCA MAQUINARIAS PARA MADERA SA",
+     "description": "CONTACT ADHESIVE PLASTIC TRASH CANS SOCKET SLIDING TABLE SAW TABLE SAW EDGE BANDING MACHINE XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX 1010 CMAU4342541 001 TEL :(0212) 5321996 EMAIL: ARUCA.MAQUINARIAS GMAIL.COM CONTACT PERSON: XXXXXXX PSN: ADHESIVES UN NUMBER: 1133 - IMDG CLASS: 3 - PG: II - FLASHPOINT: 0.5 C PSN: ADHESIVES CMAU4342541 001 UN NUMBER: 1133 - IMDG CLASS: 3 - PG: II - FLASHPOINT: 0.5 C PSN: ADHESIVES UN NUMBER: 1133 - IMDG CLASS: 3 - PG: II - FLASHPOINT: 0.5 C",
+     "origin_port": "Puerto Cabello, Venezuala",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "",
+     "bol": "CMDUGGZ2967708",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangdong-maydos-building-materials",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ARUCA MAQUINARIAS PARA MADERA SA)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-28",
+     "shipper": "GUANGDONG MAYDOS BUILDING MATERIALS",
+     "consignee": "BUILDERS EXTERIOR SERVICE AND PRODU",
+     "description": "HEAVY DUTY CONSTRUCTION ADHESIVE HS CODE",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ZIMUSHH32106725",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangdong-maydos-building-materials",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BUILDERS EXTERIOR SERVICE AND PRODU)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-12-21",
+     "shipper": "GUANGDONG MAYDOS BUILDING MATERIALS",
+     "consignee": "INDUSTRIAS CNCO SA DE CV",
+     "description": "EMULSION PAINT",
+     "origin_port": "Nansha, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "OOLU2315022279",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangdong-maydos-building-materials",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (INDUSTRIAS CNCO SA DE CV)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "WUXI JINGJIE ROBOT TECHNOLOGY CO LTD",
+  "role": "maker",
+  "country": "China",
+  "products": "Gravity Casting Machine, Gravity Casting Production Line, PU Foam Production Line, PU/ Polyurethane Foam Machine, Casting Machinery; sample listings: Polyurethane Foam Products OEM Manufacture PU Pillow Seats Custom / Tailored Polyurethane Foam Products for Di",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "wuxi-jingjie-robot-technology-co-lt"
+ },
+ {
+  "name": "HUBEI MINGHE RUIHAI IMPORT AND EXPORT CO LTD",
+  "role": "trader",
+  "country": "China",
+  "products": "Silicone Sealant, Ms Sealant, PU Sealant, Acetic Sealant, Acrylic Sealant; sample listings: High-Performance Polyurethane Foam for Door and Window Sealing / 750ml Fast Drying Expanding Mounting Polyurethane PU Foam Adhesion Spray Insulation / Caulking Filling ",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "hubei-minghe-ruihai-import-and-expo",
+  "slug": "hubei-minghe-ruihai-import-and-expo",
+  "url": "https://importkey.com/i/hubei-minghe-ruihai-import-and-expo",
+  "chart": {
+   "Sep 2024": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-09-05",
+     "shipper": "HUBEI MINGHE RUIHAI IMPORT AND EXPO",
+     "consignee": "LANGMUIR SYSTEMS LLC",
+     "description": "SILICONE SEALANT",
+     "origin_port": "Shanghai, China",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "OOLU2743196140",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hubei-minghe-ruihai-import-and-expo",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (LANGMUIR SYSTEMS LLC)",
+      "AM +3: origin port shanghai",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHANDONG JOINTSEAL NEW MATERIAL CO LTD",
+  "role": "trader",
+  "country": "China, Qingdao, Shandong",
+  "products": "Silicone Sealant, PU Foam, Super Glue, PU Sealant, Spray Paint; sample listings: A1 Polyurethane Foam Waterproof Sealant Adhesive Spray Expanding Foam PU Foam for Sale / B2 Class Flame Retardant Polyurethane Foam for Wall Insulation / Fireproof B2 PU Polyureth",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "shandong-jointseal-new-material-co",
+  "slug": "shandong-jointseal-new-material-co",
+  "url": "https://importkey.com/i/shandong-jointseal-new-material-co",
+  "chart": {
+   "Jul 2026": "1",
+   "Nov 2026": "1"
+  },
+  "latest_cartons": 1500,
+  "season_2026": 1,
+  "season_2025": 0,
+  "months_2026": {
+   "Jul 2026": "1",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-29",
+     "shipper": "SHANDONG JOINTSEAL NEW MATERIAL CO",
+     "consignee": "SILICONETECH LLC",
+     "description": "XXXXXXXXXXXXXXXX",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYNBOGN1708700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shandong-jointseal-new-material-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SILICONETECH LLC)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-27",
+     "shipper": "SHANDONG JOINTSEAL NEW MATERIAL CO",
+     "consignee": "SILICONETECH LLC",
+     "description": "XXXXXXXXXXXXXXXX",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU2330542393",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shandong-jointseal-new-material-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SILICONETECH LLC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "YIWU LAIGU ADHESIVE CO LTD",
+  "role": "maker or trader",
+  "country": "China, Jinhua, Zhejiang",
+  "products": "Ab Glue, Gasket Maker, Silicone Sealant, PU Foam, Super Glue; sample listings: New Vira Polyurethane Foam 750ml, Multi-Purpose Expanding Spray Foam for Construction Sealing & Insulation / New Vira Polyurethane Expanding Foam 750ml, Multi-Purpose Spray Foam for",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "yiwu-laigu-adhesive-co-ltd"
+ },
+ {
+  "name": "QINGDAO TOPSEN SEALANT CO LTD",
+  "role": "maker or trader",
+  "country": "China, Qingdao, Shandong",
+  "products": "Silicone Sealant, Acrylic Sealant, PU Sealant, Ms Sealant, RTV Sealant; sample listings: High Quality Polyurethane Foam PU Foam with Strong Adhesion / Spray PU Foam Insulation for Fixing Hole Polyurethane Foam / Manufacturer Quality Polyurethane Foam PU Foam",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "qingdao-topsen-sealant-co-ltd"
+ },
+ {
+  "name": "GUANGZHOU VESLEE CHEMICAL CO LTD",
+  "role": "maker",
+  "country": "China, Guangzhou, Guangdong",
+  "products": "Car Care & Cleaning Products, Household Products, Color paint; sample listings: Custom Logo Water Proof Sealer Fire-Retardant Expanding Polyurethane PU Foam / Veslee Factory Price Sealing PU Foam Adhesive Polyurethane Sealant / OEM Service Building Material Ga",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "guangzhou-veslee-chemical-co-ltd",
+  "slug": "guangzhou-veslee-chemical-co-ltd",
+  "url": "https://importkey.com/i/guangzhou-veslee-chemical-co-ltd",
+  "chart": {
+   "Oct 2025": "1",
+   "Dec 2025": "2",
+   "Jan 2026": "2",
+   "Feb 2026": "1",
+   "Mar 2026": "1",
+   "Jul 2026": "1",
+   "Sep 2026": "1"
+  },
+  "latest_cartons": 4965,
+  "season_2026": 1,
+  "season_2025": 5,
+  "months_2026": {
+   "Jan 2026": "2",
+   "Feb 2026": "1",
+   "Mar 2026": "1",
+   "Jul 2026": "1",
+   "Sep 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-09-12",
+     "shipper": "GUANGZHOU VESLEE CHEMICAL CO LTD",
+     "consignee": "VENTO DISTRIBUTOR CORPORATION",
+     "description": "CAR CARE PRODUCTS HS CODE:3402390000 TEL: 020 3765 7898 FAX:020 3765 7898 PSN: AEROSOLS UN NUMBER: 1950 - IMDG CLASS: 2.1",
+     "origin_port": "Kingston, Jamaica",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "HS CODE:3402390000",
+     "bol": "CMDUZSN0860994",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-veslee-chemical-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (VENTO DISTRIBUTOR CORPORATION)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-30",
+     "shipper": "GUANGZHOU VESLEE CHEMICAL CO LTD",
+     "consignee": "OLYMPIC AUTO DISTRIBUTOR INC",
+     "description": "CAR CARE PRODUCTS - CAR CARE PRODUCTS S CODE: 3402390000 IMO CLASS 2.1 UN NUMBER 1950",
+     "origin_port": "Caucedo, Dominican Republic",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "",
+     "bol": "MEDUXY011819",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-veslee-chemical-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (OLYMPIC AUTO DISTRIBUTOR INC)",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-19",
+     "shipper": "GUANGZHOU VESLEE CHEMICAL CO LTD",
+     "consignee": "VENTO DISTRIBUTOR CORPORATION",
+     "description": "CAR CARE PRODUCTS CAR CARE PRODUCTS CARBURETOR CLEANER HS CODE UN NO IMO CLASS . @ TEL EMCU1704125 001 FAX @@ [email protected] THE INFORMATION APPEARING ON THE DECLARATION RELATING TO THE QUANTITY AND DESCRIPTION OF THE CARGO IS IN EACH INSTANCE BASED ON THE SHIPPER'S LOAD AND COUNT. I HAVE NO KNOWLEDGE OR INFORMATION WHICH WOULD LEAD ME TO EMCU1704125 001 BELIEVE OR TO SUSPECT THAT THE INFORMATION FURNISHED BY THE SHIPPER IS INCOMPLETE, INACCURATE, OR FALSE IN ANY WAY.",
+     "origin_port": "Colon, Panama Panama Canal Caribbean, Panama",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "",
+     "bol": "EGLV010600089183",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-veslee-chemical-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (VENTO DISTRIBUTOR CORPORATION)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-02-06",
+     "shipper": "GUANGZHOU VESLEE CHEMICAL CO LTD",
+     "consignee": "OLYMPIC AUTO DISTRIBUTOR INC",
+     "description": "CAR CARE PRODUCTS,CARBURETOR CLEANER CAR CARE PRODUCTS IMO CLASS . UN NUMBER CARBURETOR CLEANER,RUST REMOVER AND LUBRICANT, TIRE BRIGHTENER @ TEL -- EMCU6450595 001 MRN - @@ TEL -- THE INFORMATION APPEARING ON THE DECLARATION RELATING TO THE QUANTITY AND DESCRIPTION OF THE CARGO IS IN EACH INSTANCE BASED ON THE SHIPPER'S LOAD AND COUNT. I HAVE NO KNOWLEDGE OR INFORMATION WHICH WOULD LEAD ME TO EMCU6450595 001 BELIEVE OR TO SUSPECT THAT THE INFORMATION FURNISHED BY THE SHIPPER IS INCOMPLETE, INACCURATE, OR FALSE IN ANY WAY.",
+     "origin_port": "Colon, Panama Panama Canal Caribbean, Panama",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "",
+     "bol": "EGLV010501346927",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-veslee-chemical-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (OLYMPIC AUTO DISTRIBUTOR INC)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-29",
+     "shipper": "GUANGZHOU VESLEE CHEMICAL CO LTD",
+     "consignee": "VENTO DISTRIBUTOR CORPORATION",
+     "description": "CAR CARE PRODUCTS UN NO. IMO CLASS . CAR CARE PRODUCTS HS CODE UN NO IMO CLASS . TGBU6947152 001 @ TEL FAX @@ MRN - THE INFORMATION APPEARING ON THE DECLARATION RELATING TO THE QUANTITY AND DESCRIPTION OF THE CARGO IS IN EACH INSTANCE BASED ON THE SHIPPER'S LOAD AND COUNT. I HAVE NO KNOWLEDGE OR TGBU6947152 001 INFORMATION WHICH WOULD LEAD ME TO BELIEVE OR TO SUSPECT THAT THE INFORMATION FURNISHED BY THE SHIPPER IS INCOMPLETE, INACCURATE, OR FALSE IN ANY WAY.",
+     "origin_port": "Colon, Panama Panama Canal Caribbean, Panama",
+     "us_port": "San Juan, Puerto Rico",
+     "hs_code": "",
+     "bol": "EGLV010501291057",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-veslee-chemical-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (VENTO DISTRIBUTOR CORPORATION)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHANGHAI BM INDUSTRIAL CO LTD",
+  "role": "maker or trader",
+  "country": "China, Shanghai, Shanghai",
+  "products": "Silicone Sealant, PU Foam, PU Sealant, Silicone Adhesive, PU Adhesive; sample listings: Bottle Packing Type Fireproof Polyurethane Foam / General Purpose Polyurethane Soundproof Foam / 500ml General Purpose Flexible Gap Filling PU Polyurethane Foam Insulation ",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "shanghai-bm-industrial-co-ltd"
+ },
+ {
+  "name": "CANGZHOU CITY JUNCHIWEIYE CHEMICAL CO LTD",
+  "role": "maker",
+  "country": "China",
+  "products": "Tdi, Mdi, Silicone Surfactant, Polyurethane Adhesive, Polymer Polyol; sample listings: Polyurethane Ab Combined Materialshigh Resilience Foam Memory Foam / Polyurethane High Resilience Foam Products for The Production of Car/Motorcycle Seat Raw Materials / Sil",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "cangzhou-city-junchiweiye-chemical"
+ },
+ {
+  "name": "TIANJIN JINYANG PACKING MATERIALS CO LTD",
+  "role": "maker or trader",
+  "country": "China, Tianjin, Tianjin",
+  "products": "Tinplate Aerosol Can Cone and Dome; sample listings: Factory Wholesale Windows Doors Construction PU Foam Polyurethane Spray Foam / Home Windows and Doors Mounting Foam 750ml PU Spray Foam for Insulation / Black PU Foam 750ml PU Foam Used for Building and Cons",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "tianjin-jinyang-packing-materials-c"
+ },
+ {
+  "name": "WEIFANG SHENGAO MACHINERY CO LTD",
+  "role": "maker or trader",
+  "country": "China, Weifang, Shandong",
+  "products": "Mechanical Parts; sample listings: Custom Automotive PU Foam Seat Cushion Interior Padding Foam Insert Replacement Car Seat Spare Parts OEM Manufacturer / Custom PU Foam Injection Molding Foaming Process for Auto Seat",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "weifang-shengao-machinery-co-ltd"
+ },
+ {
+  "name": "WUXI RENYUAN TECHNOLOGY CO LTD",
+  "role": "maker",
+  "country": "China, Wuxi, Jiangsu",
+  "products": "PU Foaming Machine, Polyurethane Foaming Machine, PU Machine, High Pressure Foaming Machine; sample listings: Variable-Flow Foam Dispensing Head for PU Continuous Line / Flow-Optimized Foam Distributor for PU Continuous Line / Foam Dispensing for Discontinuous",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "wuxi-renyuan-technology-co-ltd"
+ },
+ {
+  "name": "LINYI YANSEN INTERNATIONAL TRADE CO LTD",
+  "role": "trader",
+  "country": "China",
+  "products": "WPC Wall Panel, UV Marble Sheet, Acoustic Wall Panel, WPC Decking, Spc Flooring; sample listings: Insulated Exterior Metal Embossed PU Foam Sandwich Polyurethane Customized 16mm Metal Siding / Polyurethane Foam Core Thermal Insulation Panels for Building Decor",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "linyi-yansen-international-trade-co",
+  "slug": "linyi-yansen-international-trade-co",
+  "url": "https://importkey.com/i/linyi-yansen-international-trade-co",
+  "chart": {
+   "Sep 2025": "1",
+   "Apr 2026": "2",
+   "Aug 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 1,
+  "season_2025": 1,
+  "months_2026": {
+   "Apr 2026": "2",
+   "Aug 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-08-25",
+     "shipper": "LINYI YANSEN INTERNATIONAL TRADE CO",
+     "consignee": "EMPIRE FLOORING AND LED LIGHTS LTD",
+     "description": "ACOUSTIC WALL PANEL LED STRIP LED LIGHT STRIP ACCESSORIES",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Vancouver, Washington",
+     "hs_code": "",
+     "bol": "HLCUTS12607BEXF4",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-yansen-international-trade-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (EMPIRE FLOORING AND LED LIGHTS LTD)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-20",
+     "shipper": "LINYI YANSEN INTERNATIONAL TRADE CO",
+     "consignee": "1001212064 ONTARIO INC",
+     "description": "WPC WALL PANEL UV MARBLE SHEET ALUMIUM STR IP CLIPS ACOUSTIC WALL PANEL PVC STICKE R LIGHT POWDER CONTROL",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYTA6PU0584600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-yansen-international-trade-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (1001212064 ONTARIO INC)",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-20",
+     "shipper": "LINYI YANSEN INTERNATIONAL TRADE CO",
+     "consignee": "1001212064 ONTARIO INC",
+     "description": "WPC WALL PANEL UV MARBLE SHEET ALUMIUM STR IP CLIPS ACOUSTIC WALL PANEL PVC STICKE R LIGHT POWDER CONTROL",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYTA6PU0584600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-yansen-international-trade-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (1001212064 ONTARIO INC)",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-09-27",
+     "shipper": "LINYI YANSEN INTERNATIONAL TRADE CO",
+     "consignee": "TENDENZZA PISOS CENTRO SA DE CV",
+     "description": "WPC WALL PANEL - WPC WALL PANEL HS CODE: ALUMINUM CLIPS HS CODE:",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MEDUOV397924",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-yansen-international-trade-co",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (TENDENZZA PISOS CENTRO SA DE CV)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'aluminum'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "LINYI CONSMOS NEW BUILDING MATERIALS CO LTD",
+  "role": "maker or trader",
+  "country": "China, Linyi, Shandong",
+  "products": "WPC Wall Panel, UV PVC Marble Sheet, Sandwich Panel, Acoustic Panel, Spc Flooring; sample listings: Factory Wholesale Price Polyurethane PU Artificial Stone Wall PU Foam Stone / Factory Wholesale Price Faux Decorative Mushroom Stone Artificial Polyurethane Big",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "linyi-consmos-new-building-material",
+  "slug": "linyi-consmos-new-building-material",
+  "url": "https://importkey.com/i/linyi-consmos-new-building-material",
+  "chart": {
+   "Nov 2025": "2",
+   "Dec 2025": "2",
+   "Jan 2026": "6",
+   "Feb 2026": "3",
+   "Mar 2026": "7",
+   "Apr 2026": "8",
+   "May 2026": "10",
+   "Jun 2026": "10",
+   "Aug 2026": "3",
+   "Sep 2026": "4",
+   "Oct 2026": "2",
+   "Nov 2026": "6"
+  },
+  "latest_cartons": null,
+  "season_2026": 15,
+  "season_2025": 10,
+  "months_2026": {
+   "Jan 2026": "6",
+   "Feb 2026": "3",
+   "Mar 2026": "7",
+   "Apr 2026": "8",
+   "May 2026": "10",
+   "Jun 2026": "10",
+   "Aug 2026": "3",
+   "Sep 2026": "4",
+   "Oct 2026": "2",
+   "Nov 2026": "6"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-12",
+     "shipper": "LINYI CONSMOS NEW BUILDING MATERIAL",
+     "consignee": "JNP COMERCIO INTERNACIONAL SA DE CV",
+     "description": "PVC MARBLE SHEET WPC WALL PANEL PU STONE SPC FLOORING SPC FLOORING ZOCLO ACCESORIOS WPC Z OCLO",
+     "origin_port": "Lazaro Cardenas, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU276639806",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-consmos-new-building-material",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JNP COMERCIO INTERNACIONAL SA DE CV)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-12",
+     "shipper": "LINYI CONSMOS NEW BUILDING MATERIAL",
+     "consignee": "JNP COMERCIO INTERNACIONAL SA DE CV",
+     "description": "WPC WALL PANEL SPC FLOORING SPC FLOORING ZOCL O",
+     "origin_port": "Lazaro Cardenas, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU276639909",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-consmos-new-building-material",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JNP COMERCIO INTERNACIONAL SA DE CV)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-12",
+     "shipper": "LINYI CONSMOS NEW BUILDING MATERIAL",
+     "consignee": "JNP COMERCIO INTERNACIONAL SA DE CV",
+     "description": "PVC MARBLE SHEET WPC WALL PANEL PU STONE SPC FLOORING SPC FLOORING ZOCLO ACCESORIOS WPC Z OCLO",
+     "origin_port": "Lazaro Cardenas, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU276639806",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-consmos-new-building-material",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JNP COMERCIO INTERNACIONAL SA DE CV)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-12",
+     "shipper": "LINYI CONSMOS NEW BUILDING MATERIAL",
+     "consignee": "JNP COMERCIO INTERNACIONAL SA DE CV",
+     "description": "PVC MARBLE SHEET WPC WALL PANEL PU STONE SPC FLOORING SPC FLOORING ZOCLO ACCESORIOS WPC Z OCLO",
+     "origin_port": "Lazaro Cardenas, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU276639806",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-consmos-new-building-material",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JNP COMERCIO INTERNACIONAL SA DE CV)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-12",
+     "shipper": "LINYI CONSMOS NEW BUILDING MATERIAL",
+     "consignee": "JNP COMERCIO INTERNACIONAL SA DE CV",
+     "description": "PVC MARBLE SHEET WPC WALL PANEL PU STONE SPC FLOORING SPC FLOORING ZOCLO ACCESORIOS WPC Z OCLO",
+     "origin_port": "Lazaro Cardenas, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "MAEU276639806",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/linyi-consmos-new-building-material",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JNP COMERCIO INTERNACIONAL SA DE CV)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "JIAXING PAIDA DECORATION MATERIAL CO LTD",
+  "role": "maker or trader",
+  "country": "China, Jiaxing, Zhejiang",
+  "products": "PVC Panel, PVC Ceiling, PVC Wall Panel, PVC 3D Wall Sticker, PU Moulding PU Lines; sample listings: Easy Installation Artificial Polyurethane PU Foam Stone / Lightweight PU Stone Panel Wall Artificial Polyurethane PU Faux Stone / PU Stone Wall Back Ground Shee",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "jiaxing-paida-decoration-material-c"
+ },
+ {
+  "name": "SHANGHAI JOME INDUSTRIAL CO LTD",
+  "role": "maker or trader",
+  "country": "China, Shanghai, Shanghai",
+  "products": "Silicone, Epoxy Adhesive, Polyurethane Adhesive, UV Glue, Thread Glue; sample listings: Polyurethane/PU Foam for Battery Gap Filling Fixing / Polyurethane Hot Melt Adhesive for PVC Foam Board and Calcium Silicate Board Bonding / High Strength Acrylic Pressure ",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "shanghai-jome-industrial-co-ltd"
+ },
+ {
+  "name": "HEBEI SINOSKY NEW MATERIALS CO LTD",
+  "role": "maker or trader",
+  "country": "China, Handan, Hebei",
+  "products": "Acoustic Ceiling, Suspension Ceiling T Grid, Fiberglass Acoustic Ceiling, Gypsum Board, Spc Flooring; sample listings: Easy Installation Artificial Polyurethane PU Foam Stone / Cheap Factory Prices Decorative Mushroom Stone PU Foam Stone / PU Stone Mushroom Ro",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "hebei-sinosky-new-materials-co-ltd",
+  "slug": "hebei-sinosky-new-materials-co-ltd",
+  "url": "https://importkey.com/i/hebei-sinosky-new-materials-co-ltd",
+  "chart": {
+   "Jul 2024": "3",
+   "Oct 2024": "16",
+   "Nov 2024": "9",
+   "Dec 2024": "6",
+   "Jul 2025": "1",
+   "Jan 2026": "1",
+   "Mar 2026": "1",
+   "Jun 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 1,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Mar 2026": "1",
+   "Jun 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-06-07",
+     "shipper": "HEBEI SINOSKY NEW MATERIALS CO LTD",
+     "consignee": "MATERIALES Y DECORACIONES MG C A",
+     "description": "DRYWALL SCREW PVC ACCESS PANEL SUSPENSION CEILING T GRID FREIGHT PREPAID RIF J311132783",
+     "origin_port": "Kingston, Jamaica",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "",
+     "bol": "CMDUTJN0909439",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hebei-sinosky-new-materials-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 2,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MATERIALES Y DECORACIONES MG C A)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'pvc'",
+      "GP -30: description contains routine part word 'screw'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-17",
+     "shipper": "HEBEI SINOSKY NEW MATERIALS CO LTD",
+     "consignee": "LOTUS CONCEPTS MANAGEMENT",
+     "description": "ALUMINUM CEILING POLYESTER FIBER PANEL TEE GRID LEATHER WALL PANEL",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUYL917554",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hebei-sinosky-new-materials-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (LOTUS CONCEPTS MANAGEMENT)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'aluminum'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-21",
+     "shipper": "HEBEI SINOSKY NEW MATERIALS CO LTD",
+     "consignee": "GBA RENTALS LLC",
+     "description": "FIBERGLASS WOOL BLANKET /WPC PANEL SAMPLES/SUSPENSION CEILING TEE GRID SAMPLES/POLYESTER FIBER PANEL SAMPLES",
+     "origin_port": "Tianjin, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MAEU262816158",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hebei-sinosky-new-materials-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GBA RENTALS LLC)",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-07-06",
+     "shipper": "HEBEI SINOSKY NEW MATERIALS CO LTD",
+     "consignee": "FINI U V INTERNATIONAL INC",
+     "description": "ROCK WOOL CEILING",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "MAEU254897167",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hebei-sinosky-new-materials-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FINI U V INTERNATIONAL INC)",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-12-13",
+     "shipper": "HEBEI SINOSKY NEW MATERIALS CO LTD",
+     "consignee": "GBA RENTALS LLC",
+     "description": "FIBERGLASS WOOL BLANKET",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "ONEYTSNE20540300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hebei-sinosky-new-materials-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GBA RENTALS LLC)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
  }
 ]
