@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 24 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.24). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 25 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.25). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1267,6 +1267,50 @@ Steps for a person (the full list is in section 9):
 3. Taiwan customs portal in a browser: no change.
 4. Optional, costs money, the user's decision only: an order of the $70 kit before 2026-12-31 gives the box weight and size of the shipment on approximately 2027-01-07. The test is weak.
 
+### 0.25 Round 25: source types that no earlier round used (2026-12-09)
+
+Question of round 25: is there a public source that rounds 1 to 24 did not use and that shows (a) the weight or the buyer of the Norfolk lot, (b) more than the 5 newest rows of AndyMark's forwarders, or (c) the India export row of shipping bill 6932765 with count, price and buyer? 4 search lanes, 1 skeptic for each lane, 1 final judge.
+
+**Result: no. No new source shows one of the 3 items. No new record fits a game piece lot. The estimates do not change** (rugby-shape ball from India 56%; the Norfolk container is AndyMark's 50%; hidden Taiwan lot 5%; hidden China lot 4%; all GUESS).
+
+New sources that were tested:
+
+| Source | Result of robots.txt | What it showed | Level |
+|---|---|---|---|
+| portexaminer.com (single bill pages with weight, notify party, marks) | Single bill pages are permitted. The search is disallowed. | Its example bill is from 2012. A bill page needs the exact names of shipper and consignee in the address. The control bill of the 2026 FUEL (Macro Giant to AndyMark) and the Norfolk bill gave "not found". | CONFIRMED ("not found"); GUESS (it has no 2026 data) |
+| importdoor.com | Permitted. | Data from 2020-01 to 2026-10; each month comes approximately 6 weeks after its end. Thus the Norfolk arrival (2026-11-09) comes approximately 2027-01-11, after kickoff. Single bills need an account. A free account shows bill numbers, the name of the notify party and the goods text. Weight, container and marks need a paid plan (29 USD for each month). Its public pages do not have ASF, Solitaire, the India maker, AndyMark, IFS or Macro Giant. | CONFIRMED |
+| Abrams World Trade Wiki | The search is disallowed. | Company pages show no single bills. | CONFIRMED |
+| cargofax.co | Permitted. | US bills from 2022-01, but the search needs a login. | CONFIRMED |
+| tradesns.com | Permitted. | Old data (2023); pages gave errors. | CONFIRMED |
+| Bulk copies of the US customs manifest files (Hugging Face, GitHub, AWS data market, OEC, BigQuery) | - | No free copy with 2026 data. The one free sample is from September 2022. | CONFIRMED (sources checked) |
+| CBP FOIA reading room | cbp.gov refused the script (HTTP 403). | Not read. This is a gap, not a negative result. | CONFIRMED |
+| Free India shipment sites (exportimportdata.in, thedollarbusiness, eximtradedata and others) | Mixed. | No free page shows India rows from September 2026 or later. No page shows the row of shipping bill 6932765. Other sites refused or did not connect. | CONFIRMED (pages seen) |
+| Company record of the maker (InstaFinancials) | Permitted. | The company is active. Last balance sheet 2025-03-31. No customer names. | CONFIRMED |
+| The maker's web shops | Permitted. | No news from 2026. No page names FIRST, AndyMark, robotics or a custom game ball. | CONFIRMED |
+
+Other new facts:
+
+| Fact | Level |
+|---|---|
+| FIRST's robot rule previews for 2027 (Part 1 of 2026-08-31, Part 2 of 2026-10-22) say nothing about the piece, the robot size or the bumpers. Pneumatics: no large change. | CONFIRMED |
+| FIRST's text "ALGAE what happened" (2025-01-10): the maker of the 2025 inflatable ball used a second mould that FIRST had not approved, and FIRST changed the inflation rule. What this means for 2027 is not known: FIRST can avoid inflatable balls after that, or it can control the maker more closely. | CONFIRMED (text); GUESS (meaning) |
+| The BIOCORE trademark filings of 2026 that search pages show belong to other companies (Rowmark, Biotricity). No filing of FIRST was seen. The USPTO search itself was not used. | CONFIRMED (snippets) |
+| In the saved rows, the office code "CEI" in the bill number of the Norfolk lot (CMDU**CEI**0349988) is only on 3 more bills: Universal Sports Industries to Everlast, from Mundra (boxing goods, 2026-10-30 and 2026-12-01). The meaning of the code is not known. | CONFIRMED (data); GUESS (meaning) |
+| The India code 95066940 on the bill is not evidence against an inflatable ball. India puts rugby balls under 9506.69. The air row of 2025-12-09 has the same code and the text "INFLATABLE BALL". The US broker will most likely use 9506.62.40.40 (CBP ruling NY G86598) or a toy code. Do not read the India code as the US code. | CONFIRMED (codes, text); LIKELY (US code) |
+| The record found for ASF Global at the Federal Maritime Commission is an application of 2012 for a new licence. That it has a licence today is LIKELY, not CONFIRMED. Such licences and tariffs do not list clients. | CONFIRMED (text) |
+| The saved AndyMark pages of the piece have no "Proposition 65", "latex" or "WARNING" text (local check, 2026-12-09). | CONFIRMED |
+| `data/shipments.jsonl` has 3,806 lines and 3,711 different rows. | CONFIRMED |
+
+The critic of this round gave lower estimates (52% and 45%). The judge did not accept them: the critic counted the missing export data of Taiwan and China a second time (it is in the hidden lot numbers), and its check used a freely chosen value. With $P(\text{Norfolk lot} \mid \text{piece from this maker}) \approx 0.85$ the numbers 56% and 50% agree: $0.56 \times 0.85 + 0.44 \times 0.05 \approx 0.50$.
+
+**No new poll was added.** No new source permits a script to read 2026 data. Sites that must not be tried again by scripts or agents: portexaminer.com bill addresses (a script must guess the names in the address), cbp.gov, tofler.in, zaubacorp.com, go4worldbusiness.com, connect2india.com, eximpulse.com, www2.fmc.gov, courtlistener.com, the Abrams search, the BigQuery tool.
+
+New steps for a person (all optional; the list in section 9 has them):
+
+1. **ImportDoor, free account (the user's decision; no payment for this step).** Search consignee ASF GLOBAL with shipper INTERNATIONAL FREIGHT SERVICES, August to October 2026. Read the house bill numbers, the name of the notify party and the goods text. Look for KOKOMO, ANDYMARK, AM-59 or a ball word. Then shipper SOLITAIRE LOGISTIC with consignee ASF GLOBAL, and shipper SPORTING SYNDICATE. The Norfolk bill itself comes there approximately 2027-01-11.
+2. **PortExaminer search form in a browser** (the form is disallowed only for scripts): first see if it shows a bill of 2026. If not, stop. If yes: search "SSI/26-27" or "ABDCS2600K" in the marks, and "ASF GLOBAL" as importer.
+3. **USPTO trademark search in a browser**: owner "FOR INSPIRATION AND RECOGNITION OF SCIENCE AND TECHNOLOGY", mark BIOCORE. A goods text with "balls" is a small sign.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -1386,7 +1430,7 @@ Result of the Census work to October 2026: no line of the game piece is in the p
 
 1. **ImportKey pages `asf-global` and `solitaire-logistic-private-limited`**: more containers with `SSI/`, `ABDCS2600K` or `95066940`. The tracker reads them 2 times each day.
 2. **India export pages** (`importkey.com/countries/india/andymark-inc` and the page of the maker): new rows that name AndyMark. The ImportKey India data stops at 2026-02-28 at this time.
-3. **Census file for November 2026** (publication 2027-01-07, 2 days before kickoff): Indiana or New Hampshire from India, code 950662 or 950669. See `data/CENSUS.md`.
+3. **Census file for November 2026** (publication 2027-01-07, 2 days before kickoff): Indiana or New Hampshire from India, code 950662 or 950669. See `data/CENSUS.md`. Round 24: Ohio rows are in the data too (an Ohio row points to Net World Sports, not to AndyMark). Round 25: the India code 95066940 on the bill is not the US code; the US line will most likely be 9506.62.40.40 or a toy code (9503).
 4. **Taiwan lane** (page `international-freight-services`, ships in `data/VESSELS.md`): the tracker continues to read it, in case the lead is wrong.
 5. **AndyMark product page**: in 2026 the specification tab and the count variants came at 12:01 on kickoff day.
 6. **Chief Delphi**: carton photos and tracking data from teams. Rule (round 21): the forum's robots.txt disallows `/search` for all user agents. Scripts and agents read topic pages (`/t/<id>.json`) and `/latest.json` only.
@@ -1403,10 +1447,12 @@ The 3 steps in section 0 come first. Then:
 4. **Panjiva** (account): notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL.
 0. **India customs public page (ICEGATE)**: the steps are in section 0.9. Free, no login, approximately 5 minutes.
 6. **Carrier tracking of the Sporting King bill**: open the Cargo Tracking page of Ocean Network Express (one-line.com) in a browser, bill `ONEYTPEG87645700`. Read the final place of delivery and the weight (section 0.24).
+7. **ImportDoor (free account), PortExaminer search form, USPTO trademark search**: 3 optional steps of round 25. The details are at the end of section 0.25.
 5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. Request D (the Norfolk bill) is the most useful one. The chance of an answer before kickoff is less than 10%.
 
 ## 10. Limits
 
+- Round 25 tested 5 more record sites, bulk copies of the US manifest files and free India shipment sites. None shows the weight, the count or the buyer of the Norfolk lot to a script (section 0.25).
 - The record pages show only the 5 newest rows of a company. The data service behind the other views (`api.importkey.com`) disallows all paths in its robots.txt. Scripts and agents must not call it (round 24).
 - Air freight is not in the public sea records.
 - A new maker with a new forwarder and a new route would not agree with the pattern. The tracker scores each record on 2 axes to catch such a case, but a low score is possible.
