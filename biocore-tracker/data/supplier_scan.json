@@ -140635,5 +140635,3288 @@
   "signal": 0,
   "best_score": 0,
   "hidden_buyers": 0
+ },
+ {
+  "name": "EVERCHEERING ENTERPRISE CO LTD",
+  "role": "maker",
+  "country": "Taiwan (Taipei; office Yiwu; warehouses Shenzhen, Shantou, Ningbo)",
+  "products": "Novelty toys, bouncing balls, squishy and squeeze toys, putty; OEM/ODM. ImportKey page exists, last row 2026-04-08.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "evercheering-enterprise-co-ltd",
+  "url": "https://importkey.com/i/evercheering-enterprise-co-ltd",
+  "chart": {
+   "Jan 2020": "1",
+   "Feb 2020": "1",
+   "Mar 2020": "1",
+   "Apr 2020": "1",
+   "May 2020": "1",
+   "Jul 2021": "1",
+   "Aug 2021": "1",
+   "Sep 2021": "4",
+   "Nov 2021": "1",
+   "Dec 2021": "6",
+   "Feb 2022": "2",
+   "May 2022": "5",
+   "Aug 2022": "2",
+   "Sep 2022": "3",
+   "Oct 2022": "1",
+   "Feb 2023": "2",
+   "Apr 2023": "1",
+   "May 2023": "1",
+   "Jun 2023": "1",
+   "Jul 2023": "1",
+   "Sep 2023": "2",
+   "Jun 2024": "6",
+   "Jul 2024": "11",
+   "Aug 2024": "1",
+   "Oct 2024": "1",
+   "Feb 2025": "1",
+   "Aug 2025": "3",
+   "Apr 2026": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 3,
+  "months_2026": {
+   "Apr 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-04-08",
+     "shipper": "EVERCHEERING ENTERPRISE CO LTD",
+     "consignee": "PIPEDREAM PRODUCTS",
+     "description": "SOLD AS A NOVELTY ONLY AS PER P.O.NO. ITEM NO. PD- . X MM X M BONDAG E TAPE BLACK SHIP TO: GEODIS/PIPEDREAM G ATEWAY COMMERCE CENTER DRIVE EAST EDWARDSVILL E, IL",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600296127",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/evercheering-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PIPEDREAM PRODUCTS)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-08-21",
+     "shipper": "EVERCHEERING ENTERPRISE CO LTD",
+     "consignee": "KIDS IMPORTS INC",
+     "description": "PLASTIC BAGS H.S. CODE:3923.29 \"THIS SHIPMEN T DOES NOT CONTAIN SOLID WOOD PACKING MATERIA LS\" SHIP TO: SHERMAN SPECIALTY INC NORTHEAST ERN INDUSTRIAL PARK VAN BUREN BLVD BUILDING 2 7 GUILDERLAND CENTER, NY 12085",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "H.S. CODE:3923.29",
+     "bol": "ONEYTPEF50549600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/evercheering-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (KIDS IMPORTS INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-08-20",
+     "shipper": "EVERCHEERING ENTERPRISE CO LTD",
+     "consignee": "PIPEDREAM PRODUCTS",
+     "description": "SOLD AS A NOVELTY ONLY AS PER P.O.NO. 560201 29 ITEM NO. PD2111-23 0.12 X 50MM X 20M BO NDAGE TAPE BLACK SHIP TO: GEODIS/PIPEDREAM 3 49 GATEWAY COMMERCE CENTER DRIVE EAST EDWARD SVILLE, IL 62025 H.S. CODE:3926.40 (NO SHOW)",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H.S. CODE:3926.40",
+     "bol": "EGLV003500986652",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/evercheering-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PIPEDREAM PRODUCTS)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-08-07",
+     "shipper": "EVERCHEERING ENTERPRISE CO LTD",
+     "consignee": "KIDS IMPORTS INC",
+     "description": "PLASTIC BAGS H.S. CODE:3923.29 \"THIS SHIPMEN T DOES NOT CONTAIN SOLID WOOD PACKING MATERIA LS\" SHIP TO: SHERMAN SPECIALTY INC NORTHEAST ERN INDUSTRIAL PARK VAN BUREN BLVD BUILDING 2 7 GUILDERLAND CENTER, NY 12085",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "H.S. CODE:3923.29",
+     "bol": "ONEYTPEF50549600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/evercheering-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (KIDS IMPORTS INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-02-09",
+     "shipper": "EVERCHEERING ENTERPRISE CO LTD",
+     "consignee": "PIPEDREAM PRODUCTS",
+     "description": "SOLD AS A NOVELTY ONLY AS PER P.O.NO. 560199 98 ITEM NO. PD4003-79 18X1\" PIPEDREAM LANYA RD BLACK SHIP TO: GEODIS/PIPEDREAM 349 GATE WAY COMMERCE CENTER DRIVE EAST EDWARDSVILLE, IL 62025 H.S. CODE:6307.90 (NO SHOW)",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H.S. CODE:6307.90",
+     "bol": "EGLV003500037707",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/evercheering-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PIPEDREAM PRODUCTS)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "HERMES CLUES INDUSTRIES CO LTD",
+  "role": "maker",
+  "country": "Taiwan (Taichung)",
+  "products": "Foam products, yoga accessories, sensory and squishy toys. ImportKey last row 2024-05-31 (yoga mats).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "hermes-clues-industries-co-ltd",
+  "url": "https://importkey.com/i/hermes-clues-industries-co-ltd",
+  "chart": {
+   "Apr 2016": "1",
+   "Jul 2016": "2",
+   "Aug 2016": "1",
+   "Sep 2016": "1",
+   "Mar 2017": "1",
+   "Jan 2018": "1",
+   "Mar 2018": "1",
+   "May 2018": "1",
+   "Jun 2018": "1",
+   "Sep 2018": "1",
+   "Oct 2018": "1",
+   "Nov 2018": "2",
+   "Mar 2019": "1",
+   "Apr 2020": "2",
+   "Sep 2020": "2",
+   "May 2021": "1",
+   "Nov 2022": "4",
+   "May 2023": "1",
+   "Feb 2024": "1",
+   "May 2024": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-05-31",
+     "shipper": "HERMES CLUES INDUSTRIES CO LTD",
+     "consignee": "ONNE BRAND",
+     "description": "PI NO. I24003 YOGA MAT SIZE: 60CM x 181CM x 6MM COLOR: BLUE YOGA MAT SIZE: 60CM x 181CM x 6MM COLOR: DARK GREY PACKING MATERIALS H.S . CODE: 9506.99 & 4911.99",
+     "origin_port": "Chi Lung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYTPEE44345900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hermes-clues-industries-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ONNE BRAND)",
+      "AM +8: origin port chi lung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-02-06",
+     "shipper": "HERMES CLUES INDUSTRIES CO LTD",
+     "consignee": "ONNE BRAND",
+     "description": "PI NO. I23028 -------------------- YOGA MAT S IZE: 60CM X 181CM X 6MM COLOR: BLUE YOGA MAT SIZE: 60CM X 181CM X 6MM COLOR: GREEN H.S. CODE : 9506.99",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H.S. CODE : 9506.99",
+     "bol": "EGLV003400069186",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hermes-clues-industries-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ONNE BRAND)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-05-29",
+     "shipper": "HERMES CLUES INDUSTRIES CO LTD",
+     "consignee": "ONNE BRAND",
+     "description": "YOGA MAT SIZE: 60CM X 181CM X 6MM COLOR: GRAY /BLUE/GREEN 69CTNS {[67CTNS(9PLTS)+2CTNS]11P KGS} H.S. CODE :3926.90",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H.S. CODE :3926.90",
+     "bol": "EGLV003300944450",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hermes-clues-industries-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ONNE BRAND)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-11-26",
+     "shipper": "HERMES CLUES INDUSTRIES CO LTD",
+     "consignee": "ONNE BRAND",
+     "description": "YOGA MAT SIZE: 60CM X 181CM X 6MM COLOR: GRAY /BLUE SPARE NYLON BAG H.S. CODE :3926.90",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H.S. CODE :3926.90",
+     "bol": "EGLV003202968125",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hermes-clues-industries-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ONNE BRAND)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-05-28",
+     "shipper": "HERMES CLUES INDUSTRIES CO LTD",
+     "consignee": "SUFFOLK DANCE LLC",
+     "description": "FOOT ROLLER",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "OOLU2667526040",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hermes-clues-industries-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SUFFOLK DANCE LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "BE ENTERPRISE CO LTD",
+  "role": "maker",
+  "country": "Taiwan (Kaohsiung port)",
+  "products": "EVA foam educational toys, 3D foam puzzles, craft kits. ImportKey rows 2026-08 to 2026-10: stencils, notebooks, craft kits.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "be-enterprise-co-ltd",
+  "url": "https://importkey.com/i/be-enterprise-co-ltd",
+  "chart": {
+   "Feb 2026": "1",
+   "May 2026": "1",
+   "Jun 2026": "2",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "2",
+   "Oct 2026": "2"
+  },
+  "season_2026": 5,
+  "season_2025": 0,
+  "months_2026": {
+   "Feb 2026": "1",
+   "May 2026": "1",
+   "Jun 2026": "2",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "2",
+   "Oct 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-26",
+     "shipper": "BE ENTERPRISE CO LTD",
+     "consignee": "ADULTS CRAFTS",
+     "description": "MORTAR MIX - 700G MORTAR MIX - 400G TOOL KIT .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003601213705",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/be-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ADULTS CRAFTS)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-02",
+     "shipper": "BE ENTERPRISE CO LTD",
+     "consignee": "ADULTS CRAFTS",
+     "description": "MORTAR MIX - 750G MEASURING CUP MIXXING STICK GLOVES COLOR PASTE - CARBON BLACK COLOR PAST E - NAVY BLUE COLOR PASTE - ORANGE RED COLOR PASTE - MOSS GREEN",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "CMDUTWN1060676",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/be-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ADULTS CRAFTS)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-28",
+     "shipper": "BE ENTERPRISE CO LTD",
+     "consignee": "RANGER INDUSTRIES INC",
+     "description": "DY STENCIL DOT GRID LG DY STENCIL DOUBLE DOT GRID LG DY STENCIL IN THE FRAME LG DY STEN CIL INNERPEACE LG DY STENCIL OUTER PEACE LG DY STENCIL SCALE UP LG SHC STENCIL SNOWSCA PE HS CODE 392690",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York, New York",
+     "hs_code": "HS CODE 392690",
+     "bol": "ONEYTPEG62790800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/be-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RANGER INDUSTRIES INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-09",
+     "shipper": "BE ENTERPRISE CO LTD",
+     "consignee": "RANGER INDUSTRIES INC",
+     "description": "CREATIVE NOTEBOOK SER BY DYL STENCIL TOTALP EACE CREATIVE NOTEBOOK SER BY DYL STENCIL D OT GRID CREATIVE NOTEBOOK SER BY DYL STENCI L MONTH WEEK CREATIVE NOTEBOOK SER BY DYL S TENCIL TO DO SHC STENCIL GEO TREES SHC STEN CIL STAINED GLASS SNOW SHC STECIL BAT BRIGA DESHC STENCIL DAMASK SHC STENCIL DIAMONDS ONEU7001540 001 SHC STENCIL JACK O LANTERNS DWM STICKY CANV AS TAPE 1 5 DWM STICKY CANVAS TAPE 1 5 DWM TYPE LEDGERS SET 3 DWM TRANSPARENCIES SAY IT DWM CHROMA TRANS SEA",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYTPEG49961600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/be-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RANGER INDUSTRIES INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-19",
+     "shipper": "BE ENTERPRISE CO LTD",
+     "consignee": "RANGER INDUSTRIES INC",
+     "description": "CREATIVE NOTEBOOK SER BY DYL STENCIL TOTALP EACE CREATIVE NOTEBOOK SER BY DYL STENCIL D OT GRID CREATIVE NOTEBOOK SER BY DYL STENCI L MONTH WEEK CREATIVE NOTEBOOK SER BY DYL S TENCIL TO DO SHC STENCIL GEO TREES SHC STEN CIL STAINED GLASS SNOW SHC STECIL BAT BRIGA DESHC STENCIL DAMASK SHC STENCIL DIAMONDS ONEU7001540 001 SHC STENCIL JACK O LANTERNS DWM STICKY CANV AS TAPE 1 5 DWM STICKY CANVAS TAPE 1 5 DWM TYPE LEDGERS SET 3 DWM TRANSPARENCIES SAY IT DWM CHROMA TRANS SEA",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "New York, New York",
+     "hs_code": "",
+     "bol": "ONEYTPEG49961600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/be-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RANGER INDUSTRIES INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port new york",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GET MORE CO LTD",
+  "role": "maker",
+  "country": "Taiwan (Taipei)",
+  "products": "Bouncing crystal balls (water and glitter filled). Possibly Get More Corporation. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "GEMARK TRADING COMPANY",
+  "role": "trading_company",
+  "country": "Taiwan (Taipei)",
+  "products": "Bouncing balls (HKTDC snippet). No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "SHEN YU RUBBER PLASTIC CO LTD",
+  "role": "maker",
+  "country": "Taiwan",
+  "products": "Rubber and plastic products; product range not confirmed. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "TA WIN INTERNATIONAL CO LTD",
+  "role": "maker",
+  "country": "Taiwan (Changhua)",
+  "products": "Elastomer and rubber shapes. ImportKey last row 2025-01-04 (air filters, face masks).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "ta-win-international-co-ltd",
+  "url": "https://importkey.com/i/ta-win-international-co-ltd",
+  "chart": {
+   "Dec 2015": "1",
+   "Jan 2016": "2",
+   "Feb 2016": "1",
+   "Mar 2016": "3",
+   "Apr 2016": "2",
+   "May 2016": "5",
+   "Jul 2016": "6",
+   "Aug 2016": "2",
+   "Sep 2016": "1",
+   "Nov 2016": "1",
+   "Dec 2016": "1",
+   "Jan 2017": "2",
+   "Mar 2017": "5",
+   "Apr 2017": "1",
+   "Jul 2017": "1",
+   "Feb 2018": "1",
+   "Apr 2018": "1",
+   "Jul 2018": "1",
+   "Feb 2019": "1",
+   "Jul 2019": "1",
+   "Mar 2020": "1",
+   "Apr 2020": "1",
+   "Jul 2020": "1",
+   "Aug 2020": "1",
+   "Nov 2020": "3",
+   "Jan 2021": "1",
+   "Apr 2021": "3",
+   "May 2021": "8",
+   "Jun 2021": "1",
+   "Jul 2021": "1",
+   "Aug 2021": "2",
+   "Oct 2021": "28",
+   "Nov 2021": "6",
+   "Dec 2021": "7",
+   "Apr 2022": "1",
+   "May 2022": "9",
+   "Jun 2023": "1",
+   "Aug 2023": "2",
+   "Nov 2023": "1",
+   "Sep 2024": "1",
+   "Jan 2025": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-01-04",
+     "shipper": "TA WIN INTERNATIONAL CO LTD",
+     "consignee": "STAR GARDEN SUPPLY INC",
+     "description": "AIR FILTER 23CTNS(2PLTS) H.S CODE:8421. 99",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "H.S CODE:8421.",
+     "bol": "EGLV003401759802",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ta-win-international-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STAR GARDEN SUPPLY INC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-09-05",
+     "shipper": "TA WIN INTERNATIONAL CO LTD",
+     "consignee": "STAR GARDEN SUPPLY INC",
+     "description": "FACE MASK W-STEEL MESH SHIELD",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003401143975",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ta-win-international-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STAR GARDEN SUPPLY INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'steel'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-11-20",
+     "shipper": "TA WIN INTERNATIONAL CO LTD",
+     "consignee": "STAR GARDEN SUPPLY INC",
+     "description": "FACE MASK W/STEEL MESH SHIELD BLACK MESH VISO . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003302100640",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ta-win-international-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (STAR GARDEN SUPPLY INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'steel'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-08-02",
+     "shipper": "TA WIN INTERNATIONAL CO LTD",
+     "consignee": "ACE THATCH BAMBOO INC",
+     "description": "PLASTIC PALM THATCH PTCH28 22CTNS = 1PLT HS CODE:7326.90 AMS#TVLCNMIA3529EU01",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "HS CODE:7326.90",
+     "bol": "EGLV003301137060",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ta-win-international-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ACE THATCH BAMBOO INC)",
+      "AM +14: origin port kao hsiung",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-06-30",
+     "shipper": "TA WIN INTERNATIONAL CO LTD",
+     "consignee": "BRIDGEWAY STEEL LLC",
+     "description": "VINYL WALL PANEL",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003301221231",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ta-win-international-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BRIDGEWAY STEEL LLC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'vinyl'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DONGYANG YAODE PLASTIC RUBBER CO LTD",
+  "role": "maker",
+  "country": "China, Dongyang, Zhejiang (near Yiwu)",
+  "products": "Bouncing balls of all kinds. No ImportKey rows (second slug gave HTTP 525).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "dongyang-yaode-plastic-rubber-co-l",
+  "url": "https://importkey.com/i/dongyang-yaode-plastic-rubber-co-l",
+  "chart": {
+   "Sep 2021": "2"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2021-09-08",
+     "shipper": "DONGYANG YAODE PLASTIC RUBBER CO L",
+     "consignee": "BMI MERCHANDISE",
+     "description": "BOUNCING BALL",
+     "origin_port": "Yangshan, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "SUDUN1SHA058730X",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongyang-yaode-plastic-rubber-co-l",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BMI MERCHANDISE)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "YIWU VICTOY PLASTIC RUBBER CO LTD",
+  "role": "maker",
+  "country": "China, Yiwu, Zhejiang",
+  "products": "Bouncing balls. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "NANTONG EVERSHINING PLASTIC PRODUCTS CO LTD",
+  "role": "maker",
+  "country": "China, Rugao, Nantong, Jiangsu",
+  "products": "PVC balls, beach balls, yoga balls, rainbow and sports balls. ImportKey: PVC BALLS to WRB SALES (Tacoma, 2026-06-11), PLAY BALL to Peter Pan Novelty (LA, 2026-03-31).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "nantong-evershining-plastic-product",
+  "url": "https://importkey.com/i/nantong-evershining-plastic-product",
+  "chart": {
+   "Feb 2020": "1",
+   "Aug 2020": "1",
+   "Sep 2020": "2",
+   "Nov 2020": "6",
+   "Dec 2020": "2",
+   "Jan 2021": "1",
+   "Feb 2021": "5",
+   "Mar 2021": "1",
+   "Apr 2021": "4",
+   "Jun 2021": "1",
+   "Oct 2021": "1",
+   "Dec 2021": "1",
+   "Jan 2022": "3",
+   "Feb 2022": "1",
+   "Mar 2022": "1",
+   "Apr 2022": "5",
+   "May 2022": "1",
+   "Jun 2022": "2",
+   "Oct 2022": "2",
+   "Jan 2023": "3",
+   "Oct 2023": "1",
+   "Feb 2024": "2",
+   "Mar 2024": "1",
+   "Apr 2024": "2",
+   "May 2024": "1",
+   "Jun 2024": "1",
+   "Feb 2026": "1",
+   "Mar 2026": "2",
+   "Jun 2026": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {
+   "Feb 2026": "1",
+   "Mar 2026": "2",
+   "Jun 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-06-11",
+     "shipper": "NANTONG EVERSHINING PLASTIC PRODUCT",
+     "consignee": "WRB SALES",
+     "description": "PVC BALLS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HLCUSZX2605BYDF9",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-evershining-plastic-product",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WRB SALES)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +18: description contains 'ball'",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-31",
+     "shipper": "NANTONG EVERSHINING PLASTIC PRODUCT",
+     "consignee": "PETER PAN NOVELTY COMPANY INC",
+     "description": "PLAY BALL",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "CMDUCHN3184994",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-evershining-plastic-product",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PETER PAN NOVELTY COMPANY INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-03-15",
+     "shipper": "NANTONG EVERSHINING PLASTIC PRODUCT",
+     "consignee": "PETER PAN NOVELTY COMPANY INC",
+     "description": "PLAY BALL",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "HDMUSHAM28735900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-evershining-plastic-product",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PETER PAN NOVELTY COMPANY INC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-02-22",
+     "shipper": "NANTONG EVERSHINING PLASTIC PRODUCT",
+     "consignee": "PETER PAN NOVELTY COMPANY INC",
+     "description": "PLAY BALL",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV142651890287",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-evershining-plastic-product",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PETER PAN NOVELTY COMPANY INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-06-29",
+     "shipper": "NANTONG EVERSHINING PLASTIC PRODUCT",
+     "consignee": "PETER PAN NOVELTY COMPANY INC",
+     "description": "PLAY BALL",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "YMJAW236900098",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nantong-evershining-plastic-product",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PETER PAN NOVELTY COMPANY INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "WUXI BOERICH INTERNATIONAL CORP LTD",
+  "role": "trading_company",
+  "country": "China, Wuxi, Jiangsu",
+  "products": "Rubber dodgeballs and promotional ball toys. ImportKey last row 2025-08-12 (blankets).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "wuxi-boerich-international-corp-ltd",
+  "url": "https://importkey.com/i/wuxi-boerich-international-corp-ltd",
+  "chart": {
+   "Aug 2018": "1",
+   "Feb 2019": "1",
+   "Aug 2020": "1",
+   "Mar 2021": "3",
+   "Apr 2021": "1",
+   "Jul 2021": "1",
+   "Aug 2021": "3",
+   "Sep 2021": "14",
+   "Oct 2021": "6",
+   "Jul 2022": "2",
+   "Feb 2023": "2",
+   "Apr 2023": "1",
+   "May 2023": "1",
+   "Jun 2023": "1",
+   "Jul 2023": "1",
+   "Oct 2023": "1",
+   "Jan 2024": "2",
+   "Mar 2024": "1",
+   "May 2024": "2",
+   "Oct 2024": "1",
+   "Feb 2025": "2",
+   "Aug 2025": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 1,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-08-12",
+     "shipper": "WUXI BOERICH INTERNATIONAL CORP LTD",
+     "consignee": "CUSTOM CATCH LLC",
+     "description": "BLANKETAMS# MFGT SHNYC5123550",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUCHN2412111",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/wuxi-boerich-international-corp-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOM CATCH LLC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-02-07",
+     "shipper": "WUXI BOERICH INTERNATIONAL CORP LTD",
+     "consignee": "CUSTOM CATCH LLC",
+     "description": "BLANKETAMS# MFGT SHLGB4990694",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "CMDUCHN1911556",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/wuxi-boerich-international-corp-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOM CATCH LLC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-02-01",
+     "shipper": "WUXI BOERICH INTERNATIONAL CORP LTD",
+     "consignee": "CUSTOM CATCH LLC",
+     "description": "BLANKET",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUCHN1945071",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/wuxi-boerich-international-corp-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOM CATCH LLC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-10-18",
+     "shipper": "WUXI BOERICH INTERNATIONAL CORP LTD",
+     "consignee": "CUSTOM CATCH LLC",
+     "description": "BLANKET",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUCHN1631966",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/wuxi-boerich-international-corp-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOM CATCH LLC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-05-11",
+     "shipper": "WUXI BOERICH INTERNATIONAL CORP LTD",
+     "consignee": "CUSTOM CATCH LLC",
+     "description": "BLANKET",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUCHN1003527",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/wuxi-boerich-international-corp-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CUSTOM CATCH LLC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "YIXING BAIYUN FOAM PACKING CO LTD",
+  "role": "maker",
+  "country": "China, Yixing, Jiangsu",
+  "products": "Plastic foam products including foam balls (pet, yoga). No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "ZHENGZHOU YUEXIU INDUSTRIAL CO LTD",
+  "role": "maker",
+  "country": "China, Zhengzhou, Henan",
+  "products": "PU integral skin foam, molded PU foam parts (stress-ball capable). No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "TAIZHOU HARSOUL IMP EXP CO LTD",
+  "role": "trading_company",
+  "country": "China, Taizhou, Zhejiang",
+  "products": "PU foam stress balls, PVC hopper balls, craft gifts. ImportKey 1 row 2025-10-10 (thermal bottle).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "taizhou-harsoul-imp-exp-co-ltd",
+  "url": "https://importkey.com/i/taizhou-harsoul-imp-exp-co-ltd",
+  "chart": {
+   "Oct 2025": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 1,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-10-10",
+     "shipper": "TAIZHOU HARSOUL IMP EXP CO LTD",
+     "consignee": "PREMIER LINE LLC",
+     "description": "THERMAL BOTTLE",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "",
+     "bol": "CMDUNGP2733643",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/taizhou-harsoul-imp-exp-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PREMIER LINE LLC)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "ALWAYS EXCELLENT INDUSTRY TRADE CO LTD",
+  "role": "maker",
+  "country": "China, Shanghai",
+  "products": "PVC inflatable items. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "HEBEI BAORUI RUBBER PRODUCTS CO LTD",
+  "role": "maker",
+  "country": "China, Hebei",
+  "products": "Rubber balls, rubber parts, hoses. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "SHANTOU LINDA TOYS CO LTD",
+  "role": "maker",
+  "country": "China, Chenghai, Shantou, Guangdong",
+  "products": "Toys; listed under plastic bouncing balls; inflatables. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "SHANTOU OCEAN TOYS CO LTD",
+  "role": "maker",
+  "country": "China, Shantou, Guangdong",
+  "products": "Toys; listed under plastic bouncing balls. ImportKey last row 2023-05-05.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "shantou-ocean-toys",
+  "url": "https://importkey.com/i/shantou-ocean-toys",
+  "chart": {
+   "May 2023": "2"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-05-05",
+     "shipper": "SHANTOU OCEAN TOYS",
+     "consignee": "DUMITRU NASTASIA FLORIN PFA",
+     "description": "PLASTIC TOYS HS CODE 9503008900",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "HS CODE 9503008900",
+     "bol": "COSU6354750640",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shantou-ocean-toys",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DUMITRU NASTASIA FLORIN PFA)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHANTOU TOMBO TOYS CO LTD",
+  "role": "maker",
+  "country": "China, Shantou, Guangdong",
+  "products": "Plastic, educational and sport toys; listed under plastic bouncing balls. ImportKey last row 2023-10-31.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "shantou-tombo-toys-co-ltd",
+  "url": "https://importkey.com/i/shantou-tombo-toys-co-ltd",
+  "chart": {
+   "Dec 2021": "1",
+   "Oct 2023": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2023-10-31",
+     "shipper": "SHANTOU TOMBO TOYS CO LTD",
+     "consignee": "HYDE S TOYS GIFTS LIMITED C O FBA",
+     "description": "PLASTIC TOYS",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV149305883381",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shantou-tombo-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (HYDE S TOYS GIFTS LIMITED C O FBA)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-12-06",
+     "shipper": "SHANTOU TOMBO TOYS CO LTD",
+     "consignee": "FINVESCO LLC",
+     "description": "PROJECTOR DRAWING DESK PLASTIC TOY",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "SMLMSZP1N5255300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shantou-tombo-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FINVESCO LLC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHANTOU HENGJUN PLASTIC TOYS MANUFACTORY",
+  "role": "maker",
+  "country": "China, Shantou, Guangdong",
+  "products": "Educational, RC and outdoor toys; listed under plastic bouncing balls. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "QINGDAO GOFAI RUBBER PLASTIC PRODUCTS CO LTD",
+  "role": "maker",
+  "country": "China, Qingdao, Shandong",
+  "products": "Rubber solid balls, rubber fenders, anti-vibration parts. ImportKey last row 2024-02-06.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "qingdao-gofai-rubber-plastic-produc",
+  "url": "https://importkey.com/i/qingdao-gofai-rubber-plastic-produc",
+  "chart": {
+   "Oct 2017": "2",
+   "Oct 2021": "1",
+   "Feb 2024": "2"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-02-06",
+     "shipper": "QINGDAO GOFAI RUBBER PLASTIC PRODUC",
+     "consignee": "POLYROL",
+     "description": "PLASTIC CAPS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "OOLU2731233670",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-gofai-rubber-plastic-produc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (POLYROL)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-10-25",
+     "shipper": "QINGDAO GOFAI RUBBER PLASTIC PRODUC",
+     "consignee": "MAURICE PINCOFFS COMPANY INC",
+     "description": "PLASTIC GRIPS84CARTONS=3PALLETS",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "SMLMTAYH1E116700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-gofai-rubber-plastic-produc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MAURICE PINCOFFS COMPANY INC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-10-25",
+     "shipper": "QINGDAO GOFAI RUBBER PLASTIC PRODUC",
+     "consignee": "ISLAND HOME BRANDS",
+     "description": "AANTI VIBRATION PADS",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "KKLUTAO747346",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-gofai-rubber-plastic-produc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ISLAND HOME BRANDS)",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "YIWU MART TOYS CO LTD",
+  "role": "maker",
+  "country": "China, Yiwu, Zhejiang",
+  "products": "PVC beach balls, inflatable toys, plush. ImportKey last row 2025-02-26.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "yiwu-mart-toys-co-ltd",
+  "url": "https://importkey.com/i/yiwu-mart-toys-co-ltd",
+  "chart": {
+   "Sep 2019": "1",
+   "May 2020": "2",
+   "Jun 2020": "7",
+   "Jul 2020": "11",
+   "Aug 2020": "3",
+   "Nov 2020": "1",
+   "Apr 2021": "8",
+   "May 2021": "3",
+   "Jun 2021": "5",
+   "Jul 2021": "5",
+   "Aug 2021": "2",
+   "Feb 2022": "4",
+   "Jul 2022": "3",
+   "Sep 2022": "1",
+   "Oct 2022": "1",
+   "Jul 2023": "1",
+   "Jan 2024": "1",
+   "Feb 2025": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-02-26",
+     "shipper": "YIWU MART TOYS CO LTD",
+     "consignee": "NATHANS COLLECTION INC",
+     "description": "FESTIVE PLUSH",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "COSU6406691030",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/yiwu-mart-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (NATHANS COLLECTION INC)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-01-03",
+     "shipper": "YIWU MART TOYS CO LTD",
+     "consignee": "NR TRADING CORP",
+     "description": "INFLATABLE TOYS + THIS SHIPMENT CONTAINS NO SOLID WOOD PACKAGING MATERIALS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "COSU6369667650",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/yiwu-mart-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (NR TRADING CORP)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +30: description contains 'inflatable'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-07-06",
+     "shipper": "YIWU MART TOYS CO LTD",
+     "consignee": "NR TRADING CORP",
+     "description": "INFLATABLE BEACH BALL + THIS SHIPMENT CONTAINS NO SOLID WOOD PACKAGING MATERIALS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUNGP0283125",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/yiwu-mart-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (NR TRADING CORP)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +30: description contains 'inflatable'",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-10-29",
+     "shipper": "YIWU MART TOYS CO LTD",
+     "consignee": "FLEXSHIP FULFILLMENT INC",
+     "description": "INFALTABLE PILLOWS + THIS SHIPMENT CONTAINS NO SOLID WOOD PACKAGING MATERIALS",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV010201029578",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/yiwu-mart-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FLEXSHIP FULFILLMENT INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-09-28",
+     "shipper": "YIWU MART TOYS CO LTD",
+     "consignee": "NR TRADING CORP",
+     "description": "INFLATABLE TOYS + THIS SHIPMENT CONTAINS NO SOLID WOOD PACKAGING MATERIALS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "COSU6341945080",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/yiwu-mart-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (NR TRADING CORP)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +30: description contains 'inflatable'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GUANGZHOU LILY TOYS CO LTD",
+  "role": "maker",
+  "country": "China, Guangzhou, Guangdong",
+  "products": "Inflatables, water balls. ImportKey last row 2025-04-20.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "guangzhou-lily-toys-co-ltd",
+  "url": "https://importkey.com/i/guangzhou-lily-toys-co-ltd",
+  "chart": {
+   "May 2022": "1",
+   "Feb 2023": "1",
+   "Mar 2023": "1",
+   "Dec 2023": "2",
+   "May 2024": "3",
+   "Jun 2024": "1",
+   "Apr 2025": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-04-20",
+     "shipper": "GUANGZHOU LILY TOYS CO LTD",
+     "consignee": "GALAXY VR ENTERTAINMENT INC",
+     "description": "INFLATABLE PRODUCTS HS CODE:95069990 AIR BLOWERS HS CODE:84145930",
+     "origin_port": "All Other Peoples Republic of China Ports 57069 Amoy 57003, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:95069990,HS CODE:84145930",
+     "bol": "EGLV010500160897",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-lily-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GALAXY VR ENTERTAINMENT INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +30: description contains 'inflatable'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-01-09",
+     "shipper": "YUNJING INTELLIGENCE INNOVATION SHE",
+     "consignee": "LILY",
+     "description": "ORNAMENT",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ZIMUSHH31575454",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-lily-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (LILY)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-06-18",
+     "shipper": "YUNJIAN TIANJIN INTERNATIONAL",
+     "consignee": "LILY",
+     "description": "RESTAURANT SUPPLIES YJ-2024015",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "",
+     "bol": "MAEU238447668",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-lily-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (LILY)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-06-17",
+     "shipper": "JINGYUAN",
+     "consignee": "LILY",
+     "description": "PLASTIC WHEELBARROW",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "CMDUNGP1262277",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-lily-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (LILY)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-06-17",
+     "shipper": "GUANGZHOU LILY TOYS CO LTD",
+     "consignee": "YU BIN",
+     "description": "INFLATABLE STAND UP PADDLE BOARD",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "EGLV149402139292",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/guangzhou-lily-toys-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (YU BIN)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +30: description contains 'inflatable'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DONGGUAN SENYIN GIFT CO LTD",
+  "role": "maker",
+  "country": "China, Dongguan, Guangdong",
+  "products": "Gifts including PU stress items, OEM. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "DONGGUAN QIS SPORTSGOODS CO LTD",
+  "role": "maker",
+  "country": "China, Dongguan, Guangdong",
+  "products": "EVA foam swim and aqua-fitness products. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "TITAN INDUSTRIES DONGGUAN CO LTD",
+  "role": "maker",
+  "country": "China, Dongguan, Guangdong",
+  "products": "Global Sources exhibitor in foam/sponge ball search; products not confirmed. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "FABRICAS SELECTAS SA DE CV",
+  "role": "maker",
+  "country": "Mexico, Zapopan, Jalisco",
+  "products": "Vinyl balls (Payaso brand), natural rubber sponge balls (ABI brand). No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "GLASFIRMA SA DE CV",
+  "role": "maker",
+  "country": "Mexico",
+  "products": "Rotomolded vinyl balls (Pelota Payaso), Vacor marbles. ImportKey last row 2018-09-21.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "glasfirma-sa-de-cv",
+  "url": "https://importkey.com/i/glasfirma-sa-de-cv",
+  "chart": {
+   "Apr 2016": "1",
+   "May 2016": "1",
+   "Jun 2016": "2",
+   "Jul 2016": "1",
+   "Aug 2016": "2",
+   "Jul 2017": "4",
+   "Dec 2017": "1",
+   "Apr 2018": "1",
+   "Aug 2018": "1",
+   "Sep 2018": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2018-09-21",
+     "shipper": "GLASFIRMA SA DE CV",
+     "consignee": "PRODUCT LOGISTICS LIMITED",
+     "description": "CANICAS",
+     "origin_port": "Altamira, Mexico",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "OOLU2609226950",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/glasfirma-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PRODUCT LOGISTICS LIMITED)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-08-02",
+     "shipper": "PRODUCCION DE MOLDES SA",
+     "consignee": "GLASFIRMA SA DE CV",
+     "description": "VALVES / VALVULAS REINFLABLES DE CAUCHO",
+     "origin_port": "Valencia, Spain",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "",
+     "bol": "ZIMUVLC10041345",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/glasfirma-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GLASFIRMA SA DE CV)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-04-12",
+     "shipper": "PROMOSAL",
+     "consignee": "GLASFIRMA SA DE CV",
+     "description": "VALVES",
+     "origin_port": "Valencia, Spain",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "",
+     "bol": "ZIMUVLC10035717",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/glasfirma-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GLASFIRMA SA DE CV)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-12-20",
+     "shipper": "PRODUCCION DE MOLDES SA",
+     "consignee": "GLASFIRMA SA DE CV",
+     "description": "VALVES",
+     "origin_port": "Valencia, Spain",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "",
+     "bol": "ZIMUVLC0101365",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/glasfirma-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GLASFIRMA SA DE CV)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-07-15",
+     "shipper": "PROMOSAL SA",
+     "consignee": "GLASFIRMA SA DE CV",
+     "description": "VALVULAS PARA BALONES",
+     "origin_port": "Barcelona, Spain",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "CMDUIBC0348483",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/glasfirma-sa-de-cv",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GLASFIRMA SA DE CV)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GRUPO 201 OFICIAL SA DE CV",
+  "role": "maker",
+  "country": "Mexico, Ciudad de Mexico",
+  "products": "Natural rubber balls for sport and pets. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "MIO BALLONS S DE RL DE CV",
+  "role": "maker",
+  "country": "Mexico, Zapopan, Jalisco",
+  "products": "Decorated, mini, sport and promotional balls. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "XTREMA DIVERSION",
+  "role": "maker",
+  "country": "Mexico, Ciudad de Mexico",
+  "products": "Inflatable beach and advertising balls. Not tested on ImportKey.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "PULMEX 2000 SA DE CV",
+  "role": "maker",
+  "country": "Mexico",
+  "products": "Rotational moulding (ARM member); balls not confirmed. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "KIEU MINH SPORTING GOODS CO LTD",
+  "role": "maker",
+  "country": "Vietnam, Trang Bang, Tay Ninh",
+  "products": "Rubber basketballs, sports balls, ball bladders; key market USA. No ImportKey rows (2 slugs).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "HITEX INDOCHINA JOINT STOCK COMPANY",
+  "role": "maker",
+  "country": "Vietnam",
+  "products": "Inflatable toys. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "PU FOAM VINA CO LTD",
+  "role": "maker",
+  "country": "Vietnam",
+  "products": "PU foam. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "DUC LAP FOAM CO LTD",
+  "role": "maker",
+  "country": "Vietnam, Binh Duong",
+  "products": "PE, PU, EVA foam, custom shapes. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "MATRIX MANUFACTURING VIETNAM CO LTD",
+  "role": "maker",
+  "country": "Vietnam (south)",
+  "products": "Plastic toys. ImportKey 1 row 2026-07-12 to RKDS LLC, LA.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "matrix-manufacturing-vietnam-co-ltd",
+  "url": "https://importkey.com/i/matrix-manufacturing-vietnam-co-ltd",
+  "chart": {
+   "Jul 2026": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {
+   "Jul 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-07-12",
+     "shipper": "MATRIX MANUFACTURING VIETNAM CO LTD",
+     "consignee": "RKDS LLC",
+     "description": "PLASTICS CHILDREN'S TOYS AS PER PO HS CODE: 950300",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 950300",
+     "bol": "HLCUSGN260550187",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/matrix-manufacturing-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 32,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RKDS LLC)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "BILLION MAX VIETNAM MANUFACTURING CO LTD",
+  "role": "maker",
+  "country": "Vietnam (Vung Tau area)",
+  "products": "Plastic toys (Mattel, Radio Flyer). ImportKey rows 2026-09-30 and 2026-11-18, named buyers.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "billion-max-vietnam-manufacturing-c",
+  "url": "https://importkey.com/i/billion-max-vietnam-manufacturing-c",
+  "chart": {
+   "Nov 2025": "2",
+   "Dec 2025": "3",
+   "Jan 2026": "4",
+   "Feb 2026": "2",
+   "Mar 2026": "6",
+   "Apr 2026": "3",
+   "May 2026": "9",
+   "Jul 2026": "3",
+   "Sep 2026": "1",
+   "Nov 2026": "1"
+  },
+  "season_2026": 2,
+  "season_2025": 9,
+  "months_2026": {
+   "Jan 2026": "4",
+   "Feb 2026": "2",
+   "Mar 2026": "6",
+   "Apr 2026": "3",
+   "May 2026": "9",
+   "Jul 2026": "3",
+   "Sep 2026": "1",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-18",
+     "shipper": "BILLION MAX VIETNAM MANUFACTURING C",
+     "consignee": "THE RADIO FLYER COMPANY",
+     "description": "REPL KIT, WALKER BAR, 603P. STEERING WHEEL, 6 03P. SEAT, 603P. CURIOSITY CRUISER.REPL FG, 6 03T, BM. WALKER BAR KIT, 603T, BM. STEERING W HEEL, 603T, BM. SEAT, 603T, BM. BUSY BUGGY SI NGLE PACK. WALKER BAR KIT, 603, BM. STEERING WHEEL, 603, BM",
+     "origin_port": "Shekou, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "WHLC041GX05151",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/billion-max-vietnam-manufacturing-c",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 15,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (THE RADIO FLYER COMPANY)",
+      "AM +3: origin port shekou",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-30",
+     "shipper": "BILLION MAX VIETNAM MANUFACTURING C",
+     "consignee": "MATTEL CANADA INC",
+     "description": "CHILDREN PLASTIC TOYSHS CODE 95030099",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "HS CODE 95030099",
+     "bol": "ZIMUHAI80239916",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/billion-max-vietnam-manufacturing-c",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MATTEL CANADA INC)",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-31",
+     "shipper": "BILLION MAX VIETNAM MANUFACTURING C",
+     "consignee": "MATTEL CANADA INC",
+     "description": "CHILDREN PLASTIC TOYS HOT WHEELS HS CODE9503 00 MARKET CAN00 OCEAN FREIGHT COLLECT 696 CAR TON",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HS CODE9503",
+     "bol": "MAEU272316014",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/billion-max-vietnam-manufacturing-c",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 17,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MATTEL CANADA INC)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'toy'",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-31",
+     "shipper": "BILLION MAX VIETNAM MANUFACTURING C",
+     "consignee": "MATTEL CANADA INC",
+     "description": "CHILDREN PLASTIC TOYS HOT WHEELS HS CODE9503 00 MARKET CAN00 OCEAN FREIGHT COLLECT 3070 CA RTON",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HS CODE9503",
+     "bol": "MAEU272159948",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/billion-max-vietnam-manufacturing-c",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 17,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MATTEL CANADA INC)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'toy'",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-08",
+     "shipper": "BILLION MAX VIETNAM MANUFACTURING C",
+     "consignee": "MATTEL CANADA INC",
+     "description": "CHILDREN PLASTIC TOYS HOT WHEELS HS CODE9503 00 MARKET CAN00 OCEAN FREIGHT COLLECT 1990 CA RTON",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HS CODE9503",
+     "bol": "MAEU270845262",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/billion-max-vietnam-manufacturing-c",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 17,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MATTEL CANADA INC)",
+      "AM +5: origin port ning bo",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'toy'",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SKY DRAGON VIETNAM CO LTD",
+  "role": "maker",
+  "country": "Vietnam (north)",
+  "products": "Plastic toys, die-cast. ImportKey last row 2026-03-16.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "sky-dragon-vietnam-co-ltd",
+  "url": "https://importkey.com/i/sky-dragon-vietnam-co-ltd",
+  "chart": {
+   "Nov 2021": "1",
+   "Jun 2022": "1",
+   "Sep 2022": "8",
+   "Oct 2022": "2",
+   "Dec 2022": "1",
+   "Jun 2023": "1",
+   "Mar 2026": "4"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {
+   "Mar 2026": "4"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-03-16",
+     "shipper": "SKY DRAGON VIETNAM CO LTD",
+     "consignee": "AAFES LOGISTICS WEST COAST DC",
+     "description": "PLASTIC TOYS HS CODE MNJ VHC T DIC ASTCOLL AST GML PKM MNJ VHC MINI SCALE BP CDU GML PK M MNJ VHP MINICRASHN CRUMBLJNG L GML PKSLD MNJ VHC MINI PK ASST GML PK M",
+     "origin_port": "Hai Phong, Vietnam",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "APLUUSG0325687",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sky-dragon-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (AAFES LOGISTICS WEST COAST DC)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-06-12",
+     "shipper": "SKY DRAGON VIETNAM CO LTD",
+     "consignee": "BIG IDEAS MARKETING",
+     "description": "PLASTIC TOYSPO132329 .",
+     "origin_port": "Hai Phong, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUV9631239",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sky-dragon-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BIG IDEAS MARKETING)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-12-17",
+     "shipper": "SKY DRAGON VIETNAM CO LTD",
+     "consignee": "ENTERTAINMENT EARTH",
+     "description": "PLASTIC TOYS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "TJFHHP0692",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sky-dragon-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ENTERTAINMENT EARTH)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-10-07",
+     "shipper": "SKY DRAGON VIETNAM CO LTD",
+     "consignee": "ENTERTAINMENT EARTH",
+     "description": "PLASTIC TOYS",
+     "origin_port": "Hai Phong, Vietnam",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYHANC61051600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sky-dragon-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ENTERTAINMENT EARTH)",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-10-06",
+     "shipper": "SKY DRAGON VIETNAM CO LTD",
+     "consignee": "J C PENNEY PURCHASING LLC",
+     "description": "TOYS - IMAGINEXT JURASSIC WOR LD THRASHIN' ACTION T.REX WHS ID 9661-0 DAMCO SOCAL DISP 12801 EXCELSIOR DR SANTA FE SPRINGS,CA 90670-5413 WHS ID 9661-0 DAMCO SOCAL DISP 1 2801 EXCELSIOR DR SANTA FE SP MSKU4760711 001 RINGS,CA 90670-5413",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MAEUVND003089",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sky-dragon-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (J C PENNEY PURCHASING LLC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "EMPIRE EVA 888 CO LTD",
+  "role": "maker",
+  "country": "Thailand, Samut Sakhon",
+  "products": "EVA foam sheets, die-cut EVA shapes. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "SUPREME EVA INDUSTRIES SDN BHD",
+  "role": "maker",
+  "country": "Malaysia",
+  "products": "EVA toys and yoga mats (Sunta subsidiary). ImportKey last row 2026-04-08 (sports goods to Fabrication Enterprises, Newark).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "supreme-eva-industries-sdn-bhd",
+  "url": "https://importkey.com/i/supreme-eva-industries-sdn-bhd",
+  "chart": {
+   "May 2024": "1",
+   "Dec 2025": "1",
+   "Apr 2026": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 1,
+  "months_2026": {
+   "Apr 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-04-08",
+     "shipper": "SUPREME EVA INDUSTRIES SDN BHD",
+     "consignee": "FABRICATION ENTERPRISE INC",
+     "description": "SPORTS GOODS H.S.CODE: .. BEN-A [email protected] ESTELLAASTINYC@AIRSEAG ROUP.COM",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUAYN1315930",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/supreme-eva-industries-sdn-bhd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FABRICATION ENTERPRISE INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sports goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-12-03",
+     "shipper": "SUPREME EVA INDUSTRIES SDN BHD",
+     "consignee": "FABRICATION ENTERPRISE INC",
+     "description": "SPORTS GOODS H.S.CODE: . .",
+     "origin_port": "Kajang, Malaysia",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUAYN1288127",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/supreme-eva-industries-sdn-bhd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FABRICATION ENTERPRISE INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +15: description contains 'sports goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-05-10",
+     "shipper": "SUPREME EVA INDUSTRIES SDN BHD",
+     "consignee": "FABRICATION ENTERPRISE INC",
+     "description": "GYMNASTIC MATS HS CODE 4016.91",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE 4016.91",
+     "bol": "SSPHPKL8130960",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/supreme-eva-industries-sdn-bhd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FABRICATION ENTERPRISE INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PT PLAYWORKS INDUSTRY INDONESIA",
+  "role": "maker",
+  "country": "Indonesia, Tegal, Central Java",
+  "products": "Play equipment (IAAPA listing); balls not confirmed. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "PT ALPHA TOY INDONESIA",
+  "role": "maker",
+  "country": "Indonesia",
+  "products": "Plush stuffed toys. ImportKey rows to 2026-12-03, all Douglas Company, Newark.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "pt-alpha-toy-indonesia",
+  "url": "https://importkey.com/i/pt-alpha-toy-indonesia",
+  "chart": {
+   "Dec 2025": "13",
+   "Jan 2026": "15",
+   "Feb 2026": "12",
+   "Mar 2026": "14",
+   "Apr 2026": "21",
+   "May 2026": "8",
+   "Jun 2026": "26",
+   "Jul 2026": "7",
+   "Aug 2026": "23",
+   "Sep 2026": "28",
+   "Oct 2026": "10",
+   "Nov 2026": "25",
+   "Dec 2026": "13"
+  },
+  "season_2026": 99,
+  "season_2025": 28,
+  "months_2026": {
+   "Jan 2026": "15",
+   "Feb 2026": "12",
+   "Mar 2026": "14",
+   "Apr 2026": "21",
+   "May 2026": "8",
+   "Jun 2026": "26",
+   "Jul 2026": "7",
+   "Aug 2026": "23",
+   "Sep 2026": "28",
+   "Oct 2026": "10",
+   "Nov 2026": "25",
+   "Dec 2026": "13"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "PT ALPHA TOY INDONESIA",
+     "consignee": "DOUGLAS COMPANY INC",
+     "description": "PLUSH STUFFED TOYS",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "SSPHJKT8134820",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-alpha-toy-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DOUGLAS COMPANY INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "PT ALPHA TOY INDONESIA",
+     "consignee": "DOUGLAS COMPANY INC",
+     "description": "PLUSH STUFFED TOYS",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "SSPHJKT8134820",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-alpha-toy-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DOUGLAS COMPANY INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "PT ALPHA TOY INDONESIA",
+     "consignee": "DOUGLAS COMPANY INC",
+     "description": "PLUSH STUFFED TOYS",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "SSPHJKT8134820",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-alpha-toy-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DOUGLAS COMPANY INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "PT ALPHA TOY INDONESIA",
+     "consignee": "DOUGLAS COMPANY INC",
+     "description": "PLUSH STUFFED TOYS",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "SSPHJKT8134823",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-alpha-toy-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DOUGLAS COMPANY INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "PT ALPHA TOY INDONESIA",
+     "consignee": "DOUGLAS COMPANY INC",
+     "description": "PLUSH STUFFED TOYS",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "SSPHJKT8134823",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-alpha-toy-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DOUGLAS COMPANY INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PT JOHN TOYS INDONESIA",
+  "role": "maker",
+  "country": "Indonesia",
+  "products": "Stuffed toys, large lots (47,000 to 138,000 pcs). ImportKey rows 2026-10 and 2026-11 to K AND M INTERNATIONAL (Norfolk, Savannah).",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": true,
+  "slug": "pt-john-toys-indonesia",
+  "url": "https://importkey.com/i/pt-john-toys-indonesia",
+  "chart": {
+   "Nov 2025": "2",
+   "Dec 2025": "2",
+   "Jan 2026": "2",
+   "Feb 2026": "6",
+   "Mar 2026": "3",
+   "Apr 2026": "5",
+   "May 2026": "2",
+   "Jun 2026": "5",
+   "Aug 2026": "7",
+   "Sep 2026": "3",
+   "Oct 2026": "7",
+   "Nov 2026": "1"
+  },
+  "season_2026": 18,
+  "season_2025": 6,
+  "months_2026": {
+   "Jan 2026": "2",
+   "Feb 2026": "6",
+   "Mar 2026": "3",
+   "Apr 2026": "5",
+   "May 2026": "2",
+   "Jun 2026": "5",
+   "Aug 2026": "7",
+   "Sep 2026": "3",
+   "Oct 2026": "7",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-05",
+     "shipper": "PT JOHN TOYS INDONESIA",
+     "consignee": "K AND M INTERNATIONAL INC",
+     "description": "784 CTN 47,384 PCS OF STUFFED TOYS HS CODE : 95030060",
+     "origin_port": "Tanjung Pelepas, Malaysia",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "HS CODE : 95030060",
+     "bol": "HLCUJK12608ATER4",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-john-toys-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (K AND M INTERNATIONAL INC)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-26",
+     "shipper": "PT JOHN TOYS INDONESIA",
+     "consignee": "K AND M INTERNATIONAL INC",
+     "description": "960 CTN 138,240 PCS OF STUFFED TOYS HS CODE : 95030060",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE : 95030060",
+     "bol": "ONEYSRGG12958800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-john-toys-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (K AND M INTERNATIONAL INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-26",
+     "shipper": "PT JOHN TOYS INDONESIA",
+     "consignee": "K AND M INTERNATIONAL INC",
+     "description": "960 CTN 138,240 PCS OF STUFFED TOYS HS CODE : 95030060",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE : 95030060",
+     "bol": "ONEYSRGG12958800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-john-toys-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (K AND M INTERNATIONAL INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-26",
+     "shipper": "PT JOHN TOYS INDONESIA",
+     "consignee": "K AND M INTERNATIONAL INC",
+     "description": "836 CTN 69,500 PCS OF STUFFED TOYS HS CODE : 95030060",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "HS CODE : 95030060",
+     "bol": "HLCUJK1260507722",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-john-toys-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (K AND M INTERNATIONAL INC)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-09",
+     "shipper": "PT JOHN TOYS INDONESIA",
+     "consignee": "K AND M INTERNATIONAL INC",
+     "description": "960 CTN 138.240 PCS OF STUFFED TOYS HS CODE : 95030060",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE : 95030060",
+     "bol": "ONEYSRGG14486600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-john-toys-indonesia",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T06:11:08Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (K AND M INTERNATIONAL INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PT MULTI MITRA SAKTI",
+  "role": "trader",
+  "country": "Indonesia",
+  "products": "Rubber stress ball with foam core (HKTDC). No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "BARNA SPORTS",
+  "role": "maker",
+  "country": "Pakistan, Sialkot",
+  "products": "Sports goods; ball line not confirmed. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "ZE INTERNATIONAL SPORTS",
+  "role": "maker",
+  "country": "Pakistan, Sialkot",
+  "products": "Sports goods; ball line not confirmed. No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "BULL SPORTS",
+  "role": "maker",
+  "country": "Pakistan, Sialkot",
+  "products": "Sports balls (IndiaMART listing). No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
+ },
+ {
+  "name": "IMAGINE SPORTS",
+  "role": "maker",
+  "country": "Pakistan, Sialkot",
+  "products": "Sports balls incl. rugby balls, OEM (ExportHub). No ImportKey rows.",
+  "scanned": "2026-12-09T06:11:08Z",
+  "found": false
  }
 ]

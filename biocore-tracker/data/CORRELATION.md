@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-09 02:42
+Made (UTC): 2026-12-09 06:14
 
-Records compared: 3192
+Records compared: 3265
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -196,6 +196,7 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2017-05-31 | KAI CHENG INDUSTRIES CO LTD | BINGSHOP INC | PLASTIC BALL | Taibei, China > Los Angeles, Cal | EGLV003701332110 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-06-04 | VIETNAM WIDE BALL CO LTD | FRANKLIN SPORTS INC | SPORTING GOODS - BASEBALL GLOVE . HTS CODE : 42032100 PO#P47 | Hong Kong, Hong Ko > Los Angeles, Cal | MOLU15456354466 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-06-21 | JIAO HSIUNG INDUSTRY CORP | SPORTS INVASION | 2" DISC CONE 9" MARKER CONE CORNER FLAG W/O L OGO PRINTING A | Kao Hsiung, China > Los Angeles, Cal | EGLV003701552241 | importkey |
+| 0 | WEAK | 0 | 0 | 2017-07-15 | PROMOSAL SA | GLASFIRMA SA DE CV | VALVULAS PARA BALONES | Barcelona, Spain > Houston, Texas | CMDUIBC0348483 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-08-02 | OKAY ENTERPRISE CO LTD | TRI SALES MARKETING LLC | MICROWAVE COOKWARE PO# 6330 ITEM#PMCS-281 THIS SHIPMENT CONT | Kao Hsiung, China > Los Angeles, Cal | EGLV003702016084 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-08-09 | KOOKABURRA SPORT PTY LTD | YASHI SPORTS INC | SPORTING EQUIPMENT | Hasting, Australia > Honolulu, Hawaii | SUDU37MEL005078X | importkey |
 | 0 | WEAK | 0 | 0 | 2017-08-16 | YIWU JITENG TOYS CO LTD | TM INTERNATIONAL | PLASTIC BOX | Ning Bo, China > Long Beach, Cali | KKLUNB2701284 | importkey |
@@ -208,8 +209,7 @@ A high score is a correlation. It is not a proof.
 | 0 | WEAK | 0 | 0 | 2017-09-29 | MITRE SPORTS INTERNATIONAL LTD | CANTERBURY NORTH AMERICA | SLAC FOOTBALLS | Coryton, United Ki > New York, New Yo | ACLU7S24S6893656 | importkey |
 | 0 | WEAK | 0 | 0 | 2017-10-11 | OKAY ENTERPRISE CO LTD | TRI SALES MARKETING LLC | MICROWAVE COOKWARE PO# 6478 ITEM#P10788 THIS SHIPMENT CONTAI | Kao Hsiung, China > Los Angeles, Cal | EGLV003702766776 | importkey |
 | 0 | WEAK | 0 | 45 | 2017-10-17 | DOUBLE LIFE RUBBER INDUSTRIES | RUGGERS INC | INFLATABLE BALLS PREDOMINATELY MADE OF SYNTHE NDARY POLES H  | Jawaharlal Nehrul, > New York/Newark  | HLCUBO1170940117 | importkey |
-| 0 | WEAK | 0 | 0 | 2017-10-31 | ASDI AND ANSI INTERNATIONAL | PREMIER SPORTING GOODS | SOCCER BALLS | Port Muhammad Bin  > New York/Newark  | SAFM770038871 | importkey |
-| 0 | WEAK | 0 | 23 | 2017-11-01 | DOUBLE LIFE RUBBER INDUSTRIES | RUGBY CITY | INFLATABLE BALLS PREDOMINATELY MADE OF SYNTHE TIC RUBBER WIT | Busan, South Korea > Los Angeles, Cal | HDMUNSWB0176167 | importkey |
+| 0 | WEAK | 0 | 0 | 2017-10-25 | QINGDAO GOFAI RUBBER PLASTIC PRODU | ISLAND HOME BRANDS | AANTI VIBRATION PADS | Ching Tao, China > Los Angeles, Cal | KKLUTAO747346 | importkey |
 
 ## Cause of each score (top 25 records)
 
