@@ -109331,5 +109331,3811 @@
   "signal": 10,
   "best_score": 0,
   "hidden_buyers": 0
+ },
+ {
+  "name": "SEAMASTER GLOBAL FORWARDING HK LI",
+  "role": "forwarder",
+  "country": "Hong Kong / China (Yantian)",
+  "products": "Large NVOCC (11,902 shipments); associated with ASF Global Logistics",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "seamaster-global-forwarding-hk-li",
+  "url": "https://importkey.com/i/seamaster-global-forwarding-hk-li",
+  "chart": {
+   "Dec 2025": "466",
+   "Jan 2026": "757",
+   "Feb 2026": "795",
+   "Mar 2026": "710",
+   "Apr 2026": "814",
+   "May 2026": "1114",
+   "Jun 2026": "1006",
+   "Jul 2026": "1409",
+   "Aug 2026": "1197",
+   "Sep 2026": "1229",
+   "Oct 2026": "1147",
+   "Nov 2026": "1169",
+   "Dec 2026": "89"
+  },
+  "season_2026": 4831,
+  "season_2025": 1223,
+  "months_2026": {
+   "Jan 2026": "757",
+   "Feb 2026": "795",
+   "Mar 2026": "710",
+   "Apr 2026": "814",
+   "May 2026": "1114",
+   "Jun 2026": "1006",
+   "Jul 2026": "1409",
+   "Aug 2026": "1197",
+   "Sep 2026": "1229",
+   "Oct 2026": "1147",
+   "Nov 2026": "1169",
+   "Dec 2026": "89"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "SEAMASTER GLOBAL FORWARDING HK LI",
+     "consignee": "No Record",
+     "description": "PARTY DECORATION VACUUM CLEANER PARTS FILTER BAG THIS SHIPM",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "COSU9510389520",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seamaster-global-forwarding-hk-li",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 16,
+     "game_piece": 30,
+     "combined": 22,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "SEAMASTER GLOBAL FORWARDING HK LI",
+     "consignee": "No Record",
+     "description": "DOG STAIR THIS SHIPMENT CONTAINS NO WOOD PAC KING MATERIALS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "COSU9510662440",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seamaster-global-forwarding-hk-li",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 16,
+     "game_piece": 30,
+     "combined": 22,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "SEAMASTER GLOBAL FORWARDING HK LI",
+     "consignee": "No Record",
+     "description": "COFFEE TABLE THIS SHIPMENT CONTAINS NO SOLID WOOD PACKING M",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "COSU9510376130",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seamaster-global-forwarding-hk-li",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 15,
+     "game_piece": 30,
+     "combined": 21,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +5: origin port ning bo",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "SEAMASTER GLOBAL FORWARDING HK LI",
+     "consignee": "BOC INTERNATIONAL INC",
+     "description": "SEW ESSENTIALS PLUS 224 PCS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "COSU9510662420",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seamaster-global-forwarding-hk-li",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BOC INTERNATIONAL INC)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "SEAMASTER GLOBAL FORWARDING HK LI",
+     "consignee": "No Record",
+     "description": "CADDY9 PAPR1 UR9 SPONGE BRUSH",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "COSU9510465180",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seamaster-global-forwarding-hk-li",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 15,
+     "game_piece": 30,
+     "combined": 21,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +5: origin port ning bo",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 21,
+  "best_score": 22,
+  "hidden_buyers": 4
+ },
+ {
+  "name": "HONOUR LANE SHIPPING LTD",
+  "role": "forwarder",
+  "country": "Hong Kong / China (Xiamen, Shanghai)",
+  "products": "Agent on bills to ASF INC (rubber tracks, machinery) Xiamen to Mobile/Savannah 2024-2025",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "honour-lane-shipping-ltd",
+  "url": "https://importkey.com/i/honour-lane-shipping-ltd",
+  "chart": {
+   "Dec 2025": "1982",
+   "Jan 2026": "2261",
+   "Feb 2026": "2404",
+   "Mar 2026": "2672",
+   "Apr 2026": "1867",
+   "May 2026": "2534",
+   "Jun 2026": "2574",
+   "Jul 2026": "2419",
+   "Aug 2026": "2677",
+   "Sep 2026": "2022",
+   "Oct 2026": "2724",
+   "Nov 2026": "2345",
+   "Dec 2026": "205"
+  },
+  "season_2026": 9973,
+  "season_2025": 4243,
+  "months_2026": {
+   "Jan 2026": "2261",
+   "Feb 2026": "2404",
+   "Mar 2026": "2672",
+   "Apr 2026": "1867",
+   "May 2026": "2534",
+   "Jun 2026": "2574",
+   "Jul 2026": "2419",
+   "Aug 2026": "2677",
+   "Sep 2026": "2022",
+   "Oct 2026": "2724",
+   "Nov 2026": "2345",
+   "Dec 2026": "205"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LTD",
+     "consignee": "STEAM LOGISTICS LLC",
+     "description": "\"SHIPPER_DESCRIPTION\" (100% POLYESTER BLANKET ) - \"HSCD_DESCRIPTION\" (BLANKETS & TRAVELING RUGS, OF SYNTHETIC FIBERS) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH FFAU7360193 001 E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "ONEYSHAGCS162500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (STEAM LOGISTICS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "HONOUR LANE SHIPPING LTD",
+     "consignee": "WEST FORWARDING SERVICES",
+     "description": "CHANNEL FITTINGS METAL PRODUCTS ==DING.COM TA X:363521800 ===DING.COM XXXXXXXXXXXXX ====T:1 -562-2446767 XXXXXXXXXXXXXX",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIS25916",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WEST FORWARDING SERVICES)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -30: description contains routine part word 'fitting'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "HONOUR LANE SHIPPING LTD",
+     "consignee": "WEST FORWARDING SERVICES",
+     "description": "NUTS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIT50458",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WEST FORWARDING SERVICES)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "HONOUR LANE SHIPPING LTD",
+     "consignee": "WEST FORWARDING SERVICES",
+     "description": "PLASTIC CAPS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIT50458",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WEST FORWARDING SERVICES)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "HONOUR LANE SHIPPING LTD",
+     "consignee": "WEST FORWARDING SERVICES",
+     "description": "SQUARE WASHERS",
+     "origin_port": "Shanghai, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUAIT50458",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WEST FORWARDING SERVICES)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "HONOUR LANE SHIPPING LIMITED",
+  "role": "forwarder",
+  "country": "China (Shenzhen)",
+  "products": "Same group, top supplier listed on ASF INC page",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "honour-lane-shipping-limited",
+  "url": "https://importkey.com/i/honour-lane-shipping-limited",
+  "chart": {
+   "Dec 2025": "5049",
+   "Jan 2026": "6685",
+   "Feb 2026": "6064",
+   "Mar 2026": "5982",
+   "Apr 2026": "5222",
+   "May 2026": "7344",
+   "Jun 2026": "7746",
+   "Jul 2026": "8394",
+   "Aug 2026": "7012",
+   "Sep 2026": "7142",
+   "Oct 2026": "6864",
+   "Nov 2026": "6230",
+   "Dec 2026": "775"
+  },
+  "season_2026": 28023,
+  "season_2025": 11734,
+  "months_2026": {
+   "Jan 2026": "6685",
+   "Feb 2026": "6064",
+   "Mar 2026": "5982",
+   "Apr 2026": "5222",
+   "May 2026": "7344",
+   "Jun 2026": "7746",
+   "Jul 2026": "8394",
+   "Aug 2026": "7012",
+   "Sep 2026": "7142",
+   "Oct 2026": "6864",
+   "Nov 2026": "6230",
+   "Dec 2026": "775"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LIMITED",
+     "consignee": "HONOUR LANE LOGISTICS USA INCORPORA",
+     "description": "TREADMILL ROWING MACHINE EXERCISE BIKE ABDOMI NAL MACHINE THI",
+     "origin_port": "Amoy, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "COSU9510365330",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (HONOUR LANE LOGISTICS USA INCORPORA)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LIMITED",
+     "consignee": "GLOBAL OCEAN AGENCY LINES LLC",
+     "description": "PVC MAT MUD GUARDS",
+     "origin_port": "Amoy, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "COSU9510591850",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GLOBAL OCEAN AGENCY LINES LLC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LIMITED",
+     "consignee": "O T S ASTRACON L L C",
+     "description": "POLYRESIN CORNERS PO NO.: XXXXXXX,1269547,1270802 F:86-755-33389567 E:SHENZHEN HLSHOLDING.COM.CN XXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXX E:OTSARRIVAL OTSUSA.COM APZU4588490 001 XXXXXXXXXXXXXX XXXXXXXXXXXXXXX E:OTSARRIVAL OTSUSA.COM XXXXXXXXXXXXXX",
+     "origin_port": "Yantian, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "CMDUSHZ8677297",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (O T S ASTRACON L L C)",
+      "AM +4: origin port yantian",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LIMITED",
+     "consignee": "M2 SHIPPING COMPANY INC",
+     "description": "DALT DUCT AIR LEAKAGE TESTER",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6473327830",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (M2 SHIPPING COMPANY INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LIMITED",
+     "consignee": "M2 SHIPPING COMPANY INC",
+     "description": "PARAFFIN WAX",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6473327830",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (M2 SHIPPING COMPANY INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "HONOUR LANE SHIPPING LTD WUHAN BRAN",
+  "role": "forwarder",
+  "country": "China (Wuhan)",
+  "products": "Wuhan branch; ASF INC listed among its buyers",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "honour-lane-shipping-ltd-wuhan-bran",
+  "url": "https://importkey.com/i/honour-lane-shipping-ltd-wuhan-bran",
+  "chart": {
+   "Dec 2025": "29",
+   "Jan 2026": "19",
+   "Feb 2026": "33",
+   "Mar 2026": "21",
+   "Apr 2026": "7",
+   "May 2026": "24",
+   "Jun 2026": "57",
+   "Jul 2026": "41",
+   "Aug 2026": "34",
+   "Sep 2026": "80",
+   "Oct 2026": "46",
+   "Nov 2026": "48",
+   "Dec 2026": "20"
+  },
+  "season_2026": 228,
+  "season_2025": 48,
+  "months_2026": {
+   "Jan 2026": "19",
+   "Feb 2026": "33",
+   "Mar 2026": "21",
+   "Apr 2026": "7",
+   "May 2026": "24",
+   "Jun 2026": "57",
+   "Jul 2026": "41",
+   "Aug 2026": "34",
+   "Sep 2026": "80",
+   "Oct 2026": "46",
+   "Nov 2026": "48",
+   "Dec 2026": "20"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LTD WUHAN BRAN",
+     "consignee": "LOGISTICS FACTORY LIMITED THE",
+     "description": "FIBERGLASS DOOR",
+     "origin_port": "Yangshan, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6472878850",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd-wuhan-bran",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (LOGISTICS FACTORY LIMITED THE)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LTD WUHAN BRAN",
+     "consignee": "LOGISTICS FACTORY LIMITED THE",
+     "description": "FIBERGLASS DOOR",
+     "origin_port": "Yangshan, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6472876280",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd-wuhan-bran",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (LOGISTICS FACTORY LIMITED THE)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LTD WUHAN BRAN",
+     "consignee": "GREEN WORLDWIDE SHIPPING LLC",
+     "description": "5300 NACHO CHEESE DISPENSER;36022 CABINET INN ER SHELL USED O",
+     "origin_port": "Yangshan, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6473200890",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd-wuhan-bran",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GREEN WORLDWIDE SHIPPING LLC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "HONOUR LANE SHIPPING LTD WUHAN BRAN",
+     "consignee": "HONOUR LANE LOGISTICS USA INCORPORA",
+     "description": "FIBERGLASS DOOR",
+     "origin_port": "Yangshan, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6473454030",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd-wuhan-bran",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (HONOUR LANE LOGISTICS USA INCORPORA)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "HONOUR LANE SHIPPING LTD WUHAN BRAN",
+     "consignee": "M2 SHIPPING COMPANY INC",
+     "description": "AUTOMATIC FILLING MACHINE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "COSU6469866390",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/honour-lane-shipping-ltd-wuhan-bran",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (M2 SHIPPING COMPANY INC)",
+      "AM +3: origin port shanghai",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PT HONOUR LANE SHIPPING",
+  "role": "forwarder",
+  "country": "Indonesia (Jakarta)",
+  "products": "Socks via Singapore to Long Beach for ASF LOGISTICS (Oct 2026)",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "pt-honour-lane-shipping",
+  "url": "https://importkey.com/i/pt-honour-lane-shipping",
+  "chart": {
+   "Dec 2025": "169",
+   "Jan 2026": "245",
+   "Feb 2026": "266",
+   "Mar 2026": "197",
+   "Apr 2026": "271",
+   "May 2026": "199",
+   "Jun 2026": "201",
+   "Jul 2026": "207",
+   "Aug 2026": "318",
+   "Sep 2026": "198",
+   "Oct 2026": "145",
+   "Nov 2026": "246",
+   "Dec 2026": "13"
+  },
+  "season_2026": 920,
+  "season_2025": 414,
+  "months_2026": {
+   "Jan 2026": "245",
+   "Feb 2026": "266",
+   "Mar 2026": "197",
+   "Apr 2026": "271",
+   "May 2026": "199",
+   "Jun 2026": "201",
+   "Jul 2026": "207",
+   "Aug 2026": "318",
+   "Sep 2026": "198",
+   "Oct 2026": "145",
+   "Nov 2026": "246",
+   "Dec 2026": "13"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "PT HONOUR LANE SHIPPING",
+     "consignee": "MTS LOGISTICS INC",
+     "description": "SILICONE OIL 80PACKAGES=80 DRUMS EINDONESIAHL SHOLDING.COM XXXXXXXXXXXXXXXXXXX EIMPORTSMTSN YC.COM TAX134134543 EIMPORTSMTSNYC.COM TAX134 134543",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MAEU279248132",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-honour-lane-shipping",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MTS LOGISTICS INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "PT HONOUR LANE SHIPPING",
+     "consignee": "PANACEA GLOBAL SUPPLY CHAIN AND LOG",
+     "description": "QUARTZ STONE",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUKU991593",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-honour-lane-shipping",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PANACEA GLOBAL SUPPLY CHAIN AND LOG)",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "PT HONOUR LANE SHIPPING",
+     "consignee": "HONOUR LANE LOGISTICS USA INC",
+     "description": "TULIP BAKING CUP & DOILIES",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUKU991718",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-honour-lane-shipping",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (HONOUR LANE LOGISTICS USA INC)",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "PT HONOUR LANE SHIPPING",
+     "consignee": "CHAIN LOGIC LLC",
+     "description": "ALUMINIUM EXTRUSION 30 PACKAGES = 321 BUNDLES = 2,274 PIECES OF ALUMINIUM EXTRUSION HS COD E : 7604.29.10 NET WEIGHT : 10367.638 KGS",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Charleston, South Carolina",
+     "hs_code": "HS COD E : 7604.29",
+     "bol": "MEDUKU837234",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-honour-lane-shipping",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (CHAIN LOGIC LLC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "PT HONOUR LANE SHIPPING",
+     "consignee": "HONOUR LANE LOGISTICS USA INC",
+     "description": "PLASTIC CONTAINER",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "MEDUKU991718",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pt-honour-lane-shipping",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (HONOUR LANE LOGISTICS USA INC)",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "VMLOG LOGISTICA INTERNACIONAL LTDA",
+  "role": "forwarder",
+  "country": "Brazil (Balneario Camboriu, SC)",
+  "products": "NVOCC from Brazil/Colombia; listed as supplier of ASF INC",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "vmlog-logistica-internacional-ltda",
+  "url": "https://importkey.com/i/vmlog-logistica-internacional-ltda",
+  "chart": {
+   "Dec 2025": "63",
+   "Jan 2026": "80",
+   "Feb 2026": "81",
+   "Mar 2026": "96",
+   "Apr 2026": "196",
+   "May 2026": "302",
+   "Jun 2026": "185",
+   "Jul 2026": "411",
+   "Aug 2026": "361",
+   "Sep 2026": "196",
+   "Oct 2026": "304",
+   "Nov 2026": "158",
+   "Dec 2026": "6"
+  },
+  "season_2026": 1025,
+  "season_2025": 143,
+  "months_2026": {
+   "Jan 2026": "80",
+   "Feb 2026": "81",
+   "Mar 2026": "96",
+   "Apr 2026": "196",
+   "May 2026": "302",
+   "Jun 2026": "185",
+   "Jul 2026": "411",
+   "Aug 2026": "361",
+   "Sep 2026": "196",
+   "Oct 2026": "304",
+   "Nov 2026": "158",
+   "Dec 2026": "6"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "VMLOG LOGISTICA INTERNACIONAL LTDA",
+     "consignee": "OMNI MARITIME LOGISTICS INC",
+     "description": "AMS THIS MASTER BILL COVERS NON-AUTOMATED NVOCC HOUSE BILL : SSZ1875300 01 CONTAINER 40 HC CONTAINING BRAZILIAN DOORS NO COMPOSITE WOOD COMPONENTS - PRODUCTS NOT SUBJET TO TSCA/CARB PO NUMBER: CMAU4587966 001 PO XXXX INVOICE: 2602/26 NCM:44182900 HS CODE:441829 DUE:26BR001959282-3 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX INCOTERM: DDP FREIGHT COLLECT CMAU4587966 001 WOODEN PACKAGE: TREATED AND CERTIFIED",
+     "origin_port": "Kingston, Jamaica",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "HS CODE:441829",
+     "bol": "CMDUSSZ1869432",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/vmlog-logistica-internacional-ltda",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (OMNI MARITIME LOGISTICS INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "VMLOG LOGISTICA INTERNACIONAL LTDA",
+     "consignee": "OMNI MARITIME LOGISTICS",
+     "description": "01 X 40 HC CONTAINER CONTAINING 19 PACKAGES W ITH FJ PINE FLAT JAMBS PRIMED GENUS PINUS SP ECIES ELLIOTTIITAEDA WOODEN PACKAGE TREATED A ND CERTIFIED FREIGHT PREPAID THE SOLID WOOD P ACKAGING MATERIALS IN THIS SHIPMENT ARE FREE FROM BARK AND APPARENTLY FROM LIVE PLANT PEST . DUE 26BR0020067729 RUC XXXXXXXXXXXXXXXXXXXX BEAU5747022 001 182900 WEIGHT 21022 KGS VOLUME 43.947 CBM",
+     "origin_port": "Salvador, Brazil",
+     "us_port": "Philadelphia, Pennsylvania",
+     "hs_code": "",
+     "bol": "MAEU279047700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/vmlog-logistica-internacional-ltda",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (OMNI MARITIME LOGISTICS)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "VMLOG LOGISTICA INTERNACIONAL LTDA",
+     "consignee": "OMNI MARITIME LOGISTICS",
+     "description": "01 X 40 HC CONTAINER CONTAINING 21 PACKAGES WITH FJ PINE FLAT JAMBS PRIMED GENUS PINUS SPECIES ELLIOTTIITAEDA WOODEN PACKAGE TREATE D AND CERTIFIED FREIGHT PREPAID THE SOLID W OOD PACKAGING MATERIALS IN THIS SHIPMENT ARE FREE FROM BARK AND APPARENTLY FROM LIVE PLA NT PEST. DUE 26BR0020067249 RUC XXXXXXXXXXX AMFU8782471 001 200000000000000002252118 NCM 44.18.2900 HTS NUMBER 44182900 WEIGHT 20152 KGS VOLUME 42.358 CBM",
+     "origin_port": "Salvador, Brazil",
+     "us_port": "Philadelphia, Pennsylvania",
+     "hs_code": "",
+     "bol": "MAEU279047645",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/vmlog-logistica-internacional-ltda",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (OMNI MARITIME LOGISTICS)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "VMLOG LOGISTICA INTERNACIONAL LTDA",
+     "consignee": "OMNI MARITIME LOGISTICS INC",
+     "description": "\"SHIPPER_DESCRIPTION\" (TAEDA/ELLIOTTIS PINE) - \"HTSCD_DESCRIPTION\" (PLYWOOD, VENEERED PANE LS AND SIMILAR LAMINATED WOOD: OTHER, WITH BO TH OUTER PLIES OF CONIFEROUS WOOD:) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT",
+     "origin_port": "Paranagua, Brazil",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "ONEYSAOG58437800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/vmlog-logistica-internacional-ltda",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (OMNI MARITIME LOGISTICS INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "VMLOG LOGISTICA INTERNACIONAL LTDA",
+     "consignee": "OMNI MARITIME LOGISTICS INC",
+     "description": "\"SHIPPER_DESCRIPTION\" (TAEDA/ELLIOTTIS PINE) - \"HTSCD_DESCRIPTION\" (PLYWOOD, VENEERED PANE LS AND SIMILAR LAMINATED WOOD: OTHER, WITH BO TH OUTER PLIES OF CONIFEROUS WOOD:) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ONEU5766654 001 ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE GCXU5499934 001 ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE ONEU1374790 001 ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Paranagua, Brazil",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "ONEYSAOG58437800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/vmlog-logistica-internacional-ltda",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (OMNI MARITIME LOGISTICS INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "TCI CARRIERS BVBA",
+  "role": "forwarder",
+  "country": "Belgium (Antwerp; ships Rotterdam)",
+  "products": "Fertilizer and chemicals Rotterdam to Norfolk for ASF LOGISTICS INC",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "tci-carriers-bvba",
+  "url": "https://importkey.com/i/tci-carriers-bvba",
+  "chart": {
+   "Dec 2025": "18",
+   "Jan 2026": "2",
+   "Feb 2026": "1",
+   "Mar 2026": "3",
+   "Apr 2026": "6",
+   "May 2026": "7",
+   "Jun 2026": "4",
+   "Aug 2026": "4",
+   "Sep 2026": "1",
+   "Nov 2026": "9"
+  },
+  "season_2026": 14,
+  "season_2025": 20,
+  "months_2026": {
+   "Jan 2026": "2",
+   "Feb 2026": "1",
+   "Mar 2026": "3",
+   "Apr 2026": "6",
+   "May 2026": "7",
+   "Jun 2026": "4",
+   "Aug 2026": "4",
+   "Sep 2026": "1",
+   "Nov 2026": "9"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-18",
+     "shipper": "TCI CARRIERS BVBA",
+     "consignee": "ASF LOGISTICS INC",
+     "description": "BAGS OF 25 LBS ON 5 PALLETS UN 1479 OXIDISING SOLID N.O.S 5.1, III, (E) (CONTAINS POTASSIUM NITRATE, HLBU1450579 002 AMMONIUM NITRATE), 20-10-20 SOLUBLE 880106-VI HS CODE 3105201090",
+     "origin_port": "Rotterdam, Netherlands",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "HS CODE 3105201090",
+     "bol": "HLCUANR261046577",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tci-carriers-bvba",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASF LOGISTICS INC)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-18",
+     "shipper": "TCI CARRIERS BVBA",
+     "consignee": "ASF LOGISTICS INC",
+     "description": "BAGS OF 25 LBS ON 15 PALLETS 21-7-7 SOLUBLE 880109-VI",
+     "origin_port": "Rotterdam, Netherlands",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "",
+     "bol": "HLCUANR261046577",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tci-carriers-bvba",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASF LOGISTICS INC)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-15",
+     "shipper": "TCI CARRIERS BVBA",
+     "consignee": "EMPATH LOGISTICS",
+     "description": "CONTAINERS FOR ONE OR MORE MODES OF TRANSPORT 1 X 40HQ 9024 KGS 16 PALLET USED CREDO CARGO UNIT INSTALLED WIT WITH FULL SET OF S22C TICS HS CODE 86090090000",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE 86090090000",
+     "bol": "YMJAT851034466",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tci-carriers-bvba",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (EMPATH LOGISTICS)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-15",
+     "shipper": "TCI CARRIERS BVBA",
+     "consignee": "EMPATH LOGISTICS",
+     "description": "ACYCLIC HYDROCARBONS UNSATURATED NESOI 1 X 40HQ 3136 KGS 16 SKID 1 SET CONTAINING - S4 CREDO CARGO TICS ( 40 TIC ) HS CODE 2901290000",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE 2901290000",
+     "bol": "YMJAT851034466",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tci-carriers-bvba",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (EMPATH LOGISTICS)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-12",
+     "shipper": "TCI CARRIERS BVBA",
+     "consignee": "ASF LOGISTICS INC",
+     "description": "BAGS OF 25 LBS ON 3 PALLETS 20-20-20 ALL PURPOSE 880105-VI",
+     "origin_port": "Rotterdam, Netherlands",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "",
+     "bol": "HLCUANR261016399",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tci-carriers-bvba",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASF LOGISTICS INC)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DAHNAY LOGISTICS PVT LTD",
+  "role": "forwarder",
+  "country": "India / Sri Lanka (Colombo)",
+  "products": "Large Indian NVOCC; shipped to ASF Global LLC in 2021 per Panjiva",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "dahnay-logistics-pvt-ltd",
+  "url": "https://importkey.com/i/dahnay-logistics-pvt-ltd",
+  "chart": {
+   "Dec 2025": "664",
+   "Jan 2026": "1010",
+   "Feb 2026": "711",
+   "Mar 2026": "881",
+   "Apr 2026": "829",
+   "May 2026": "1101",
+   "Jun 2026": "961",
+   "Jul 2026": "952",
+   "Aug 2026": "1112",
+   "Sep 2026": "1172",
+   "Oct 2026": "819",
+   "Nov 2026": "889",
+   "Dec 2026": "174"
+  },
+  "season_2026": 4166,
+  "season_2025": 1674,
+  "months_2026": {
+   "Jan 2026": "1010",
+   "Feb 2026": "711",
+   "Mar 2026": "881",
+   "Apr 2026": "829",
+   "May 2026": "1101",
+   "Jun 2026": "961",
+   "Jul 2026": "952",
+   "Aug 2026": "1112",
+   "Sep 2026": "1172",
+   "Oct 2026": "819",
+   "Nov 2026": "889",
+   "Dec 2026": "174"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "DAHNAY LOGISTICS PVT LTD",
+     "consignee": "DAHNAY LOGISTICS USA INC",
+     "description": "81 PACKAGES ASEPTIC RASPURI MANGO PUREE SB NO : 6793674 DT: 12-SEP-26 HS CODE:20089999 FREI GHT COLLECT",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "HS CODE:20089999",
+     "bol": "MEDUAHP07831",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dahnay-logistics-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DAHNAY LOGISTICS USA INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-04",
+     "shipper": "DAHNAY LOGISTICS PVT LTD",
+     "consignee": "DAHNAY LOGISTICS USA INC",
+     "description": "81 PACKAGES ASEPTIC RASPURI MANGO PUREE SB NO : 6791298 DT: 12-SEP-26 HS CODE:20089999 FREI GHT COLLECT",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "HS CODE:20089999",
+     "bol": "MEDUAHP12278",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dahnay-logistics-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DAHNAY LOGISTICS USA INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "DAHNAY LOGISTICS PVT LTD",
+     "consignee": "JAY FRANCO SONS INC",
+     "description": "100 COTTON PRINTED TERRY TOWEL 100 POLYSTER P RINTED TOTE BAG HS CODE 63049250 PO JF49002 J F49382 NET WEIGHT 3700.97 KGS SB NO 8091762 D T 26102026 FREIGHT COLLECT",
+     "origin_port": "Algeciras, Spain",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE 63049250",
+     "bol": "MAEU279862048",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dahnay-logistics-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JAY FRANCO SONS INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "DAHNAY LOGISTICS PVT LTD",
+     "consignee": "DAHNAY LOGISTICS USA INC",
+     "description": "SOLAR MODULES G2B G12 TOPCON ZSBTT66(720)G12U SA HSNC 8541430010INVOICE NO INVOICE DATE EX0173202627 26OCT26EX0174202627 26OCT26EX0 210202627 27OCT26EX0212202627 27OCT26EX021 3202627 27OCT26EX0214202627 27OCT26EX023620 2627 28OCT26SB NO DT8138109 27OCT268138276 27OCT268139061 27OCT268133220 27OCT268139",
+     "origin_port": "Algeciras, Spain",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HSNC 8541430010",
+     "bol": "MAEU279549526",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dahnay-logistics-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DAHNAY LOGISTICS USA INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "DAHNAY LOGISTICS PVT LTD",
+     "consignee": "DAHNAY LOGISTICS USA INC",
+     "description": "SOLAR MODULES G2B G12 TOPCON ZSBTT66(720)G12U SA HSNC 8541430010INVOICE NO INVOICE DATE EX0173202627 26OCT26EX0174202627 26OCT26EX0 210202627 27OCT26EX0212202627 27OCT26EX021 3202627 27OCT26EX0214202627 27OCT26EX023620 2627 28OCT26SB NO DT8138109 27OCT268138276 27OCT268139061 27OCT268133220 27OCT268139",
+     "origin_port": "Algeciras, Spain",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HSNC 8541430010",
+     "bol": "MAEU279549526",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dahnay-logistics-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DAHNAY LOGISTICS USA INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GRANDLINK LOGISTICS CO LTD",
+  "role": "forwarder",
+  "country": "Thailand (Bangkok)",
+  "products": "Furniture to ASF Global LLC 2018-2019 per Panjiva; NVOCC Laem Chabang to US",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "grandlink-logistics-co-ltd",
+  "url": "https://importkey.com/i/grandlink-logistics-co-ltd",
+  "chart": {
+   "Dec 2025": "85",
+   "Jan 2026": "106",
+   "Feb 2026": "109",
+   "Mar 2026": "102",
+   "Apr 2026": "111",
+   "May 2026": "80",
+   "Jun 2026": "146",
+   "Jul 2026": "122",
+   "Aug 2026": "152",
+   "Sep 2026": "126",
+   "Oct 2026": "98",
+   "Nov 2026": "132",
+   "Dec 2026": "9"
+  },
+  "season_2026": 517,
+  "season_2025": 191,
+  "months_2026": {
+   "Jan 2026": "106",
+   "Feb 2026": "109",
+   "Mar 2026": "102",
+   "Apr 2026": "111",
+   "May 2026": "80",
+   "Jun 2026": "146",
+   "Jul 2026": "122",
+   "Aug 2026": "152",
+   "Sep 2026": "126",
+   "Oct 2026": "98",
+   "Nov 2026": "132",
+   "Dec 2026": "9"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "GRANDLINK LOGISTICS CO LTD",
+     "consignee": "WORLDLOG LLC",
+     "description": "\"SHIPPER_DESCRIPTION\" (STEEL NAILS, PAPER COL LATED NAIL, PLASTIC COLLATED NAIL) - \"HTSCD_D ESCRIPTION\" (NAILS, TACKS, DRAWING PINS, STAP LES (OTHER THAN THOSE OF HEADING 8305) AND SI MILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, S CREW HOOKS, RIVETS, COTTERS, COTTER PINS, WAS TCLU3187064 001 HERS (INCLUDING SPRING WASHERS) AND SIMILAR A RTICLES, OF COPPER: SCREWS, BOLTS AND NUTS:) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "ONEYBKKGW2995600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grandlink-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WORLDLOG LLC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -30: description contains routine part word 'screw'",
+      "GP -30: description contains routine part word 'bolt'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "GRANDLINK LOGISTICS CO LTD",
+     "consignee": "WORLDLOG LLC DBA WCM WORLDWIDE",
+     "description": "\"SHIPPER_DESCRIPTION\" (STEEL NAILS, PLASTIC C OLLATED NAIL) - \"HTSCD_DESCRIPTION\" (NAILS, T ACKS, DRAWING PINS, CORRUGATED NAILS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMIL AR ARTICLES, OF IRON OR STEEL, WHETHER OR NOT WITH HEADS OF OTHER MATERIAL, BUT EXCLUDING SUCH ARTICLES WITH HEADS OF COPPER:) BMOU1516040 001 PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "ONEYBKKGW3757300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grandlink-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 10,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WORLDLOG LLC DBA WCM WORLDWIDE)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -20: description contains routine part word 'steel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "GRANDLINK LOGISTICS CO LTD",
+     "consignee": "WORLDLOG LLC DBA WCM WORLDWIDE",
+     "description": "\"SHIPPER_DESCRIPTION\" (STEEL NAILS, PLASTIC C OLLATED NAIL) - \"HTSCD_DESCRIPTION\" (NAILS, T ACKS, DRAWING PINS, CORRUGATED NAILS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMIL AR ARTICLES, OF IRON OR STEEL, WHETHER OR NOT WITH HEADS OF OTHER MATERIAL, BUT EXCLUDING SUCH ARTICLES WITH HEADS OF COPPER:) CXDU1523049 001 PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Houston, Texas",
+     "hs_code": "",
+     "bol": "ONEYBKKGU2423400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grandlink-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 10,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WORLDLOG LLC DBA WCM WORLDWIDE)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -20: description contains routine part word 'steel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "GRANDLINK LOGISTICS CO LTD",
+     "consignee": "PEGASUS INTERNATIONAL INC",
+     "description": "SMART OVEN PO XXXXXXXXXXX , 00107292026 REF NO.B158-2 XXXXXXXXXXXXX , 1025013 MR TOLQFP3 SCAC SMMB HB/L NO. SMBKS2611057 FANU5029868 001 ACTUAL SHIPPER XXXXXXXXXXXXXXXXXXXXXXXXXXXX X TEL XXXXXXXXXX FAX XXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Sri Racha, Thailand",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "HLCUBKK2610AYRE3",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grandlink-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PEGASUS INTERNATIONAL INC)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "GRANDLINK LOGISTICS CO LTD",
+     "consignee": "WORLDLOG LLC DBA WCM WORLDWIDE",
+     "description": "\"SHIPPER_DESCRIPTION\" (ELECTRO GALVANIZE COIL NAIL) - \"HTSCD_DESCRIPTION\" (NAILS, TACKS, D RAWING PINS, CORRUGATED NAILS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTI CLES, OF IRON OR STEEL, WHETHER OR NOT WITH H EADS OF OTHER MATERIAL, BUT EXCLUDING SUCH AR TICLES WITH HEADS OF COPPER:) CAAU2595885 001 PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Sri Racha, Thailand",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "ONEYBKKGY4450300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/grandlink-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 10,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (WORLDLOG LLC DBA WCM WORLDWIDE)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -20: description contains routine part word 'steel'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "FREIGHT CONNECTION PHILS INC",
+  "role": "forwarder",
+  "country": "Philippines (Manila / Cebu)",
+  "products": "Furniture from Cebu to ASF Global LLC (2020) per Panjiva",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "freight-connection-phils-inc",
+  "url": "https://importkey.com/i/freight-connection-phils-inc",
+  "chart": {
+   "Nov 2025": "3",
+   "Dec 2025": "7",
+   "Jan 2026": "2",
+   "Feb 2026": "16",
+   "Mar 2026": "4",
+   "Jun 2026": "3",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "2"
+  },
+  "season_2026": 4,
+  "season_2025": 12,
+  "months_2026": {
+   "Jan 2026": "2",
+   "Feb 2026": "16",
+   "Mar 2026": "4",
+   "Jun 2026": "3",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-30",
+     "shipper": "FREIGHT CONNECTION PHILS INC",
+     "consignee": "US PACIFIC TRANSPORT INC",
+     "description": "100 CARTONS / 1,475.000 KGS / 11.516 CBM 100 PIECES HANDCRAFTED TERRACOTTA VASES FOB XXXXX 0.5000/FREE 24 CARTONS / 383.400 KGS / 3.495 CBM 270 PIECES OF PHILIPPINE HANDICRAFTS (PH OTO FRAMES AND TRAYS) PO NO.= 104894 HS CODE= 4823.90.8600 50 CARTONS / 380.000 KGS / 6.4 35 CBM PHILIPPINE HANDICRAFTS P100592 (PFI # TIIU6408360 001 S00609) HS CODE= 3926.40.00 00 91 CARTONS / 401.750 KGS / 4.906 CBM ASSORTED PORCELAIN GI FTWARES PO NO.= 104895 HS CODE= 6913.10.90 6 4 CARTONS / 324.000 KGS / 6.580 CBM 777 PIECE S ASSORTED HOME FURNISHING PO NOS.= 104507 / 104646 / 104845 / 104960 HS CODE= 4602.19.800 0, 4602.19.1600",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE= 4823.90,HS CODE= 3926.40,HS CODE= 6913.10,HS CODE= 4602.19",
+     "bol": "WHLC043GX01813",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/freight-connection-phils-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (US PACIFIC TRANSPORT INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-08",
+     "shipper": "FREIGHT CONNECTION PHILS INC",
+     "consignee": "US PACIFIC TRANSPORT INC",
+     "description": "HANDCRAFTED ASSORTED CHRISTMAS HOME DECORATIO N ARTICLES UNDER PURCHASE ORDER NOS. 104521 A ND 104565 FOB XXXXXX TOTAL UNITS= 1,824 PIECE S TOTAL PACKAGES= 240 CARTONS HS CODE= 9505.1 0.1000",
+     "origin_port": "Shekou, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE= 9505.1",
+     "bol": "WHLC043GX01700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/freight-connection-phils-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (US PACIFIC TRANSPORT INC)",
+      "AM +3: origin port shekou",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-08",
+     "shipper": "FREIGHT CONNECTION PHILS INC",
+     "consignee": "ARGOS GROUP INC",
+     "description": "SUNGLASSES HS CODE: 90041000 000",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE: 90041000",
+     "bol": "EGLV010600742600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/freight-connection-phils-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ARGOS GROUP INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-13",
+     "shipper": "FREIGHT CONNECTION PHILS INC",
+     "consignee": "US PACIFIC TRANSPORT INC",
+     "description": "100 CARTONS / 1,475.00 KGS / 15.399 CBM 100 P IECES OF DECORATIVE TERRACOTTA VASES PER PO N O.= 104323 MATERIAL= RED CLAY MERCHANDISE ORI GIN= XXXXXXXXXXX HS CODE= 6913905000 18 CART ONS / 196.80 KGS / 1.738 CBM 144 PIECES OF P HILIPPINE HANDICRAFTS (BOXES AND TRAYS) PO NO .= 104644 HS CODE= 4602.19.8000 100 CARTONS WHSU2771003 001 / 443.75 KGS / 5.913 CBM ASSORTED PORCELAIN G IFTWARES PO NOS.= 104443 AND 104645 HS CODE= 6913.10.90 5 CARTONS / 28.00 KGS / 1.000 CBM ASSORTED CHRISTMAS DECORATION HS CODE= 95059 000",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE= 6913905000,HS CODE= 4602.19,HSU2771003,HS CODE= 6913.10,HS CODE= 95059",
+     "bol": "WHLC043GX01286",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/freight-connection-phils-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (US PACIFIC TRANSPORT INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-10",
+     "shipper": "FREIGHT CONNECTION PHILS INC",
+     "consignee": "BRIGHTEN FREIGHT INC",
+     "description": "POWER ADAPTER HS CODE: 8504.40.9510",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "Long Beach, California",
+     "hs_code": "HS CODE: 8504.40",
+     "bol": "COSU6500923290",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/freight-connection-phils-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BRIGHTEN FREIGHT INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "NEW CHAIN LOGISTICS CO LTD",
+  "role": "forwarder",
+  "country": "China (Shenzhen / Yantian)",
+  "products": "Large NVOCC; named as ASF Global supplier in Panjiva search snippet only",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "new-chain-logistics-co-ltd",
+  "url": "https://importkey.com/i/new-chain-logistics-co-ltd",
+  "chart": {
+   "Dec 2025": "1047",
+   "Jan 2026": "1380",
+   "Feb 2026": "1305",
+   "Mar 2026": "1377",
+   "Apr 2026": "1298",
+   "May 2026": "1495",
+   "Jun 2026": "1762",
+   "Jul 2026": "1657",
+   "Aug 2026": "1517",
+   "Sep 2026": "1374",
+   "Oct 2026": "1488",
+   "Nov 2026": "1199",
+   "Dec 2026": "218"
+  },
+  "season_2026": 5796,
+  "season_2025": 2427,
+  "months_2026": {
+   "Jan 2026": "1380",
+   "Feb 2026": "1305",
+   "Mar 2026": "1377",
+   "Apr 2026": "1298",
+   "May 2026": "1495",
+   "Jun 2026": "1762",
+   "Jul 2026": "1657",
+   "Aug 2026": "1517",
+   "Sep 2026": "1374",
+   "Oct 2026": "1488",
+   "Nov 2026": "1199",
+   "Dec 2026": "218"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NEW CHAIN LOGISTICS CO LTD",
+     "consignee": "ATA LOGISTICS INC",
+     "description": "FOOT MASSAGER POXXXXXXXXXX",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ZIMUSHH32406868",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/new-chain-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ATA LOGISTICS INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NEW CHAIN LOGISTICS CO LTD",
+     "consignee": "ATA LOGISTICS NEWYORK INC",
+     "description": "BACKPACK BACKPACK NAC XXXXXXXXXXXXXXXXXXXXXXXXXX (CAMPING EQUIPMENT) THIS SHIPMENT CONTAINS NO WOOD PACKING MATERIALS",
+     "origin_port": "Yantian, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "EGLV146601261939",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/new-chain-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ATA LOGISTICS NEWYORK INC)",
+      "AM +4: origin port yantian",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NEW CHAIN LOGISTICS CO LTD",
+     "consignee": "ATA LOGISTICS INC",
+     "description": "\"SHIPPER_DESCRIPTION\" (FABRIC SOFA FABRIC OTT OMAN PAPER BAGS AND PLASTIC BAGS SIDE TABLE) - \"HTSCD_DESCRIPTION\" (SEATS (OTHER THAN THOS E OF HEADING 9402), WHETHER OR NOT CONVERTIBL E INTO BEDS, AND PARTS THEREOF: UPHOLSTERED:) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO TRDU6878981 001 UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Honolulu, Hawaii",
+     "hs_code": "",
+     "bol": "ONEYSZPGAF531500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/new-chain-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ATA LOGISTICS INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NEW CHAIN LOGISTICS CO LTD",
+     "consignee": "ATA LOGISTICS NEWYORK INC",
+     "description": "BAKING OVEN BAKING OVEN THIS SHIPMENT CONTAIN NO SOLID WOOD PACKAGING MATERIALS",
+     "origin_port": "Yantian, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "EGLV146601261670",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/new-chain-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ATA LOGISTICS NEWYORK INC)",
+      "AM +4: origin port yantian",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "NEW CHAIN LOGISTICS CO LTD",
+     "consignee": "ATA LOGISTICS INC",
+     "description": "\"SHIPPER_DESCRIPTION\" (RAILING WZ GLASS) - \"H SCD_DESCRIPTION\" (BUILDING MATERIAL STRUCTURE S, OF ALUMINUM) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH NYKU4994333 001 E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Honolulu, Hawaii",
+     "hs_code": "",
+     "bol": "ONEYSZPGAK628800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/new-chain-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 10,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ATA LOGISTICS INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -20: description contains routine part word 'aluminum'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "JOO SUNG SEA AIR CO LTD",
+  "role": "forwarder",
+  "country": "South Korea (Busan / Seoul)",
+  "products": "Korean NVOCC; named as ASF Global supplier in Panjiva search snippet only",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "joo-sung-sea-air-co-ltd",
+  "url": "https://importkey.com/i/joo-sung-sea-air-co-ltd",
+  "chart": {
+   "Dec 2025": "422",
+   "Jan 2026": "525",
+   "Feb 2026": "355",
+   "Mar 2026": "413",
+   "Apr 2026": "586",
+   "May 2026": "440",
+   "Jun 2026": "416",
+   "Jul 2026": "638",
+   "Aug 2026": "714",
+   "Sep 2026": "657",
+   "Oct 2026": "760",
+   "Nov 2026": "511",
+   "Dec 2026": "69"
+  },
+  "season_2026": 2711,
+  "season_2025": 947,
+  "months_2026": {
+   "Jan 2026": "525",
+   "Feb 2026": "355",
+   "Mar 2026": "413",
+   "Apr 2026": "586",
+   "May 2026": "440",
+   "Jun 2026": "416",
+   "Jul 2026": "638",
+   "Aug 2026": "714",
+   "Sep 2026": "657",
+   "Oct 2026": "760",
+   "Nov 2026": "511",
+   "Dec 2026": "69"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "JOO SUNG SEA AIR CO LTD",
+     "consignee": "PACIFIC ROAD LOGISTICS INC",
+     "description": "OF OTHER ESTERS OF METHACRYLIC ACID 4,0000KG MIRAMER M141 800KG MIRAMER M1142 2,400KG MIRA MER M144 7,200KG MIRAMER M241 800KG MIRAMER P S4800 ORDER NO.:MSC2604600 HS CODE: 2916.14 F REIGHT PREPAID",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "HS CODE: 2916.14",
+     "bol": "MEDUAJD80840",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/joo-sung-sea-air-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PACIFIC ROAD LOGISTICS INC)",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "JOO SUNG SEA AIR CO LTD",
+     "consignee": "PACIFIC ROAD LOGISTICS INC",
+     "description": "RESIN OF COATINGS AND INK 16,000KG MIRAMER PE2530HEM ORDER NO.: MSC2604431 HS CODE: 3824.99",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE: 3824.99",
+     "bol": "OOLU2341439350",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/joo-sung-sea-air-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PACIFIC ROAD LOGISTICS INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "JOO SUNG SEA AIR CO LTD",
+     "consignee": "PACIFIC ROAD LOGISTICS INC",
+     "description": "POLYOXYPROPYLENE (POLYPROPYLENE GLYCOL) 15,200KG PPG1000 ORDER NO.: MSC2604565 HS CODE: 3907.29",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE: 3907.29",
+     "bol": "OOLU2342015730",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/joo-sung-sea-air-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PACIFIC ROAD LOGISTICS INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "JOO SUNG SEA AIR CO LTD",
+     "consignee": "NEWTRANS WORLDWIDE INC",
+     "description": "\"SHIPPER_DESCRIPTION\" (3PKG OF VACUUM TUMBLER 1200L LIFT (MOBILE) FOR VACUUM TUMBLERS WAGO N200L) - \"HSCD_DESCRIPTION\" (MEAT PROCESSING MACHINERY) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT CAIU9205169 001 ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Honolulu, Hawaii",
+     "hs_code": "",
+     "bol": "ONEYSELGN7120400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/joo-sung-sea-air-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (NEWTRANS WORLDWIDE INC)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "JOO SUNG SEA AIR CO LTD",
+     "consignee": "OCEAN BLUE EXPRESS INC",
+     "description": "OF ACRYLONITRILE BUTADIENE STYRENE COPOLYMERS HS CODE : 390330 FREIGHT PREPAID",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "HS CODE : 390330",
+     "bol": "MEDUAJD94932",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/joo-sung-sea-air-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (OCEAN BLUE EXPRESS INC)",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "BELL LINK INTERNATIONAL INC",
+  "role": "forwarder",
+  "country": "China (Ningbo) / Taiwan, not confirmed",
+  "products": "Hardware kits and tools; top-3 supplier on Panjiva SCAC ASFN profile",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "bell-link-international-inc",
+  "url": "https://importkey.com/i/bell-link-international-inc",
+  "chart": {
+   "Dec 2025": "30",
+   "Jan 2026": "46",
+   "Feb 2026": "34",
+   "Mar 2026": "30",
+   "Apr 2026": "24",
+   "May 2026": "55",
+   "Jun 2026": "42",
+   "Jul 2026": "59",
+   "Aug 2026": "58",
+   "Sep 2026": "61",
+   "Oct 2026": "48",
+   "Nov 2026": "64",
+   "Dec 2026": "2"
+  },
+  "season_2026": 233,
+  "season_2025": 76,
+  "months_2026": {
+   "Jan 2026": "46",
+   "Feb 2026": "34",
+   "Mar 2026": "30",
+   "Apr 2026": "24",
+   "May 2026": "55",
+   "Jun 2026": "42",
+   "Jul 2026": "59",
+   "Aug 2026": "58",
+   "Sep 2026": "61",
+   "Oct 2026": "48",
+   "Nov 2026": "64",
+   "Dec 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "BELL LINK INTERNATIONAL INC",
+     "consignee": "ORGILL INC",
+     "description": "XXXXX ( XXXXXXXXXXXX) . .",
+     "origin_port": "Yantian, China",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "",
+     "bol": "ONEYHANGE4462400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bell-link-international-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ORGILL INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "BELL LINK INTERNATIONAL INC",
+     "consignee": "ORGILL INC",
+     "description": "BUNGEE CORD, LIGHT FIXTURES, SHOWER CURTAIN ROD",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYCANG91499502",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bell-link-international-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ORGILL INC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-29",
+     "shipper": "BELL LINK INTERNATIONAL INC",
+     "consignee": "ORGILL INC",
+     "description": "HAND TOOLS AS PER PO XXXXXXXX . .",
+     "origin_port": "Kwangyang, South Korea",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYSELGH8099900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bell-link-international-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ORGILL INC)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-28",
+     "shipper": "BELL LINK INTERNATIONAL INC",
+     "consignee": "ORGILL INC",
+     "description": "HARDWARE KITS HAND TOOLS(SCREWDRIVER SET,HAMM ER,KNIFE) DOLLY PICK UP TOOLS GREEN HOUSE SAF ETY GLASSES RUBBER WIRE FLASHLIGHT WIRE BRUSH ES",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUAHH46084",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bell-link-international-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 12,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ORGILL INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'rubber'",
+      "GP -30: description contains routine part word 'screw'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-28",
+     "shipper": "BELL LINK INTERNATIONAL INC",
+     "consignee": "ORGILL INC",
+     "description": "HAND TOOLS(POOPER SCOOPER,DISPLAY CARTON,OIL STONE,PLIERS,HEX KEY SET,SCREWDRIVER,CLAMP,KN IFE,LEVEL) DUST MASK",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUAHH25716",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/bell-link-international-inc",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ORGILL INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -30: description contains routine part word 'screw'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "UNITED AIR & SEA FREIGHT SVS",
+  "role": "forwarder",
+  "country": "United Kingdom, not confirmed",
+  "products": "Weak link: 1 association with ASF Global Logistics",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "united-air-sea-freight-svs",
+  "url": "https://importkey.com/i/united-air-sea-freight-svs",
+  "chart": {
+   "Nov 2025": "1",
+   "Dec 2025": "1",
+   "Mar 2026": "2",
+   "May 2026": "5",
+   "Jun 2026": "3",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "3"
+  },
+  "season_2026": 5,
+  "season_2025": 2,
+  "months_2026": {
+   "Mar 2026": "2",
+   "May 2026": "5",
+   "Jun 2026": "3",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "3"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-09",
+     "shipper": "UNITED AIR SEA FREIGHT SVS",
+     "consignee": "CARGO SERVICES INC",
+     "description": "FREIGHT PREPAID COW START COMPLETE BOLUS HS CODE: 2309909639",
+     "origin_port": "Cobh, Ireland",
+     "us_port": "New York, New York",
+     "hs_code": "HS CODE: 2309909639",
+     "bol": "CMDUDUI0290175",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/united-air-sea-freight-svs",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (CARGO SERVICES INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-09",
+     "shipper": "UNITED AIR SEA FREIGHT SVS",
+     "consignee": "CARGO SERVICES INC",
+     "description": "FREIGHT PREPAID COW START COMPLETE BOLUS HS CODE: 2309909639",
+     "origin_port": "Cobh, Ireland",
+     "us_port": "New York, New York",
+     "hs_code": "HS CODE: 2309909639",
+     "bol": "CMDUDUI0290175",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/united-air-sea-freight-svs",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (CARGO SERVICES INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-08",
+     "shipper": "UNITED AIR SEA FREIGHT SVS",
+     "consignee": "AVERITT EXPRESS INC",
+     "description": "KOOLDUCT PANEL",
+     "origin_port": "Le Havre, France",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "MEDUDB726161",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/united-air-sea-freight-svs",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (AVERITT EXPRESS INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-29",
+     "shipper": "UNITED AIR SEA FREIGHT SVS",
+     "consignee": "SCARBROUGH INTERNATIONAL",
+     "description": "BROGANS IRISH CREAM LIQUEUR",
+     "origin_port": "Rotterdam, Netherlands",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "",
+     "bol": "HLCUDUB260806393",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/united-air-sea-freight-svs",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (SCARBROUGH INTERNATIONAL)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-14",
+     "shipper": "UNITED AIR SEA FREIGHT SVS",
+     "consignee": "AVERITT EXPRESS INC",
+     "description": "XXX KOOLDUCT PANELS",
+     "origin_port": "Antwerp, Belgium",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "MEDUDB697388",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/united-air-sea-freight-svs",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (AVERITT EXPRESS INC)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "ROBOTZONE LLC",
+  "role": "us_importer",
+  "country": "USA, Winfield KS",
+  "products": "parent of goBILDA and ServoCity, robot parts",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "robotzone-llc",
+  "url": "https://importkey.com/i/robotzone-llc",
+  "chart": {
+   "Feb 2016": "4",
+   "Mar 2016": "2",
+   "May 2016": "3",
+   "Jun 2016": "1",
+   "Jul 2016": "1",
+   "Aug 2016": "5",
+   "Sep 2016": "4",
+   "Dec 2016": "2",
+   "Jan 2017": "1",
+   "Feb 2017": "1",
+   "Mar 2017": "2",
+   "Apr 2017": "1",
+   "May 2017": "3",
+   "Jun 2017": "3",
+   "Jul 2017": "3",
+   "Aug 2017": "2",
+   "Sep 2017": "3",
+   "Oct 2017": "2",
+   "Dec 2017": "3",
+   "Jan 2018": "3",
+   "Feb 2018": "3",
+   "Mar 2018": "3",
+   "Apr 2018": "1",
+   "May 2018": "2",
+   "Jun 2018": "7",
+   "Jul 2018": "4",
+   "Aug 2018": "4",
+   "Sep 2018": "3",
+   "Oct 2018": "3",
+   "Nov 2018": "3",
+   "Dec 2018": "5",
+   "Jan 2019": "6",
+   "Feb 2019": "1",
+   "Apr 2019": "5",
+   "May 2019": "6",
+   "Jun 2019": "1",
+   "Jul 2019": "3",
+   "Aug 2019": "2",
+   "Sep 2019": "5",
+   "Oct 2019": "2",
+   "Nov 2019": "3",
+   "Dec 2019": "1",
+   "Jan 2020": "3",
+   "Feb 2020": "6",
+   "Apr 2020": "2",
+   "May 2020": "4",
+   "Jun 2020": "6",
+   "Jul 2020": "2",
+   "Aug 2020": "18",
+   "Sep 2020": "2",
+   "Oct 2020": "2",
+   "Nov 2020": "4",
+   "Dec 2020": "8",
+   "Jan 2021": "6",
+   "Feb 2021": "5",
+   "Mar 2021": "5",
+   "Apr 2021": "7",
+   "May 2021": "8",
+   "Jun 2021": "16",
+   "Jul 2021": "3",
+   "Aug 2021": "6",
+   "Sep 2021": "30",
+   "Oct 2021": "8",
+   "Nov 2021": "1",
+   "Dec 2021": "6",
+   "Jan 2022": "9",
+   "Mar 2022": "9",
+   "Apr 2022": "10",
+   "May 2022": "8",
+   "Jun 2022": "10",
+   "Jul 2022": "8",
+   "Aug 2022": "9",
+   "Sep 2022": "8",
+   "Oct 2022": "3",
+   "Nov 2022": "6",
+   "Dec 2022": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2022-12-07",
+     "shipper": "HUAYI INTERNATIONAL INDUSTRY GROUP",
+     "consignee": "ROBOTZONE LLC",
+     "description": "STEEL BRACKET",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ZIMUSHH30958026",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/robotzone-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ROBOTZONE LLC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'steel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-11-29",
+     "shipper": "HUAYI INTERNATIONAL INDUSTRY GROUP",
+     "consignee": "ROBOTZONE LLC",
+     "description": "ALUMINUM PLATE BEARING",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ZIMUSHH30951952",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/robotzone-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ROBOTZONE LLC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -35: description contains routine part word 'bearing'",
+      "GP -20: description contains routine part word 'aluminum'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-11-12",
+     "shipper": "HANGZHOU HANAO PRECISION",
+     "consignee": "ROBOTZONE LLC",
+     "description": "SERIES GRID CHAIN RUBBER TREAD SERIES GRID CHAIN RUBBER TREAD SILICONE MOLD CHARGE",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYSH2ACBX39800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/robotzone-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ROBOTZONE LLC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'",
+      "GP -20: description contains routine part word 'chain'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-11-10",
+     "shipper": "HUAYI PRECISION MACHINERY SHENZHEN",
+     "consignee": "ROBOTZONE LLC",
+     "description": "ALUMINUM BRACKET",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "EGLV149206907419",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/robotzone-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ROBOTZONE LLC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'aluminum'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-11-05",
+     "shipper": "SEVEN SHIELD LTD",
+     "consignee": "ROBOTZONE LLC",
+     "description": "ALUMINUM EXTRUSION PRODUCTS",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003202739487",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/robotzone-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ROBOTZONE LLC)",
+      "AM +15: supplier is a known AndyMark supplier (seven shield)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'aluminum'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "ROBOTSHOP INC",
+  "role": "us_importer",
+  "country": "Canada, Mirabel QC",
+  "products": "robot parts distributor, US and Canada",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "robotshop-inc",
+  "url": "https://importkey.com/i/robotshop-inc",
+  "chart": {
+   "Aug 2026": "1"
+  },
+  "season_2026": 1,
+  "season_2025": 0,
+  "months_2026": {
+   "Aug 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-08-10",
+     "shipper": "NINGBO EZLINK IMP EXP CO LTD",
+     "consignee": "ROBOTSHOP INC",
+     "description": "RUBBER TRACK",
+     "origin_port": "Tianjin, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6506543490",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/robotshop-inc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ROBOTSHOP INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SPARKFUN ELECTRONICS",
+  "role": "us_importer",
+  "country": "USA, Niwot CO",
+  "products": "electronics and robot parts",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "sparkfun-electronics",
+  "url": "https://importkey.com/i/sparkfun-electronics",
+  "chart": {
+   "Jan 2016": "1",
+   "Feb 2016": "2",
+   "May 2016": "2",
+   "Aug 2016": "1",
+   "Jan 2017": "1",
+   "May 2017": "1",
+   "Jan 2018": "1",
+   "Feb 2018": "2",
+   "Jul 2018": "1",
+   "Oct 2018": "1",
+   "Nov 2018": "1",
+   "May 2019": "3",
+   "Jan 2020": "1",
+   "Aug 2020": "1",
+   "Dec 2020": "1",
+   "Apr 2021": "1",
+   "Jun 2021": "1",
+   "Nov 2021": "2",
+   "Apr 2022": "1",
+   "May 2022": "4"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2022-05-10",
+     "shipper": "SHENZHEN ATTEN TECHNOLOGY CO LTD",
+     "consignee": "SPARKFUN ELECTRONICS",
+     "description": "HOT AIR REWORK STATION",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYSZPC92809600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sparkfun-electronics",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SPARKFUN ELECTRONICS)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-04-29",
+     "shipper": "TAIZHOU GAOGONG ELECTRICAL APPLIANC",
+     "consignee": "SPARKFUN ELECTRONICS",
+     "description": "CENTRIFUGAL FAN",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "HDMUNBOZ08079700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sparkfun-electronics",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SPARKFUN ELECTRONICS)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-11-23",
+     "shipper": "NINGBO WECAN IMPORTEXPORT CO LTD",
+     "consignee": "SPARKFUN ELECTRONICS",
+     "description": "AIR COMPRESSOR",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYNB1BFC221400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sparkfun-electronics",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SPARKFUN ELECTRONICS)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-06-08",
+     "shipper": "TAIZHOU GAOGONG ELECTRICAL APPLIANC",
+     "consignee": "SPARKFUN ELECTRONICS",
+     "description": "CENTRIFUGAL FAN",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MEDUNZ607510",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sparkfun-electronics",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SPARKFUN ELECTRONICS)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-04-23",
+     "shipper": "ELEKTOR INTERNATIONAL MEDIA BV",
+     "consignee": "SPARKFUN ELECTRONICS",
+     "description": "ELEKTOR MAGAZINES",
+     "origin_port": "Rotterdam, Netherlands",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "EGLV520100056071",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sparkfun-electronics",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (SPARKFUN ELECTRONICS)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "ADAFRUIT INDUSTRIES LLC",
+  "role": "us_importer",
+  "country": "USA, New York NY",
+  "products": "electronics and maker parts",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "adafruit-industries-llc",
+  "url": "https://importkey.com/i/adafruit-industries-llc",
+  "chart": {
+   "Jan 2016": "1",
+   "Jul 2016": "1",
+   "Sep 2016": "2",
+   "Oct 2016": "1",
+   "Dec 2016": "1",
+   "Jan 2017": "1",
+   "Jul 2017": "1",
+   "Sep 2017": "2",
+   "Oct 2017": "2",
+   "Jan 2018": "1",
+   "Mar 2018": "1",
+   "Apr 2018": "2",
+   "Jun 2018": "1",
+   "Sep 2018": "1",
+   "Nov 2018": "1",
+   "May 2019": "2",
+   "Oct 2019": "1",
+   "Feb 2020": "1",
+   "Jul 2020": "1",
+   "Aug 2020": "1",
+   "Jan 2021": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2021-01-14",
+     "shipper": "SHENZHEN PKCELL BATTERY CO LTD",
+     "consignee": "ADAFRUIT INDUSTRIES LLC",
+     "description": "1PCS ON 1 PLT = 65 CTNS LITHIUM ION BATTERY THIS SHIPMENT CONTAINS NO WOODEN PACKING MATE RIAL.",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYSZPAP2398500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/adafruit-industries-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADAFRUIT INDUSTRIES LLC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -30: description contains routine part word 'battery'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-08-21",
+     "shipper": "SHENZHEN PKCELL BATTERY CO LTD",
+     "consignee": "ADAFRUIT INDUSTRIES LLC",
+     "description": "2 PCS ON 2 PLTS = 113 CTNS LITHIUM ION BATTER Y THIS SHIPMENT CONTAINS NO WOODEN PACKING M ATERIAL.",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYHKGAC2160601",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/adafruit-industries-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADAFRUIT INDUSTRIES LLC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-07-09",
+     "shipper": "SHENZHEN PKCELL BATTERY CO LTD",
+     "consignee": "ADAFRUIT INDUSTRIES LLC",
+     "description": "BATTERY \"THIS SHIPMENT CONTAINS NO SOLID WOO D PACKING MATERIAL.\" CFS/CFS",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYHKGA87576600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/adafruit-industries-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADAFRUIT INDUSTRIES LLC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -30: description contains routine part word 'battery'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-02-28",
+     "shipper": "SHENZHEN PKCELL BATTERY CO LTD",
+     "consignee": "ADAFRUIT INDUSTRIES LLC",
+     "description": "2 PCS ON 2 PLTS = 75 CTNS LITHIUM ION BATTERY THIS SHIPMENT CONTAINS NO WOODEN PACKING MATE RIAL.",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYHKGA10461600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/adafruit-industries-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADAFRUIT INDUSTRIES LLC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -30: description contains routine part word 'battery'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2019-10-15",
+     "shipper": "SHENZHEN PKCELL BATTERY CO LTD",
+     "consignee": "ADAFRUIT INDUSTRIES LLC",
+     "description": "2PCS ON 2PLTS = 112CTNS LITHIUM ION BATTERY THIS SHIPMENT CONTAINS NO WOODEN PACKING MATE RIAL.",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYHKGVG7725400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/adafruit-industries-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ADAFRUIT INDUSTRIES LLC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -30: description contains routine part word 'battery'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "POLOLU CORPORATION",
+  "role": "us_importer",
+  "country": "USA, Las Vegas NV",
+  "products": "robot parts and motors",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "pololu-corporation",
+  "url": "https://importkey.com/i/pololu-corporation",
+  "chart": {
+   "Feb 2016": "1",
+   "May 2016": "2",
+   "Aug 2016": "2",
+   "Dec 2016": "1",
+   "Jan 2017": "1",
+   "May 2017": "1",
+   "Jul 2017": "3",
+   "Dec 2017": "2",
+   "Jan 2018": "3",
+   "Feb 2018": "1",
+   "Mar 2018": "1",
+   "May 2018": "1",
+   "Jul 2018": "1",
+   "Aug 2018": "1",
+   "Oct 2018": "2",
+   "Nov 2018": "1",
+   "Jan 2019": "1",
+   "Feb 2019": "2",
+   "May 2019": "1",
+   "Oct 2019": "1",
+   "Jan 2020": "1",
+   "Jun 2020": "1",
+   "Sep 2020": "1",
+   "Oct 2020": "2",
+   "Feb 2021": "1",
+   "Jun 2021": "1",
+   "Aug 2021": "1",
+   "Mar 2022": "1",
+   "Dec 2022": "3",
+   "Jun 2023": "2",
+   "Jan 2024": "1",
+   "Sep 2024": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-09-17",
+     "shipper": "SHENZHEN YAYA EDUCATION AND TECHNOL",
+     "consignee": "POLOLU CORPORATION",
+     "description": "TOYS ACCESSORIES (435 CTNS=16PALLETS+8WOODEN CASES) HS CODE: 950300",
+     "origin_port": "Shekou, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 950300",
+     "bol": "WHLC025E715912",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pololu-corporation",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (POLOLU CORPORATION)",
+      "AM +3: origin port shekou",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-01-31",
+     "shipper": "SHENZHEN YAYA EDUCATION AND TECHNOL",
+     "consignee": "POLOLU CORPORATION",
+     "description": "TOYS ACCESSORIES (346 CTNS=9 PALLETS)",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUEH201679",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pololu-corporation",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (POLOLU CORPORATION)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-06-16",
+     "shipper": "SHENZHEN YA YA EDUCATION AND",
+     "consignee": "POLOLU CORPORATION",
+     "description": "DC MOTORS",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6357139529",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pololu-corporation",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (POLOLU CORPORATION)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -35: description contains routine part word 'motor'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-12-29",
+     "shipper": "SHENZHEN YAYA EDUCATION AND",
+     "consignee": "POLOLU CORPORATION",
+     "description": "PLASTIC BOXES",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV149208031821",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pololu-corporation",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (POLOLU CORPORATION)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-03-22",
+     "shipper": "SHENZHEN YAYA EDUCATION AND TECHNOL",
+     "consignee": "POLOLU CORPORATION",
+     "description": "TOYS ACCESSORIES (207 CTNS=6 PALLETS)",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYHKGBV2033705",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/pololu-corporation",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (POLOLU CORPORATION)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "BANEBOTS LLC",
+  "role": "us_importer",
+  "country": "USA, Loveland CO",
+  "products": "FRC motors and wheels",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "banebots-llc",
+  "url": "https://importkey.com/i/banebots-llc",
+  "chart": {
+   "Aug 2016": "1",
+   "Mar 2018": "1",
+   "Aug 2018": "1",
+   "Oct 2018": "1",
+   "Jul 2019": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2019-07-12",
+     "shipper": "SHANGHAI BOMAR INDUSTRIAL CO LTD",
+     "consignee": "BANEBOTS LLC",
+     "description": "BROACHING MACHINE LC520C",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYSH9EM3650700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/banebots-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BANEBOTS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-10-31",
+     "shipper": "JIAXING TIANHE PHARMACEUTICAL",
+     "consignee": "BANEBOTS LLC",
+     "description": "PLASTIC WHEEL",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "HLCUSHA1806CENN2",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/banebots-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BANEBOTS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-08-09",
+     "shipper": "JIAXING TIANHE PHARMACEUTICAL",
+     "consignee": "BANEBOTS LLC",
+     "description": "PLASTIC WHEEL",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "ONEYSH8EM9709300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/banebots-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BANEBOTS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2018-03-27",
+     "shipper": "WINTECH PRECISION INDUSTRIAL LTD",
+     "consignee": "BANEBOTS LLC",
+     "description": "DC MOTORS HS CODE:8501109990",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE:8501109990",
+     "bol": "NYKSSZPU11373500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/banebots-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BANEBOTS LLC)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -35: description contains routine part word 'motor'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2016-08-17",
+     "shipper": "JIAXING TIANHE PHARMACEUTICAL",
+     "consignee": "BANEBOTS LLC",
+     "description": "29PLASTIC WHEEL , 39PLASTIC WHEEL, 49 PLASTIC WHEEL",
+     "origin_port": "Shanghai, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "NYKSSH6AT1418300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/banebots-llc",
+     "page_role": "us_importer",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (BANEBOTS LLC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
  }
 ]
