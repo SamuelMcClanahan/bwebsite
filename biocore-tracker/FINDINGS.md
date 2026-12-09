@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 28 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.28). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 29 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.29). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1500,7 +1500,7 @@ A fourth point is my mistake: the merge of round 27 did not put approximately 10
 | China, foam sellers on the list pages (rows of paying members) | approximately 60% | - |
 | China, rows of free members on the list pages | approximately 20% (142 of 705) | approximately 40% |
 | China, promotional foam ball trade | 20 to 50% (the lane's count could not be made again by the skeptic) | - |
-| China, all together, by count | approximately 50% (range 40 to 65%) | approximately 60% (range 48 to 80%) |
+| China, all together, by count | approximately 50% (range 40 to 65%) | approximately 60% (range 48 to 80%) (**corrected in round 29: approximately 50% after round 28 and 75% after round 29; see section 0.29**) |
 | India: Jalandhar sellers of rugby and oval balls | 68 to 70% | approximately 95% of the sellers met |
 | India: Meerut ball sellers (field: 250 to 350 sellers, with small traders) | 46% | 45 to 60% |
 | Pakistan: Sialkot ball makers | approximately 35% (11 of 34; the sample prefers companies with a web site) | 30 to 50%; the size of the field is not known |
@@ -1513,7 +1513,7 @@ A fourth point is my mistake: the merge of round 27 did not put approximately 10
 | The site LIKELY stops each list at page 67 | football, sponge-ball, soft-ball-toy can be longer than a script can read |
 | Stopped by the rule "5 pages with no new name" (the rule used the program that skipped rows, thus the stop is not proved) | basketball (64), playground-ball (25), laminated-ball (25), mini-ball (25), promotional-ball (25), stress-ball (32), foam-ball (60), polyurethane-foam-products (67), blow-molded-products (25), american-football-ball (7), rugby (5), pvc-football (5), rubber-football (21), foam-rugby (5), anti-stress-ball (5), squeeze-ball (13) |
 
-Round 29 reads the second group again with a correct program.
+Round 29 reads the second group again with a correct program. (**Done: see the table in section 0.29. 8 short lists stay open.**)
 
 Other new facts:
 
@@ -1531,6 +1531,78 @@ The 30 names for a first look (all new in the list, scanned first): Jalandhar: S
 Judgement of the judge: more name rounds add names, but they add much less than 1 percentage point to the chance to find the piece (GUESS). The main tests stay the same: the Census file of 2027-01-07 (India lines 9506.62 and 9503 to the Norfolk district), the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09. I started round 29 nevertheless (the skipped rows, the lists that are not read to the end, more Jalandhar and Sialkot sellers, and a critic that looks for methods that no round used), because the instruction is to go through each supplier.
 
 Steps for a person: no new necessary step. Optional: (1) in a browser, open the exhibitor profile files of ISPO Munich (the site refused scripts) and look for Sialkot or Jalandhar exhibitors with rugby or American football balls; (2) the province filter of made-in-china.com in a browser (section 0.27).
+
+### 0.29 Round 29: the skipped rows, the lists that were not read to the end, more Jalandhar sellers, and a critic (2026-12-09)
+
+Question of round 29: does it close what round 28 left open, and is there a method that no round used? 4 lanes, 1 skeptic for each lane, 1 final judge.
+
+**Result: 800 new companies from the lanes and 548 members of the Pakistan sports goods association are in `suppliers.json` (6,181 in total). No lane, no skeptic and no second reading found a sign of AndyMark, FIRST, a robot competition, or a custom seed-shape or oval game ball for a US buyer in 2026. The estimates do not change** (rugby-shape ball from India 56%; the Norfolk container is AndyMark's 50%; all GUESS). Round 29 closes most of the open items of round 28.
+
+New names for each lane, after the removal of duplicates:
+
+| Lane | What it did | New names | Relevant (maker / trader) |
+|---|---|---|---|
+| Second reading of the saved pages (no web request) | A correct program read all 1,619 saved made-in-china list pages again: 47,322 company rows, 13,417 different names. 1,514 of them are relevant after a tight filter and a review by hand. | 484 | 162 / 203 |
+| More list pages | 421 more made-in-china list pages in 37 keyword lists, with the correct program. 919 relevant companies met; 546 were in the list. | 273 | 62 / 111 |
+| India and Pakistan | 22 more TradeIndia pages, 17 more ExportersIndia pages, 8 searches | 43 (Jalandhar 25, Meerut 13, Sialkot 2, Delhi 2, Mumbai 1) | 24 / 19 |
+| **Total of the lanes** | | **800** | **248 / 333** (219 are not relevant: inflatable play items, tubes, valves, clothing) |
+| Added by me: members of the Pakistan Sports Goods Manufacturers and Exporters Association (list of round 27, 701 names, no product data) that were not in the list, without the clear garment, leather and glove makers | | 548 | not known (class "other"); the scan shows which of them ship to the USA |
+
+The judge's estimate: 200 to 250 of the 800 are real makers of balls, foam pieces or soft or hollow plastic pieces (25 to 31%, GUESS). 376 of the 800 are free members of made-in-china (the rows that the old program skipped).
+
+**Coverage after round 29 (GUESS), measured with two samples on the made-in-china lists (the saved pages: 1,514 relevant; the new pages: 919 relevant; in both: 563):**
+
+$$\hat N = \frac{(1{,}514+1)(919+1)}{563+1} - 1 \approx 2{,}470 \text{ relevant sellers}$$
+
+| Group | In the list before round 29 | After round 29 |
+|---|---|---|
+| China, all rows, by count | approximately 50% (range 45 to 68%) | approximately 75% (range 65 to 80%) |
+| China, rows of paying members | approximately 53% | approximately 76% |
+| China, rows of free members | approximately 27% | approximately 78% |
+| China, the lists with rugby and American football balls | 87% (rugby 105 of 121; american-football-ball 36 of 46) | higher |
+| Jalandhar sellers of rugby and oval balls **that the lanes met** | approximately 94% (TradeIndia 45 to 47 of 48 to 50; ExportersIndia 41 of 44) | approximately 100% of the sellers met |
+| Jalandhar, all sellers of rugby and oval balls | not known; LIKELY 80 to 95% | Only page 1 of each directory list is readable for a script. The TradeIndia list for Jalandhar rugby balls has 4 pages (104 products). Its robots.txt disallows the pages after page 1. |
+| Meerut ball sellers | 50 to 65% (rugby sellers met: 28 of 31) | - |
+| Sialkot ball makers | 30 to 50%; the lane made only 8 searches | The 548 association members are in the list now. The scan will show their US shipments. |
+
+Limits of the number 2,470: the two samples come from the same keyword lists, thus the real field is larger and the real coverage is a little lower. The two samples also hold approximately 20% of names that are not relevant.
+
+**Correction of section 0.28:** "China, all together, by count approximately 60% after round 28" was too high. The measurement of round 29 gives approximately 50% after round 28 (Chapman estimate 45%; the two direct samples give 59% and 68%).
+
+**Are the made-in-china lists read to the last page now?**
+
+| Status | Keywords (last page) |
+|---|---|
+| Read to the end in round 29 (the next page gave a redirect) | american-football-ball (14), pvc-football (59), rubber-football (48), foam-rugby (5), pu-rugby-ball (5), anti-stress-ball (39), squeeze-ball (27), playground-ball (40), laminated-ball (26), blow-molded-products (37), vinyl-rugby-ball (1), inflatable-rugby-ball (2), machine-stitched-rugby-ball (1), afl-ball (2), pu-foam-rugby-ball (2), integral-skin-foam (6), self-skinning-foam (3), rotocasting-toy (1) |
+| Read to page 67, which is LIKELY the limit of the site | rugby, stress-ball, mini-ball, promotional-ball, foam-ball, basketball, polyurethane-foam-products (and football, sponge-ball, soft-ball-toy from round 28) |
+| Read to the end in rounds 27 and 28 | the lists in section 0.28 |
+| Still open | training-ball (page 5), beach-volleyball, eva-foam-ball, machine-stitched-ball, pu-ball, tpr-ball, beach-rugby-ball, toy-rugby-ball (page 3 each). A small follow-up job reads them to the end. |
+
+The second reading shows that the old stop rule ("5 pages with no new name") was wrong for nearly all lists, because the old program skipped rows. But nearly all names in the tails are also on other keyword lists. Only 4 names were only in a tail.
+
+**The completeness critic.** It read all of this file and wrote a list of 23 methods. 17 were not recorded here as used or refused. It tried 9.
+
+| Method | Result |
+|---|---|
+| The rule books of the two other FIRST programs of the same season | New fact (CONFIRMED): the LEGO League game is BIOGLOW, and "Seeds" are scored objects in it (mission 2 "Exploding Seeds", mission 14 "Seeds of Renewal"). The Tech Challenge game is BIOBUZZ presented by RTX, with "Pollen", plastic balls of approximately 3 inches. Source: `https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-rgr.pdf`, `https://www.firstinspires.org/first-canopy`. The seed theme was in this file before (section 0, the logo and the teaser). Thus the fact adds nearly nothing. It tells nothing about shape, size or material. |
+| Publications of Haas and the Gene Haas Foundation | Nothing about the piece. |
+| Catalogs and documents of REV and Swyft | No 2027 product. |
+| GitHub | 16 team repositories with the name BIOCORE; no data about the piece. The issue search failed (wrong query); the follow-up job does it again. |
+| Public purchase orders and school board papers for am-5901 | Nothing. |
+| FIRST Store goods | Nothing. |
+| Pages of FIRST Australia and FIRST Wisconsin | Scripts build these pages; the fetch tool got only the titles. The follow-up job tries them with a browser program if their robots.txt permits. |
+| Podcasts and streams | Nothing (few searches). |
+| Carton arithmetic (681 cartons against the team count) | No new data; the result (factory master cartons) was in section 0.1. |
+| Not tried, low value before kickoff | product safety certificates (not public), Copyright Office (after publication), FCC (a ball has no radio), venue and field crew posts (after kickoff), animation vendor, vision models (after kickoff) |
+| Not possible | container inquiry at the port and the railways (needs a login) |
+
+**The 30 names for a first look (scanned first):** Jalandhar: Chawla Sports Industries, H.K. Derpet Sports, P. G. Sports Mfg. Co. (American football), Hansraj India (possibly a unit of a listed company), Abhishek II Abhishek, Kingsway International (customised inflatable balls), Goldeneye Inflatables & Advertising, Jai Ambay Enterprises. Meerut: Bhala International, SAG Sports, PEP International, HRS Rubber And Sports (bladders in custom shapes). Sialkot: GR & Son's Enterprises, Sagufa Industries. Mumbai: Scrum. China, rugby or American football balls: Nanjing Jinteng Rubber & Plastic Trading, Sanjin International (Ningbo), Shanghai Junchao Make Ball, Tianjin Yuanyang Sporting Goods, Nanjing Sanying Sporting Ware, Superstar Sporting Goods (Nanjing), Hongze Country Wuhuan Balls Factory, Dongguan Chashan Optimum Sports Factory, Dongguan Hongbu Sport Goods, Changzhou Animate Toy, Shantou Chenghai Youzhi Toy Factory. Custom hollow or PU shapes: Hebei Erye Rubber and Plastic, Xiamen Steady Plastic Mold, Shenzhou City Sanshi Rubber, Guangzhou Troy Balloon.
+
+**Scan result of the round 29 names:** the scan of the names of rounds 28 and 29 starts when the scan of the round 27 names is complete. The result comes into this section then. Until then, the result of round 29 is "names only".
+
+**Judgement of the judge: one more name round is not worth its cost.** Three name rounds (27 to 29) added approximately 3,400 names, and no name gave a sign of the buyer. The lists with rugby shapes are covered to approximately 87% or more. The tests that can decide are not name tests: the Census file of 2027-01-07, the two polls each day of the ASF Global and Solitaire Logistic pages, and the kickoff on 2027-01-09. I do not start a round 30 for names. A small follow-up job reads the 8 open list tails and makes the cheap checks that the critic left open.
+
+Steps for a person: no new necessary step. Optional, in a browser: (1) pages 2 to 4 of the TradeIndia lists of rugby balls for Jalandhar and Meerut; (2) the exporter search of the Sports Goods Export Promotion Council (sportsgoodsindia.org, class inflatable balls), which refused scripts; (3) the BIOCORE pages of FIRST Australia and FIRST Wisconsin.
 
 ## 1. Facts about the piece
 
@@ -1615,7 +1687,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 4,833 companies after round 28 (merged 2026-12-09; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 28 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 6,181 companies after round 29 (merged 2026-12-09; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 29 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
