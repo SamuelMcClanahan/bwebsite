@@ -1446,7 +1446,41 @@ Other new facts:
 | Meerut has approximately 10 rugby ball sellers that were not in the list (Gujral Industries, G & A International, Gama, Pioneer and others). Sialkot has 4 (Fidaq Sports, Pentagon Industries, Khalid Overseas, Khason). | CONFIRMED (list pages) |
 | The name check of the lanes did not treat "&" and "AND" as the same. The judge found and removed the duplicates. Round 28 uses one common name check for all lanes. (**Round 28: this check did not find 18 names with a different spelling; see section 0.28.**) | CONFIRMED |
 
-**Scan result of the round 27 names:** the scan started on 2026-12-09 at 10:48 UTC and takes approximately 5 hours (3 seconds between requests). The result comes into this section when the scan is complete. Until then, the result of round 27 is "names only".
+**Scan result of the round 27 names (complete on 2026-12-09 at 14:38 UTC):** no row fits a game piece lot.
+
+| Count | Value |
+|---|---|
+| Names scanned | 1,782 |
+| Names with a public importkey page | 733 |
+| Names with shipments to the USA in the 2026 season window | 280 |
+| Names with a row where the buyer is hidden ("No Record") | 16 |
+| Names with signal 40 or more | 114 |
+| Rows from 2026-08-01 with ball text | 40 |
+| Rows from 2026-08-01 with rugby, oval or American football text | 0 |
+| Rows from India to Norfolk | 1 |
+
+What the rows with a hidden buyer contain (all from 2026-08-01):
+
+| Shipper | Goods in the row | Does it fit? |
+|---|---|---|
+| Great Bestway Manufacturing | gloves, neck gaiters | No |
+| Shanghai Gongtao Ceramics | ceramic grinding balls for a mill | No (industrial) |
+| Hangzhou Bright Rubber Plastic | rubber seals | No |
+| Jiangxi Ayrtter Mass Transfer | metal random packing | No |
+| Aongking Technology Hebei | fiberglass sculpture | No |
+| Yiwu Jianyu | T-shirts | No |
+| Hebei Sanjuyuan, Ningbo Tower, Jinan Demeijia | steel, machine parts | No |
+| Shaoxing Angel | goods for a coffee chain (text names it) | No |
+| Shandong Yihe Plastic | PE foam sheet, charcoal colour, Qingdao to Seattle | No (sheet, wrong port) |
+| Guangdong Yuanhua | yoga mats | No |
+| Hangzhou Kudo Outdoors | wooden paddles | No |
+| WP Sports (Cambodia) | equipment division text, suits | No |
+| Can Sports Vietnam | softball footwear | No |
+| Welfull Group (Hangzhou) | text fully masked; 1,505 cartons; Yantian to Long Beach; 2026-12-01; bill ONEYSZPGY9048300 | Below 1% (GUESS): the company makes camping furniture, the port is not Norfolk and the date is too late for a 2027-01-09 kickoff by a small margin only |
+
+The one row from India to Norfolk: Sports And Sports International (Meerut) to Litania Sports Group, "CAST IRON SHOT", 2026-11-19. The buyer is named and the goods are athletics shots. It is not the piece.
+
+Limits of this result: an importkey page shows only the 5 newest rows of a company, and 1,049 of the 1,782 names have no public page. Thus "no row fits" means "no public row fits". It does not prove that these companies did not make the piece.
 
 Judgement of the judge: one more name round adds more than 10% to the count of relevant makers (LIKELY), but it adds much less than 1 percentage point to the chance to find the piece (GUESS). I started round 28 nevertheless, because the instruction is to go through each supplier.
 

@@ -389028,5 +389028,1642 @@
   "scanned": "2026-12-09T10:48:37Z",
   "found": false,
   "given_slug": "promeyco-sa-de-cv"
+ },
+ {
+  "name": "MPG GLOBAL CO LTD",
+  "role": "trader",
+  "country": "Vietnam, Ho Chi Minh City",
+  "products": "shipper to Franklin Sports (Sep 2025)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "mpg-global-co-ltd",
+  "slug": "mpg-global-co-ltd",
+  "url": "https://importkey.com/i/mpg-global-co-ltd",
+  "chart": {
+   "Dec 2025": "1",
+   "Jan 2026": "6",
+   "Feb 2026": "5",
+   "Mar 2026": "1",
+   "Apr 2026": "2",
+   "May 2026": "6",
+   "Jun 2026": "4",
+   "Jul 2026": "3",
+   "Aug 2026": "3",
+   "Sep 2026": "4",
+   "Oct 2026": "5",
+   "Nov 2026": "4",
+   "Dec 2026": "2"
+  },
+  "latest_cartons": 860,
+  "season_2026": 18,
+  "season_2025": 7,
+  "months_2026": {
+   "Jan 2026": "6",
+   "Feb 2026": "5",
+   "Mar 2026": "1",
+   "Apr 2026": "2",
+   "May 2026": "6",
+   "Jun 2026": "4",
+   "Jul 2026": "3",
+   "Aug 2026": "3",
+   "Sep 2026": "4",
+   "Oct 2026": "5",
+   "Nov 2026": "4",
+   "Dec 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "MPG GLOBAL CO LTD",
+     "consignee": "FRANKLIN SPORTS INC",
+     "description": "COLOR BOX",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6471904420",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mpg-global-co-ltd",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FRANKLIN SPORTS INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "MPG GLOBAL CO LTD",
+     "consignee": "FRANKLIN SPORTS INC",
+     "description": "COLOR BOX",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6472169020",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mpg-global-co-ltd",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FRANKLIN SPORTS INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-20",
+     "shipper": "MPG GLOBAL CO LTD",
+     "consignee": "FRANKLIN SPORTS INC",
+     "description": "COLOR BOX",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6470327060",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mpg-global-co-ltd",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FRANKLIN SPORTS INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-17",
+     "shipper": "MPG GLOBAL CO LTD",
+     "consignee": "FRANKLIN SPORTS INC",
+     "description": "COLOR BOX",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6470034030",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mpg-global-co-ltd",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FRANKLIN SPORTS INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-17",
+     "shipper": "MPG GLOBAL CO LTD",
+     "consignee": "FRANKLIN SPORTS INC",
+     "description": "COLOR BOX",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "COSU6470034000",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mpg-global-co-ltd",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FRANKLIN SPORTS INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "MASCO ENTERPRISE (THAILAND) CO LTD",
+  "role": "maker",
+  "country": "Thailand",
+  "products": "sporting goods to Rawlings Sports Canada (Nov 2024)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "masco-enterprise-co-ltd",
+  "slug": "masco-enterprise-thailand-co-ltd",
+  "url": "https://importkey.com/i/masco-enterprise-thailand-co-ltd",
+  "chart": {
+   "Dec 2025": "20",
+   "Jan 2026": "3",
+   "Mar 2026": "2",
+   "May 2026": "1",
+   "Jun 2026": "2",
+   "Jul 2026": "3",
+   "Aug 2026": "7",
+   "Sep 2026": "6",
+   "Oct 2026": "2",
+   "Nov 2026": "4",
+   "Dec 2026": "1"
+  },
+  "latest_cartons": 238,
+  "season_2026": 20,
+  "season_2025": 23,
+  "months_2026": {
+   "Jan 2026": "3",
+   "Mar 2026": "2",
+   "May 2026": "1",
+   "Jun 2026": "2",
+   "Jul 2026": "3",
+   "Aug 2026": "7",
+   "Sep 2026": "6",
+   "Oct 2026": "2",
+   "Nov 2026": "4",
+   "Dec 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "MASCO ENTERPRISE THAILAND CO LTD",
+     "consignee": "BAUER HOCKEY LLC",
+     "description": "SPORTING GOODS",
+     "origin_port": "Sri Racha, Thailand",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MAEU279321222",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/masco-enterprise-thailand-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BAUER HOCKEY LLC)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-29",
+     "shipper": "MASCO ENTERPRISE THAILAND CO LTD",
+     "consignee": "TO STX LLC",
+     "description": "SPORTING GOODS LACROSSE GOGGLE",
+     "origin_port": "Hai Phong, Vietnam",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MEDUXL611688",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/masco-enterprise-thailand-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TO STX LLC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-25",
+     "shipper": "MASCO ENTERPRISE THAILAND CO LTD",
+     "consignee": "TO STX LLC",
+     "description": "SPORTING GOODS LACROSSE GOGGLE",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MEDUXL611100",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/masco-enterprise-thailand-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TO STX LLC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-18",
+     "shipper": "MASCO ENTERPRISE THAILAND CO LTD",
+     "consignee": "TO STX LLC",
+     "description": "SPORTING GOODS LACROSSE GOGGLE",
+     "origin_port": "Laem Chabang, Thailand",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MEDUXL611100",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/masco-enterprise-thailand-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TO STX LLC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-09",
+     "shipper": "MASCO ENTERPRISE THAILAND CO LTD",
+     "consignee": "BAUER HOCKEY LLC",
+     "description": "SPORTING GOODS (HOCKEY FACEMASK) SHIP TO BAUE R INDIANAPOLIS DC 2856 S RONALD REAGAN PARKWA Y 46231 INDIANAPOLIS U.S.A.",
+     "origin_port": "Sri Racha, Thailand",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "MAEU277103270",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/masco-enterprise-thailand-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BAUER HOCKEY LLC)",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sporting goods'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "THAI DUONG RUBBER TECHNOLOGY JSC",
+  "role": "maker",
+  "country": "Vietnam, Ho Chi Minh City",
+  "products": "rubber pet toys",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "thai-duong-rubber-technology-jsc",
+  "slug": "thai-duong-rubber-technology-jsc",
+  "url": "https://importkey.com/i/thai-duong-rubber-technology-jsc",
+  "chart": {
+   "Mar 2019": "5",
+   "Jul 2019": "4",
+   "Aug 2019": "2",
+   "Dec 2019": "1",
+   "Jun 2021": "1",
+   "Sep 2021": "2",
+   "Dec 2021": "4",
+   "Apr 2022": "20",
+   "May 2022": "3",
+   "Aug 2022": "4",
+   "Sep 2022": "1",
+   "Oct 2022": "2",
+   "Nov 2022": "2",
+   "Dec 2022": "4",
+   "Jan 2023": "6",
+   "Apr 2023": "3",
+   "May 2023": "1",
+   "Jun 2023": "1",
+   "Aug 2023": "1",
+   "Sep 2023": "4",
+   "Oct 2023": "2",
+   "Feb 2024": "1",
+   "Jul 2024": "2",
+   "Aug 2024": "1",
+   "Sep 2024": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-09-12",
+     "shipper": "THAI DUONG RUBBER TECHNOLOGY JSC",
+     "consignee": "CONTITECH USA PTY LTD",
+     "description": "RUBBER LAGGING",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "WHLC039EX60106",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/thai-duong-rubber-technology-jsc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CONTITECH USA PTY LTD)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-09-07",
+     "shipper": "THAI DUONG RUBBER TECHNOLOGY JSC",
+     "consignee": "DOSKOCIL MANUFACTURING DBA PETMATE",
+     "description": "DOG TOYS",
+     "origin_port": "All Other Viet Nam Ports, Vietnam",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "WHLC039EX64506",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/thai-duong-rubber-technology-jsc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DOSKOCIL MANUFACTURING DBA PETMATE)",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-08-10",
+     "shipper": "THAI DUONG RUBBER TECHNOLOGY JSC",
+     "consignee": "CONTITECH USA PTY LTD",
+     "description": "ROTATING PALLET TABLE FOR CUTTING AND PACKING STATIONSVERTICLE WINDING REEL FOR CUTTING, B UFFING AND PACKING STATIONS10M BENCH FOR HOT VULC PREPARATION (SUPPLIED AS A SET OF 2 X 3 .5M & 1 X 3M BENCH)10M BENCH FOR PACKING ( SUPPLIED AS A SET OF 2 X 3.5M & 1 X 3M BENCH) INSERT FOR BUFFING DIAMOND CERAMICINSERT FOR TGHU5091994 001 BUFFING 20/12 CROWNED RUBBER LAGGINGINSERT FO R BUFFING 15/10 CROWNED RUBBER LAGGINGCARBIDE BUFFING BELTS FOR BACK BUFFER",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUOE140894",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/thai-duong-rubber-technology-jsc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CONTITECH USA PTY LTD)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-07-19",
+     "shipper": "THAI DUONG RUBBER TECHNOLOGY JSC",
+     "consignee": "DOSKOCIL MANUFACTURING CO INC",
+     "description": "DOG TOYS",
+     "origin_port": "All Other Viet Nam Ports, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYSGNEF9713301",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/thai-duong-rubber-technology-jsc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DOSKOCIL MANUFACTURING CO INC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-02-04",
+     "shipper": "THAI DUONG RUBBER TECHNOLOGY JSC",
+     "consignee": "CONTITECH USA PTY LTD CONTINENTAL",
+     "description": "RUBBER LAGGINGS CERAMIC LAGGINGS PU LAGGING HS CODE: 69091200 40169999 39269099",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HS CODE: 69091200",
+     "bol": "ONEYSGNDM0022500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/thai-duong-rubber-technology-jsc",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (CONTITECH USA PTY LTD CONTINENTAL)",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SUNTA MANUFACTURING SDN BHD",
+  "role": "maker",
+  "country": "Malaysia, Melaka",
+  "products": "foam toys, puzzle mats, play tents. Owner group: Sunta (parent of Supreme EVA)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "sunta-manufacturing-sdn-bhd",
+  "slug": "sunta-manufacturing-sdn-bhd",
+  "url": "https://importkey.com/i/sunta-manufacturing-sdn-bhd",
+  "chart": {
+   "Jan 2026": "1",
+   "Nov 2026": "1"
+  },
+  "latest_cartons": 44,
+  "season_2026": 1,
+  "season_2025": 1,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Nov 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-10",
+     "shipper": "SUNTA MANUFACTURING SDN BHD",
+     "consignee": "GYMSHARK USA",
+     "description": "004401 - (WITHOUT BATTERIES) TOYS, GAMES",
+     "origin_port": "Kajang, Malaysia",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "OOLU2328745480",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sunta-manufacturing-sdn-bhd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GYMSHARK USA)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-09",
+     "shipper": "SUNTA MANUFACTURING SDN BHD",
+     "consignee": "EXCELLIGENCE LEARNING CORPORATION",
+     "description": "TOYS, PUZZLE",
+     "origin_port": "Kajang, Malaysia",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "OOLU2315514820",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sunta-manufacturing-sdn-bhd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (EXCELLIGENCE LEARNING CORPORATION)",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "CAN SPORTS VIETNAM CO LTD",
+  "role": "maker",
+  "country": "Vietnam, Trang Bang, Tay Ninh",
+  "products": "sector not clear (sports)",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": true,
+  "given_slug": "can-sports-vietnam-co-ltd",
+  "slug": "can-sports-vietnam-co-ltd",
+  "url": "https://importkey.com/i/can-sports-vietnam-co-ltd",
+  "chart": {
+   "Dec 2025": "12",
+   "Jan 2026": "8",
+   "Feb 2026": "25",
+   "Mar 2026": "16",
+   "Apr 2026": "91",
+   "May 2026": "113",
+   "Jun 2026": "77",
+   "Jul 2026": "32",
+   "Aug 2026": "60",
+   "Sep 2026": "47",
+   "Oct 2026": "72",
+   "Nov 2026": "63",
+   "Dec 2026": "6"
+  },
+  "latest_cartons": 381,
+  "season_2026": 248,
+  "season_2025": 20,
+  "months_2026": {
+   "Jan 2026": "8",
+   "Feb 2026": "25",
+   "Mar 2026": "16",
+   "Apr 2026": "91",
+   "May 2026": "113",
+   "Jun 2026": "77",
+   "Jul 2026": "32",
+   "Aug 2026": "60",
+   "Sep 2026": "47",
+   "Oct 2026": "72",
+   "Nov 2026": "63",
+   "Dec 2026": "6"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "CAN SPORTS VIETNAM CO LTD",
+     "consignee": "No Record",
+     "description": "1392 PRS-PAIR OF GRD SCHOOL UNSX FOOTWEAR DES C: DIAMOND CLUTCH GG SFTBL SHIP TO: 000038990 8 PLANT: 1014 INVOICE NO: XXXXXXXXXXX L/C: ___ P.O.#: XXXX 267595 MATERIAL: IX6034-500 XXXXXX : FIRST QUALITY PARTIAL OR COMPLETE: C F ULL PO QTY: ____ GAC BALANCE: __________ M JXLU4481012 001 ARTIAL OR COMPLETE: C FULL PO QTY: ____ G AC BALANCE: __________ MSR: N CUSTOMER PO #: XXXXXXXX VENDOR CODE: VG DIVISION C ODE: 20 NET WEIGHT: HTS CODE: 640219 SHIPPER : CAN SPORTS XXXXXXX CO., LTD. XXXXXXXXXXXXXX JXLU4481012 002 R: N CUSTOMER PO #: XXXXXXXX VENDOR CODE: VG DIVISION CODE: 20 NET WEIGHT: HTS CODE : 640219 JXLU4481012 003 SR: N CUSTOMER PO #: XXXXXXXX VENDOR CODE: VG DIVISION CODE: 20 NET WEIGHT: HTS COD E: 640219 JXLU4481012 004 SR: N CUSTOMER PO #: XXXXXXXX VENDOR CODE: VG DIVISION CODE: 20 NET WEIGHT: HTS COD E: 640219",
+     "origin_port": "All Other Viet Nam Ports, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ZIMUHCM880907067",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/can-sports-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 18,
+     "game_piece": 30,
+     "combined": 23,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "CAN SPORTS VIETNAM CO LTD",
+     "consignee": "No Record",
+     "description": "OCM-CTP FREIGHT AS ARRANGED 702 PRS-PAIR OF G RD SCHOOL UNSX FOOTWEAR DESC: DIAMOND CLUTCH GG SFTBL SHIP TO: 0000389908 PLANT: 1014 INVOICE NO: XXXXXXXXXXX L/C: ___ P.O.#: XXXXXXXXXX MATERIAL: IX6034-500 XXXXXXXXXXXX AFS CATEGOR Y: 01000 BUY GROUP: FIRST QUALITY P",
+     "origin_port": "All Other Viet Nam Ports, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ZIMUHCM880907067",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/can-sports-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 18,
+     "game_piece": 30,
+     "combined": 23,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "CAN SPORTS VIETNAM CO LTD",
+     "consignee": "No Record",
+     "description": "1392 PRS-PAIR OF GRD SCHOOL UNSX FOOTWEAR DES C: DIAMOND CLUTCH GG SFTBL SHIP TO: 000038990 8 PLANT: 1014 INVOICE NO: XXXXXXXXXXX L/C: ___ P.O.#: XXXX 200075 MATERIAL: IX6034-101 XXXXXX : FIRST QUALITY PARTIAL OR COMPLETE: C F ULL PO QTY: ____ GAC BALANCE: __________ M",
+     "origin_port": "All Other Viet Nam Ports, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ZIMUHCM880907067",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/can-sports-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 18,
+     "game_piece": 30,
+     "combined": 23,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "CAN SPORTS VIETNAM CO LTD",
+     "consignee": "No Record",
+     "description": "954 PRS-PAIR OF GRD SCHOOL UNSX FOOTWEAR DESC : DIAMOND CLUTCH GG SFTBL SHIP TO: 0000389908 PLANT: 1014 INVOICE NO: XXXXXXXXXXX L/C: ___ P.O.#: XXXXX 79331 MATERIAL: IX6034-101 XXXXXXX FIRST QUALITY PARTIAL OR COMPLETE: C FU LL PO QTY: ____ GAC BALANCE: __________ MS",
+     "origin_port": "All Other Viet Nam Ports, Vietnam",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ZIMUHCM880907067",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/can-sports-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 18,
+     "game_piece": 30,
+     "combined": 23,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "CAN SPORTS VIETNAM CO LTD",
+     "consignee": "NIKE CANADA CORP",
+     "description": "\"SHIPPER_DESCRIPTION\" (OCM-CTP 1477 PRS-PAIR OF MENS FOOTWEAR DESC: PHANTOM 6 LOW CLUB FG/ MG SHIP TO: 0000406264 PLANT: 1042 INVOICE NO : XXXXXXXXXXX L/C: ___ P.O.NO: 45 11140125 MATERIAL: HM8933-803 XXXXX P: FIRST QUALITY PARTIAL OR COMPLETE: C FULL PO QTY: ____ GAC BALANCE: __________ FDCU0417165 001 MSR: N CUSTOMER PO NO: XXXXXXX VENDOR CODE: VG DIVISION CODE: 20 NET WEIGHT: HTS COD E: 640219 SHIPPER: XXXXXXXXXXXXXXXXXXXXXXXXX INH PROVINCE, XXXXXXX NP> EMAIL: XXXXXXXXXXX XXXXXXXXXXXX MOB.23687899)) - \"HTSCD_DESCRIPT ION\" (OTHER FOOTWEAR WITH OUTER SOLES AND UPP ERS OF RUBBER OR PLASTICS: OTHER:) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE FDCU0417165 001 CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "ONEYSGNGZ7578700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/can-sports-vietnam-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T10:48:37Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (NIKE CANADA CORP)",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   }
+  ],
+  "signal": 66,
+  "best_score": 23,
+  "hidden_buyers": 4
+ },
+ {
+  "name": "STEEDEN ENTERPRISES",
+  "role": "maker",
+  "country": "Pakistan, Sialkot (151/153-C Industrial Estate)",
+  "products": "sports goods, toys (est. 2011); no link to the Australian Steeden brand found",
+  "scanned": "2026-12-09T10:48:37Z",
+  "found": false,
+  "given_slug": "steeden-enterprises"
+ },
+ {
+  "name": "MAXOCEAN CORPORATION",
+  "role": "trader",
+  "country": "Taiwan, city not shown",
+  "products": "Butyl rubber bladders B100/B80 for soccer, football and volleyballs (also thermometers, cables: multi-line trader)",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "maxocean-corporation"
+ },
+ {
+  "name": "KUAN SHOW INTERNATIONAL CORPORATION",
+  "role": "maker or trader",
+  "country": "Taiwan, city not shown",
+  "products": "Sewing soccer ball; listed as 'Taiwan Toy Ball supplier'",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "kuan-show-international-corporation",
+  "slug": "kuan-show-international-corporation",
+  "url": "https://importkey.com/i/kuan-show-international-corporation",
+  "chart": {
+   "May 2016": "2",
+   "Aug 2016": "1",
+   "Sep 2017": "3",
+   "Oct 2017": "2",
+   "Dec 2017": "2",
+   "Aug 2018": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2018-08-11",
+     "shipper": "KUAN SHOW INTERNATIONAL CORPORATION",
+     "consignee": "INAIRE S A",
+     "description": "STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF H - DETAILS AS PER PROFORMA INVOICE NO.KS -20180935 DATED 12-APR-18 ORDER NO.: PR1A/508 1 METAL CORNER 10' (32X32MMX0.3T/MM) ITEM COD E: CESTAM04 ORDER NO.: PR1A/5124 K/D OA CHAIR #27301 BLACK (CH-639AXSN)",
+     "origin_port": "Cristobal, Panama",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "",
+     "bol": "MSCUW8303486",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/kuan-show-international-corporation",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (INAIRE S A)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-12-30",
+     "shipper": "KUAN SHOW INTERNATIONAL CORPORATION",
+     "consignee": "INGENIERIA Y AIRE ACONDICIONADO SA",
+     "description": "STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF H - DETAILS AS PER PROFORMA INVOICE NO.KS -20170871 DATED 25-SEP-17 ORDER NO.: PR1A/446 6 METAL CORNER 10' (32 X 32MM X 0.3T/MM) ITEM CODE: CESTAM04",
+     "origin_port": "Cristobal, Panama",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "",
+     "bol": "MSCUW8105592",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/kuan-show-international-corporation",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (INGENIERIA Y AIRE ACONDICIONADO SA)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-12-16",
+     "shipper": "KUAN SHOW INTERNATIONAL CORPORATION",
+     "consignee": "INAIRE S A",
+     "description": "STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF H - DETAILS AS PER PROFORMA INVOICE NO.KS -20170863 DATED 19-SEP-17 ORDER NO.: PR1A/446 5 T-3325, OVERLAP SYSTEM THE GALVANIZED STEEL THICKNESS: 0.3MM COLOR: WHITE MAIN RUNNER 12 ' (24 X 33 HMM) ITEM CODE: CSMTAM04 CROSS TEE 4' (24 X 25 HMM) ITEM CODE: CSMTAM03 CROSS T UESU2213786 001 EE 2' (24 X 25 HMM) ITEM CODE: CSMTAM02 WALL ANGLE 10' (24 X 24 X 0.4T/MM) ITEM CODE: CSMT AM01",
+     "origin_port": "Cristobal, Panama",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "",
+     "bol": "MSCUW8104082",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/kuan-show-international-corporation",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (INAIRE S A)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'steel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-10-21",
+     "shipper": "KUAN SHOW INTERNATIONAL CORPORATION",
+     "consignee": "INAIRE S A",
+     "description": "STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF H - DETAILS AS PER PROFORMA INVOICE NO.:K S-20170847 DATED 14-AUG-17ORDER NO.: PR1A/435 4 T-3325, OVERLAP SYSTEM THE GALVANIZED STEEL THICKNESS: 0.3MM COLOR: WHITE MAIN RUNNER 12 ' (24 X 33 HMM) ITEM CODE: CSMTAM04 CROSS TEE 4' (24 X 25 HMM) ITEM CODE: CSMTAM03 CROSS T",
+     "origin_port": "Cristobal, Panama",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "",
+     "bol": "MSCUW8046937",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/kuan-show-international-corporation",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (INAIRE S A)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'steel'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2017-10-21",
+     "shipper": "KUAN SHOW INTERNATIONAL CORPORATION",
+     "consignee": "INAIRE S A",
+     "description": "STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF H - DETAILS AS PER PROFORMA INVOICE NO.KS -20170835R DATED 12-JUL-17 ORDER NO.: PR1A/42 90 METAL CORNER 10' (32 X 32MM X 0.3T/MM) ITE M CODE: CESTAM04 MEDU3300998 001 EE 2' (24 X 25 HMM) ITEM CODE: CSMTAM02 WALL ANGLE 10' (24 X 24 X 0.4T/MM) ITEM CODE: CSMT AM01",
+     "origin_port": "Cristobal, Panama",
+     "us_port": "Coral Bay, Virgin Islands",
+     "hs_code": "",
+     "bol": "MSCUW8046937",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/kuan-show-international-corporation",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (INAIRE S A)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "PRO-MEGASPORT INTERNATIONAL CO",
+  "role": "maker or trader",
+  "country": "Taiwan, Taichung",
+  "products": "Handballs, playground balls, other sports balls",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "pro-megasport-international-co"
+ },
+ {
+  "name": "NICE-RING TRADING CO LTD",
+  "role": "trader",
+  "country": "Taiwan, Kaohsiung",
+  "products": "Squeeze balls, gel balls, soft expanders, fitness goods",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "nice-ring-trading-co-ltd"
+ },
+ {
+  "name": "UMA INTERNATIONAL",
+  "role": "maker",
+  "country": "India, Jalandhar (office, 418 Adarsh Nagar); factory Meerut ",
+  "products": "Rugby balls, rugby tackle bags, post protectors, training equipment; says it made the equipment of Rugby World Cup 2023; brand Aramis Rugby (UK)",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "uma-international",
+  "slug": "uma-international",
+  "url": "https://importkey.com/i/uma-international",
+  "chart": {
+   "Jan 2020": "1",
+   "Aug 2020": "1",
+   "Sep 2020": "1",
+   "Dec 2020": "1",
+   "Mar 2021": "1",
+   "Apr 2021": "2",
+   "Jan 2023": "3",
+   "Nov 2025": "1",
+   "Dec 2025": "1",
+   "Jan 2026": "1",
+   "May 2026": "1",
+   "Jun 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 3,
+  "months_2026": {
+   "Jan 2026": "1",
+   "May 2026": "1",
+   "Jun 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-06-15",
+     "shipper": "UMA INTERNATIONAL",
+     "consignee": "C A GLOBAL POWER SYSTEMS",
+     "description": "GENERAL EXERCISE, ATHLETIC EQUIPMENTS",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "HLCUDE1260504611",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/uma-international",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (C A GLOBAL POWER SYSTEMS)",
+      "AM +10: origin port mundra",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-05-08",
+     "shipper": "UMA INTERNATIONAL",
+     "consignee": "C A GLOBAL POWER SYSTEMS",
+     "description": "GENERAL EXERCISE, ATHLETIC EQUIPMENTS",
+     "origin_port": "Pipavav, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MAEU267559950",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/uma-international",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (C A GLOBAL POWER SYSTEMS)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-24",
+     "shipper": "UMA INTERNATIONAL",
+     "consignee": "C A GLOBAL POWER SYSTEMS",
+     "description": "GENERAL EXERCISE, ATHLETIC EQUIPMENTS",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "HLCUDE1251217141",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/uma-international",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (C A GLOBAL POWER SYSTEMS)",
+      "AM +10: origin port mundra",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-12-08",
+     "shipper": "UMA INTERNATIONAL",
+     "consignee": "C A GLOBAL POWER SYSTEMS",
+     "description": "GENERAL EXERCISE ATHLETIC EQUIPMENT",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYDELF47615600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/uma-international",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (C A GLOBAL POWER SYSTEMS)",
+      "AM +10: origin port mundra",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-11-22",
+     "shipper": "UMA INTERNATIONAL",
+     "consignee": "RUGBY IMPORTS LTD",
+     "description": "OTHER SPORTS GOODS NAMELY RUGBY",
+     "origin_port": "Jawaharlal Nehrul, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "HLCUBO12510ATLB3",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/uma-international",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (RUGBY IMPORTS LTD)",
+      "AM +6: origin port jawaharlal",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +45: description contains 'rugby'",
+      "GP +15: description contains 'sports goods'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "S K BASSAN SPORTS",
+  "role": "maker",
+  "country": "India, Jalandhar",
+  "products": "Inflatable balls: soccer, netballs, rugby balls, touch balls, volleyballs, beach volleyballs, Aussie rules footballs",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "s-k-bassan-sports",
+  "slug": "s-k-bassan-sports",
+  "url": "https://importkey.com/i/s-k-bassan-sports",
+  "chart": {
+   "Nov 2019": "1",
+   "May 2022": "2",
+   "Oct 2022": "5"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2022-10-18",
+     "shipper": "S K BASSAN SPORTS",
+     "consignee": "FIGHT SHOP INC",
+     "description": "10 CARDBOARD CARTON BOXES LEATHER PUNCHING BAG DBK SR 950699 LEATHER SPEED BAG DBK SR 950699 LEATHER SKIPPING ROPE DBK SR 950699 HS CODE 95069110 INVOICE NO 253 DT 27.07.2022 IEC. 3011010234 S BILL NO 3145353 DT 29.07.2022 NET WEIGHT 282.700 KGS",
+     "origin_port": "Jawaharlal Nehrul, India",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE 95069110",
+     "bol": "ONEYMUMC49933700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/s-k-bassan-sports",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FIGHT SHOP INC)",
+      "AM +6: origin port jawaharlal",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SARVE PARKASH & CO",
+  "role": "maker",
+  "country": "India, Jalandhar",
+  "products": "Hand-stitched inflatable balls: rugby balls, soccer, hand, net, volley, A/Rules balls; rugby accessories",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "sarve-parkash-co"
+ },
+ {
+  "name": "RICHTER ENGINEERING CO (INDIA)",
+  "role": "maker",
+  "country": "India, Jalandhar",
+  "products": "Rugby balls and rugby training equipment (contact suits, tackle shields, headguards), rugby clothing",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "richter-engineering-co",
+  "slug": "richter-engineering-co",
+  "url": "https://importkey.com/i/richter-engineering-co",
+  "chart": {
+   "Sep 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 1,
+  "season_2025": 0,
+  "months_2026": {
+   "Sep 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-09-11",
+     "shipper": "RICHTER ENGINEERING CO",
+     "consignee": "RUGBY IMPORTS",
+     "description": "RUGBY TRAINING MACHINE",
+     "origin_port": "Liverpool, United Kingdom",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ACLUSA01311226",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/richter-engineering-co",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 75,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RUGBY IMPORTS)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +45: description contains 'rugby'"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "AKAY INTERNATIONAL",
+  "role": "maker",
+  "country": "India, Jalandhar",
+  "products": "Inflatable balls: soccer balls, rugby balls, handballs, volleyballs; shin guards",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "akay-international"
+ },
+ {
+  "name": "AN MAIZO WORLDWIDE",
+  "role": "maker or trader",
+  "country": "India, Phagwara (Jalandhar area)",
+  "products": "Soccer balls, rugby balls, boxing items, sportswear",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "an-maizo-worldwide",
+  "slug": "an-maizo-worldwide",
+  "url": "https://importkey.com/i/an-maizo-worldwide",
+  "chart": {
+   "Dec 2025": "1",
+   "Jan 2026": "1",
+   "Mar 2026": "1",
+   "Jun 2026": "1",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "2",
+   "Nov 2026": "2"
+  },
+  "latest_cartons": null,
+  "season_2026": 6,
+  "season_2025": 2,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Mar 2026": "1",
+   "Jun 2026": "1",
+   "Jul 2026": "1",
+   "Aug 2026": "1",
+   "Sep 2026": "1",
+   "Oct 2026": "2",
+   "Nov 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-29",
+     "shipper": "AN MAIZO WORLDWIDE",
+     "consignee": "COMBAT BRANDS LLC RINGSIDE FIITN",
+     "description": "GENERAL EXERCISING EQUIPMENT",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "HLCUDE1261032719",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/an-maizo-worldwide",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (COMBAT BRANDS LLC RINGSIDE FIITN)",
+      "AM +10: origin port mundra",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-15",
+     "shipper": "AN MAIZO WORLDWIDE",
+     "consignee": "COMBAT BRANDS LLC RINGSIDE FIITN",
+     "description": "276 PACKAGES (TWO HUNDRED SEVENTYSIX PACKAGES ONLY)CONTAINING GENERAL EXERCISING EQUIPMENT & PHYSICAL FITNESS EQUIPMENT, APPARELLSPORTS BAG AND BOXING EQUIPMENTAS PER INVOICE NO. H/ 26-27/153 DT: 10.09.2026S.B.NO: 6737354 DT: 1 0.09.2026IEC NO: 3004009943HS CODE : 9506919 0,95069990,42022290,61034300,61099010,6101301 FANU3557697 001 0,61032300 & 91069000NET WEIGHT: 11516.94 KGS FREIGHT COLLECT",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "HLCUDE1260932578",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/an-maizo-worldwide",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (COMBAT BRANDS LLC RINGSIDE FIITN)",
+      "AM +10: origin port mundra",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-24",
+     "shipper": "AN MAIZO WORLDWIDE",
+     "consignee": "COMBAT BRANDS LLC RINGSIDE FIITN",
+     "description": "276 PACKAGES (TWO HUNDRED SEVENTYSIX PACKAGES ONLY)CONTAINING GENERAL EXERCISING EQUIPMENT & PHYSICAL FITNESS EQUIPMENT, APPARELLSPORTS BAG AND BOXING EQUIPMENTAS PER INVOICE NO. H/ 26-27/153 DT: 10.09.2026S.B.NO: 6737354 DT: 1 0.09.2026IEC NO: 3004009943HS CODE : 9506919 0,95069990,42022290,61034300,61099010,6101301 FANU3557697 001 0,61032300 & 91069000NET WEIGHT: 11516.94 KGS FREIGHT COLLECT",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "HLCUDE1260932578",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/an-maizo-worldwide",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (COMBAT BRANDS LLC RINGSIDE FIITN)",
+      "AM +10: origin port mundra",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-04",
+     "shipper": "AN MAIZO WORLDWIDE",
+     "consignee": "ASIAN WORLD OF MARTIAL ARTS INC",
+     "description": "HS CODE-950691, 950699,SPORTS GOODS MARTIAL ARTS, SPORTS BAG AND GENERAL EXERCISING EQUIP MENT AND PHYSICAL FITNESS EQUIPMENT",
+     "origin_port": "Mundra, India",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE-950691",
+     "bol": "HLCUBO12607CEAA9",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/an-maizo-worldwide",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 45,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ASIAN WORLD OF MARTIAL ARTS INC)",
+      "AM +10: origin port mundra",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +15: description contains 'sports goods'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-22",
+     "shipper": "AN MAIZO WORLDWIDE",
+     "consignee": "COMBAT BRANDS LLC RINGSIDE FIITN",
+     "description": "GENERAL EXCERCISING EQUIPMENT",
+     "origin_port": "Mundra, India",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "",
+     "bol": "HLCUDE12607BCPY6",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/an-maizo-worldwide",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (COMBAT BRANDS LLC RINGSIDE FIITN)",
+      "AM +10: origin port mundra",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "TK SPORTS PVT LTD",
+  "role": "maker",
+  "country": "India, Jalandhar",
+  "products": "Hockey and cricket goods, footballs, rugby balls",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "tk-sports-pvt-ltd"
+ },
+ {
+  "name": "BROTHER SPORTS",
+  "role": "maker or trader",
+  "country": "India, Jalandhar",
+  "products": "Footballs, volleyballs, basketballs, soccer balls, rugby balls, cricket goods",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "brother-sports"
+ },
+ {
+  "name": "NAMKO",
+  "role": "maker or trader",
+  "country": "India, Jalandhar",
+  "products": "All types of inflatable balls; protective equipment for soccer and rugby (web address on the council list: sportingsyndicate.in). Possible variant of a listed company (not proved).",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "namko"
+ },
+ {
+  "name": "DEAL INTERNATIONAL PVT LTD",
+  "role": "maker",
+  "country": "India, Jalandhar",
+  "products": "Inflatable balls; soccer and rugby training accessories; bibs",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "deal-international-pvt-ltd"
  }
 ]
