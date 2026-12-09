@@ -69,6 +69,31 @@ approval. Nothing was filed.
 >
 > [YOUR NAME], [YOUR EMAIL]
 
+## Request D: the Norfolk container (added 2026-12-09, the most useful request now)
+
+This request names one bill. A request for one record is more likely to be "simple".
+The public record shows only the forwarder (ASF GLOBAL) as consignee. The forwarder also
+files a house bill. The house bill names the true buyer, unless the buyer has
+confidential treatment.
+
+> Under 5 U.S.C. 552 and 19 U.S.C. 1431 / 19 CFR 103.31, I request, in electronic form,
+> the inward vessel manifest (ACE/AMS) records, master and all house bills of lading,
+> for: bill of lading CMDUCEI0349988, container FSCU8311034, port of unlading Norfolk,
+> Virginia, arrival on or about 2026-11-09, NVOCC SCAC code ASFN.
+>
+> Fields requested: bill-of-lading numbers (master and house), shipper, consignee,
+> notify party, quantity and units, weight, goods description, marks and numbers,
+> in-bond destination port if any.
+>
+> If any party has confidential treatment under 19 CFR 103.31(d), release all other
+> fields. Release all reasonably segregable portions. I am an "all other" requester and
+> agree to fees up to $[FEE CAP].
+>
+> [YOUR NAME], [YOUR EMAIL]
+
+What the answer can show: the buyer name (proof), or "withheld" with the in-bond
+destination and the weight (the weight divided by 681 cartons gives the ball class).
+
 ## Faster official channel
 
 CBP sells the daily manifest data "at production cost". Contact: CBP National Finance
