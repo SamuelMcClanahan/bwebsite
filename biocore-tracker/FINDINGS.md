@@ -367,6 +367,15 @@ A browser session of the user read these sites. My scripts did not read them. Th
 - Open: the weight of the Norfolk bill. ImportYeti shows the kilograms of a bill. Weight divided by 681 gives the kilograms for each carton: approximately 10 kg = size 5 at 20 in a carton; the count for midi or mini is then 45 or 75 in a carton. A very low weight (3 to 5 kg) is a sign of a small or light ball.
 - Trademo data stops at March 2026 (user's reading).
 
+### 0.8.1 Exact Norfolk bill lookup (2026-12-09, added by the user's browser session)
+
+Search keys used for the Norfolk order: master bill `CMDUCEI0349988`, container `FSCU8311034`, invoice `SSI/26-27/EX5464`, shipping bill `6932765`, IEC `ABDCS2600K`, and the pair SOLITAIRE LOGISTIC to ASF GLOBAL.
+
+- ImportKey's public ASF Global page shows the Norfolk row directly: arrival 2026-11-09, 681 cardboard cartons, invoice `SSI/26-27/EX5464` dated 2026-09-15, shipping bill `6932765` dated 2026-09-17, HS `95066940`, PO `T32636`, container `FSCU8311034`, IEC `ABDCS2600K`, SCAC `ASFN`, freight collect, Mundra to Norfolk. It does not show weight or notify-party text. (CONFIRMED)
+- ImportInfo returns 2 records for exact master bill `CMDUCEI0349988`, but both rows are masked and contain no manifest link. The page then reported that the daily free search limit was exceeded. Weight and notify party are still unknown. (CONFIRMED)
+- ImportYeti's public supplier report identifies the 2 nearby exporter bills more precisely than the earlier reading: The Soccer Wall Company, 2026-09-29, house bill `MFSRUS025887`, 3,541 kg and 279 packages, training cones; Indesco Rhino, 2026-09-30, house bill `CUIASPD130926224` on master `CMDUAMC2595499`, 2,026 kg and 195 packages, "Inflatable Ball Synthetic Rubber Rug Ball". Neither is the Norfolk order for the timing, package-count and route reasons in section 0.8. (CONFIRMED)
+- The full ImportYeti bill pages and CSV downloads require a free account. The next manual lookup is `CMDUCEI0349988` after signing in, followed by other SOLITAIRE LOGISTIC to ASF GLOBAL bills from September to December 2026. A second lot would strengthen the lead.
+
 ### 0.9 Round 11 (validation tests), India government statistics, detailed models (2026-12-09)
 
 Round 11 had 5 test lanes, a skeptic for each, 1 judge and 1 completeness critic. **No lane refuted the lead. No lane proved it.** Piece estimate: 56% (GUESS).

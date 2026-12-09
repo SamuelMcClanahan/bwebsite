@@ -47,6 +47,22 @@ Maker's catalog text for a rubber rugby ball. Page: https://sportsgoodsindia.com
 
 Container type and state. Public tracker findteu.com, container FSCU8311034: 40 ft high cube; on 2026-12-04 at BNSF Omaha in a new export booking.
 
+## 6. Browser cross-checks on ImportYeti and ImportInfo (2026-12-09)
+
+ImportYeti supplier page: https://www.importyeti.com/supplier/sporting-syndicate
+
+> Last Shipment Spotted 09/30/2026.
+> 09/30/2026. CUIASPD130926224. CMDUAMC2595499. Indesco Rhino. 2,026 kg. 195 pkg. 1 container. Inflatable Ball Synthetic Rubber Rug Ball.
+> 09/29/2026. MFSRUS025887. HLCUBO1260823976. The Soccer Wall Company. 3,541 kg. 279 pkg. 1 container. Others Sports Training Cone.
+
+The Soccer Wall bill also shows container FCIU7491164 in the indexed company result. Its product text names HS 95069190, 42021290 and 95069990, not the Norfolk row's 95066940.
+
+ImportInfo exact-bill search: https://www.importinfo.com/search?master_bol_number=CMDUCEI0349988
+
+> Displaying Results 1 - 2 of 2. Both rows are masked. No manifest link is present. Daily Free Search Limit Exceeded.
+
+Thus the Norfolk weight and notify party remain unverified. The full ImportYeti bill page and recent-shipments CSV both require a free account.
+
 FIRST text on the piece. Page: https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements
 
 > BIOCORE has one type of scoring element ... The scoring element is a custom item manufactured overseas with properties specific to BIOCORE.
