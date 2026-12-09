@@ -396,7 +396,47 @@
     },
     "indesco-rhino",
     "sporting-syndicate-international-pv",
-    "sporting-syndicate-intl-pvt-ltd"
+    "sporting-syndicate-intl-pvt-ltd",
+    {
+     "slug": "bhalla-international",
+     "role": "supplier",
+     "note": "India maker that supplies Gopher and School Specialty (sellers of past pieces). Most of its rows of October and November 2026 are hidden (round 18)."
+    },
+    {
+     "slug": "prophet-corporation-dba-gopher-spor",
+     "role": "consignee",
+     "note": "Gopher Sport. Sold the 2012, 2016 and 2017 pieces."
+    },
+    {
+     "slug": "school-specialty-llc",
+     "role": "consignee",
+     "note": "School Specialty (Sportime, 2019 piece)."
+    },
+    {
+     "slug": "baden-sports-inc",
+     "role": "consignee",
+     "note": "Baden Sports. Made the 2025 ALGAE ball 'custom made for FIRST'."
+    },
+    {
+     "slug": "asf-asia-shanghai-limited",
+     "role": "forwarder",
+     "note": "ASF office in Shanghai. One row with masked goods to Norfolk on 2026-12-02 (bill CMDUCHN4142742), weak candidate, approximately 1%."
+    },
+    {
+     "slug": "continental-chemical-ind-co-ltd",
+     "role": "supplier",
+     "note": "'SPORTING BALLS' to KAP7 at Los Angeles on 2026-09-17. Weak candidate, below 1%."
+    },
+    {
+     "slug": "leader-premiums-limited",
+     "role": "supplier",
+     "note": "Masked goods to a promotional distributor, 2026-11-27. Weak candidate, below 1%."
+    },
+    {
+     "slug": "seven-seas-freight-sdn-bhd",
+     "role": "forwarder",
+     "note": "Malaysia forwarder with masked bills to ASF. Weak candidate, below 1%."
+    }
    ]
   },
   {

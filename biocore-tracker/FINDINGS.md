@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 17 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.17). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 18 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.18). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -792,6 +792,67 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 
 **Changes in the tracker:** the poll list now has the third name variant of the forwarder (`solitaire-logistic-pvt-ltd`). The page `asf-global-llc` was in the list before; its note now says what to look for.
 
+### 0.18 Round 18: full review of the hidden-buyer records, more makers, all country data sets (2026-12-09)
+
+6 lanes, 6 skeptics, 1 judge. Full result: scratchpad file `round18_result.json` (not in the repository). All estimates are GUESS.
+
+**Result: no visible lot competes with the India rugby-shape ball lead.** The effect on the lead is neutral. A search that finds no competing lot does not prove the lead, because the largest gaps (Taiwan, China, AndyMark's hidden house bills) are not visible in public data.
+
+| Lane | What was read | Result | Level |
+|---|---|---|---|
+| Hidden-buyer records, part A | 99 saved US records (arrival from 2026-09-01, consignee empty or a forwarder) | 0 candidates, 3 weak, 96 no | CONFIRMED |
+| Hidden-buyer records, part B | 100 saved US records of the same type | 0 candidates | CONFIRMED |
+| Makers of past pieces | 43 public pages: all sellers and makers of the pieces of 2012 to 2026 and their forwarders | No visible lot in the season window goes to AndyMark or FIRST | CONFIRMED (visible rows) |
+| New makers | 49 companies that were not in the list (Taiwan 7, China 19, Mexico 6, Vietnam 7, Indonesia 4, Pakistan 4, Thailand and Malaysia 2). 18 have a page with rows. 4 have rows in the window. | All window rows go to named toy, craft or plush buyers | CONFIRMED |
+| AndyMark and FIRST in all country data sets | 23 export-country data sets of ImportKey, 7 name forms | The only maker row to AndyMark or FIRST is the India air row of 2025-12-09 | CONFIRMED |
+| Critic | List of data types that were not read | No new evidence about the piece. One new source: archived copies of the AndyMark listing (see below). | CONFIRMED |
+
+**Competing candidates after the review (each value = chance that this is the source of the piece):**
+
+| Candidate | Evidence | Estimate |
+|---|---|---|
+| A hidden Taiwan lot on AndyMark's usual lane | Macro Giant and AndyMark are confidential from February 2026. IFS Taiwan has hidden rows (September 60, October 39, November 18). C H Robinson Taiwan has 14 in December. The visible rows are tools, hose, oil seals, hoist parts, bicycle parts. Macro Giant sells PU foam footballs, thus it can make an oval shape. No goods text supports this candidate. It is a gap in the data only. | 8% |
+| Baden Sports and its factories in China (maker of the 2025 ball) | All lots in the window are usual retail lots in Baden's name | 2% |
+| A maker from the new list of 49 | Nantong Evershining (PVC balls to US toy distributors) is the only one with new US ball lots | 2% |
+| Bhalla International (India) | Supplies Gopher and School Specialty (sellers of past pieces). Hidden rows: October 86, November 199. Visible rows are school sports goods to named buyers. | 1 to 2% |
+| Flaghouse, Sportime, Gopher and their factories | All visible window rows are catalog items in their own names | 2% |
+| Record 17: ASF Asia Shanghai to ASF GLOBAL LLC, goods masked, Shanghai to Norfolk, 2026-12-02, bill CMDUCHN4142742 | Norfolk is a usual port for ASF | 1% |
+| Record 80: Continental Chemical to KAP7, "SPORTING BALLS", Nansha to Los Angeles, 2026-09-17 | KAP7 is a ball brand with regular lots | below 1% |
+| Record 36: Leader Premiums to Prime Line, goods masked, Ningbo to New York, 2026-11-27 | The buyer is a promotional distributor | below 1% |
+
+**New facts**
+
+| Fact | Level |
+|---|---|
+| ASF GLOBAL uses Norfolk often (furniture, yarn, fabric, aircraft parts, fertilizer from 2026-09-01). Thus the port of Norfolk gives no sign of the buyer. | CONFIRMED |
+| The game manuals name sellers, not factories, for most past pieces: Gopher (2012, 2016, 2017), Wham-O (2013), Sportogo (2014), Sportime (2019), Flaghouse (2020 to 2023), no maker (2024), Baden "custom made for FIRST" (2025), "custom made" with no maker (2026). | CONFIRMED |
+| ImportKey has export-side data for 23 countries only. China, Taiwan and Thailand are not in the list. A row "maker to AndyMark" from those countries cannot show there. | CONFIRMED |
+| The India data on ImportKey still ends on 2026-02-28 (maker page, AndyMark page). | CONFIRMED |
+| One ImportKey bill number can be a master bill for more than one supplier (example CMDUNGP4226648). | CONFIRMED |
+| The Wayback Machine has 3 copies of the AndyMark am-5901 listing that nobody read: `.json` feed of 2026-07-01, `.js` feed of 2026-08-06, product page of 2026-08-29. It has a copy of the FIRST pre-order post of 2026-10-14 (community.firstinspires.org). | CONFIRMED (availability data only) |
+| This environment cannot read web.archive.org. A direct request and the fetch tool were refused. I did not try a different route. A person must open the copies. | CONFIRMED |
+
+**Corrections of earlier text**
+
+- Section 0.5: "No past piece came from India" is too strong. Correct: no past piece is known to be from India (LIKELY). The manuals name sellers, not factories.
+- Section 0.5: Macro Giant is not named in the 2026 manual. The name comes from the trade records.
+- Section 7, candidate 4: "No bill on the Taiwan lane ... other than floor tiles" is true only for the pair International Freight Services to ASF GLOBAL. IFS has other visible bills in the window (tools, hose, oil seals) and hidden rows.
+- Header: the container estimate is approximately 50%. The value 45% was older than the India statistics.
+
+**What is covered now:** all 199 saved hidden-buyer records, one by one; 1,046 supplier names (approximately 811 pages with rows); all sellers and makers of the pieces of 2012 to 2026; all 23 export-country data sets for AndyMark and FIRST.
+
+**What public data cannot show:** the export side of China, Taiwan and Thailand; AndyMark's house bills (confidential from 2026-02-01); rows after the 5 newest on each page; air freight to the USA; India rows after 2026-02-28.
+
+**Steps for a person (new):**
+
+1. Open the 3 archived copies of the AndyMark listing in a browser and compare weights (`grams`), variants, images and text with the listing of today:
+   - `https://web.archive.org/web/20260701202933/https://andymark.com/products/biocore-frc-scoring-element-pre-order.json`
+   - `https://web.archive.org/web/20260806131816/https://andymark.com/products/biocore-frc-scoring-element-pre-order.js`
+   - `https://web.archive.org/web/20260829222454/https://andymark.com/products/biocore-frc-scoring-element-pre-order`
+2. Open `https://web.archive.org/web/20261014010811/https://community.firstinspires.org/2026-pre-orders-for-2027-scoring-elements` and compare the text with the post of today.
+
+**Changes in the tracker:** `suppliers.json` has 49 more companies (1,046). The poll list has 8 more pages (Bhalla International, Gopher, School Specialty, Baden Sports, ASF Asia Shanghai, Continental Chemical, Leader Premiums, Seven Seas Freight).
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -875,7 +936,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 997 companies after round 8 (the first list had 241). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. 793 companies have a page. The result of the newest scan is in section 0.6.
+- `suppliers.json`: 1,046 companies after round 18 (997 after round 8; the first list had 241). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. 793 companies have a page. The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
