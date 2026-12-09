@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 9 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece, and approximately 50% that the container of 2026-11-09 is for AndyMark (section 0.6). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 10 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece, and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 and 0.7). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -304,7 +304,57 @@ Number of balls that agree with the billed box weights of the US checkout (secti
 
 - The box weights do not tell the class. All 3 classes are possible.
 - The holding rule (section 2.2: a robot holds more than 1 piece only when the piece is approximately 10 in or smaller) agrees better with a midi ball or a mini ball than with a size 5 ball (approximately 11.5 in long). The sample record says size 5. This is an open contradiction.
-- **Test with the Census file of 2027-01-07:** divide the kilograms by the count. Approximately 0.45 kg for each ball = size 5. Approximately 0.20 kg = midi. Approximately 0.12 kg = mini.
+- **Test with the Census file of 2027-01-07:** divide the kilograms by the count. The Census kilograms are shipping weight (ball and carton), approximately $1.16$ times the ball weight (corrected in round 10, section 0.7). Approximately 0.50 to 0.55 kg for each ball = size 5. Approximately 0.23 kg = midi. Approximately 0.14 kg = mini.
+
+### 0.7 Round 10 (maker lead) and the 3D models (2026-12-09)
+
+Round 10 had 4 lanes (full catalog of the maker, size class and packing, public posts of the maker, clues in the AndyMark listing), a skeptic for each lane, and 1 final judge. All estimates are GUESS.
+
+**Result: no proof, and no change of the estimate (55%).**
+
+- The 2 shops of the maker (946 and 399 products), its catalog PDF of 2025-11-26, and its public posts do not name AndyMark, FIRST, BIOCORE or robots. No photo shows a ball without a brand. (CONFIRMED) This is almost neutral: a maker usually does not show a custom order of a client.
+- The container size, the checkout box weights and the prices agree with each class from mini to size 5. These numbers cannot tell the class.
+- No pump, needle or gauge for 2027 is on AndyMark's site. This is neutral: in 2022 and 2023 these items came at kickoff.
+
+Size class, if the lead is correct (round 10 judge):
+
+| Class | Estimate | Reason |
+|---|---|---|
+| Size 5 or near (280 to 300 mm long) | 35% | The sample text says "SIZE: 5". But the maker ends many records with this text. |
+| Size 4 (approximately 270 mm) | 12% | Easier for a robot. No direct evidence. |
+| Size 3 (approximately 255 mm) | 7% | No evidence. |
+| Midi (size 2, approximately 215 mm, 200 g) | 22% | Standard product of the maker. Agrees with the holding history. One container then covers most of the season. |
+| Mini (size 1, approximately 160 mm, 120 g) | 8% | Standard product. Far from the sample. |
+| Other custom size or shape | 16% | "Properties specific to BIOCORE" permits a changed size, weight or skin. The maker also has a moulded and thermobonded range. |
+
+Counts for each class (GUESS): size 5: kit 6 (4 to 9), 1/5 field 15 to 16, full field 75 to 80, holding limit 2 to 3, approximately $11.7 for each ball. Midi: kit approximately 12, 1/5 field approximately 30, approximately $5.8 each. Mini: kit approximately 20, 1/5 field approximately 50, approximately $3.5 each.
+
+Container logic: with size 5 and approximately 20 balls in each carton, the container has approximately $681 \times 20 = 13{,}600$ balls. One season needs approximately 60,000 to 70,000 balls (kits $3{,}700 \times 6 \approx 22{,}000$; team purchases approximately 20,000; event fields approximately 21,600). Thus one container is not sufficient for size 5. If the lead is correct, more lots must come (or the ball is a midi). **No second lot before the end of January 2027 is a minus for the lead.**
+
+Corrections from round 10 (statements of mine that were wrong or too strong):
+
+- **Section 0.2 and 0.3, Sydney weights:** the typed weights (6,804 g = 15.0 lb; 31,751 g = 70.0 lb) are freight limits, not true weights (LIKELY). AndyMark types padded weights in other listings too (FUEL kit: 3,175 g typed, 2,150 g of balls). The line "If the Sydney weights are accurate ... more than 1 container" in section 0.3 is withdrawn.
+- **Section 0.6, Census test:** the thresholds must use shipping weight. Corrected in the file and in `census_detail.py`.
+- **Section 2.2:** "maximum approximately 10 in (LIKELY)" was too strong. It is now a soft preference (GUESS).
+- **Section 0.6:** the catalog text "8'' Mini / 12'' Midi" is not a straight length (12 in is longer than a size 5 ball). Do not use it.
+- **Section 0.1:** "It is not a one-piece molded ball" is weaker now. The catalog of 2025-11-26 lists "Moulded & Thermobonded" rugby balls. A stitched ball stays LIKELY. A ball without stitches is possible.
+- **Section 0.6:** "MADE IN CHINA on the photo" of the foam balls is LIKELY, not CONFIRMED, until the photo is read again.
+- **Price ratio:** in 2026 the larger pack was 1 to 10% cheaper for each piece. Thus the ratio of counts is between 2.44 and 2.69, not exactly 2.41.
+- **Tariff line 9506.62.40.40 for a rugby ball** is LIKELY, not CONFIRMED.
+
+**3D models and dimensions** (folder `models/`, made by one agent from the maker's product photos and public size tables; no ball was measured by hand):
+
+| Class | Length $L$ | Maximum diameter $D$ | Mass (maker) | Level |
+|---|---|---|---|---|
+| Size 5 | 290 mm (11.42 in), range 280 to 300 | 185 mm (7.28 in), range 182 to 197 | 440 to 455 g | Range of $L$ CONFIRMED (World Rugby Law 2). $L$ and $D$ LIKELY |
+| Midi | 215 mm (8.46 in), range 205 to 250 | 119 mm (4.69 in), range 119 to 140 | 200 g ± 10 g | $L$ LIKELY, $D$ GUESS |
+| Mini | 160 mm (6.30 in), range 150 to 170 | 89 mm (3.50 in), range 75 to 100 | 120 g ± 5 g | $L$ LIKELY, $D$ GUESS |
+
+- Files: `rugby_size5`, `rugby_midi`, `rugby_mini` as `.step`, `.stl` and `.png`; `compare.png`; `DIMENSIONS.md` (all sources and checks); `make_models.py` (makes a model for any length and diameter).
+- The photos have no scale. The shape (length-to-width ratio 1.57 for size 5, 1.80 for midi and mini) is from the photos. The millimetres are from Law 2 and from the size tables of other makers.
+- **New fact:** the maker's photo of its Midi ball shows the print "MIDI" and also "SIZE 5" and "9-10 psi". The maker uses one artwork for all sizes. (CONFIRMED, photo of product `match-rugby-ball-2`) Thus a "size 5" text from this maker is not a safe sign of the size. This makes the contradiction in section 0.6 smaller.
+
+Round 11 (validation tests) started on 2026-12-09: public India customs enquiry pages, count and capacity test, back-test with past games, a search for a competing lot, and a test of the "SIZE: 5" text.
 
 ## 1. Facts about the piece
 
@@ -343,7 +393,7 @@ Meaning: the piece is light. Foam, thin plastic, or an item that ships flat, nes
 
 ### 2.2 Size limit from the holding rule
 
-In past games, a robot could hold more than 1 piece only when the piece was 9.5 in or smaller. Thus: maximum approximately 10 in. Most likely 6 to 9 in. (LIKELY)
+In past games, a robot could hold more than 1 piece only when the piece was 9.5 in or smaller. Thus: a piece of approximately 10 in or smaller is preferred. (GUESS; corrected in round 10: this rule comes from only 4 games and the limits were not read again in the manuals. A size 5 rugby ball is 7.3 in wide and has less volume than the 2022 ball. The rule does not exclude it.)
 
 ## 3. How the 2026 piece (FUEL) came to the USA
 
