@@ -102488,5 +102488,3195 @@
   "signal": 10,
   "best_score": 0,
   "hidden_buyers": 0
+ },
+ {
+  "name": "NAM LIONG GLOBAL CORPORATION",
+  "role": "maker",
+  "country": "Taiwan (Tainan)",
+  "products": "foam composite materials, EVA foam",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "nam-liong-global-corporation",
+  "url": "https://importkey.com/i/nam-liong-global-corporation",
+  "chart": {
+   "Oct 2025": "1",
+   "Nov 2025": "1",
+   "Jan 2026": "1",
+   "Apr 2026": "1",
+   "Jun 2026": "1",
+   "Jul 2026": "1",
+   "Sep 2026": "1"
+  },
+  "season_2026": 1,
+  "season_2025": 3,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Apr 2026": "1",
+   "Jun 2026": "1",
+   "Jul 2026": "1",
+   "Sep 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-09-25",
+     "shipper": "NAM LIONG GLOBAL CORPORATION",
+     "consignee": "MMI TEXTILE INC",
+     "description": "S O NO. 8224 AMS#HNLTTP267A0412C 2PLTS=29CTNS 100% NYLON FASTENING TAPE WITH AZO-FREE HS CODE:5806.10.2400",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE:5806.10",
+     "bol": "COSU6509909890",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nam-liong-global-corporation",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (MMI TEXTILE INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-20",
+     "shipper": "NAM LIONG GLOBAL CORPORATION",
+     "consignee": "IMPULSION SOLUTIONS LLC",
+     "description": "RUBBER SPONGE & FABRIC CHIP HS CODE400400 .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE400400",
+     "bol": "YMJAW209229987",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nam-liong-global-corporation",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (IMPULSION SOLUTIONS LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +12: description contains 'rubber'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-09",
+     "shipper": "NAM LIONG GLOBAL CORPORATION",
+     "consignee": "BUNKER SUPPLY",
+     "description": "BACKPACK PLASTIC PARTS 6 PLTS=121 CTNS HS CODE# 3926.90/4202.92",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE# 3926.90",
+     "bol": "ONEYTPEG33437400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nam-liong-global-corporation",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (BUNKER SUPPLY)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "AM +10: bill of lading series ONEYTPE (same carrier office as the 2026 FUEL shipments)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-04-16",
+     "shipper": "NAM LIONG GLOBAL CORPORATION",
+     "consignee": "AQUA GROUP LLC",
+     "description": "NEOPRENE RUBBER SHEETS WITH FABRIC HTS CODE :. & % NYLON FASTENING TAPE WITH AZO-FREE HTS CODE:.",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600331224",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nam-liong-global-corporation",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (AQUA GROUP LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-16",
+     "shipper": "NAM LIONG GLOBAL CORPORATION",
+     "consignee": "IMPULSION SOLUTIONS LLC",
+     "description": "RUBBER SPONGE & FABRIC CHIP HS CODE . .",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "YMJAW209220747",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/nam-liong-global-corporation",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (IMPULSION SOLUTIONS LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'rubber'",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "AUSPICIOUS RUBBER CO LTD",
+  "role": "maker",
+  "country": "Taiwan",
+  "products": "bounce balls, rubber balls",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": false
+ },
+ {
+  "name": "ASIA LINE PREMIUM CORP",
+  "role": "trading_company",
+  "country": "Taiwan",
+  "products": "pickleballs, premium goods",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "asia-line-premium-corp",
+  "url": "https://importkey.com/i/asia-line-premium-corp",
+  "chart": {
+   "Oct 2025": "1",
+   "Jan 2026": "6",
+   "Feb 2026": "5",
+   "May 2026": "1",
+   "Jun 2026": "1",
+   "Sep 2026": "1"
+  },
+  "season_2026": 1,
+  "season_2025": 7,
+  "months_2026": {
+   "Jan 2026": "6",
+   "Feb 2026": "5",
+   "May 2026": "1",
+   "Jun 2026": "1",
+   "Sep 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-09-08",
+     "shipper": "ASIA LINE PREMIUM CORP",
+     "consignee": "PEERLESS UMBRELLA CO INC",
+     "description": "DECALCOMANIA PAPER DUPLEX",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "COSU6507596680",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asia-line-premium-corp",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PEERLESS UMBRELLA CO INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-06-20",
+     "shipper": "ASIA LINE PREMIUM CORP",
+     "consignee": "KEMP USA LLC",
+     "description": "PATIO UMBRELLABEACH UMBRELLABEACH UMBRELLA",
+     "origin_port": "Shanghai, China",
+     "us_port": "Charleston, South Carolina",
+     "hs_code": "",
+     "bol": "OOLU8811375330",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asia-line-premium-corp",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (KEMP USA LLC)",
+      "AM +3: origin port shanghai",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-05-27",
+     "shipper": "ASIA LINE PREMIUM CORP",
+     "consignee": "ABOVE ALL ADVERTISING INC",
+     "description": "MARKET UMBRELLA FRAME A-26037 256 CARTONS( 4 PALLETS)",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "HLCUNG12601RSGU6",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asia-line-premium-corp",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ABOVE ALL ADVERTISING INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-02-19",
+     "shipper": "ASIA LINE PREMIUM CORP",
+     "consignee": "PEERLESS UMBRELLA CO INC",
+     "description": "DECALCOMANIA PAPER DUPLEX",
+     "origin_port": "Hong Kong, Hong Kong",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "COSU9505520110",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asia-line-premium-corp",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PEERLESS UMBRELLA CO INC)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-02-04",
+     "shipper": "ASIA LINE PREMIUM CORP",
+     "consignee": "PEERLESS UMBRELLA CO INC",
+     "description": "LADDER BALL GAME GIANT CORNHOLE GAME DISC DROP GAME GIANT IN A ROW",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "MAEU262696934",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/asia-line-premium-corp",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (PEERLESS UMBRELLA CO INC)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "MASTER SPORTSMAN CO LTD",
+  "role": "maker",
+  "country": "Taiwan",
+  "products": "foam rollers, fitness goods",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "master-sportsman-co-ltd",
+  "url": "https://importkey.com/i/master-sportsman-co-ltd",
+  "chart": {
+   "Feb 2026": "1",
+   "Mar 2026": "1",
+   "Jun 2026": "1",
+   "Jul 2026": "2",
+   "Oct 2026": "2",
+   "Nov 2026": "4"
+  },
+  "season_2026": 6,
+  "season_2025": 0,
+  "months_2026": {
+   "Feb 2026": "1",
+   "Mar 2026": "1",
+   "Jun 2026": "1",
+   "Jul 2026": "2",
+   "Oct 2026": "2",
+   "Nov 2026": "4"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-21",
+     "shipper": "MASTER SPORTSMAN CO LTD",
+     "consignee": "TONAL SYSTEMS INC",
+     "description": "EXERCISE EQUIPMENT BASIC BENCH BAR ASSEMBLY T3 KIT MAT, AERO ROPE, FOAM ROLLER",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUAIE94683",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/master-sportsman-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TONAL SYSTEMS INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains 'foam'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-21",
+     "shipper": "MASTER SPORTSMAN CO LTD",
+     "consignee": "TONAL SYSTEMS INC",
+     "description": "EXERCISE EQUIPMENT BASIC BENCH BAR ASSEMBLY T3 KIT MAT, AERO ROPE, FOAM ROLLER",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUAIE94683",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/master-sportsman-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TONAL SYSTEMS INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains 'foam'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-06",
+     "shipper": "MASTER SPORTSMAN CO LTD",
+     "consignee": "TONAL SYSTEMS GF",
+     "description": "EXERCISE EQUIPMENT CONTAINER NO JXLU7496572 POXXXXXX BASIC BENCH BAR ASSEMBLY T3 KIT MAT, AERO ROPE, FOAM ROLLER 20PKGS 1512CTNS INVOICE XXXXXXXXXXX SHIP TO XXXXXXXXXXXXXXXX 6230 19366",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Charleston, South Carolina",
+     "hs_code": "",
+     "bol": "ZIMUNTG3004470",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/master-sportsman-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TONAL SYSTEMS GF)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains 'foam'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-05",
+     "shipper": "MASTER SPORTSMAN CO LTD",
+     "consignee": "TONAL SYSTEMS INC",
+     "description": "EXERCISE EQUIPMENT CONTAINER NO MSMU4699124 POXXXXXX BASIC BENCH BAR ASSEMBLY T3 KIT MAT, AERO ROPE, FOAM ROLLER 20PKGS 1512CTNS INVOICE XXXXXXXXXXX SHIP TO XXXXXXXXXXXXXX XXXXXXXXXX [email protected] XXXXXXXXXXX",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUABQ29201",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/master-sportsman-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TONAL SYSTEMS INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains 'foam'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-31",
+     "shipper": "MASTER SPORTSMAN CO LTD",
+     "consignee": "TONAL SYSTEMS INC",
+     "description": "EXERCISE EQUIPMENT CONTAINER NO MSMU4699124 POXXXXXX BASIC BENCH BAR ASSEMBLY T3 KIT MAT, AERO ROPE, FOAM ROLLER 20PKGS 1512CTNS INVOICE XXXXXXXXXXX SHIP TO XXXXXXXXXXXXXX XXXXXXXXXX [email protected] XXXXXXXXXXX",
+     "origin_port": "Shanghai, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "MEDUABQ29201",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/master-sportsman-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 50,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TONAL SYSTEMS INC)",
+      "AM +3: origin port shanghai",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains 'foam'"
+     ]
+    }
+   }
+  ],
+  "signal": 40,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "FERRO-CARBON ENTERPRISE CO LTD",
+  "role": "maker",
+  "country": "Taiwan",
+  "products": "basketball kits, sports goods",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "ferro-carbon-enterprise-co-ltd",
+  "url": "https://importkey.com/i/ferro-carbon-enterprise-co-ltd",
+  "chart": {
+   "Dec 2025": "1",
+   "Jan 2026": "1",
+   "Jul 2026": "1",
+   "Oct 2026": "1"
+  },
+  "season_2026": 1,
+  "season_2025": 2,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Jul 2026": "1",
+   "Oct 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-11",
+     "shipper": "FERRO CARBON ENTERPRISE CO LTD",
+     "consignee": "PRIMO TOOL COMPANY LLC",
+     "description": "3PLTS S.T.C. 80CTNS TILE TOOLS .",
+     "origin_port": "Taibei, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003601165573",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ferro-carbon-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (PRIMO TOOL COMPANY LLC)",
+      "AM +8: origin port taibei",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-07",
+     "shipper": "FERRO CARBON ENTERPRISE CO LTD",
+     "consignee": "GAMBER JOHNSON LLC",
+     "description": "HOME ACCESSORIES SUCTION CUP",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV003600720743",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ferro-carbon-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (GAMBER JOHNSON LLC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-01-02",
+     "shipper": "FERRO CARBON ENTERPRISE CO LTD",
+     "consignee": "EL BATAL CORPORATION",
+     "description": "TILE TOOLS (CUTTER) HS CODE: .",
+     "origin_port": "Taibei, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "WHLC001FX46455",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ferro-carbon-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (EL BATAL CORPORATION)",
+      "AM +8: origin port taibei",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-12-29",
+     "shipper": "FERRO CARBON ENTERPRISE CO LTD",
+     "consignee": "EL BATAL CORPORATION",
+     "description": "TILE TOOLS (CUTTER) HS CODE: .",
+     "origin_port": "Taibei, China",
+     "us_port": "New York, New York",
+     "hs_code": "",
+     "bol": "WHLC001FX46455",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/ferro-carbon-enterprise-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (EL BATAL CORPORATION)",
+      "AM +8: origin port taibei",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "MEAN AN CO LTD",
+  "role": "trading_company",
+  "country": "Taiwan (Taipei)",
+  "products": "plastic toys, TPR squishy toys, stress balls (ships from Ningbo)",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "mean-an-co-ltd",
+  "url": "https://importkey.com/i/mean-an-co-ltd",
+  "chart": {
+   "Dec 2025": "8",
+   "Jan 2026": "7",
+   "Feb 2026": "6",
+   "Mar 2026": "29",
+   "Apr 2026": "2",
+   "May 2026": "10",
+   "Jun 2026": "10",
+   "Jul 2026": "15",
+   "Aug 2026": "18",
+   "Sep 2026": "10",
+   "Oct 2026": "25",
+   "Nov 2026": "28",
+   "Dec 2026": "3"
+  },
+  "season_2026": 84,
+  "season_2025": 15,
+  "months_2026": {
+   "Jan 2026": "7",
+   "Feb 2026": "6",
+   "Mar 2026": "29",
+   "Apr 2026": "2",
+   "May 2026": "10",
+   "Jun 2026": "10",
+   "Jul 2026": "15",
+   "Aug 2026": "18",
+   "Sep 2026": "10",
+   "Oct 2026": "25",
+   "Nov 2026": "28",
+   "Dec 2026": "3"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "MEAN AN CO LTD",
+     "consignee": "KEYCRAFT GLOBAL INC",
+     "description": "PLASTIC TOYS",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "WHLC031G613209",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mean-an-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (KEYCRAFT GLOBAL INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "MEAN AN CO LTD",
+     "consignee": "KEYCRAFT GLOBAL INC",
+     "description": "PLASTIC TOYS PO#MPO 10015(UK) PO#XXXX HS CODE:9503008900",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE:9503008900",
+     "bol": "HDMUNBOZ0FW57800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mean-an-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (KEYCRAFT GLOBAL INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "MEAN AN CO LTD",
+     "consignee": "KEYCRAFT GLOBAL INC",
+     "description": "PLASTIC TOYS PO#XXXX PO#MPO 10004(UK) HS CODE:9503008900",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE:9503008900",
+     "bol": "ONEYNBOGR4786600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mean-an-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (KEYCRAFT GLOBAL INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "MEAN AN CO LTD",
+     "consignee": "KEYCRAFT GLOBAL INC",
+     "description": "PLASTIC TOYSNPO#9204NPO#9349NPO#9392NPO#9655N PO#XXXXXXX#9464NPO#9911 NTHIS SHIPMENT CONTAI NS NO SOLID WOOD PACKING MATERIALS.",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "YMJAW232708014",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mean-an-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (KEYCRAFT GLOBAL INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-29",
+     "shipper": "MEAN AN CO LTD",
+     "consignee": "KEYCRAFT GLOBAL INC",
+     "description": "PLASTIC TOYS PO#XXXX HS COED:9 503008900",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYNB6BEJW17700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/mean-an-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (KEYCRAFT GLOBAL INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "HSING KWO RUBBER MFG CO LTD",
+  "role": "maker",
+  "country": "Taiwan (Taichung)",
+  "products": "rubber products",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "hsing-kwo-rubber-mfg-co-ltd",
+  "url": "https://importkey.com/i/hsing-kwo-rubber-mfg-co-ltd",
+  "chart": {
+   "Nov 2025": "1",
+   "Dec 2025": "2",
+   "Jan 2026": "1",
+   "Mar 2026": "2",
+   "Apr 2026": "1",
+   "May 2026": "1",
+   "Jun 2026": "2",
+   "Jul 2026": "2",
+   "Aug 2026": "1",
+   "Oct 2026": "2"
+  },
+  "season_2026": 3,
+  "season_2025": 4,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Mar 2026": "2",
+   "Apr 2026": "1",
+   "May 2026": "1",
+   "Jun 2026": "2",
+   "Jul 2026": "2",
+   "Aug 2026": "1",
+   "Oct 2026": "2"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-07",
+     "shipper": "HSING KWO RUBBER MFG CO LTD",
+     "consignee": "ROTARY CORPORATION",
+     "description": "LAWNMOWER REPLACEMENT PARTS",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "CMDUTWN1059270",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hsing-kwo-rubber-mfg-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ROTARY CORPORATION)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-10-05",
+     "shipper": "HSING KWO RUBBER MFG CO LTD",
+     "consignee": "ROTARY CORPORATION",
+     "description": "LAWNMOWER REPLACEMENT PARTSP.O. NO. ROTARY# 4 6859,46876",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "YMJAE202063356",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hsing-kwo-rubber-mfg-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ROTARY CORPORATION)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-08-10",
+     "shipper": "HSING KWO RUBBER MFG CO LTD",
+     "consignee": "ROTARY CORPORATION",
+     "description": "LAWNMOWER REPLACEMENT PARTSP.O. NO. ROTARY#46 762HS CODE: 4010.32,4010.34,4010.39",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE: 4010.32",
+     "bol": "CMDUTWN1042788",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hsing-kwo-rubber-mfg-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 40,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ROTARY CORPORATION)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-16",
+     "shipper": "HSING KWO RUBBER MFG CO LTD",
+     "consignee": "DURAMAX TIRE RUBBER INC",
+     "description": "COTTON DUCK TRANSMISSION BELT P.O. # XXXXX 2 PALLET = 2 ROLLS HS CODE: 4010.12.9000",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "HS CODE: 4010.12",
+     "bol": "CMDUTWN1043281",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hsing-kwo-rubber-mfg-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DURAMAX TIRE RUBBER INC)",
+      "AM +14: origin port kao hsiung",
+      "AM +8: US port los angeles",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-01",
+     "shipper": "HSING KWO RUBBER MFG CO LTD",
+     "consignee": "ROTARY CORPORATION",
+     "description": "LAWNMOWER REPLACEMENT PARTSP.O. NO. ROTARY# 4 6762H.S. CODE: 4010.32,4010.34,4010.39",
+     "origin_port": "Kao Hsiung, China",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "H.S. CODE: 4010.32",
+     "bol": "CMDUTWN1032577",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hsing-kwo-rubber-mfg-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ROTARY CORPORATION)",
+      "AM +14: origin port kao hsiung",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: origin is Taiwan (the 2026 piece came from Taiwan)"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GAME DESIGN CO LTD",
+  "role": "trading_company",
+  "country": "Taiwan",
+  "products": "soccer balls",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "game-design-co-ltd",
+  "url": "https://importkey.com/i/game-design-co-ltd",
+  "chart": {
+   "Oct 2025": "2",
+   "Feb 2026": "1",
+   "Mar 2026": "3",
+   "May 2026": "1",
+   "Sep 2026": "4"
+  },
+  "season_2026": 4,
+  "season_2025": 2,
+  "months_2026": {
+   "Feb 2026": "1",
+   "Mar 2026": "3",
+   "May 2026": "1",
+   "Sep 2026": "4"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-09-30",
+     "shipper": "GAME DESIGN CO LTD",
+     "consignee": "DRYBRANCH INC SPORT DESIGN",
+     "description": "TOYS/GAMES/FOOTBALL,HS:950300",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS:950300",
+     "bol": "ZIMUNGB20979785",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/game-design-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 60,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DRYBRANCH INC SPORT DESIGN)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-26",
+     "shipper": "GAME DESIGN CO LTD",
+     "consignee": "DRYBRANCH INC SPORT DESIGN",
+     "description": "TOYS/GAMES/FOOTBALL,HS:950300",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS:950300",
+     "bol": "ZIMUNGB20978820",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/game-design-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 60,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DRYBRANCH INC SPORT DESIGN)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-24",
+     "shipper": "GAME DESIGN CO LTD",
+     "consignee": "DRYBRANCH INC SPORT DESIGN",
+     "description": "TOYS/GAMES/FOOTBALL,HS:950300",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS:950300",
+     "bol": "EGLV143664686461",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/game-design-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 60,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DRYBRANCH INC SPORT DESIGN)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-16",
+     "shipper": "GAME DESIGN CO LTD",
+     "consignee": "DRYBRANCH INC SPORT DESIGN",
+     "description": "TOYS/GAMES/FOOTBALL,HS:950300",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS:950300",
+     "bol": "ONEYNB6BCZ056300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/game-design-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 60,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (DRYBRANCH INC SPORT DESIGN)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +18: description contains 'ball'",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-05-04",
+     "shipper": "GAME DESIGN CO LTD",
+     "consignee": "DRYBRANCH INC",
+     "description": "BED,TOILET,TABLE,KITCHEN LINEN, OF MANMADE F IBRES AND PLAYGROUND BALL MESH BAG",
+     "origin_port": "Busan, South Korea",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYTAOG46282800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/game-design-co-ltd",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DRYBRANCH INC)",
+      "AM +25: text contains 'round ball'",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +35: description contains 'round ball'",
+      "GP +18: description contains 'ball'"
+     ]
+    }
+   }
+  ],
+  "signal": 25,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "GOOD KIDS TOY CO",
+  "role": "maker",
+  "country": "Taiwan (New Taipei)",
+  "products": "solid PU soccer balls, toys",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": false
+ },
+ {
+  "name": "UNIT-CRAFT CO LTD",
+  "role": "maker",
+  "country": "Taiwan",
+  "products": "educational toys",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": false
+ },
+ {
+  "name": "SHIN DORN PLASTIC TOY CO LTD",
+  "role": "maker",
+  "country": "Taiwan (listing also tags mainland China)",
+  "products": "PVC inflatable toys",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": false
+ },
+ {
+  "name": "HOTON PET SUPPLIER CO LTD",
+  "role": "maker",
+  "country": "Taiwan (HQ) with Guangdong branch",
+  "products": "pet chew toys, pet supplies",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "hoton-pet-supplier-co-ltd",
+  "url": "https://importkey.com/i/hoton-pet-supplier-co-ltd",
+  "chart": {
+   "Apr 2017": "1",
+   "Sep 2017": "1",
+   "Oct 2017": "1",
+   "Sep 2018": "1",
+   "Oct 2018": "3",
+   "Nov 2018": "1",
+   "Feb 2019": "1",
+   "Apr 2019": "1",
+   "May 2019": "2",
+   "Jun 2019": "1",
+   "Jul 2019": "1",
+   "Aug 2019": "2",
+   "Sep 2019": "3",
+   "Oct 2019": "2",
+   "Nov 2019": "1",
+   "Dec 2019": "1",
+   "Jan 2020": "1",
+   "Mar 2020": "1",
+   "May 2020": "2",
+   "Jun 2020": "2",
+   "Jul 2020": "1",
+   "Aug 2020": "5",
+   "Sep 2020": "5",
+   "Oct 2020": "3",
+   "Nov 2020": "3",
+   "Dec 2020": "9",
+   "Jan 2021": "4",
+   "Feb 2021": "4",
+   "Apr 2021": "5",
+   "May 2021": "12",
+   "Jun 2021": "1",
+   "Jul 2021": "3",
+   "Aug 2021": "3",
+   "Sep 2021": "6",
+   "Oct 2021": "2",
+   "Dec 2021": "2",
+   "Jan 2022": "8",
+   "Feb 2022": "6",
+   "Mar 2022": "3",
+   "Apr 2022": "2",
+   "Nov 2022": "2",
+   "Jan 2023": "2",
+   "Aug 2023": "1",
+   "Nov 2023": "1",
+   "Mar 2024": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-03-19",
+     "shipper": "HOTON PET SUPPLIER CO LTD",
+     "consignee": "ENCOMPASS PET GROUP LLC DBA SNUGGL",
+     "description": "PLUSH TOY",
+     "origin_port": "Yantian, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "EGLV147400107612",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hoton-pet-supplier-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ENCOMPASS PET GROUP LLC DBA SNUGGL)",
+      "AM +4: origin port yantian",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-11-02",
+     "shipper": "HOTON PET SUPPLIER CO LTD",
+     "consignee": "ENCOMPASS PET GROUP LLC DBA SNUGGL",
+     "description": "PLUSH TOY",
+     "origin_port": "Yantian, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "MEDUQF548513",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hoton-pet-supplier-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ENCOMPASS PET GROUP LLC DBA SNUGGL)",
+      "AM +4: origin port yantian",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-08-15",
+     "shipper": "HOTON PET SUPPLIER CO LTD",
+     "consignee": "ENCOMPASS PET GROUP LLC DBA SNUGGL",
+     "description": "PLUSH TOYS",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "MEDUUF386822",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hoton-pet-supplier-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ENCOMPASS PET GROUP LLC DBA SNUGGL)",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-01-23",
+     "shipper": "HOTON PET SUPPLIER CO LTD",
+     "consignee": "ENCOMPASS PET GROUP LLC DBA SNUGGL",
+     "description": "PLUSH TOYS DOG TOY ACCESSORY COMFORT DEVICE W ARMER",
+     "origin_port": "Yantian, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "EGLV149207165581",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hoton-pet-supplier-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ENCOMPASS PET GROUP LLC DBA SNUGGL)",
+      "AM +4: origin port yantian",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-01-10",
+     "shipper": "HOTON PET SUPPLIER CO LTD",
+     "consignee": "ENCOMPASS PET GROUP LLC DBA SNUGGL",
+     "description": "PLUSH TOYS DOG TOY ACCESSORY COMFORT DEVICE W ARMER",
+     "origin_port": "Yantian, China",
+     "us_port": "Tampa, Florida",
+     "hs_code": "",
+     "bol": "EGLV149207165556",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/hoton-pet-supplier-co-ltd",
+     "page_role": "maker",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (ENCOMPASS PET GROUP LLC DBA SNUGGL)",
+      "AM +4: origin port yantian",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "IMC GLOBAL INC",
+  "role": "trading_company",
+  "country": "Taiwan (New Taipei)",
+  "products": "PVC American footballs, sports balls (ships from Xiamen)",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "imc-global-inc",
+  "url": "https://importkey.com/i/imc-global-inc",
+  "chart": {
+   "Jan 2016": "2",
+   "Jun 2016": "1",
+   "Jul 2016": "3",
+   "Aug 2016": "1",
+   "Sep 2016": "1",
+   "Oct 2016": "1",
+   "Nov 2016": "1",
+   "Jan 2017": "3",
+   "Apr 2017": "1",
+   "Jul 2017": "2",
+   "Aug 2017": "1",
+   "Sep 2017": "2",
+   "Oct 2017": "7",
+   "Nov 2017": "2",
+   "Jan 2018": "3",
+   "Apr 2018": "3",
+   "Nov 2018": "3",
+   "Jul 2019": "3",
+   "Aug 2019": "2",
+   "Sep 2019": "2",
+   "Nov 2019": "1",
+   "Dec 2019": "1",
+   "Apr 2020": "1",
+   "May 2020": "1",
+   "Apr 2021": "1",
+   "Feb 2022": "2",
+   "Oct 2022": "1",
+   "Jan 2024": "1",
+   "Feb 2025": "1"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-02-16",
+     "shipper": "IMC GLOBAL INC",
+     "consignee": "GOLDEN GATE NATIONAL PARKS CONSERVA",
+     "description": "THERMO FLASK",
+     "origin_port": "Amoy, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "ONEYXMNEH5742600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/imc-global-inc",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GOLDEN GATE NATIONAL PARKS CONSERVA)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-01-09",
+     "shipper": "IMC GLOBAL INC",
+     "consignee": "GOLDEN GATE NATIONAL PARKS CONSERVA",
+     "description": "THERMO FLASK",
+     "origin_port": "Amoy, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "ONEYXMNDA2075800",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/imc-global-inc",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GOLDEN GATE NATIONAL PARKS CONSERVA)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-10-27",
+     "shipper": "IMC GLOBAL INC",
+     "consignee": "GOLDEN GATE NATIONAL PARKS",
+     "description": "THERMO FLASK",
+     "origin_port": "Amoy, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "COSU6342816810",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/imc-global-inc",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GOLDEN GATE NATIONAL PARKS)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2022-02-28",
+     "shipper": "IMC GLOBAL INC",
+     "consignee": "GOLDEN GATE NATIONAL PARKS",
+     "description": "THERMO FLASK",
+     "origin_port": "Amoy, China",
+     "us_port": "Oakland, California",
+     "hs_code": "",
+     "bol": "EGLV146103026970",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/imc-global-inc",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (GOLDEN GATE NATIONAL PARKS)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-04-27",
+     "shipper": "IMC GLOBAL INC",
+     "consignee": "MAST JAGERMEISTER US",
+     "description": "DRIP TRAY HS CODE:39231000,DRIPLESS FAUCET HS CODE:84818090,FAN ASSEMBLY HS CODE:84189999, FILTER HS CODE:84219990,POWER BOARD HS CODE:8 4189910,VENTED WELL TOP HS CODE:39235000,GREE N GLASS TAP HANDLE HS CODE:84199000",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:39231000,HS CODE:84818090,HS CODE:84189999,HS CODE:84219990,HS CODE:8,HS CODE:39235000,HS CODE:84199000",
+     "bol": "ONEYSZPB23197600",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/imc-global-inc",
+     "page_role": "trading_company",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MAST JAGERMEISTER US)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SEVEN SEAS FREIGHT SDN BHD",
+  "role": "forwarder",
+  "country": "Malaysia (Subang Jaya, Selangor)",
+  "products": "Consolidated ocean freight to ASF GLOBAL LLC; 526 shipments in 12 months, Tanjung Pelepas/Singapore to Savannah/Baltimore",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "seven-seas-freight-sdn-bhd",
+  "url": "https://importkey.com/i/seven-seas-freight-sdn-bhd",
+  "chart": {
+   "Dec 2025": "34",
+   "Jan 2026": "69",
+   "Feb 2026": "42",
+   "Mar 2026": "48",
+   "Apr 2026": "71",
+   "May 2026": "43",
+   "Jun 2026": "34",
+   "Jul 2026": "24",
+   "Aug 2026": "26",
+   "Sep 2026": "47",
+   "Oct 2026": "59",
+   "Nov 2026": "26",
+   "Dec 2026": "3"
+  },
+  "season_2026": 161,
+  "season_2025": 103,
+  "months_2026": {
+   "Jan 2026": "69",
+   "Feb 2026": "42",
+   "Mar 2026": "48",
+   "Apr 2026": "71",
+   "May 2026": "43",
+   "Jun 2026": "34",
+   "Jul 2026": "24",
+   "Aug 2026": "26",
+   "Sep 2026": "47",
+   "Oct 2026": "59",
+   "Nov 2026": "26",
+   "Dec 2026": "3"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "SEVEN SEAS FREIGHT SDN BHD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Tanjung Pelepas, Malaysia",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "",
+     "bol": "HLCUKUL261019300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seven-seas-freight-sdn-bhd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 30,
+     "combined": 27,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "SEVEN SEAS FREIGHT SDN BHD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Tanjung Pelepas, Malaysia",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "",
+     "bol": "HLCUKUL261037647",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seven-seas-freight-sdn-bhd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 30,
+     "combined": 27,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "SEVEN SEAS FREIGHT SDN BHD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Tanjung Pelepas, Malaysia",
+     "us_port": "Baltimore, Maryland",
+     "hs_code": "",
+     "bol": "HLCUKUL2609AZKJ7",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seven-seas-freight-sdn-bhd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 30,
+     "combined": 27,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "SEVEN SEAS FREIGHT SDN BHD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "HLCUKUL260891540",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seven-seas-freight-sdn-bhd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 26,
+     "game_piece": 30,
+     "combined": 28,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "SEVEN SEAS FREIGHT SDN BHD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Singapore, Singapore",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "HLCUKUL260899804",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/seven-seas-freight-sdn-bhd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 26,
+     "game_piece": 30,
+     "combined": 28,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 24,
+  "best_score": 28,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SEVENSEAS GLOBAL EXPRESS LOGISTICS",
+  "role": "forwarder",
+  "country": "India (Secunderabad)",
+  "products": "NVOCC consolidation, Nhava Sheva/Mundra to US; 8 shipments to ASF GLOBAL",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "sevenseas-global-express-logistics",
+  "url": "https://importkey.com/i/sevenseas-global-express-logistics",
+  "chart": {
+   "Dec 2025": "24",
+   "Jan 2026": "37",
+   "Feb 2026": "24",
+   "Mar 2026": "38",
+   "Apr 2026": "23",
+   "May 2026": "47",
+   "Jun 2026": "25",
+   "Jul 2026": "25",
+   "Aug 2026": "18",
+   "Sep 2026": "18",
+   "Oct 2026": "22",
+   "Nov 2026": "35",
+   "Dec 2026": "11"
+  },
+  "season_2026": 104,
+  "season_2025": 61,
+  "months_2026": {
+   "Jan 2026": "37",
+   "Feb 2026": "24",
+   "Mar 2026": "38",
+   "Apr 2026": "23",
+   "May 2026": "47",
+   "Jun 2026": "25",
+   "Jul 2026": "25",
+   "Aug 2026": "18",
+   "Sep 2026": "18",
+   "Oct 2026": "22",
+   "Nov 2026": "35",
+   "Dec 2026": "11"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "SEVENSEAS GLOBAL EXPRESS LOGISTICS",
+     "consignee": "EURO CARGO EXPRESS INC",
+     "description": "TOTAL 20 PACKAGES ONLY . POTASSIUM CHLORIDE S D BATCH NO 0000021056 HS CODE 28273990 INV NO XXXXXXXXXX DT 16.10.2026 SB NO 7832172 DT16. 10.2026 IEC NO 0708016642 NET WT 20000.00KG S FREIGHT PREPAID HBL NO SSE2618404 HBL SCA C CODE MOSJ",
+     "origin_port": "Algeciras, Spain",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE 28273990",
+     "bol": "MAEU279599449",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sevenseas-global-express-logistics",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (EURO CARGO EXPRESS INC)",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "SEVENSEAS GLOBAL EXPRESS LOGISTICS",
+     "consignee": "ICAT LOGISTICS INC CLT",
+     "description": "BEARING HOUSING ASSY 2X20 CONTAINER SAID TO CONTAIN TOTAL 56 PACKAGES ONLY BEARING HOUSING ASSY INVOICE NO XXXXXXXXXXXX DT 22.10.2026",
+     "origin_port": "Colombo, Sri Lanka",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "",
+     "bol": "HLCUMA3261025974",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sevenseas-global-express-logistics",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ICAT LOGISTICS INC CLT)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -35: description contains routine part word 'bearing'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "SEVENSEAS GLOBAL EXPRESS LOGISTICS",
+     "consignee": "ICAT LOGISTICS INC CLT",
+     "description": "BEARING HOUSING ASSY 2X20 CONTAINER SAID TO CONTAIN TOTAL 56 PACKAGES ONLY BEARING HOUSING ASSY INVOICE NO XXXXXXXXXXXX DT 22.10.2026 UACU3922050 001 SB NO 7970103 DT 22.10.2026 HS CODE 84149090 TOTAL GROSS WEIGHT 33712.000 KGS TOTAL NET WEIGHT 30632.000 KGS FREIGHT PREPAID SEGU1236242 001 SB NO 7970103 DT 22.10.2026 HS CODE 84149090 TOTAL GROSS WEIGHT 33712.000 KGS TOTAL NET WEIGHT 30632.000 KGS FREIGHT PREPAID",
+     "origin_port": "Colombo, Sri Lanka",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "HS CODE 84149090,HS CODE 84149090",
+     "bol": "HLCUMA3261025974",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sevenseas-global-express-logistics",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (ICAT LOGISTICS INC CLT)",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP -35: description contains routine part word 'bearing'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "SEVENSEAS GLOBAL EXPRESS LOGISTICS",
+     "consignee": "KEEN ABLE LOGISTICS USA LLC",
+     "description": "HANDICRAFT ARTICLES",
+     "origin_port": "Jawaharlal Nehrul, India",
+     "us_port": "New York, New York",
+     "hs_code": "",
+     "bol": "COSU6468995430",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sevenseas-global-express-logistics",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (KEEN ABLE LOGISTICS USA LLC)",
+      "AM +6: origin port jawaharlal",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-01",
+     "shipper": "SEVENSEAS GLOBAL EXPRESS LOGISTICS",
+     "consignee": "7 SEAS LOGISTICS",
+     "description": "MEN'S LEATHER BELT",
+     "origin_port": "Mundra, India",
+     "us_port": "New York, New York",
+     "hs_code": "",
+     "bol": "COSU6468693541",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/sevenseas-global-express-logistics",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (7 SEAS LOGISTICS)",
+      "AM +10: origin port mundra",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SOLITAIRE LOGISTIC PVT LTD",
+  "role": "forwarder",
+  "country": "India (New Delhi, Nehru Place)",
+  "products": "Name variant of Solitaire on bills; cups, fabric, rubber mats to ASF GLOBAL LLC, JNPT to Savannah/Norfolk",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "solitaire-logistic-pvt-ltd",
+  "url": "https://importkey.com/i/solitaire-logistic-pvt-ltd",
+  "chart": {
+   "Dec 2025": "31",
+   "Jan 2026": "8",
+   "Feb 2026": "5",
+   "Mar 2026": "1",
+   "Apr 2026": "5",
+   "May 2026": "9",
+   "Jun 2026": "4",
+   "Jul 2026": "1",
+   "Aug 2026": "5",
+   "Sep 2026": "5",
+   "Oct 2026": "6",
+   "Nov 2026": "7"
+  },
+  "season_2026": 23,
+  "season_2025": 39,
+  "months_2026": {
+   "Jan 2026": "8",
+   "Feb 2026": "5",
+   "Mar 2026": "1",
+   "Apr 2026": "5",
+   "May 2026": "9",
+   "Jun 2026": "4",
+   "Jul 2026": "1",
+   "Aug 2026": "5",
+   "Sep 2026": "5",
+   "Oct 2026": "6",
+   "Nov 2026": "7"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-28",
+     "shipper": "SOLITAIRE LOGISTIC PVT LTD",
+     "consignee": "UBER FREIGHT INTERNATIONAL INC",
+     "description": "SAID TO CONTAIN 1 X 20 GP FCL TOTAL 225 BUNDLES 20 PACKAGES 225 BUNDLES PACKED ON 20 PACKAGES 62/0 - RUBBER FLOOR COVERINGS & HLBU2615544 001 MATTINGS INV. NO SMEX26270987 DT. 15-10-2026 NET WT. 15,114.00 KGS GROSS WT. 15,721.00 KGS H.S. CODE 40169100 SCAC CODE TNNF FREIGHT PREPAID",
+     "origin_port": "Jawaharlal Nehrul, India",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "H.S. CODE 40169100",
+     "bol": "HLCUBO12610AWSZ0",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UBER FREIGHT INTERNATIONAL INC)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +6: origin port jawaharlal",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-22",
+     "shipper": "SOLITAIRE LOGISTIC PVT LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "\"SHIPPER_DESCRIPTION\" (PP GRIPPER CUP WITH LI QUID SILICONE RUBBER STRAW, PP GRIPPER CUP WI TH LIQUID SILICONE RUBBER SPOUT) - \"HSCD_DESC RIPTION\" (BOTTLES, FLASKS & CARBOYS, OF PLAST ICS) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO TIIU7465391 001 UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE TIIU7479306 001 UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Jawaharlal Nehrul, India",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "ONEYMUMGA7184400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 44,
+     "game_piece": 42,
+     "combined": 43,
+     "label": "POSSIBLE",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +6: origin port jawaharlal",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-22",
+     "shipper": "SOLITAIRE LOGISTIC PVT LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "\"SHIPPER_DESCRIPTION\" (PP GRIPPER CUP WITH LI QUID SILICONE RUBBER STRAW, PP GRIPPER CUP WI TH LIQUID SILICONE RUBBER SPOUT) - \"HSCD_DESC RIPTION\" (BOTTLES, FLASKS & CARBOYS, OF PLAST ICS) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO",
+     "origin_port": "Jawaharlal Nehrul, India",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "ONEYMUMGA7184400",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 44,
+     "game_piece": 42,
+     "combined": 43,
+     "label": "POSSIBLE",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +6: origin port jawaharlal",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-18",
+     "shipper": "SOLITAIRE LOGISTIC PVT LTD",
+     "consignee": "UBER FREIGHT INTERNATIONAL INC",
+     "description": "RUBBER FLOOR COVERINGS 1 X 20 GP FCL TOTAL 200 BUNDLES 19 PACKAGES 200 BUNDLES PACKED ON 19 PACKAGES 62/0 - RUBBER FLOOR COVERINGS & MATTINGS TCLU2823095 001 INV. NO SMEX26270940 DT. 08-10-2026 NET WT. 15,126.00 KGS GROSS WT. 15,669.00 KGS H.S. CODE 40169100 S/BILL NO 7591893 DTD. 08-10-2026 SCAC CODE TNNF FREIGHT PREPAID",
+     "origin_port": "Jawaharlal Nehrul, India",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "H.S. CODE 40169100",
+     "bol": "HLCUBO1261020094",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 42,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UBER FREIGHT INTERNATIONAL INC)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +6: origin port jawaharlal",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +12: description contains 'rubber'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-15",
+     "shipper": "SOLITAIRE LOGISTIC PVT LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "\"SHIPPER_DESCRIPTION\" (COTTON, MADE IN INDIA WOVEN DUCK FABRIC) - \"HSCD_DESCRIPTION\" (85%W OVEN COTTON FABRIC>200G/M2, OTHER FABRICS) PLEASE NOTE - QUANTITY AND DESCRIPTION OF THE CARGO ARE BASED ON THE SHIPPER'S LOAD AND CO UNT. OCEAN CARRIER HAS NO KNOWLEDGE, INFORMAT ION, OR REASON TO BELIEVE OR SUSPECT THAT TH TRHU4054616 001 E INFORMATION FURNISHED BY THE SHIPPER IS INC OMPLETE, INACCURATE, OR FALSE",
+     "origin_port": "Jawaharlal Nehrul, India",
+     "us_port": "Norfolk, Virginia",
+     "hs_code": "",
+     "bol": "ONEYMUMGA4816300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 51,
+     "game_piece": 30,
+     "combined": 39,
+     "label": "POSSIBLE",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +6: origin port jawaharlal",
+      "AM +8: US port norfolk",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 31,
+  "best_score": 43,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SOLITAIRE LOGISTIC PVT LIMITED",
+  "role": "forwarder",
+  "country": "India (New Delhi)",
+  "products": "Name variant of Solitaire on bills; furniture, art wares, Mundra to Charleston/Mobile",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "solitaire-logistic-pvt-limited",
+  "url": "https://importkey.com/i/solitaire-logistic-pvt-limited",
+  "chart": {
+   "Dec 2025": "8",
+   "Jan 2026": "7",
+   "Feb 2026": "10",
+   "Mar 2026": "14",
+   "Apr 2026": "10",
+   "May 2026": "15",
+   "Jun 2026": "13",
+   "Jul 2026": "25",
+   "Aug 2026": "17",
+   "Sep 2026": "24",
+   "Oct 2026": "23",
+   "Nov 2026": "32"
+  },
+  "season_2026": 96,
+  "season_2025": 15,
+  "months_2026": {
+   "Jan 2026": "7",
+   "Feb 2026": "10",
+   "Mar 2026": "14",
+   "Apr 2026": "10",
+   "May 2026": "15",
+   "Jun 2026": "13",
+   "Jul 2026": "25",
+   "Aug 2026": "17",
+   "Sep 2026": "24",
+   "Oct 2026": "23",
+   "Nov 2026": "32"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "SOLITAIRE LOGISTIC PVT LIMITED",
+     "consignee": "UBER FREIGHT INTERNATIONAL INC",
+     "description": "AMINE-FUNCTION COMPOUNDS - AROMATIC POLYAMINE S AND - 1 X 20 GP FCL TOTAL 10 BAGS OF 400 KG S ON 10 PALLETS 10 X 400 KG JUMBO BAG 4,4'- D IAMINODIPHENYL SULFONE/ (ARADUR 9664-1 NL1 ) :: 1X400 JMBG FOR 1 BAG PALLET, CAS NO: 80-08 - 0, ITC HS CODE:29215990 HAZ DETAIL: UN NO: 2811, HAZ CLASS: 6.1, PACKING GROUP: III INVO MSNU2300394 001 ICE NO: 2615-2298 DATED 21-SEP-26 OTHER REFER ENCE NO. EXPI/26-27/305 DATED 21-SEP-26 PO NO . 4501365346 DT: 26.06.2026 SB NO: 7046931 DA TE: 22-SEP-26 TOTAL GROSS WT: 4210.000 KGS TO TAL NET WT : 4000.000 KGS ==EMAIL : HUNTS MANADMAT-IMPORTS=UBER FREIGHT.COM SCAC CODE: TNNF FREIGHT COLLECT",
+     "origin_port": "Nador, Morocco",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE:29215990",
+     "bol": "MEDUAIX67388",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UBER FREIGHT INTERNATIONAL INC)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "SOLITAIRE LOGISTIC PVT LIMITED",
+     "consignee": "UBER FREIGHT INTERNATIONAL INC",
+     "description": "AMINE-FUNCTION COMPOUNDS - AROMATIC POLYAMINE S AND - 270 DRUMS 90 X 25 KG FIBER DRUMS 4,4' - DIAMINODIPHENYL SULFONE / ARADUR 976-1) :: 1X20 FBDM FOR 9 DRUMS PALLET, CAS NO: 80-08-0 , ITC HS CODE:29215990 GROSS WT.: 2345.000 KG S NET WT.: 1800.000 KGS HAZ DETAIL: UN NO: 28 11, HAZ CLASS: 6.1, PACKING GROUP: III 180 X FYCU7078002 001 S HAZ DETAIL: UN NO: 2811, HAZ CLASS: 6.1, PA CKING GROUP: III 180 X 25 KG FIBER DRUMS 4,4' - DIAMINODIPHENYL SULFONE / ARADUR 976-1) :: 1X20 FBDM FOR 18 DRUMS PALLET, CAS NO: 80-08- 0, ITC HS CODE:29215990 GROSS WT.: 4500.000 K GS NET WT.: 3600.000 KGS HAZ DETAIL: UN NO: 2 811, HAZ CLASS: 6.1, PACKING GROUP: III SEKU1318638 001 25 KG FIBER DRUMS 4,4'- DIAMINODIPHENYL SULFO NE / ARADUR 976-1) :: 1X20 FBDM FOR 18 DRUMS PALLET, CAS NO: 80-08-0, ITC HS CODE:29215990 GROSS WT.: 4500.000 KGS NET WT.: 3600.000 KG S HAZ DETAIL: UN NO: 2811, HAZ CLASS: 6.1, PA CKING GROUP: III INVOICE NO: XXXXXXXXX DATED 21-SEP-26 OTHER REFERENCE NO. EXPI/26-27/304 DATED 21-SEP-26 PO NO. XXXXXXXXXX DT: 26.06.2 SEKU1318638 001 026 SB NO: 7043151 DATE: 21-SEP-26 TOTAL GROS S WT: 13690.000 KGS TOTAL NET WT : 10800. 000 KGS ==EMAIL : HUNTSMANADMAT-IMPORTS=UBER FREIGHT.COM SCAC CODE: TNNF FREIGHT COLLECT",
+     "origin_port": "Nador, Morocco",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE:29215990,HS CODE:29215990,HS CODE:29215990",
+     "bol": "MEDUAIX67966",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UBER FREIGHT INTERNATIONAL INC)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "SOLITAIRE LOGISTIC PVT LIMITED",
+     "consignee": "UBER FREIGHT INTERNATIONAL INC",
+     "description": "AMINE-FUNCTION COMPOUNDS - AROMATIC POLYAMINE S AND - CONTAIN 1 X 20 GP FCL TOTAL 270 FIBER DRUMS OF 20 KGS ON 20 PALLETS 90 X 20 KG FIB ER DRUMS 4,4'- DIAMINODIPHENYL SULFONE / ARAD UR 976-1) :: 1X20 FBDM FOR 9 DRUMS PALLET, CA S NO: 80-08-0, ITC HS CODE:29215990 GROSS WT. : 2345.000 KGS NET WT.: 1800.000 KGS HAZ DETA MSBU3490970 001 IL: UN NO: 2811, HAZ CLASS: 6.1, PACKING GROU P: III 180 X 20 KG FIBER DRUMS 4,4'- DIAMINOD IPHENYL SULFONE / ARADUR 976-1) :: 1X20 FBDM FOR 18 DRUMS PALLET, CAS NO: 80-08-0, ITC HS CODE:29215990 GROSS WT.: 4515.000 KGS NET WT. : 3600.000 KGS HAZ DETAIL: UN NO: 2811, HAZ C LASS: 6.1, PACKING GROUP: III INVOICE NO: 261 5-2299 DATED 21-SEP-26 OTHER REFERENCE NO. EX MSBU3490970 001 PI/26-27/306 DATED 21-SEP-26 PO NO. XXXXXXXXX 0 DT: 12.05.2026 SB NO. 7046932 DATE. 22/09/2 026 TOTAL GROSS WT: 6860.000 KGS TOTAL NET W T : 5400.000 KGS ==EMAIL : HUNTSMANADMAT-I MPORTS=UBER FREIGHT.COM SCAC CODE: TNNF FREIG HT COLLECT",
+     "origin_port": "Nador, Morocco",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE:29215990,HS CODE:29215990",
+     "bol": "MEDUAIX67560",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UBER FREIGHT INTERNATIONAL INC)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "SOLITAIRE LOGISTIC PVT LIMITED",
+     "consignee": "UBER FREIGHT INTERNATIONAL INC",
+     "description": "AMINE-FUNCTION COMPOUNDS - AROMATIC POLYAMINE S AND - CONTAIN 1 X 20 GP FCL + 2 X 40 HC FCL TOTAL 1350 FIBER DRUMS OF 15 KGS ON 100 PALL ETS 270 FIBER DRUMS 270 X 15 KG DRUMS 4 4'-DI AMINODIPHENYL SULPHONE/(ARADUR 9664-1 NL1), C AS NO: 80-08-0, ITC HS CODE:29215990 GROSS WT .: 5520.000 KGS NET WT.: 4050.000 KGS HAZ DET",
+     "origin_port": "Nador, Morocco",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE:29215990",
+     "bol": "MEDUAIX67131",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UBER FREIGHT INTERNATIONAL INC)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-11-30",
+     "shipper": "SOLITAIRE LOGISTIC PVT LIMITED",
+     "consignee": "UBER FREIGHT INTERNATIONAL INC",
+     "description": "AMINE-FUNCTION COMPOUNDS - AROMATIC POLYAMINE S AND - CONTAIN 2 X 20 GP FCL TOTAL 540 FIBER DRUMS OF 20 KGS ON 40 PALLETS 270 DRUMS 90 X 25 KG FIBER DRUMS 4,4'- DIAMINODIPHENYL SULF ONE / ARADUR 976-1) :: 1X20 FBDM FOR 9 DRUMS PALLET, CAS NO: 80-08-0, ITC HS CODE:29215990 GROSS WT.: 2345.000 KGS NET WT.: 1800.000 KG",
+     "origin_port": "Nador, Morocco",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "HS CODE:29215990",
+     "bol": "MEDUAIX67966",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/solitaire-logistic-pvt-limited",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (UBER FREIGHT INTERNATIONAL INC)",
+      "AM +12: forwarder is one that AndyMark used (solitaire logistic)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "TAN PHAT LOGISTICS SERVICES CO LTD",
+  "role": "forwarder",
+  "country": "Vietnam (Ho Chi Minh City)",
+  "products": "Furniture consolidation with ASFN house bills, Vung Tau to US (mostly 2019-2020)",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "tan-phat-logistics-services-co-ltd",
+  "url": "https://importkey.com/i/tan-phat-logistics-services-co-ltd",
+  "chart": {
+   "Dec 2015": "8",
+   "Jan 2016": "271",
+   "Feb 2016": "340",
+   "Mar 2016": "237",
+   "Apr 2016": "288",
+   "May 2016": "384",
+   "Jun 2016": "331",
+   "Jul 2016": "387",
+   "Aug 2016": "385",
+   "Sep 2016": "349",
+   "Oct 2016": "468",
+   "Nov 2016": "617",
+   "Dec 2016": "448",
+   "Jan 2017": "369",
+   "Feb 2017": "435",
+   "Mar 2017": "269",
+   "Apr 2017": "336",
+   "May 2017": "370",
+   "Jun 2017": "378",
+   "Jul 2017": "454",
+   "Aug 2017": "462",
+   "Sep 2017": "449",
+   "Oct 2017": "471",
+   "Nov 2017": "480",
+   "Dec 2017": "405",
+   "Jan 2018": "434",
+   "Feb 2018": "397",
+   "Mar 2018": "346",
+   "Apr 2018": "413",
+   "May 2018": "545",
+   "Jun 2018": "489",
+   "Jul 2018": "525",
+   "Aug 2018": "432",
+   "Sep 2018": "575",
+   "Oct 2018": "730",
+   "Nov 2018": "588",
+   "Dec 2018": "783",
+   "Jan 2019": "1153",
+   "Feb 2019": "564",
+   "Mar 2019": "273",
+   "Apr 2019": "532",
+   "May 2019": "1322",
+   "Jun 2019": "373",
+   "Jul 2019": "699",
+   "Aug 2019": "971",
+   "Sep 2019": "906",
+   "Oct 2019": "1097",
+   "Nov 2019": "822",
+   "Dec 2019": "1027",
+   "Jan 2020": "974",
+   "Feb 2020": "987",
+   "Mar 2020": "637",
+   "Apr 2020": "1081",
+   "May 2020": "411",
+   "Jun 2020": "403",
+   "Jul 2020": "442",
+   "Aug 2020": "40",
+   "Dec 2020": "6"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2020-12-31",
+     "shipper": "TAN PHAT LOGISTICS SERVICES CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "COCKTAIL TABLE; END TABLE; STOOL; BAR TABLE N AC: LIBERTY HBL: ASFNVATL0620043 AMS SCAC COD E: ASFN FREIGHT COLLECT",
+     "origin_port": "unknown, Vietnam",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "ZIMUHCM8076569",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tan-phat-logistics-services-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 26,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +1: US port savannah",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-08-17",
+     "shipper": "TAN PHAT LOGISTICS SERVICES CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "FURNITURE-BEDROOM :WOOD HBL: ASFNVMIA0620057 SCAC CODE: ASFN NAC: RIVERSIDE FREIGHT COLLECT",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "",
+     "bol": "CMDUSGN0752696",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tan-phat-logistics-services-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-08-10",
+     "shipper": "TAN PHAT LOGISTICS SERVICES CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "10MS BLUE 93\" LTHR MANUAL RECLINING SOFA 10ML BLUE LTHR MANUAL CONSOLE LOVESEAT 10RR BLUE LEATHER RECLINER HBL : ASFNVPPM0620192 SCAC C ODE: ASFN N/A: BADCOCK",
+     "origin_port": "Jebel Ali, United Arab Emirates",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "",
+     "bol": "ZIMUHCM8073807",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tan-phat-logistics-services-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-08-09",
+     "shipper": "TAN PHAT LOGISTICS SERVICES CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "FREIGHT COLLECT WOODEN FURNITURE HBL: ASFNVATL0620030 SCAC CODE: ASFN ACI CODE: 806B NAC: LIBERTY",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "CMDUSGN0741481",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tan-phat-logistics-services-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 26,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +1: US port savannah",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2020-08-08",
+     "shipper": "TAN PHAT LOGISTICS SERVICES CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "KD WOODEN FURNITURE",
+     "origin_port": "Vung Tau, Vietnam",
+     "us_port": "Charleston, South Carolina",
+     "hs_code": "",
+     "bol": "ONEYSGNA91568900",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/tan-phat-logistics-services-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "SHANGHAI KEYUN LOGISTICS CO LTD NI",
+  "role": "forwarder",
+  "country": "China (Ningbo)",
+  "products": "General merchandise and furniture consolidation to ASF GLOBAL LLC (2016-2021)",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "shanghai-keyun-logistics-co-ltd-ni",
+  "url": "https://importkey.com/i/shanghai-keyun-logistics-co-ltd-ni",
+  "chart": {
+   "Jan 2016": "5",
+   "Feb 2016": "12",
+   "Mar 2016": "17",
+   "Apr 2016": "34",
+   "May 2016": "19",
+   "Jun 2016": "25",
+   "Jul 2016": "52",
+   "Aug 2016": "33",
+   "Sep 2016": "16",
+   "Oct 2016": "7",
+   "Nov 2016": "3",
+   "Dec 2016": "7",
+   "Jan 2017": "6",
+   "May 2017": "16",
+   "Jun 2017": "30",
+   "Jul 2017": "43",
+   "Aug 2017": "15",
+   "Sep 2017": "25",
+   "Oct 2017": "8",
+   "Nov 2017": "21",
+   "Dec 2017": "12",
+   "Jan 2018": "29",
+   "Feb 2018": "9",
+   "Mar 2018": "8",
+   "Apr 2018": "3",
+   "Jun 2018": "1",
+   "Jul 2018": "1",
+   "Aug 2021": "7",
+   "Sep 2021": "4"
+  },
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2021-09-05",
+     "shipper": "SHANGHAI KEYUN LOGISTICS CO LTD NI",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "UPHOLSTERY SOFA",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUNBWW111275",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-keyun-logistics-co-ltd-ni",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 31,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-09-05",
+     "shipper": "SHANGHAI KEYUN LOGISTICS CO LTD NI",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "UPHOLSTERY SOFA",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUNBWW111276",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-keyun-logistics-co-ltd-ni",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 31,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-08-30",
+     "shipper": "SHANGHAI KEYUN LOGISTICS CO LTD NI",
+     "consignee": "W L INTERNATIONAL EXPRESS INC",
+     "description": "BRONZE SCULPTURES",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYNB1IV9581300",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-keyun-logistics-co-ltd-ni",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (W L INTERNATIONAL EXPRESS INC)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-08-26",
+     "shipper": "SHANGHAI KEYUN LOGISTICS CO LTD NI",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "UPHOLSTERY SOFA",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUNBWW111276",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-keyun-logistics-co-ltd-ni",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 31,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2021-08-26",
+     "shipper": "SHANGHAI KEYUN LOGISTICS CO LTD NI",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "UPHOLSTERY SOFA",
+     "origin_port": "Ning Bo, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "CMDUNBWW111275",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/shanghai-keyun-logistics-co-ltd-ni",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 31,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +5: origin port ning bo",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "QINGDAO KEYUN LOGISTICS CO LTD",
+  "role": "forwarder",
+  "country": "China (Qingdao)",
+  "products": "359 shipments in 12 months, only buyer ASF GLOBAL LLC; plush toys, tarps, oxygen concentrators",
+  "scanned": "2026-12-09T02:11:57Z",
+  "found": true,
+  "slug": "qingdao-keyun-logistics-co-ltd",
+  "url": "https://importkey.com/i/qingdao-keyun-logistics-co-ltd",
+  "chart": {
+   "Dec 2025": "19",
+   "Jan 2026": "40",
+   "Feb 2026": "30",
+   "Mar 2026": "31",
+   "Apr 2026": "40",
+   "May 2026": "21",
+   "Jun 2026": "9",
+   "Jul 2026": "18",
+   "Aug 2026": "10",
+   "Sep 2026": "28",
+   "Oct 2026": "77",
+   "Nov 2026": "31",
+   "Dec 2026": "5"
+  },
+  "season_2026": 151,
+  "season_2025": 59,
+  "months_2026": {
+   "Jan 2026": "40",
+   "Feb 2026": "30",
+   "Mar 2026": "31",
+   "Apr 2026": "40",
+   "May 2026": "21",
+   "Jun 2026": "9",
+   "Jul 2026": "18",
+   "Aug 2026": "10",
+   "Sep 2026": "28",
+   "Oct 2026": "77",
+   "Nov 2026": "31",
+   "Dec 2026": "5"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-12-03",
+     "shipper": "QINGDAO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PORTABLE OXYGEN CONCENTRATOR AND SPARE PARTS S/C:26-1563 NAC:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Savannah, Georgia",
+     "hs_code": "",
+     "bol": "CMDUQGD3558406",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-keyun-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 26,
+     "game_piece": 30,
+     "combined": 28,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "AM +1: US port savannah",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "QINGDAO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "P/O NO.63252505 ESTR PARENT N BBY PLSH LGE (HTS 9503000090) P/O NO.63252505 ESTR TRAD BUNNY PLSH LGE (HTS 9503000090) P/O NO.63252505 ESTR DINO PLSH MED (HTS 9503000090) S/C:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Oakland, California",
+     "hs_code": "HTS 9503000090,HTS 9503000090,HTS 9503000090",
+     "bol": "CMDUQGD3673477",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-keyun-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 50,
+     "combined": 35,
+     "label": "POSSIBLE",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "QINGDAO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "P/O NO.63252505 ESTR PARENT N BBY PLSH LGE (HTS 9503000090) P/O NO.63252505 ESTR TRAD BUNNY PLSH LGE (HTS 9503000090) P/O NO.63252505 ESTR DINO PLSH MED (HTS 9503000090) S/C:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Oakland, California",
+     "hs_code": "HTS 9503000090,HTS 9503000090,HTS 9503000090",
+     "bol": "CMDUQGD3673477",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-keyun-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 50,
+     "combined": 35,
+     "label": "POSSIBLE",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "QINGDAO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "P/O NO.63252505 ESTR PARENT N BBY PLSH LGE (HTS 9503000090) P/O NO.63252505 ESTR TRAD BUNNY PLSH LGE (HTS 9503000090) P/O NO.63252505 ESTR DINO PLSH MED (HTS 9503000090) S/C:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Oakland, California",
+     "hs_code": "HTS 9503000090,HTS 9503000090,HTS 9503000090",
+     "bol": "CMDUQGD3673477",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-keyun-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 50,
+     "combined": 35,
+     "label": "POSSIBLE",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-12-02",
+     "shipper": "QINGDAO KEYUN LOGISTICS CO LTD",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "P/O NO.63252505 ESTR TRAD BUNNY PLSH LGE (HTS 9503000090) P/O NO.62629677 OBD TARP (HTS 3926909989, 99030531) P/O NO.62629677 FOIL DBL LYR PINWHEEL (HTS 3926400090,99030531) P/O NO.62866212 OBD SLD GLVS (HTS 6116106500 CAJU5870225 001 99030531) S/C:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Oakland, California",
+     "hs_code": "HTS 9503000090,HTS 3926909989,HTS 3926400090,HTS 6116106500",
+     "bol": "CMDUQGD3674687",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/qingdao-keyun-logistics-co-ltd",
+     "page_role": "forwarder",
+     "first_seen": "2026-12-09T02:11:57Z"
+    },
+    "score": {
+     "andymark": 25,
+     "game_piece": 35,
+     "combined": 30,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)",
+      "AM +25: forwarder is one that AndyMark used (asf global)",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years",
+      "GP +20: description contains '\\bhts:? ?(9503|9506|3926|3921|4016)'",
+      "GP -15: description contains routine part word 'wheel'"
+     ]
+    }
+   }
+  ],
+  "signal": 27,
+  "best_score": 35,
+  "hidden_buyers": 0
  }
 ]
