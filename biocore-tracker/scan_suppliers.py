@@ -22,6 +22,7 @@ import datetime as dt
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 import correlate
@@ -99,6 +100,17 @@ def scan_one(c: dict, prof: dict, ts: str) -> dict:
     return res
 
 
+def wait_for_poll() -> None:
+    """The scheduled poll reads the same site at 10:17 and 22:17 UTC. Two readers at the same time
+    would halve the gap between requests, so the scan stops while the poll runs."""
+    while True:
+        n = dt.datetime.now(dt.timezone.utc)
+        if n.hour in (10, 22) and 12 <= n.minute < 32:
+            time.sleep(60)
+        else:
+            return
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true")
@@ -127,6 +139,7 @@ def main() -> int:
         if prev and not a.all and not renamed and prev.get("scanned", "") > cutoff:
             results.append(prev)
             continue
+        wait_for_poll()
         res = scan_one(c, prof, ts)
         results.append(res)
         for x in res.get("records", []):
