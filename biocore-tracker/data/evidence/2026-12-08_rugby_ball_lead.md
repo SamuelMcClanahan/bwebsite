@@ -67,3 +67,35 @@ FIRST text on the piece. Page: https://www.firstinspires.org/community-blog/2026
 
 > BIOCORE has one type of scoring element ... The scoring element is a custom item manufactured overseas with properties specific to BIOCORE.
 > We are intentionally not specifying the number of scoring elements included in each quantity.
+
+## 7. Official customs enquiries (2026-12-09)
+
+ICEGATE public enquiries: https://foservices.icegate.gov.in/#/public-enquiries/available-enquiries
+
+`SB in RBI-EDPMS` input: `INMUN1`, shipping bill `6932765`, date `17-09-2026`.
+
+> No Record Found !!
+
+`Document Status > Shipping Bill` input: the same location, bill and date. The result page exposed Shipping Bill Details, Item Wise Reward Details, Current Status, LEGM Status, IGST Invoice Details, Gateway EGM Status and other tabs. Shipping Bill Details showed these columns:
+
+> IEC | CHA Number | Job Number | Job Date | Port of Discharge | Total Package | Gross Weight | FOB(INR) | Total Cess(INR) | Drawback | STR | Total (DBK + STR) | CIN No. | CIN Date | Reward Flag
+> No Record Available
+
+Current Status also showed `No Record Available`.
+
+`Document Status > Manifest Details` input: site `INMUN1`, reporting event `SCE`, BL `CMDUCEI0349988`.
+
+> No record found for the given Site id, Rep event and BL no.
+
+These negative public-enquiry results do not refute the ImportKey row. They show only that these workflows released no matching public record. The shipping-bill detail page would have supplied gross weight and FOB if a record had been available, but it does not expose a buyer-consignee column.
+
+CBP manifest confidentiality: https://www.cbp.gov/trade/automated/electronic-vessel-manifest-confidentiality
+
+> Members of the public shall not be permitted to examine vessel manifests. However, they may request and obtain from Customs, information from vessel manifests (19 C.F.R. 103.31).
+> An importer or consignee may request confidential treatment of its name and address contained in inward manifests ... [and] of the name and address of the shipper or shippers to such importer or consignee.
+
+CBP FOIA: https://www.cbp.gov/site-policy-notices/foia
+
+> Effective January 22, 2026, CBP is no longer accepting hard copy (mail/fax/email) Freedom of Information Act (FOIA) request for CBP records. ... submit your records request through the CBP SecureRelease portal or www.FOIA.gov.
+
+No FOIA request was submitted. The exact-bill request remains drafted in `FOIA_REQUEST_DRAFTS.md`, Request D.

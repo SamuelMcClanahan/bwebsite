@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 16 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.15). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 16 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 45 to 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.16). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -727,6 +727,30 @@ $$\frac{(2.60 - 0.33 - 0.47) \times 10^{7}}{32{,}046} \approx 561 \text{ Rs.} \a
 1. The weight of the Norfolk bill, or the gross weight and FOB value on the India customs page (section 0.14). 9 to 11 kg for each carton = scenario B or C. 17 to 22 kg = scenario A.
 2. India statistics for October 2026 (approximately the middle of December). The visible bills point to a small October. A large October with a high price shows hidden lots or a second lot.
 3. Census file for November 2026 (2027-01-07): the line with unlading at Norfolk. Approximately 13,600 pieces at 0.50 to 0.55 kg = scenario B. 27,000 to 32,000 pieces = scenario A. $3.5 or less for each piece = scenario C. Control: the Savannah line of November has the Savi lot (14,510 pieces).
+
+### 0.16 Official ICEGATE and CBP checks (2026-12-09, added by the user's browser session)
+
+- ICEGATE `SB in RBI-EDPMS`, queried as location `INMUN1` (Mundra SEZ Port), shipping bill `6932765`, date `17-09-2026`, returned **No Record Found**. This is only an RBI reporting-status enquiry; it is not a public copy of the export declaration and does not disprove the shipment. (CONFIRMED)
+- ICEGATE `Document Status > Shipping Bill`, with the same 3 keys, opened result tabs for Shipping Bill Details, Current Status, LEGM, IGST Invoice and Gateway EGM. The Shipping Bill Details table has columns for IEC, discharge port, packages, gross weight and FOB(INR), but returned **No Record Available**. Current Status also returned **No Record Available**. No buyer, weight or FOB was released. (CONFIRMED)
+- ICEGATE `Document Status > Manifest Details`, queried as site `INMUN1`, reporting event `SCE`, master bill `CMDUCEI0349988`, returned **No record found for the given Site id, Rep event and BL no.** and supplied no BL date. `SCMTR Filling Status` cannot be used with our identifiers: it requires the filer's ICEGATE ID, job number and job date. (CONFIRMED)
+- CBP states that members of the public may not examine vessel manifests directly, but may request information from them under 19 CFR 103.31. Importers/consignees can request confidential treatment of their names and addresses and of their shippers' names and addresses. Thus there is no official public CBP manifest search that can be compiled into the missing row. (CONFIRMED)
+- The current CBP FOIA page says that, effective 2026-01-22, requests must use SecureRelease or FOIA.gov rather than hard-copy mail, fax or email. Request D in `FOIA_REQUEST_DRAFTS.md` already targets this exact master bill, its house bills, weight and notify party. Nothing was submitted. (CONFIRMED)
+
+Official sources: `https://foservices.icegate.gov.in/#/public-enquiries/available-enquiries`, `https://www.cbp.gov/trade/automated/electronic-vessel-manifest-confidentiality`, `https://www.cbp.gov/site-policy-notices/foia`, and `https://www.cbp.gov/site-policy-notices/foia/records`.
+
+**What these results mean for the lead (added after the user's checks):**
+
+- Effect on the piece estimate: none (approximately 55%, GUESS). Effect on "the container is AndyMark's": none (approximately 50%, GUESS). The US bill is a record of US customs data. An empty answer of the India page does not change it.
+- No control test was done with these checks. Thus the cause of the empty answers is still not known (section 0.14).
+- New point: two different functions (Shipping Bill and RBI-EDPMS) gave nothing for INMUN1. An export bill gets an RBI-EDPMS record after its release. Thus "filed at INMUN1, and only the Shipping Bill function hides it" is less likely now. New estimate of the cause (GUESS): approximately 40% the bill is at a different location; approximately 35% the public functions do not give this bill; approximately 20% a number or date in the US bill text is not the same as in the India record; approximately 5% other.
+- The manifest search used reporting event `SCE` and the bill number `CMDUCEI0349988`. Two points make this search weak (read in the saved page script, CONFIRMED for the list of options; the meaning is LIKELY):
+  - The page script puts `SCE`, `SCX`, `SCD` and `SCA` in one group with the name "CSN" (cargo summary notification). The departure manifest of a ship is `SDM` ("Sea Departure Manifest"). An export from Mundra is in the departure manifest.
+  - `CMDU` is the US carrier code of CMA CGM. US customs data puts it in front of the bill number. The carrier's own bill number is `CEI0349988`. The India manifest most likely has the number without `CMDU`.
+- Next tries for a person (the tracker scripts do not send these forms):
+  1. Manifest Details: site `INMUN1`, event `SDM`, bill `CEI0349988`. Then the same with `CMDUCEI0349988`. Then event `SCX` with the two forms of the number.
+  2. The 4 control tests of section 0.14 (first: `INMUN1` / `6927401` / `17-09-2026`; second: `INDEL4` / `7708508` / `09-12-2025`).
+  3. If a manifest record appears, write down: gross weight, total packages, destination port, container data. The result table of this function has these columns (CONFIRMED in the page script: `grossWt`, `totPckt`, `destPort`, `ContainerDetails`).
+- CBP: the user's result agrees with section 4 and section 9. The FOIA request (Request D) is the only official way to the weight and the notify party. A reply before kickoff (2027-01-09) is not likely. (GUESS)
 
 ## 1. Facts about the piece
 
