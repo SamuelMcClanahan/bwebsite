@@ -1,5 +1,5 @@
 {
- "last_ok": "2026-12-09T10:17:42Z",
+ "last_ok": "2026-12-09T22:17:38Z",
  "vessels": {
   "9337468": {
    "area": "China Coast",
@@ -27,11 +27,11 @@
   },
   "9462691": {
    "area": "China Coast",
-   "arrived": "Kaohsiung, Taiwan on Dec 8, 10:26",
-   "destination": "",
-   "eta": "",
-   "last_port": "Yantian, China",
-   "last_port_atd": "Dec 7, 11:18"
+   "arrived": "",
+   "destination": "Keelung (Chilung), Taiwan",
+   "eta": "Dec 10, 06:00",
+   "last_port": "Kaohsiung, Taiwan",
+   "last_port_atd": "Dec 9, 14:54"
   },
   "9462706": {
    "area": "North America West Coast",
@@ -58,7 +58,7 @@
    "last_port_atd": "Nov 19, 23:20"
   },
   "9462732": {
-   "area": "China Coast",
+   "area": "East Asia",
    "arrived": "",
    "destination": "Los Angeles, United States (USA)",
    "eta": "Dec 22, 10:00",

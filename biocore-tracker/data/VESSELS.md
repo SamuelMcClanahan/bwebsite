@@ -1,12 +1,12 @@
 # Vessel watch
 
-Read at 2026-12-09T10:17:42Z. Source: public pages of vesselfinder.com. Dates are UTC and come from the ship's radio signal (AIS).
+Read at 2026-12-09T22:17:38Z. Source: public pages of vesselfinder.com. Dates are UTC and come from the ship's radio signal (AIS).
 These ships are in the one weekly service that carried all known 2026 game piece shipments (Kaohsiung to Los Angeles).
 
 | Ship | IMO | Destination | Forecast arrival | Arrived at | Last port (left) |
 |---|---|---|---|---|---|
 | [YM UPWARD](https://www.vesselfinder.com/vessels/details/9337468) | 9337468 | Los Angeles, United States (USA) | Dec 15, 10:00 | - | Ningbo, China (Nov 25, 05:24) |
-| [YM UNIFORMITY](https://www.vesselfinder.com/vessels/details/9462691) | 9462691 | - | - | Kaohsiung, Taiwan on Dec 8, 10:26 | Yantian, China (Dec 7, 11:18) |
+| [YM UNIFORMITY](https://www.vesselfinder.com/vessels/details/9462691) | 9462691 | Keelung (Chilung), Taiwan | Dec 10, 06:00 | - | Kaohsiung, Taiwan (Dec 9, 14:54) |
 | [YM UTILITY](https://www.vesselfinder.com/vessels/details/9337470) | 9337470 | Keelung (Chilung), Taiwan | Dec 13, 23:00 | - | San Francisco Anch., United States (USA) (Nov 26, 21:02) |
 | [YM UNIFORM](https://www.vesselfinder.com/vessels/details/9337482) | 9337482 | Keelung (Chilung), Taiwan | Dec 18, 23:00 | - | Oakland, United States (USA) (Dec 2, 23:28) |
 | [YM UPSURGENCE](https://www.vesselfinder.com/vessels/details/9462720) | 9462720 | Los Angeles, United States (USA) | Dec 10, 13:00 | - | Ningbo, China (Nov 19, 23:20) |

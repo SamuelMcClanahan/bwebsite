@@ -1,14 +1,89 @@
 # BIOCORE tracker report
 
-Run time (UTC): 2026-12-09T10:22:29Z
+Run time (UTC): 2026-12-09T22:17:38Z
 
-## 1. Alerts from this run (score 40 or more): 0
+## 1. Alerts from this run (score 40 or more): 4
 
-None.
+- **[123]** `andymark_am5901_product` AndyMark am-5901 product data (weight, images, text, variants): 1 fields changed  
+  <https://andymark.com/products/biocore-frc-scoring-element-pre-order.json>  
+  watch words: am-5901, biocore, scoring element, pre-order
+  > ~ product.body_html: Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th i  ->  Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th i
+- **[100]** `andymark_catalog` Watched AndyMark product changed: BIOCORE™ FRC Scoring Element Pre-Orders (2 fields)  
+  <https://andymark.com/products/biocore-frc-scoring-element-pre-order>  
+  watch words: am-5901, biocore, scoring element, inflatable, pre-order
+  > COUNT IN A VARIANT TITLE: am-5901_partial: 1. Reading (GUESS): a kit count of 3 to 5 agrees with a large inflatable ball at approximately 17 USD each; a kit count of 11 to 13 agrees with a foam piece at approximately 6 USD each.
+  > ~ body_html: Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th i  ->  Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available f
+- **[95]** `andymark_am5901_page` AndyMark am-5901 product page (visible text and image links): 2 new lines, 2 removed  
+  <https://andymark.com/products/biocore-frc-scoring-element-pre-order>  
+  watch words: am-5901, biocore, scoring element, kickoff kit, distributor, pre-order
+  > [json-ld] { "@context": "http://schema.org/", "@type": "Product", "name": "BIOCORE™ FRC Scoring Element Pre-Orders", "image": "https:\/\/andymark.com\/cdn\/shop\/files\/am-5901_1024x1024.jpg?v=1780496914", "description": "\n\u003c!-- more --\u003e\n\u003cul class=\"tabs\"\u003e\n\t\u003cli\u003eDescription\u003c\/li\u003e\n\t\u003cli id=\"docstab\" style=\"display:none\"\u003eDocumentation\u003c\/li\u003e\n\u003c\/ul\u003e\n\u003cul class=\"tabs-content\"\u003e\n\t\u003cli class=\"active\"\u003e\n\t\t\u003c!-- Description --\u003e\n\t\t\u003cp\u003ePre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and
+- **[71]** `vessel_watch` Vessel YM UNIFORMITY: sails to Keelung (Chilung), Taiwan, forecast arrival Dec 10, 06:00  
+  <https://www.vesselfinder.com/vessels/details/9462691>  
+  watch words: game piece, taiwan, kaohsiung
+  > last port: Kaohsiung, Taiwan (left Dec 9, 14:54)
+  > changed: destination, arrived, last_port
+  > This ship is at or was at the port that loaded the 2026 game piece (Kaohsiung).
+  > Carried the 2026-01-24 batch (bill ASFNIFS2601007).
 
-## 2. Other changes from this run: 0
+## 2. Other changes from this run: 17
 
-None.
+- **[25]** `andymark_catalog` AndyMark product removed or hidden: panel-mount-pressure-gauge-with-1-4-in-press-in-tube-fitting  
+  <https://andymark.com/products/panel-mount-pressure-gauge-with-1-4-in-press-in-tube-fitting>
+- **[24]** `cd_topic_predictions` 2027 Game Predictions: “BIOCORE” Presented by Haas #610 (by jtinnell23, 2026-12-09)  
+  <https://www.chiefdelphi.com/t/519808/610>  
+  watch words: biocore, game piece, hts
+  > I would, for example, enjoy a game where Recycle Rush-style (or smaller) totes are used to create stacks on dynamic scoring locations. In such a game, perhaps you have to build your stack as high as you can while that location is active, and move them to the next active location when the first becomes deactivated. That would allow for a fairly small number of game pieces to be present on the field while maintaining a high scoring ceiling. Not to mention lights to indicate multiple potentially active scoring locations would explain Collin’s comment about the lights in the video explaining the new match start process.
+- **[20]** `cd_topic_predictions` 2027 Game Predictions: “BIOCORE” Presented by Haas #605 (by FRCAlum, 2026-12-09)  
+  <https://www.chiefdelphi.com/t/519808/605>  
+  watch words: biocore, scoring element, game piece
+  > cwm9: that means there would be 35 scoring elements on the field, and that number is odd, which seems an unlikely initial starting condition of the game. Unlikely, but not impossible; 2024 Crescendo started with 5 game pieces across the center line, resulting in an odd number on the field. idk123_3296: why is top team domination an issue, Top teams always dominate, but not to the degree seen in Rebuilt. I’m not necessarily here to say whether that was a good thing or not, I’m only pointing out that Rebuilt was a particularly dominant year for top teams (or, from another perspective, a particularly bad year for bottom teams).
+- **[20]** `first_frc_blog_rss` FIRST blog, FRC topic (RSS): 2027 KitBot Shopping List (Wed, 09 Dec 2026)  
+  <https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027>  
+  watch words: pvc, kickoff kit
+  > Updated 12/9/2026 at ~10:30am ET: The part number and link for the bumper bracket has been corrected. The 2027 FIRST ® Robotics Competition Kickoff is fast approaching and we cannot wait for teams to see this year’s season’s game! As we have done the past few years, we are sharing a shopping list for the KitBot for items that are not included in the Kickoff Kits. The items in this table are needed to make this year’s KitBot (including bumpers) in addition to the items provided in the Kickoff Kits. Material Qty Info 12in x 24in Sheet of ½in Plywood (61cm x 122cm, 19mm thickness) 1 Used for electronics board. Other materials may be used but have not been tested and bolt lengths may be affected
+- **[17]** `first_blog_rss` FIRST community blog (RSS): 2027 KitBot Shopping List (Wed, 09 Dec 2026)  
+  <https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027>  
+  watch words: pvc, kickoff kit
+  > Updated 12/9/2026 at ~10:30am ET: The part number and link for the bumper bracket has been corrected. The 2027 FIRST ® Robotics Competition Kickoff is fast approaching and we cannot wait for teams to see this year’s season’s game! As we have done the past few years, we are sharing a shopping list for the KitBot for items that are not included in the Kickoff Kits. The items in this table are needed to make this year’s KitBot (including bumpers) in addition to the items provided in the Kickoff Kits. Material Qty Info 12in x 24in Sheet of ½in Plywood (61cm x 122cm, 19mm thickness) 1 Used for electronics board. Other materials may be used but have not been tested and bolt lengths may be affected
+- **[6]** `cd_topic_predictions` 2027 Game Predictions: “BIOCORE” Presented by Haas: 11 new posts  
+  <https://www.chiefdelphi.com/t/519808>  
+  watch words: biocore
+- **[2]** `andymark_catalog` AndyMark product removed or hidden: 0-375-in-id-0-500-in-od-0-438-in-long-nylon-spacer  
+  <https://andymark.com/products/0-375-in-id-0-500-in-od-0-438-in-long-nylon-spacer>
+- **[2]** `andymark_catalog` AndyMark product removed or hidden: sydney-reefscape-game-pieces  
+  <https://andymark.com/products/sydney-reefscape-game-pieces>
+- **[0]** `cd_topic_523601` WCP 2026-27 | Product Release & Updates: 1 new posts  
+  <https://www.chiefdelphi.com/t/523601>
+- **[0]** `cd_new_topics` New topic: Community feedback for scouting application (2026-12-09)  
+  <https://www.chiefdelphi.com/t/526894>
+  > Hello FRC community 
+  > My name is Adam, and in my college UX/UI design class, we did a semester project to design a collection based project. Out of 6 pitches, a scouting application was picked for my p…
+- **[0]** `cd_new_topics` New topic: CAD work related to previous years (2026-12-09)  
+  <https://www.chiefdelphi.com/t/526893>
+  > Hi everyone, I’m going to do a CAD project for 2018, but most of the robots don’t have CAD plans or anything like “behind the bumpers” videos, and the CAD plans contain many errors. What’s the best …
+- **[0]** `cd_new_topics` New topic: Announcing wpilib-simulator (2026-12-09)  
+  <https://www.chiefdelphi.com/t/526885>
+  > Salutations everyone, 
+  > Today I’m pleased to announce wpilib-simulator, a tool to enable programmatic interactions with robot code simulations from browsers, Node.js, or the terminal. 
+  > Use it to build …
+- **[0]** `cd_new_topics` New topic: Looking for a Picture of 167 Robot from 1999 (2026-12-09)  
+  <https://www.chiefdelphi.com/t/526884>
+  > I am wondering if there are any FRC historians that have pictures or videos of 167’s robot from 1999. The team has searched public archives and haven’t found any. They are trying to put together a vid…
+- **[0]** `cd_new_topics` New topic: Scheduled Maintenance - Dec 9 10pm CST (2026-12-09)  
+  <https://www.chiefdelphi.com/t/526883>
+  > As we get ready for the new year and FRC kickoff we will be performing some discourse updates around 2026-12-10T04:00:00Z (UTC) . CD may become available for a period of time. I will update when compl…
+- **[0]** `cd_new_topics` New topic: Team 4472, SuperNOVA Based Out of Woodbridge, VA Looking for Mentors (2026-12-09)  
+  <https://www.chiefdelphi.com/t/526877>
+  > Hi ChiefDelphi, 
+  > I am the captain of Team 4472, SuperNOVA, based out of Freedom High School in Woodbridge, Virginia. We take students from every high school in Prince William County Schools without a …
+- **[0]** `cd_new_topics` New topic: [FRC Blog] 2027 KitBot Shopping List (2026-12-09)  
+  <https://www.chiefdelphi.com/t/526876>
+  > 2027 KitBot Shopping List
+  > By FIRST Robotics Competition Staff 
+  >  
+  > The 2027 FIRST ® Robotics Competition Kickoff is fast approaching and we cannot wait for teams to see this year’s season’s game! As we…
+- **[0]** `cd_topic_526863` Kitbot tools 2027: 1 new posts  
+  <https://www.chiefdelphi.com/t/526863>
 
 ## 4. Alerts from the last 14 days
 
@@ -35,15 +110,15 @@ None.
 | Import records of the ships in the vessel watch | manual | Vessel pages of the record sites show a captcha or need a login. |
 | AndyMark am-5901 product image file | ok | 143409 bytes |
 | AndyMark am-5901 product page (visible text and image links) | ok | 46 lines |
-| AndyMark am-5901 product data (weight, images, text, variants) | ok | 83 fields, 0 changed |
+| AndyMark am-5901 product data (weight, images, text, variants) | ok | 83 fields, 1 changed |
 | AndyMark BIOCORE collection (product list) | ok | 58 fields, 0 changed |
-| AndyMark full catalog (new products, and changes to BIOCORE / game-piece products) | ok | 1976 products, 0 new, 0 watched products changed |
+| AndyMark full catalog (new products, and changes to BIOCORE / game-piece products) | ok | 1973 products, 0 new, 1 watched products changed |
 | AndyMark collection 'New for 2027' (product list; 11 products on 2026-12-08) | ok | 1741 fields, 0 changed |
 | AndyMark sitemap (new pages and collections) | ok | 260 URLs, 0 new |
-| Chief Delphi: new topics and Rumor Mill | ok | 5 new topics |
+| Chief Delphi: new topics and Rumor Mill | ok | 7 new topics |
 | Chief Delphi: 2027 thread 509619 | ok | 0 new posts read, topic has 89 |
 | Chief Delphi: topic 521731 (pre-order shipping notices: box size and weight; a weak test) | ok | 0 new posts read, topic has 100 |
-| Chief Delphi: WCP vendor release thread | ok | 0 new posts read, topic has 267 |
+| Chief Delphi: WCP vendor release thread | ok | 1 new posts read, topic has 268 |
 | Chief Delphi: FIRST Scoring Element Process Reflection | ok | 0 new posts read, topic has 20 |
 | Chief Delphi: Official Scorer role missing from 2027 volunteer roles | ok | 0 new posts read, topic has 10 |
 | Chief Delphi: 2027 thread 524211 (AndyMark staff weights) | ok | 0 new posts read, topic has 21 |
@@ -53,13 +128,13 @@ None.
 | Chief Delphi: 2027 thread 526167 | ok | 0 new posts read, topic has 75 |
 | Chief Delphi: 2027 thread 526343 | ok | 0 new posts read, topic has 7 |
 | Chief Delphi: 2027 thread 526822 | ok | 0 new posts read, topic has 23 |
-| Chief Delphi: KitBot tools thread 526863 | ok | 0 new posts read, topic has 5 |
-| Chief Delphi: 2027 Game Predictions BIOCORE | ok | 8 new posts read, topic has 595 |
+| Chief Delphi: KitBot tools thread 526863 | ok | 1 new posts read, topic has 6 |
+| Chief Delphi: 2027 Game Predictions BIOCORE | ok | 11 new posts read, topic has 606 |
 | Chief Delphi: [FRC Blog] Pre-Orders for 2027 Scoring Elements | ok | 0 new posts read, topic has 100 |
 | FIRST file store: Kit of Parts checklists (the line 'Game Piece' gives the name, part number and count; posted on kickoff day) | ok | not active (active 2027-01-05 to 2027-01-12) |
 | FIRST file store: encrypted game manual, Team Update 00, scoring element drawings (posted 2 to 7 days before kickoff in 2025 and 2026) | ok | not active (active 2026-12-28 to 2027-01-12) |
-| FIRST community blog (RSS) | ok | 5 items, 0 new |
-| FIRST blog, FRC topic (RSS) | ok | 5 items, 0 new |
+| FIRST community blog (RSS) | ok | 5 items, 1 new |
+| FIRST blog, FRC topic (RSS) | ok | 5 items, 1 new |
 | FIRST Game and Season page | ok | 76 lines |
 | FIRST blog, topic kickoff (the post 'Just a few days until Kickoff' gives the size and weight of the Season Specific box, expected near 2027-01-05) | ok | 14 lines |
 | FIRST Kit of Parts page (Season Specific box size and weight) | ok | 50 lines |
@@ -67,7 +142,7 @@ None.
 | FIRST Season Materials page (game manual and documents) | ok | 197 lines |
 | FIRST Team Blast archive (emails to teams) | ok | 108 lines |
 | Giga Robotics (Mexico distributor) am-5901 listing | ok | 76 lines |
-| ImportKey: import records of AndyMark and its known suppliers | ok | 43 company pages, 5 new shipment records, 0 page errors |
+| ImportKey: import records of AndyMark and its known suppliers | ok | 43 company pages, 0 new shipment records, 0 page errors |
 | India export records that name AndyMark (India customs data, names are not hidden) | ok | 4 lines |
 | India export records of Sporting Syndicate International (maker of the ANDYMARK/FIRST rugby ball) | ok | 0 lines |
 | Mexico import records that name AndyMark (data to 2026-09-30 on 2026-12-09; newer rows show from approximately February 2027) | ok | 1 lines |
