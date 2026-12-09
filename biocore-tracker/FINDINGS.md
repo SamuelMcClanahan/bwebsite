@@ -37,7 +37,7 @@ Facts that make the lead stronger:
 | ASF Global LLC (SCAC ASFN) is the freight company of the AndyMark FUEL lots: house bill ASFNIFS2511032 on master bill ONEYTPEF80732300. The Norfolk bill has "SCAC CODE : ASFN". | CONFIRMED | Panjiva AndyMark page, ImportKey |
 | The other US buyers of the maker show with their names on their own bills in 2026, on other routes (Indesco Rhino 2026-09-30 Nhava Sheva to New York, DMC Licensing to Los Angeles, The Soccer Wall). No other lot of the maker goes through Solitaire and ASF in the visible records from 2022 to 2026. | LIKELY (few rows are public) | ImportKey company pages |
 | The Norfolk lot is the only sports goods row in the visible Solitaire to ASF rows. | CONFIRMED (visible rows only) | ImportKey pages |
-| The maker's own audit reports (on its web shop) print IEC ABDCS2600K. They say: balls are deflated, put in poly bags and then in master cartons; US freight goes by sea in full containers from Mundra with a forwarder that the client selects. | CONFIRMED | SMETA and Intertek reports on sportsgoodsindia.com |
+| The maker's own audit reports (on its web shop) print IEC ABDCS2600K. They say: balls are deflated, put in poly bags and then in master cartons; US freight goes by sea in full containers from Mundra with a forwarder that the client selects. Exact words (round 15): lots go "to client nominated freight forwarder, consolidator which there upon goes to the port". Thus a stop at a forwarder's depot before the port is possible. | CONFIRMED | SMETA and Intertek reports on sportsgoodsindia.com |
 | The container FSCU8311034 is a 40 ft high cube. It was empty and in a new export cycle on 2026-12-04 (Omaha). Thus the goods were delivered in the USA before that date. | CONFIRMED | public tracker findteu.com |
 | Rail from Norfolk to Indianapolis exists (CSX, 5 days, from August 2026) and to Chicago (Norfolk Southern, 3 days). | CONFIRMED | Port of Virginia news |
 | No person posted a leak. Chief Delphi users guess "football" or "seed" from the logo and the low shipping price. | CONFIRMED | Chief Delphi threads to 2026-12-08 |
@@ -586,7 +586,78 @@ Control tests (they show if the page works for a bill of this age):
 
 If a control gives a record, the page works, and only the location of bill 6932765 is missing. If no control gives a record, the page does not serve these bills to the public, and this test is closed.
 
-Round 15 (3 lanes: official list of location codes; where this forwarder and maker file their bills; how the page behaves) started on 2026-12-09.
+Round 15 (3 lanes: official list of location codes; where this forwarder and maker file their bills; how the page behaves) started on 2026-12-09. Its result is in section 0.14. It corrects 4 statements of this section:
+
+- "4 of them came from lists that are not official" is out of date. All 5 codes are in the location list of the ICEGATE page itself.
+- "the public page gives no data without a login" is wrong. The official manual says the enquiry works without a login.
+- "If no control gives a record ... this test is closed" is too strong. See the reading rules in section 0.14.
+- Bill 7548940 (07-10-2026) is approximately 2 months old, not 3.
+
+### 0.14 Round 15: location codes and the behaviour of the India customs page (2026-12-09)
+
+3 lanes, 3 skeptics, 1 judge. Full result: scratchpad file `round15_result.json` (not in the repository).
+
+**Why the page showed "No Record Available"**
+
+| Statement | Level | Source |
+|---|---|---|
+| The page shows "No Record Available" when the server answers normally with an empty result. A server error shows a red message. Thus the server answered. | CONFIRMED | Saved page script of ICEGATE (read as text) |
+| The page cannot tell "no bill with this location, number and date" from "the server gives nothing for this bill" (for example because of its age). | CONFIRMED | Same script |
+| No login is necessary. The inputs are location, number and the shipping bill date (not the date of the export release). The script sets no earliest date. No official text gives an age limit. | CONFIRMED | ICEGATE Public Enquiries manual v1.01; script |
+| All 5 codes of the first try are valid: INMUN1 = MUNDRA SEA; INLDH6 = ICD CONCOR DHANDARI KALAN LUDHIANA; INJUC6 = JALANDHAR ICD; INQRH6 = HTPL ICD KILARAIPUR; INQRP6 = KILARAIPUR ADANI ICD. | CONFIRMED | Location list (537 entries) in the page script |
+| All public shipping bill enquiries need location, number and date. A search by exporter code (IEC) needs a login. | CONFIRMED | Script; Enquiry Services manual v1.03 |
+| Shipping bill numbers come from one national counter (approximately 25,000 to 40,000 each day). A number does not show the filing location. The counter started again approximately May 2024, April 2025 and early February 2026. | LIKELY | Numbers in `data/shipments.jsonl` |
+| The maker's security audit (Intertek GSV A5275274, 2025-12-19): full containers are loaded and sealed at the factory in Jalandhar; road carrier Nisha Roadways; 80 hours to Mundra Port; lots go "to client nominated freight forwarder, consolidator which there upon goes to the port". | CONFIRMED | Saved audit text |
+| On ImportKey the maker's top India stations are Nhava Sheva (1,468 rows) and Mundra (1,128 rows). No inland depot is in the visible top 5. | CONFIRMED | ImportKey India page of the maker (saved 2026-12-09) |
+| Solitaire Logistic shows only Delhi addresses. No branch in Punjab or at Mundra was found. | CONFIRMED | Public company data |
+
+**Cause of the empty result (GUESS of the judge):** approximately 50% the system does not give this bill (age filter, archive, or not open to the public); approximately 30% the bill is at a location that was not tried; approximately 15% an input or the record is wrong (date entry, wrong number in the US bill text, changed bill); approximately 5% other. Before the first try, Mundra (INMUN1) was the best estimate at 65 to 70%.
+
+**Control tests, in this order (a person does them; select each date with the date picker):**
+
+| No. | Location | Shipping bill | Date | Why |
+|---|---|---|---|---|
+| 1 | INMUN1 (MUNDRA SEA) | 6927401 | 17-09-2026 | Same forwarder, same day as the Norfolk lot |
+| 2 | INDEL4 (DELHI AIR CARGO ACC) | 7708508 | 09-12-2025 | The air sample of December 2025. An air bill is filed at the airport, thus this location is the most reliable. Write down FOB, packages and gross weight. |
+| 3 | INMUN1 (MUNDRA SEA) | 7548940 | 07-10-2026 | Maxwel Exporters, approximately 2 months old |
+| 4 | INNSA1 (NHAVA SHEVA SEA) | 6881712 | 16-09-2026 | Maxwel Exporters, 84 days old |
+
+How to read the controls:
+
+- Control 1 or 3 gives a record: the page gives Mundra bills of this age. Then bill 6932765 is at a different location, or one input is wrong.
+- Only control 2 gives a record: the page gives old bills. The sea controls are then at other locations than the port of loading.
+- All controls give "No Record Available": the result is not clear. The page possibly does not give these bills, or the control locations are wrong too (the port of loading in a US bill does not prove the filing location). Then stop the search for the location.
+
+**If a control gives a record:** enter 6932765 / 17-09-2026 again at INMUN1, then at these locations in this order (code = name in the ICEGATE list):
+
+1. INSGF6 = GRFL SAHNEWAL LUDHIANA ICD
+2. INSNI6 = KANECH SAHNEWAL ICD
+3. INDDL6 = PSWC DHANDARI KALAN LUDHIANA
+4. INCPR6 = CHAWAPAYAL ICD
+5. INDPR6 = DAPPAR ICD
+6. INTKD6 = TUGLAKABAD ICD
+7. INPPG6 = PATPARGANJ ICD
+8. INREA6 = REWARI ICD
+9. INPKR6 = PALI ICD REWARI
+10. INGHR6 = GARI HARSARU ICD
+11. INPTL6 = PATLI ICD
+12. INDER6 = DADRI ICD
+13. INBDM6 = SONEPAT ICD
+14. INRUG6 = BARHI ICD
+15. INPNP6 = PANIPAT ICD
+16. INASR6 = CHEHERTA ICD
+17. INBDI6 = BADDI ICD
+18. INAJM6 = MUNDRA PORT SEZ (low)
+19. INOMU1 = OLD MUNDRA PORT (low)
+20. INNSA1 = NHAVA SHEVA SEA (low)
+
+With the same 3 inputs, a person can also try the public enquiries "SB in RBI-EDPMS" and "DGFT Shipping Bill Status" on the same site. They use different server functions. (GUESS that they answer when the main page does not.)
+
+**If a record appears, write down:** IEC (expected ABDCS2600K), port of discharge, total packages (expected 681), gross weight, FOB, and the container on the tab "EGM Status" (expected FSCU8311034). Gross weight divided by 681 gives the weight of one carton. FOB divided by the ball count gives the price of one ball.
+
+**Effect on the lead:** none. The filing location does not show the buyer. Piece estimate approximately 55%; container is AndyMark's approximately 45 to 50% (GUESS).
+
+**Rule that stays:** the tracker scripts do not send this form. The page has a hidden bot field (not a captcha). A person uses the form.
 
 ## 1. Facts about the piece
 
