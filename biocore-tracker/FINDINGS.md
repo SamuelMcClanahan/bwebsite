@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 22 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.22). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 23 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.23). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1094,6 +1094,78 @@ $$\mu_1 \approx 10.8\,f\,g_h,\qquad f = 0.8\text{ to }1.0,\qquad g_2 = 1,\qquad 
 - I gave "approximately 30 pieces" as the best number. The checked model gives 18 to 20.
 - My table had "12" for 2023 (that is the coopertition value; the base is 15) and "many" for the field counts of 2023, 2024 and 2025 (the counts are 98, 107 and 126 + 18).
 
+### 0.23 Round 23: more makers in Taiwan and China, the companies with no record page, a completeness check (2026-12-09)
+
+Question of round 23: is the supplier list as complete as public data permits, and does a new company show a US shipment from August to December 2026 that fits a game piece lot? 4 search lanes, 1 skeptic for each lane, 1 final judge.
+
+**Result: no new company shows a lot that fits.** The estimates do not change: rugby-shape ball from India 55%, the Norfolk container is AndyMark's 50%. (GUESS for the numbers.)
+
+| Lane | What it did | Result | Level |
+|---|---|---|---|
+| Taiwan makers | Found 64 names that were not in the list (approximately 58 new groups; approximately 30 to 35 can make a ball or a foam piece). Best bulk source: the member book of the Taiwan Sporting Goods Manufacturers Association. Read 1 record page for each name. | 7 companies have rows from 2026-08-01. All go to named buyers and are other goods (basketballs, foam kickboards, braces, casters, wooden toys, hose, pumps). | CONFIRMED (visible rows) |
+| China makers | Found 98 names by region and product (97 verified; Jiangsu Jiewei is not verified and is not in the list). Approximately 25 of them fit only weakly (gift traders, makers of bounce castles). | 15 companies have rows from 2026-08-01. No ball or soft piece lot goes to a hidden buyer or to a forwarder of AndyMark. The only hidden-buyer rows are floor chairs (Ningbo Hounuo). | CONFIRMED (visible rows) |
+| Companies with no record page | Tried new spellings for the 233 listed companies that had no page. | 16 companies have a US page under a different name (goods: foam pumpkins, a PVC hopper toy, playground equipment, basketball rims, foam sheet, plush toys, bicycle tools). 20 have only an India or Pakistan page. 197 have no page under the names tried. Correction by the skeptic: 10 of the 233 got no new name in this round, and 67 got only 1. | CONFIRMED |
+| Completeness critic | Counted the list by country and material. Reviewed the 40 highest scan signals again. | 6 new names (4 relevant: NEEU Vietnam, Thong Nhat Rubber, Industrias Voit, Xinxiang Alpha). The critic agrees with the review of section 0.18. | CONFIRMED |
+
+New facts:
+
+| Fact | Level |
+|---|---|
+| LIVELY TECHNOLOGY CO LTD (Taiwan) shipped "COATED FOAM BALL" (2026-02-14, bill EGLV003600063742) and "FOAM BALL" (2026-04-16, bill EGLV003600329416) from Kaohsiung to Los Angeles. The buyer is Excelligence Learning (school supplies). It has no row from August 2026. It is a Taiwan foam ball maker that was not in the list. | CONFIRMED (rows); LIKELY (it makes the balls itself) |
+| TAIWAN BUTYL CO LTD is the only Taiwan maker found that lists rubber rugby balls. Its main goods are bladders. Its only US row is from 2017. | CONFIRMED (2009 member book) |
+| The header of each record page gives the carton count of the newest lot ("Latest Cargo N CTN"). The rows give no weight. | CONFIRMED |
+| A record page with 0 rows means that the page name did not agree with a company. It does not mean that the company has no US shipments. | LIKELY |
+| "THE IMPORT INCHARGE" on the India rows of New Jullundur Sports (air lots of rugby balls to New York, January and February 2026) is a placeholder on 317 of 340 rows. It does not hide one special buyer. | CONFIRMED |
+| The record page `s-s-worldwide-inc` is a company for amusement rides, not the school sports seller S&S Worldwide. That buyer was not covered. | CONFIRMED |
+
+Coverage of the supplier list after round 23 (all GUESS, from the judge):
+
+| Group | Share that the list covers | Reason |
+|---|---|---|
+| Taiwan ball and foam makers that ship to the US under their own name | approximately 80% of the makers (range 70 to 90%); approximately 90% of the volume | Of 64 new names, only 1 (Lively Technology) had ball rows in 2026. |
+| China makers of balls, foam and soft toys that ship to the US | approximately 20% of the makers (range 12 to 30%); approximately 50 to 60% of the ball volume | The field is probably 1,500 to 3,000 exporters. The large clusters (Nantong, Wuxi, Ningbo, Dingyuan, Sihong, Yiwu) are covered. |
+| India and Pakistan makers of inflatable balls | approximately 85 to 90% | |
+
+Classes that the list still covers badly: foam, hollow plastic and rubber piece makers outside Taiwan and China; Mexico (truck lots are not in sea data); China makers whose export name is different from their maker name.
+
+**The judge's main point: the largest risk is not a missing name.** The risk is in places that the bill-of-lading pages do not show: AndyMark's confidential house bills under a forwarder's name, rows after the 5 newest on each page, air and courier lots, truck lots. More names add little. Round 24 thus works on these gaps and not on more names.
+
+Candidate records after round 23 (chance that each is the source of the piece, GUESS):
+
+| Record | Percent |
+|---|---|
+| Sporting King, 2026-11-18, 1,331 cartons, Kaohsiung to Tacoma, hidden buyer, bill ONEYTPEG87645700 | 5% (no change) |
+| Build Ray, masked "... SET", 2026-11-17 | 2% |
+| Hidden rows of C.H. Robinson Taiwan (inside the hidden Taiwan lot, 7%) | 2% |
+| Siam Ball to School Specialty (2026-10-03); Wuxi Cidsen to Baden (2026-11-30); Sparkling Industrial foam ball to Bald Eagle (2026-08-16); New Jullundur air rugby rows | 1% each |
+| Lively Technology; Taiwan Butyl | 0.5% each |
+| Each other season row of a new company | 0% |
+
+**A fault of mine, found and repaired in this round.** On 2026-12-08 at 23:25 UTC I added 3 page names to the poll list (`sources.json`) as plain text and not as objects. The poll of the company record pages would have stopped with an error at each scheduled run from 2026-12-09, 10:17 UTC, and it would have saved no rows. No scheduled run failed: the fault was found before that run. The 13 pages that were added to the poll list after the last full poll (2026-12-08, 22:24 UTC) were read only by the supplier scan until now. Repair: the 3 entries are objects now, and the poll accepts plain text entries. The repaired poll read all 42 pages on 2026-12-09 at 07:36 UTC. It returned 68 rows that were new for the poll. All rows from August 2026 in them were reviewed before in rounds 16 to 18 (section 0.18), from the supplier scan. No new candidate.
+
+**Changes in the tracker:**
+
+- `suppliers.json`: 1,213 companies (167 new; 16 companies have a corrected page name).
+- `scan_suppliers.py`: records the carton count of the newest lot; adds 15 to the signal when that count is 600 or more and the season has a hidden buyer; scans a company again when its page name was corrected; the report says that "no page" is not a proof of "no shipments".
+- Poll list: 4 more pages (Lively Technology, Taiwan Butyl, Dongguan City Jiaheng Toys, Nanchang Horse Sporting Goods). 42 company pages in total.
+
+**Scan of the new companies (2026-12-09):** of the 167 new companies, 82 have a public record page and 26 have shipments from August to December 2026. All 16 companies with a corrected page name now have a page. 911 of the 1,213 listed companies have a page. No record fits a game piece lot. The 3 highest signals among the new companies are false alarms:
+
+| Company | Signal | Why it is not the piece |
+|---|---|---|
+| Ye Gin Enterprise (Taiwan) | 100 | The 2 rows with a hidden buyer are from June 2026 and their text names Wilson Sporting Goods (basketballs). The rows of 2026-12-01 go to Amer Sports (the owner of Wilson). The newest lot has 1,240 cartons. |
+| Xinxiang Alpha Manufacturing (China) | 66 | 2 rows with a hidden buyer: "SCIENCE SETS" to Tampa and Long Beach. Its named buyer is Thames and Kosmos (science kits). |
+| Ningbo Hounuo Plastic (China) | 50 | 3 rows with a hidden buyer: floor chairs and cushions to New York. Its top buyer is a seller of classroom furniture. |
+
+The new rule (600 or more cartons in the newest lot and a hidden buyer in the season) gives only 1 company in the full list: Ye Gin, explained above.
+
+Corrections to earlier sections after round 23 (made in the text):
+
+- Section 0.5: only the 2026 piece has a factory link from trade records. The other names in the manuals are sellers or brands.
+- Section 0.18: "not visible in public data" is now "not visible in bill-of-lading data"; the India data end date is the newest row on any India page; Gopher Sport is a reported seller of the 2024 piece, not its maker; the page header gives the carton count of the newest lot.
+
+Steps for a person (no change): the India customs manifest search (section 0.9 and 0.14), the Taiwan customs portal, the tracking page of the Sporting King bill, the Census file of 2027-01-07.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -1177,7 +1249,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 1,046 companies after round 18 (997 after round 8; the first list had 241). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. 793 companies have a page. The result of the newest scan is in section 0.6.
+- `suppliers.json`: 1,213 companies after round 23 (1,046 after round 18; 997 after round 8; the first list had 241). 911 have a public record page (scan of 2026-12-09). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 
