@@ -224,6 +224,14 @@ State of the search: the judges of rounds 6 and 7 say that the public trade data
 - The US bill spelling of the maker has an error: "SPORTING SYNDICATE INTERNATONAL PVT". The scan list has this spelling now.
 - The scan result is in `data/SUPPLIER_SCAN.md` and section 6.
 
+**Result of the mass scan of the 629 new companies (complete 2026-12-09):**
+
+- 449 of the 629 new companies have a public import-record page. All 997 companies together: 793 pages.
+- No record of a new company names AndyMark, Kokomo or ASF Global as buyer (other than the known rows of the freight agent Solitaire). (CONFIRMED)
+- Records with a hidden buyer from August 2026: cricket equipment (Sanspareils Greenlands, India), a baseball set (Dongguan Guangfa), table tennis and pool tables (Huizhou Double Star), Amazon goods (Hangzhou Tianyuan), toys (Just Play). None is a game piece. (CONFIRMED)
+- Other makers in Jalandhar that sent rugby balls to the USA in autumn 2026, all with a named buyer: Wintex Exports to Net World Sports (Norfolk, 2026-09-08 and 2026-11-07), R K Mahajan Exports to Ruggers Inc (2026-09-20), Savi International to World Rugby Shop (Savannah, 736 cartons on 2026-08-22 and 731 cartons on 2026-11-19), Monilex Sports (2026-08-04). (CONFIRMED)
+- New fact for the Census test: the small monthly India line with entry Norfolk and unlading Norfolk (500 to 1,142 balls for each month) is most likely Net World Sports. Its lot of 2026-11-07 will be in the November file too. It is small and has entry Norfolk, so it is not the same as the Norfolk lot of 2026-11-09 (681 cartons). (LIKELY)
+
 **Round 9: is the Norfolk container for a retail client of ASF Global?** 3 search agents, 3 skeptics, 1 final judge. (The round was stopped one time and then continued.) The table below is the first, partial result. The final result and the corrections are after the table.
 
 | Fact | Level | Effect on the lead |
@@ -381,7 +389,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 241 companies (Taiwan 111, China 72, USA 40, others 18). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score.
+- `suppliers.json`: 997 companies after round 8 (the first list had 241). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. 793 companies have a page. The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 

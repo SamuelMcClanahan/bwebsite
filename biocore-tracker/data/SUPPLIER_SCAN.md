@@ -1,8 +1,8 @@
 # Supplier scan
 
-Made (UTC): 2026-12-08T22:45:50Z
+Made (UTC): 2026-12-09T02:11:57Z
 
-Companies in the list: 368. Companies with a public import-record page: 344.
+Companies in the list: 997. Companies with a public import-record page: 793.
 
 **Signal** is high when a company has shipments to the US in Aug 2026 to Jan 2027 that it did not have one year before, when the buyer is hidden, or when a record agrees with AndyMark's pattern.
 
@@ -13,9 +13,17 @@ Companies in the list: 368. Companies with a public import-record page: 344.
 | 74 | [SPORTING KING CO LTD](https://importkey.com/i/sporting-king-co-ltd) | maker | 24 | 3 | 2 | 38 | Jan:2, Feb:3, Mar:1, Apr:3, Jun:2, Jul:6, Aug:7, Sep:4, Oct:6, Nov:6, Dec:1 |
 | 73 | [C.H. Robinson Freight Services (Taiwan) (SCA](https://importkey.com/i/c-h-robinson-freight-services-taiw) | NVOCC that issued house bills for FUEL lots to FIRST (CHSL529358295TPE) and to AndyMark via Ningbo > Boston (CHSL527647896TPE) | 138 | 56 | 5 | 36 | Jan:32, Feb:15, Mar:37, Apr:26, May:32, Jun:79, Jul:73, Aug:42, Sep:36, Oct:25, Nov:21, Dec:14 |
 | 66 | [DANU INTERNATIONAL LIMITED](https://importkey.com/i/danu-international-limited) | maker | 71 | 10 | 4 | 23 | Feb:4, Mar:8, May:9, Jun:13, Jul:19, Aug:14, Sep:13, Oct:26, Nov:18 |
+| 66 | [DONGGUAN GUANGFA RUBBER PRODUCTS CO LTD](https://importkey.com/i/dongguan-guangfa-rubber-products-co) | maker | 1 | 0 | 1 | 23 | Nov:1 |
 | 65 | [CHUNG HOP PLASTIC PRODUCTS FACTORY](https://importkey.com/i/chung-hop-plastic-products-factory) | maker | 25 | 0 | 1 | 21 | Jun:1, Jul:4, Aug:5, Sep:4, Oct:10, Nov:5, Dec:1 |
 | 65 | [JY HA NAM CO LTD](https://importkey.com/i/jy-ha-nam-co-ltd) | maker | 124 | 60 | 4 | 20 | Jan:15, Feb:10, Mar:44, Apr:28, May:28, Jun:12, Jul:35, Aug:24, Sep:45, Oct:38, Nov:13, Dec:4 |
 | 55 | [TAIWAN SPORTS AND TRADING LIMITED](https://importkey.com/i/taiwan-sports-and-trading-limited) | trading agent | 3 | 3 | 5 | 31 | Jan:2, Feb:3, Mar:4, May:2, Jun:2, Jul:3, Aug:1, Sep:1, Nov:1 |
+| 54 | [SANSPAREILS GREENLANDS PVT LTD](https://importkey.com/i/sanspareils-greenlands-pvt-ltd) | maker | 3 | 1 | 1 | 28 | Mar:1, Apr:1, May:4, Jun:1, Jul:1, Sep:1, Oct:1, Nov:1 |
+| 54 | [COMBIFREIGHT OU](https://importkey.com/i/combifreight-ou) | forwarder | 7 | 0 | 0 | 28 | Feb:4, Mar:1, Apr:2, May:1, Jul:1, Aug:3, Sep:3, Nov:1 |
+| 53 | [SPORTING SYNDICATE INTERNATIONAL PVT LTD](https://importkey.com/i/sporting-syndicate-international-pv) | maker | 2 | 0 | 0 | 26 | Feb:1, Jun:1, Sep:2 |
+| 53 | [HUIZHOU DOUBLE STAR SPORTS GOODS CO LTD](https://importkey.com/i/huizhou-double-star-sports-goods-co) | maker | 17 | 12 | 4 | 27 | Jan:1, Feb:7, May:2, Jul:1, Aug:9, Sep:4, Oct:4 |
+| 53 | [ALTRANS FAST CARGO](https://importkey.com/i/altrans-fast-cargo) | forwarder | 6 | 0 | 0 | 27 | Aug:3, Oct:2, Nov:1 |
+| 52 | [JUST PLAY HK LIMITED](https://importkey.com/i/just-play-hk-limited) | trading_company | 328 | 359 | 5 | 24 | Jan:309, Feb:46, Mar:11, Apr:15, May:22, Jun:11, Jul:11, Aug:154, Sep:33, Oct:96, Nov:36, Dec:9 |
+| 45 | [JIAOWAY SPORTING GOODS NANJING CO LTD](https://importkey.com/i/jiaoway-sporting-goods-nanjing-co) | maker | 0 | 3 | 3 | 31 | May:7, Jun:12 |
 | 40 | [S&S WORLDWIDE INC](https://importkey.com/i/s-s-worldwide-inc) | us_importer | 7 | 0 | 0 | 0 | Feb:1, Mar:3, Sep:2, Oct:2, Nov:3 |
 | 40 | [BSN SPORTS LLC](https://importkey.com/i/bsn-sports-llc) | us_importer | 1 | 0 | 0 | 0 | Nov:1 |
 | 40 | [SPARKLING INDUSTRIAL CO LTD](https://importkey.com/i/sparkling-industrial-co-ltd) | maker | 1 | 0 | 0 | 0 | Feb:1, Aug:1 |
@@ -61,7 +69,54 @@ Companies in the list: 368. Companies with a public import-record page: 344.
 | 40 | [WINPEX MANAGEMENT CONSULTING](https://importkey.com/i/winpex-management-consulting) | trader | 4 | 0 | 0 | 0 | Apr:1, Aug:1, Dec:3 |
 | 40 | [KAP 7 INTERNATIONAL](https://importkey.com/i/kap-7-international) | maker | 2 | 0 | 0 | 0 | Feb:1, Apr:1, Jun:1, Aug:1, Oct:1 |
 | 40 | [SEO KWANG VINA E V A CO LTD](https://importkey.com/i/seo-kwang-vina-e-v-a-co-ltd) | maker | 1 | 0 | 0 | 0 | Apr:1, Sep:1 |
+| 40 | [R K MAHAJAN EXPORTS](https://importkey.com/i/r-k-mahajan-exports) | maker | 1 | 0 | 0 | 0 | Mar:1, Apr:1, Sep:1 |
+| 40 | [WINTEX EXPORTS](https://importkey.com/i/wintex-exports) | maker | 2 | 0 | 0 | 0 | Feb:1, Sep:1, Nov:1 |
+| 40 | [REDS IMPEX](https://importkey.com/i/reds-impex) | maker | 1 | 0 | 0 | 0 | Oct:1 |
+| 40 | [LEGEND INTERNATIONAL](https://importkey.com/i/legend-international) | maker | 6 | 0 | 0 | 0 | May:1, Jul:1, Sep:4, Oct:1, Nov:1 |
+| 40 | [JPS INTERNATIONAL](https://importkey.com/i/jps-international) | maker | 1 | 0 | 0 | 0 | Nov:1 |
+| 40 | [TALON SPORTS PVT LTD](https://importkey.com/i/talon-sports-pvt-ltd) | maker | 1 | 0 | 0 | 0 | Aug:1 |
+| 40 | [EUREKA INDUSTRIES](https://importkey.com/i/eureka-industries) | maker | 1 | 0 | 0 | 0 | Sep:1 |
+| 40 | [BALL R US CO LTD](https://importkey.com/i/ball-r-us-co-ltd) | maker | 1 | 0 | 0 | 0 | Nov:1 |
+| 40 | [CEYTRA PVT LTD](https://importkey.com/i/ceytra-pvt-ltd) | maker | 1 | 0 | 0 | 0 | Jul:1, Aug:1 |
+| 40 | [ELITE INTERNATIONAL LTD](https://importkey.com/i/elite-international-ltd) | trading_company | 1 | 0 | 0 | 0 | Apr:1, Aug:1 |
+| 40 | [YIWU TY IMPORT AND EXPORT CO LTD](https://importkey.com/i/yiwu-ty-import-and-export-co-ltd) | trading_company | 42 | 0 | 0 | 0 | Apr:1, May:4, Sep:14, Oct:11, Nov:17 |
+| 40 | [NINGBO YINZHOU YUEYI IMP EXP CO](https://importkey.com/i/ningbo-yinzhou-yueyi-imp-exp-co) | trading_company | 7 | 0 | 0 | 0 | Mar:1, Aug:1, Sep:1, Oct:1, Nov:4 |
+| 40 | [NANJING ALLSHING TRADE COMPANY LIMITED](https://importkey.com/i/nanjing-allshing-trade-company-limi) | trading_company | 2 | 0 | 0 | 0 | May:1, Aug:1, Oct:1 |
+| 40 | [WINDS ENTERPRISES LTD](https://importkey.com/i/winds-enterprises-ltd) | trading_company | 1 | 0 | 0 | 0 | Aug:1 |
+| 40 | [SHANTOU TANGO TECH CO LTD](https://importkey.com/i/shantou-tango-tech-co-ltd) | maker | 10 | 0 | 0 | 0 | Jul:2, Oct:3, Nov:7 |
+| 40 | [YIWU CURIONEST GLOBAL IMPORT](https://importkey.com/i/yiwu-curionest-global-import) | trading_company | 76 | 0 | 0 | 0 | Jun:3, Jul:3, Aug:13, Sep:17, Oct:22, Nov:21, Dec:3 |
+| 40 | [HANGZHOU TIANYUAN PET PRODUCTS CO LTD](https://importkey.com/i/hangzhou-tianyuan-pet-products-co-l) | maker | 17 | 21 | 2 | 0 | Jan:3, Feb:6, Mar:1, Apr:1, May:4, Jun:4, Jul:9, Aug:1, Sep:9, Oct:5, Nov:2 |
+| 40 | [FOOTLAND INC](https://importkey.com/i/footland-inc) | maker | 3 | 0 | 0 | 0 | Mar:1, Apr:1, Jul:1, Sep:2, Dec:1 |
+| 40 | [CHERN SHIANQ ENTERPRISE CO LTD](https://importkey.com/i/chern-shianq-enterprise-co-ltd) | maker | 1 | 0 | 0 | 0 | Oct:1 |
+| 40 | [SHUN YANG PLASTIC CO LTD](https://importkey.com/i/shun-yang-plastic-co-ltd) | maker | 10 | 0 | 0 | 0 | Aug:2, Oct:1, Nov:7 |
+| 40 | [LI HAI CO LTD](https://importkey.com/i/li-hai-co-ltd) | maker | 2 | 0 | 0 | 0 | Mar:1, Aug:1, Sep:1 |
+| 40 | [BUSIMOS INTERNATIONAL CO LTD](https://importkey.com/i/busimos-international-co-ltd) | maker | 2 | 0 | 0 | 0 | Mar:1, Jun:4, Aug:1, Nov:1 |
+| 40 | [INTENT V-TECH ENTERPRISE CO LTD](https://importkey.com/i/intent-v-tech-enterprise-co-ltd) | maker | 11 | 0 | 0 | 0 | Feb:1, Apr:2, May:1, Jun:3, Jul:1, Aug:3, Sep:3, Oct:1, Nov:4 |
+| 40 | [MASTER SPORTSMAN CO LTD](https://importkey.com/i/master-sportsman-co-ltd) | maker | 6 | 0 | 0 | 0 | Feb:1, Mar:1, Jun:1, Jul:2, Oct:2, Nov:4 |
+| 40 | [G LINK EXPRESS LOGISTICS (CAMBODIA) LTD](https://importkey.com/i/g-link-express-logistics-cambodia-l) | forwarder | 1 | 0 | 0 | 0 | Sep:1 |
+| 40 | [TIANJIN GANGHANG SUPPLY](https://importkey.com/i/tianjin-ganghang-supply) | forwarder | 42 | 1 | 0 | 31 | Jan:1, Feb:7, Mar:3, Apr:10, May:51, Jun:27, Jul:2, Aug:7, Sep:3, Oct:29, Nov:1, Dec:2 |
+| 40 | [ALTRANS FAST CARGO S A](https://importkey.com/i/altrans-fast-cargo-s-a) | forwarder | 28 | 6 | 0 | 31 | Jan:3, Feb:2, Mar:4, Apr:2, May:5, Jun:11, Jul:10, Aug:12, Sep:1, Oct:7, Nov:5, Dec:3 |
+| 40 | [CORTEN LTD](https://importkey.com/i/corten-ltd) | forwarder | 48 | 1 | 0 | 31 | Jan:1, Feb:1, Jun:5, Jul:11, Aug:23, Sep:13, Oct:3, Nov:5, Dec:4 |
+| 40 | [ROBOTSHOP INC](https://importkey.com/i/robotshop-inc) | us_importer | 1 | 0 | 0 | 0 | Aug:1 |
+| 40 | [TACHIKARA USA INC](https://importkey.com/i/tachikara-usa-inc) | us_importer | 1 | 0 | 0 | 0 | Mar:1, Jun:1, Oct:1 |
+| 40 | [AMERICAN ATHLETIC INC](https://importkey.com/i/american-athletic-inc) | us_importer | 1 | 0 | 0 | 0 | Mar:1, Nov:1 |
+| 40 | [DICK S SPORTING GOODS INC](https://importkey.com/i/dick-s-sporting-goods-inc) | us_importer | 37 | 0 | 0 | 0 | Jul:2, Aug:12, Sep:11, Oct:7, Nov:5, Dec:2 |
+| 40 | [TEAM ATHLETIC GOODS INC](https://importkey.com/i/team-athletic-goods-inc) | us_importer | 3 | 0 | 0 | 0 | Mar:11, May:1, Aug:2, Sep:1 |
+| 40 | [RUGBY IMPORTS](https://importkey.com/i/rugby-imports) | us_importer | 2 | 0 | 0 | 0 | Sep:2 |
+| 40 | [DEBCO BAG DISTRIBUTORS LTD](https://importkey.com/i/debco-bag-distributors-ltd) | us_importer | 2 | 0 | 0 | 0 | Sep:2 |
+| 40 | [PCNA](https://importkey.com/i/pcna) | us_importer | 1 | 0 | 0 | 0 | Jul:1, Nov:1 |
+| 40 | [BUFFALO GAMES LLC](https://importkey.com/i/buffalo-games-llc) | us_importer | 1 | 0 | 0 | 0 | Jul:12, Oct:1 |
+| 40 | [REMARQUE CO LTD](https://importkey.com/i/remarque-co-ltd) | maker | 1 | 0 | 0 | 0 | Jul:1, Nov:1 |
+| 40 | [NANJING JESN SPORTING GOODS CO LT](https://importkey.com/i/nanjing-jesn-sporting-goods-co-lt) | maker | 1 | 0 | 0 | 0 | Aug:1 |
+| 40 | [THANH THANH TECHNICAL RUBBER CO LTD](https://importkey.com/i/thanh-thanh-technical-rubber-co-ltd) | maker | 23 | 0 | 0 | 0 | Jul:4, Aug:5, Sep:4, Oct:6, Nov:8 |
+| 40 | [MIZUNO OCEANIA CORPORATION](https://importkey.com/i/mizuno-oceania-corporation) | maker | 1 | 0 | 0 | 0 | Apr:1, Oct:1 |
+| 40 | [LEDRAPLASTIC SPA](https://importkey.com/i/ledraplastic-spa) | maker | 3 | 0 | 0 | 0 | Apr:2, Jun:5, Oct:2, Nov:1 |
+| 40 | [NILKAMAL LIMITED](https://importkey.com/i/nilkamal-limited) | maker | 2 | 0 | 0 | 0 | Mar:4, Apr:3, May:1, Jul:1, Nov:2 |
+| 40 | [VOIT CORPORATION](https://importkey.com/i/voit-corporation) | us_importer | 7 | 0 | 0 | 0 | Apr:2, Jul:4, Aug:2, Sep:3, Nov:2 |
+| 40 | [DOSKOCIL MANUFACTURING CO INC](https://importkey.com/i/doskocil-manufacturing-co-inc) | us_importer | 10 | 0 | 0 | 0 | Feb:4, Apr:2, Jun:2, Jul:5, Sep:6, Oct:3, Nov:1 |
+| 31 | [SOLITAIRE LOGISTIC PVT LTD](https://importkey.com/i/solitaire-logistic-pvt-ltd) | forwarder | 23 | 39 | 0 | 43 | Jan:8, Feb:5, Mar:1, Apr:5, May:9, Jun:4, Jul:1, Aug:5, Sep:5, Oct:6, Nov:7 |
 | 30 | [SOLITAIRE LOGISTIC PRIVATE LIMITED](https://importkey.com/i/solitaire-logistic-private-limited) | origin forwarder | 48 | 36 | 0 | 41 | Jan:19, Feb:10, Mar:15, Apr:18, May:23, Jun:22, Jul:23, Aug:11, Sep:17, Oct:5, Nov:14, Dec:1 |
+| 27 | [QINGDAO KEYUN LOGISTICS CO LTD](https://importkey.com/i/qingdao-keyun-logistics-co-ltd) | forwarder | 151 | 59 | 0 | 35 | Jan:40, Feb:30, Mar:31, Apr:40, May:21, Jun:9, Jul:18, Aug:10, Sep:28, Oct:77, Nov:31, Dec:5 |
 | 25 | [CHAMPION SPORTS](https://importkey.com/i/champion-sports) | us_importer | 8 | 2 | 0 | 0 | Feb:1, Mar:1, Apr:1, May:1, Jul:1, Aug:1, Sep:2, Oct:4, Nov:1 |
 | 25 | [L T K SPORTING GOODS CO LTD](https://importkey.com/i/l-t-k-sporting-goods-co-ltd) | trading_company | 57 | 3 | 0 | 0 | Jul:2, Sep:56, Nov:1 |
 | 25 | [YELLOWTAILS ENTERPRISE CO LTD](https://importkey.com/i/yellowtails-enterprise-co-ltd) | trading_company | 211 | 1 | 0 | 0 | Feb:1, Jun:1, Aug:1, Sep:100, Oct:1, Dec:109 |
@@ -134,7 +189,65 @@ Companies in the list: 368. Companies with a public import-record page: 344.
 | 25 | [PT GFT INDONESIA INVESTMENT](https://importkey.com/i/pt-gft-indonesia-investment) | maker | 186 | 4 | 0 | 0 | Jan:3, Feb:2, Mar:7, Apr:3, May:46, Jun:43, Jul:22, Aug:70, Sep:44, Oct:47, Nov:23, Dec:2 |
 | 25 | [PT ROYAL REGENT INDONESIA](https://importkey.com/i/pt-royal-regent-indonesia) | maker | 130 | 10 | 0 | 0 | Jan:3, Feb:2, Mar:8, Apr:8, May:22, Jun:31, Jul:22, Aug:59, Sep:33, Oct:19, Nov:19 |
 | 25 | [UNIVERSAL SPORTS INDUSTRIES](https://importkey.com/i/universal-sports-industries) | maker | 36 | 10 | 0 | 0 | Jan:8, Feb:5, Mar:7, Apr:6, May:10, Jun:5, Jul:9, Aug:12, Sep:9, Oct:12, Nov:2, Dec:1 |
+| 25 | [MAXWEL EXPORTERS](https://importkey.com/i/maxwel-exporters) | maker | 25 | 8 | 0 | 0 | Jan:5, Apr:1, May:1, Jun:3, Jul:4, Aug:2, Sep:8, Oct:9, Nov:6 |
+| 25 | [BHALLA INTERNATIONAL](https://importkey.com/i/bhalla-international) | maker | 366 | 3 | 0 | 0 | Jan:1, Feb:75, Mar:3, Apr:3, May:76, Jun:102, Jul:104, Aug:78, Sep:2, Oct:86, Nov:199, Dec:1 |
+| 25 | [JSD SPORTS PVT LTD](https://importkey.com/i/jsd-sports-pvt-ltd) | maker | 3 | 1 | 0 | 0 | Jan:1, Feb:2, Mar:1, May:2, Jun:1, Jul:2, Aug:1, Sep:1, Oct:1 |
+| 25 | [SPRY SPORTS CORPORATION](https://importkey.com/i/spry-sports-corporation) | maker | 20 | 3 | 0 | 0 | Jan:2, Feb:4, Mar:2, Apr:1, May:2, Jun:5, Jul:4, Aug:8, Sep:4, Oct:6, Nov:2 |
+| 25 | [ASIA SPORTS CO LTD](https://importkey.com/i/asia-sports-co-ltd) | maker | 41 | 7 | 0 | 0 | Jan:3, Feb:7, Mar:17, Apr:11, May:22, Jun:4, Jul:13, Aug:10, Sep:8, Oct:13, Nov:10 |
+| 25 | [PLUS ONE SPORTS CO LTD](https://importkey.com/i/plus-one-sports-co-ltd) | maker | 99 | 15 | 0 | 0 | Jan:11, Feb:10, Mar:6, Apr:18, May:6, Jun:33, Jul:34, Aug:30, Sep:19, Oct:22, Nov:26, Dec:2 |
+| 25 | [TIN DUC VIETNAM COMPANY LIMITED](https://importkey.com/i/tin-duc-vietnam-company-limited) | maker | 24 | 11 | 0 | 0 | Jan:2, Feb:10, Mar:7, May:6, Jun:1, Jul:10, Aug:7, Sep:3, Oct:8, Nov:4, Dec:2 |
+| 25 | [PIN INTERNATIONAL NINGBO LTD](https://importkey.com/i/pin-international-ningbo-ltd) | maker | 10 | 2 | 0 | 0 | Jan:1, Mar:1, Apr:2, May:2, Jun:1, Jul:1, Aug:3, Sep:3, Oct:3, Nov:1 |
+| 25 | [JINHUA JINFENG TOYS CO LTD](https://importkey.com/i/jinhua-jinfeng-toys-co-ltd) | maker | 257 | 18 | 0 | 0 | Jan:9, Feb:11, Mar:12, Apr:8, May:27, Jun:48, Jul:54, Aug:27, Sep:49, Oct:83, Nov:98 |
+| 25 | [JA RU HK LTD](https://importkey.com/i/ja-ru-hk-ltd) | trading_company | 155 | 75 | 0 | 0 | Jan:42, Feb:14, Mar:27, Apr:2, May:9, Jun:33, Jul:27, Aug:19, Sep:35, Oct:56, Nov:40, Dec:5 |
+| 25 | [D B ARTS CO LIMITED](https://importkey.com/i/d-b-arts-co-limited) | trading_company | 32 | 12 | 0 | 0 | Jan:3, Feb:5, Mar:5, Apr:10, May:13, Jun:17, Jul:27, Aug:19, Sep:8, Oct:3, Nov:2 |
+| 25 | [SUZHOU WANBAO TRADE CO LTD](https://importkey.com/i/suzhou-wanbao-trade-co-ltd) | trading_company | 93 | 11 | 0 | 0 | Jan:6, Feb:2, Mar:5, Apr:6, May:4, Jun:10, Jul:29, Aug:25, Sep:10, Oct:33, Nov:23, Dec:2 |
+| 25 | [ANHUI AIPET TOYS COMPANY LIMITED](https://importkey.com/i/anhui-aipet-toys-company-limited) | maker | 21 | 5 | 0 | 0 | Jan:4, Feb:3, Mar:2, Apr:1, May:1, Jun:4, Jul:7, Aug:1, Sep:9, Oct:6, Nov:5 |
+| 25 | [ROHEER INTERNATIONAL](https://importkey.com/i/roheer-international) | trading_company | 84 | 16 | 0 | 0 | Jan:10, Feb:8, Mar:5, Apr:5, May:21, Jun:17, Jul:16, Aug:45, Sep:13, Oct:6, Nov:17, Dec:3 |
+| 25 | [NATTY BOY TOYS CO LTD](https://importkey.com/i/natty-boy-toys-co-ltd) | maker | 133 | 33 | 0 | 0 | Jan:15, Feb:13, Mar:2, Apr:15, May:22, Jun:37, Jul:31, Aug:33, Sep:37, Oct:27, Nov:36 |
+| 25 | [YIWU KEHUI TOYS CO LTD](https://importkey.com/i/yiwu-kehui-toys-co-ltd) | maker | 71 | 11 | 0 | 0 | Jan:7, Feb:5, Mar:3, Apr:13, May:11, Jun:22, Jul:25, Aug:21, Sep:17, Oct:16, Nov:17 |
+| 25 | [ZHONGSHAN YONG SHENG TOYS FACTORY](https://importkey.com/i/zhongshan-yong-sheng-toys-factory) | maker | 269 | 33 | 0 | 0 | Jan:8, Feb:18, Apr:17, May:93, Jun:69, Jul:108, Aug:38, Sep:113, Oct:72, Nov:38, Dec:8 |
+| 25 | [CHANGFENG TOYS CO LTD DONGGUAN](https://importkey.com/i/changfeng-toys-co-ltd-dongguan) | maker | 13 | 6 | 0 | 0 | Jan:4, Feb:1, Apr:6, May:4, Jun:4, Jul:6, Aug:3, Sep:6, Nov:3, Dec:1 |
+| 25 | [YANGZHOU JINMAO IMP EXP CO LTD](https://importkey.com/i/yangzhou-jinmao-imp-exp-co-ltd) | trading_company | 11 | 2 | 0 | 0 | Jan:1, Feb:1, Mar:1, Apr:1, May:7, Jun:1, Aug:2, Sep:2, Oct:2, Nov:5 |
+| 25 | [YANGZHOU TONGYUE TOYS AND GIFTS CO LTD](https://importkey.com/i/yangzhou-tongyue-toys-and-gifts-co) | maker | 12 | 7 | 0 | 0 | Jan:6, Feb:3, Apr:5, Jun:1, Aug:2, Sep:1, Oct:9 |
+| 25 | [YIWU MENG WANG TOYS FIRM](https://importkey.com/i/yiwu-meng-wang-toys-firm) | trading_company | 23 | 2 | 0 | 0 | Jan:1, Feb:5, Mar:1, Apr:3, May:17, Jun:15, Jul:15, Aug:19, Sep:4 |
+| 25 | [YIWU DAMING TOY CO LTD](https://importkey.com/i/yiwu-daming-toy-co-ltd) | maker | 49 | 25 | 0 | 0 | Jan:17, Feb:6, Mar:6, Apr:1, May:3, Jun:9, Jul:4, Aug:6, Sep:20, Oct:15, Nov:5, Dec:3 |
+| 25 | [YIWU HONG POWER IMPORT EXPORT CO](https://importkey.com/i/yiwu-hong-power-import-export-co) | trading_company | 46 | 1 | 0 | 0 | Jan:1, Feb:2, Mar:4, Apr:4, May:15, Jun:20, Jul:9, Sep:2, Oct:32, Nov:12 |
+| 25 | [NINGBO HUANTENG ARTS CRAFTS CO L](https://importkey.com/i/ningbo-huanteng-arts-crafts-co-l) | maker | 5 | 3 | 0 | 0 | Jan:3, Mar:3, Jul:1, Aug:1, Sep:1, Oct:3 |
+| 25 | [NANTONG TEAMFORCE SPORTS CO LTD](https://importkey.com/i/nantong-teamforce-sports-co-ltd) | maker | 9 | 2 | 0 | 0 | Jan:2, Mar:2, Jun:3, Aug:6, Sep:1, Oct:2 |
+| 25 | [ELYSIAN ENTERPRISE CO LTD](https://importkey.com/i/elysian-enterprise-co-ltd) | maker | 22 | 8 | 0 | 0 | Jan:7, Feb:8, Mar:4, Apr:4, May:4, Jun:8, Jul:2, Aug:3, Sep:1, Oct:10, Nov:8 |
+| 25 | [FU-JEN CHEMICAL CO LTD](https://importkey.com/i/fu-jen-chemical-co-ltd) | maker | 8 | 3 | 0 | 0 | Jan:1, Feb:1, Mar:2, Apr:2, May:1, Jul:2, Aug:1, Sep:3, Oct:1, Nov:2, Dec:1 |
+| 25 | [PAN TAIWAN ENTERPRISE CO LTD](https://importkey.com/i/pan-taiwan-enterprise-co-ltd) | maker | 42 | 25 | 0 | 0 | Jan:12, Feb:10, Mar:12, Apr:9, May:8, Jun:13, Jul:13, Aug:7, Sep:16, Oct:9, Nov:9, Dec:1 |
+| 25 | [KOMAT TECH CO LTD](https://importkey.com/i/komat-tech-co-ltd) | maker | 6 | 3 | 0 | 0 | Jan:3, Mar:1, Apr:3, May:1, Jun:1, Jul:1, Aug:1, Sep:2, Oct:1, Nov:2 |
+| 25 | [MEAN AN CO LTD](https://importkey.com/i/mean-an-co-ltd) | trading_company | 84 | 15 | 0 | 0 | Jan:7, Feb:6, Mar:29, Apr:2, May:10, Jun:10, Jul:15, Aug:18, Sep:10, Oct:25, Nov:28, Dec:3 |
+| 25 | [GAME DESIGN CO LTD](https://importkey.com/i/game-design-co-ltd) | trading_company | 4 | 2 | 0 | 0 | Feb:1, Mar:3, May:1, Sep:4 |
+| 25 | [ASF GLOBAL VIETNAM COMPANY](https://importkey.com/i/asf-global-vietnam-company) | forwarder | 52 | 11 | 0 | 31 | Jan:7, Feb:3, Mar:4, Apr:4, May:1, Jun:5, Jul:1, Aug:14, Sep:19, Oct:10, Nov:9 |
+| 25 | [UNITED AIR & SEA FREIGHT SVS](https://importkey.com/i/united-air-sea-freight-svs) | forwarder | 5 | 2 | 0 | 0 | Mar:2, May:5, Jun:3, Jul:1, Aug:1, Sep:1, Oct:3 |
+| 25 | [SELECT SPORT AMERICA INC](https://importkey.com/i/select-sport-america-inc) | us_importer | 15 | 7 | 0 | 0 | Jan:4, Feb:2, Mar:3, Apr:4, May:5, Jun:7, Jul:5, Aug:2, Sep:5, Oct:6, Nov:2 |
+| 25 | [BAMKO LLC](https://importkey.com/i/bamko-llc) | us_importer | 45 | 9 | 0 | 0 | Jan:5, Feb:14, Mar:25, Apr:4, May:8, Jun:11, Jul:5, Aug:26, Sep:1, Oct:7, Nov:10, Dec:1 |
+| 25 | [SPECTOR AND CO](https://importkey.com/i/spector-and-co) | us_importer | 10 | 1 | 0 | 0 | Jan:1, Jun:1, Jul:1, Aug:3, Sep:1, Oct:3, Nov:2, Dec:1 |
+| 25 | [ESCALADE SPORTS](https://importkey.com/i/escalade-sports) | us_importer | 7 | 1 | 0 | 0 | Jan:1, Feb:2, Apr:1, May:3, Jun:2, Aug:3, Sep:1, Oct:1, Nov:2 |
+| 25 | [BAUER MAVERIK INDIANAPOLIS](https://importkey.com/i/bauer-maverik-indianapolis) | us_importer | 4 | 1 | 0 | 0 | Mar:2, May:3, Jun:1, Jul:1, Aug:3, Sep:1 |
+| 25 | [T LITZEN SPORTS](https://importkey.com/i/t-litzen-sports) | us_importer | 5 | 2 | 0 | 0 | Jan:1, Feb:2, Mar:1, May:2, Jun:1, Jul:1, Aug:3, Oct:2 |
+| 25 | [KEYMAN MANAGEMENT CO LTD](https://importkey.com/i/keyman-management-co-ltd) | trading_company | 10 | 6 | 0 | 0 | Jan:2, Apr:1, May:18, Jun:2, Jul:1, Aug:2, Sep:4, Nov:4 |
+| 25 | [A FREE SPIRIT CO SDN BHD](https://importkey.com/i/a-free-spirit-co-sdn-bhd) | maker | 13 | 4 | 0 | 0 | Feb:4, Mar:4, Apr:4, May:3, Jun:4, Jul:4, Aug:3, Sep:5, Oct:2, Nov:3 |
+| 25 | [RUBBER T JOINT STOCK COMPANY](https://importkey.com/i/rubber-t-joint-stock-company) | maker | 37 | 10 | 0 | 0 | Jan:5, Feb:5, Mar:4, Apr:1, May:6, Jun:4, Jul:12, Aug:8, Sep:8, Oct:11, Nov:10 |
+| 25 | [WELLOYD INDUSTRIES COMPANY LTD](https://importkey.com/i/welloyd-industries-company-ltd) | maker | 8 | 2 | 0 | 0 | Jan:2, Apr:2, Jul:1, Aug:2, Sep:1, Oct:3, Nov:2 |
+| 25 | [HK HEYU RUBBER TRADING LIMITED](https://importkey.com/i/hk-heyu-rubber-trading-limited) | trader | 22 | 3 | 0 | 0 | Jan:2, Feb:1, Apr:1, May:4, Jun:5, Jul:9, Aug:3, Sep:6, Oct:9, Nov:4 |
+| 25 | [ANHUI AIPET IMPORT AND EXPORT CO](https://importkey.com/i/anhui-aipet-import-and-export-co) | trader | 27 | 13 | 0 | 0 | Jan:12, Feb:3, Mar:2, Apr:3, May:6, Jun:8, Jul:13, Aug:4, Sep:13, Oct:4, Nov:6 |
+| 25 | [ANHUI PENGFEI SPORTING GOODS CO](https://importkey.com/i/anhui-pengfei-sporting-goods-co) | maker | 5 | 2 | 0 | 0 | Jan:1, Apr:4, May:5, Jun:2, Jul:10, Sep:4, Oct:1 |
+| 25 | [ZHANGPING TK TOYS AND GIFTS CO](https://importkey.com/i/zhangping-tk-toys-and-gifts-co) | maker | 30 | 4 | 0 | 0 | Jan:3, Feb:3, Mar:5, Apr:9, May:5, Jun:7, Jul:11, Aug:11, Sep:11, Oct:6, Nov:2 |
+| 25 | [HONG KIM L A CO LTD](https://importkey.com/i/hong-kim-l-a-co-ltd) | maker | 35 | 17 | 0 | 0 | Jan:8, Feb:14, Mar:7, Apr:9, May:6, Jun:3, Jul:6, Aug:5, Sep:10, Oct:10, Nov:10 |
+| 25 | [ADVANCE TRIMS SOLUTION BD LTD](https://importkey.com/i/advance-trims-solution-bd-ltd) | maker | 100 | 41 | 0 | 0 | Jan:28, Feb:23, Mar:12, Apr:28, May:24, Jun:30, Jul:21, Aug:21, Sep:23, Oct:26, Nov:22, Dec:8 |
+| 25 | [LIANYUNGANG GAOHUA ARTS CRAFTS CO](https://importkey.com/i/lianyungang-gaohua-arts-crafts-co) | maker | 21 | 8 | 0 | 0 | Jan:3, Feb:2, Mar:9, Apr:2, May:4, Jun:7, Jul:5, Aug:7, Sep:6, Oct:3, Nov:4, Dec:1 |
+| 25 | [PT AURORA WORLD CIANJUR](https://importkey.com/i/pt-aurora-world-cianjur) | maker | 181 | 76 | 0 | 0 | Jan:57, Feb:65, Mar:43, Apr:44, May:37, Jun:55, Jul:37, Aug:36, Sep:63, Oct:35, Nov:45, Dec:2 |
+| 25 | [PT HOYA TOY ABADI](https://importkey.com/i/pt-hoya-toy-abadi) | maker | 62 | 21 | 0 | 0 | Jan:16, Feb:21, Mar:20, Apr:15, May:16, Jun:12, Jul:14, Aug:15, Sep:16, Oct:10, Nov:21 |
+| 25 | [LINYI BAIHE TOY CO LTD](https://importkey.com/i/linyi-baihe-toy-co-ltd) | maker | 107 | 30 | 0 | 0 | Jan:18, Feb:13, Mar:11, Apr:8, May:36, Jun:21, Jul:19, Aug:27, Sep:15, Oct:32, Nov:33 |
+| 25 | [EVERLAST WORLDWIDE INC](https://importkey.com/i/everlast-worldwide-inc) | us_importer | 8 | 5 | 0 | 0 | Jan:2, Feb:3, Mar:1, May:1, Jun:2, Jul:2, Aug:2, Oct:4, Nov:2 |
+| 24 | [SEVEN SEAS FREIGHT SDN BHD](https://importkey.com/i/seven-seas-freight-sdn-bhd) | forwarder | 161 | 103 | 0 | 28 | Jan:69, Feb:42, Mar:48, Apr:71, May:43, Jun:34, Jul:24, Aug:26, Sep:47, Oct:59, Nov:26, Dec:3 |
+| 24 | [EUROMAR S R L](https://importkey.com/i/euromar-s-r-l) | forwarder | 88 | 23 | 0 | 28 | Jan:7, Feb:2, Mar:7, Apr:3, May:8, Jun:11, Jul:10, Aug:18, Sep:18, Oct:19, Nov:29, Dec:4 |
 | 23 | [NINGBO KEYUN LOGISTICS CO LTD](https://importkey.com/i/ningbo-keyun-logistics-co-ltd) | forwarder | 82 | 48 | 0 | 27 | Jan:12, Feb:5, Mar:8, Apr:3, May:7, Jun:14, Jul:2, Aug:19, Sep:14, Oct:18, Nov:17, Dec:14 |
+| 23 | [G LINK EXPRESS LOGISTICS CAMBODIA](https://importkey.com/i/g-link-express-logistics-cambodia) | forwarder | 318 | 158 | 0 | 27 | Jan:94, Feb:53, Mar:118, Apr:79, May:82, Jun:55, Jul:86, Aug:62, Sep:91, Oct:84, Nov:64, Dec:17 |
+| 21 | [SEAMASTER GLOBAL FORWARDING HK LI](https://importkey.com/i/seamaster-global-forwarding-hk-li) | forwarder | 4831 | 1223 | 4 | 22 | Jan:757, Feb:795, Mar:710, Apr:814, May:1114, Jun:1006, Jul:1409, Aug:1197, Sep:1229, Oct:1147, Nov:1169, Dec:89 |
 | 10 | [GOPHER SPORT](https://importkey.com/i/gopher-sport) | us_importer | 294 | 221 | 0 | 0 | Jan:81, Feb:121, Mar:60, Apr:79, May:98, Jun:36, Jul:15, Aug:96, Sep:176, Oct:22 |
 | 10 | [BADEN SPORTS INC](https://importkey.com/i/baden-sports-inc) | us_importer | 52 | 20 | 0 | 0 | Jan:11, Feb:16, Mar:23, Apr:13, May:16, Jun:24, Jul:12, Aug:11, Sep:14, Oct:12, Nov:15 |
 | 10 | [ASF GLOBAL LLC](https://importkey.com/i/asf-global-llc) | forwarder | 4303 | 2652 | 0 | 0 | Jan:1607, Feb:1234, Mar:1387, Apr:975, May:1097, Jun:1061, Jul:944, Aug:1213, Sep:890, Oct:1052, Nov:925, Dec:223 |
@@ -231,6 +344,107 @@ Companies in the list: 368. Companies with a public import-record page: 344.
 | 10 | [SEMO VINA CO LTD](https://importkey.com/i/semo-vina-co-ltd) | maker | 4 | 5 | 0 | 0 | Jan:3, Mar:1, Jul:2, Aug:1, Oct:2, Nov:1 |
 | 10 | [DINH PHAT INDUSTRIAL PLASTIC CO LTD](https://importkey.com/i/dinh-phat-industrial-plastic-co-ltd) | maker | 2 | 2 | 0 | 0 | May:1, Jul:3, Aug:1, Oct:1 |
 | 10 | [MONILEX SPORTS LIMITED](https://importkey.com/i/monilex-sports-limited) | maker | 1 | 2 | 0 | 0 | Mar:2, May:1, Jul:1, Aug:1 |
+| 10 | [SOCCER INTERNATIONAL PVT LTD](https://importkey.com/i/soccer-international-pvt-ltd) | maker | 9 | 20 | 0 | 0 | Jan:5, Feb:2, Mar:4, Apr:4, May:3, Jun:2, Jul:4, Aug:3, Sep:4, Oct:2 |
+| 10 | [KRISHNA SPORTS INDUSTRIES](https://importkey.com/i/krishna-sports-industries) | maker | 2 | 1 | 0 | 0 | Jan:1, Oct:1, Nov:1 |
+| 10 | [BELCO SPORTS](https://importkey.com/i/belco-sports) | maker | 2 | 5 | 0 | 0 | Jan:3, Jun:1, Jul:2, Aug:1, Oct:1 |
+| 10 | [AGFO SPORTS](https://importkey.com/i/agfo-sports) | maker | 2 | 6 | 0 | 0 | Jan:2, Feb:2, Mar:1, Apr:2, May:1, Jun:2, Aug:1, Sep:1 |
+| 10 | [SPORTICA GROUP](https://importkey.com/i/sportica-group) | maker | 1 | 1 | 0 | 0 | Nov:1 |
+| 10 | [MADRIGAL SPORTS PVT LTD](https://importkey.com/i/madrigal-sports-pvt-ltd) | maker | 3 | 3 | 0 | 0 | Jan:1, Mar:1, Apr:2, Jun:1, Jul:1, Aug:1, Sep:1, Nov:1 |
+| 10 | [AWAN SPORTS INDUSTRIES PVT LTD](https://importkey.com/i/awan-sports-industries-pvt-ltd) | maker | 46 | 81 | 0 | 0 | Jan:67, Feb:62, Mar:75, Apr:45, May:77, Jun:127, Jul:45, Aug:9, Sep:18, Oct:12, Nov:6, Dec:1 |
+| 10 | [CAPITAL SPORTS CORPORATION PVT LTD](https://importkey.com/i/capital-sports-corporation-pvt-ltd) | maker | 11 | 9 | 0 | 0 | Jan:4, Feb:2, Mar:3, Apr:3, May:2, Jun:5, Jul:2, Aug:4, Sep:2, Oct:4, Nov:1 |
+| 10 | [KICKER SPORTS](https://importkey.com/i/kicker-sports) | maker | 3 | 4 | 0 | 0 | Jan:3, Feb:2, Mar:2, Apr:3, May:4, Jun:2, Jul:1, Aug:1, Nov:2 |
+| 10 | [PAK GILANI INDUSTRIES](https://importkey.com/i/pak-gilani-industries) | maker | 2 | 1 | 0 | 0 | Mar:1, Jun:1, Aug:1, Nov:1 |
+| 10 | [ANWAR KHAWAJA COMPOSITES](https://importkey.com/i/anwar-khawaja-composites) | maker | 1 | 1 | 0 | 0 | Feb:2, Apr:1, May:2, Sep:1 |
+| 10 | [ALBERTA SPORTS PVT LTD](https://importkey.com/i/alberta-sports-pvt-ltd) | maker | 1 | 1 | 0 | 0 | Feb:1, May:1, Aug:1 |
+| 10 | [COMET SPORTS PVT LTD](https://importkey.com/i/comet-sports-pvt-ltd) | maker | 1 | 4 | 0 | 0 | Jan:2, Mar:2, Apr:2, Jul:1, Sep:1 |
+| 10 | [NEW IN INTERNATIONAL](https://importkey.com/i/new-in-international) | maker | 1 | 1 | 0 | 0 | Apr:2, May:1, Jun:1, Sep:1 |
+| 10 | [SANALI SPORTS](https://importkey.com/i/sanali-sports) | maker | 2 | 1 | 0 | 0 | Aug:2 |
+| 10 | [PT GLOBAL WAY INDONESIA](https://importkey.com/i/pt-global-way-indonesia) | maker | 18 | 48 | 0 | 0 | Jan:20, Feb:31, Mar:47, Apr:30, May:47, Jun:21, Jul:15, Aug:2, Sep:3, Oct:8, Nov:5 |
+| 10 | [NINGBO VICTEAM SPORTING GOODS CO LTD](https://importkey.com/i/ningbo-victeam-sporting-goods-co-l) | maker | 2 | 57 | 0 | 0 | Feb:1, May:4, Jun:5, Aug:2 |
+| 10 | [DONGGUAN WINGPET MANUFACTORY CO LTD](https://importkey.com/i/dongguan-wingpet-manufactory-co-ltd) | maker | 14 | 18 | 0 | 0 | Feb:18, Mar:10, Apr:13, May:15, Jun:6, Jul:9, Aug:9, Sep:5 |
+| 10 | [TONGFU MANUFACTURING CO LTD](https://importkey.com/i/tongfu-manufacturing-co-ltd) | trading_company | 44 | 38 | 0 | 0 | Jan:31, Feb:19, Mar:14, Apr:10, May:9, Jun:6, Jul:18, Aug:10, Sep:9, Oct:14, Nov:9, Dec:2 |
+| 10 | [ZHEJIANG LONGYOU WANGFA FOREIGN TRA](https://importkey.com/i/zhejiang-longyou-wangfa-foreign-tra) | trading_company | 6 | 4 | 0 | 0 | Jan:3, Feb:3, Mar:1, Apr:1, May:1, Jun:3, Jul:5, Aug:2, Sep:1, Nov:3 |
+| 10 | [ZHONGSHAN KIDSMATE TOYS CO LTD](https://importkey.com/i/zhongshan-kidsmate-toys-co-ltd) | maker | 243 | 189 | 0 | 0 | Jan:105, Feb:45, Mar:37, Apr:58, May:58, Jun:44, Jul:58, Aug:55, Sep:25, Oct:93, Nov:70 |
+| 10 | [DONGGUAN STAR ACE TOYS CO LTD](https://importkey.com/i/dongguan-star-ace-toys-co-ltd) | maker | 16 | 11 | 0 | 0 | Jan:5, Feb:2, Apr:1, May:6, Jun:10, Jul:19, Aug:7, Sep:4, Oct:3, Nov:2 |
+| 10 | [YIWU FLYBEAR TOY CO LTD](https://importkey.com/i/yiwu-flybear-toy-co-ltd) | maker | 3 | 14 | 0 | 0 | Jan:5, Feb:8, Mar:2, Apr:1, Nov:3 |
+| 10 | [YANGZHOU BETTER TOYS CO LTD](https://importkey.com/i/yangzhou-better-toys-co-ltd) | maker | 2 | 2 | 0 | 0 | Feb:1, Apr:1, May:1, Jun:1, Jul:1, Sep:1, Oct:1 |
+| 10 | [YANGZHOU YT TOYS CO LTD](https://importkey.com/i/yangzhou-yt-toys-co-ltd) | maker | 2 | 3 | 0 | 0 | Jan:2, Sep:1, Oct:1 |
+| 10 | [GUANGZHOU ASIA INFLATABLES CO LTD](https://importkey.com/i/guangzhou-asia-inflatables-co-ltd) | maker | 6 | 8 | 0 | 0 | Jan:3, Feb:8, Mar:10, Apr:8, May:11, Jun:4, Jul:5, Aug:1, Sep:2, Oct:2, Nov:1 |
+| 10 | [NANTONG TUOLE SPORTS GOODS CO](https://importkey.com/i/nantong-tuole-sports-goods-co) | maker | 2 | 2 | 0 | 0 | Jan:1, Feb:1, Mar:1, May:1, Jul:1, Oct:2 |
+| 10 | [CHUZHOU HENG JIA SPORTS PRODUCTS LI](https://importkey.com/i/chuzhou-heng-jia-sports-products-li) | maker | 2 | 3 | 0 | 0 | Jan:1, Mar:1, Jun:1, Aug:2 |
+| 10 | [HAIKOU YITONG TOYS CO](https://importkey.com/i/haikou-yitong-toys-co) | trading_company | 6 | 12 | 0 | 0 | Jan:6, Feb:2, Apr:3, May:2, Jun:1, Jul:1, Aug:1, Sep:2, Oct:2, Nov:1 |
+| 10 | [NINGBO TOYKING CO LTD](https://importkey.com/i/ningbo-toyking-co-ltd) | trading_company | 2 | 5 | 0 | 0 | Jan:2, Mar:1, May:3, Jul:2, Aug:2 |
+| 10 | [DONGGUAN CITY BESTWAY SPORTS GOODS](https://importkey.com/i/dongguan-city-bestway-sports-goods) | maker | 4 | 5 | 0 | 0 | Jan:3, Feb:1, Mar:2, May:1, Jul:4, Sep:3, Nov:1 |
+| 10 | [YANGZHOU FORTUNE IMPEX LTD](https://importkey.com/i/yangzhou-fortune-impex-ltd) | maker | 2 | 1 | 0 | 0 | Mar:1, May:2, Jul:1, Oct:1, Nov:1 |
+| 10 | [AZUNI INTERNATIONAL CO LTD](https://importkey.com/i/azuni-international-co-ltd) | maker | 6 | 4 | 0 | 0 | Jan:2, Feb:2, Mar:1, May:1, Jun:2, Jul:4, Aug:1, Sep:1, Oct:3, Nov:1 |
+| 10 | [KAO CHEN ENTERPRISE CO LTD](https://importkey.com/i/kao-chen-enterprise-co-ltd) | maker | 3 | 2 | 0 | 0 | Feb:4, Mar:2, Apr:3, May:3, Jun:1, Aug:1, Sep:2 |
+| 10 | [HIGH CEDAR ENTERPRISE CO LTD](https://importkey.com/i/high-cedar-enterprise-co-ltd) | maker | 4 | 5 | 0 | 0 | Jan:4, Feb:1, May:1, Jun:2, Aug:2, Oct:1, Nov:1 |
+| 10 | [WINBOSS INDUSTRIAL CO LTD](https://importkey.com/i/winboss-industrial-co-ltd) | maker | 20 | 30 | 0 | 0 | Jan:16, Feb:18, Mar:39, Apr:12, May:9, Jun:30, Jul:18, Aug:9, Sep:5, Oct:2, Nov:4 |
+| 10 | [TINYANN INTERNATIONAL CO LTD](https://importkey.com/i/tinyann-international-co-ltd) | maker | 1 | 2 | 0 | 0 | Jan:1, Mar:1, May:1, Oct:1 |
+| 10 | [ING DAH ENTERPRISE CO LTD](https://importkey.com/i/ing-dah-enterprise-co-ltd) | maker | 1 | 2 | 0 | 0 | Jan:1, May:1, Oct:1 |
+| 10 | [YU FEN SHENG RUBBER CO LTD](https://importkey.com/i/yu-fen-sheng-rubber-co-ltd) | maker | 1 | 1 | 0 | 0 | Jan:1, Jul:1, Oct:1 |
+| 10 | [GREAT FEAT CO LTD](https://importkey.com/i/great-feat-co-ltd) | maker | 1 | 2 | 0 | 0 | Aug:1 |
+| 10 | [LEADING INTERESTS INTERNATIONAL CORP](https://importkey.com/i/leading-interests-international-cor) | maker | 2 | 1 | 0 | 0 | Jan:1, Feb:1, Mar:1, Jun:1, Jul:1, Oct:2 |
+| 10 | [OWL ENTERPRISE CO LTD](https://importkey.com/i/owl-enterprise-co-ltd) | trading_company | 2 | 2 | 0 | 0 | Feb:1, Mar:2, Apr:1, Jul:4, Oct:2 |
+| 10 | [CHI MENG INDUSTRY CO LTD](https://importkey.com/i/chi-meng-industry-co-ltd) | maker | 5 | 11 | 0 | 0 | Jan:4, Feb:2, Mar:4, Apr:5, May:3, Jun:4, Jul:3, Aug:2, Sep:2, Oct:1 |
+| 10 | [NAM LIONG GLOBAL CORPORATION](https://importkey.com/i/nam-liong-global-corporation) | maker | 1 | 3 | 0 | 0 | Jan:1, Apr:1, Jun:1, Jul:1, Sep:1 |
+| 10 | [ASIA LINE PREMIUM CORP](https://importkey.com/i/asia-line-premium-corp) | trading_company | 1 | 7 | 0 | 0 | Jan:6, Feb:5, May:1, Jun:1, Sep:1 |
+| 10 | [FERRO-CARBON ENTERPRISE CO LTD](https://importkey.com/i/ferro-carbon-enterprise-co-ltd) | maker | 1 | 2 | 0 | 0 | Jan:1, Jul:1, Oct:1 |
+| 10 | [HSING KWO RUBBER MFG CO LTD](https://importkey.com/i/hsing-kwo-rubber-mfg-co-ltd) | maker | 3 | 4 | 0 | 0 | Jan:1, Mar:2, Apr:1, May:1, Jun:2, Jul:2, Aug:1, Oct:2 |
+| 10 | [SEVENSEAS GLOBAL EXPRESS LOGISTICS](https://importkey.com/i/sevenseas-global-express-logistics) | forwarder | 104 | 61 | 0 | 0 | Jan:37, Feb:24, Mar:38, Apr:23, May:47, Jun:25, Jul:25, Aug:18, Sep:18, Oct:22, Nov:35, Dec:11 |
+| 10 | [SOLITAIRE LOGISTIC PVT LIMITED](https://importkey.com/i/solitaire-logistic-pvt-limited) | forwarder | 96 | 15 | 0 | 0 | Jan:7, Feb:10, Mar:14, Apr:10, May:15, Jun:13, Jul:25, Aug:17, Sep:24, Oct:23, Nov:32 |
+| 10 | [G LINK LOGISTICS CO LTD](https://importkey.com/i/g-link-logistics-co-ltd) | forwarder | 436 | 238 | 0 | 0 | Jan:166, Feb:224, Mar:202, Apr:148, May:138, Jun:123, Jul:124, Aug:146, Sep:76, Oct:131, Nov:75, Dec:8 |
+| 10 | [PT ATLANTIC CONTAINER LINI](https://importkey.com/i/pt-atlantic-container-lini) | forwarder | 415 | 280 | 0 | 0 | Jan:156, Feb:81, Mar:109, Apr:99, May:82, Jun:85, Jul:90, Aug:89, Sep:100, Oct:69, Nov:148, Dec:9 |
+| 10 | [CEVA TEDARIK ZINCIRI COZUMLERI](https://importkey.com/i/ceva-tedarik-zinciri-cozumleri) | forwarder | 1 | 4 | 0 | 0 | Jan:3, Feb:2, May:1, Sep:1 |
+| 10 | [CEVA TEDARIK ZINCIRI COZUMLERI VE T](https://importkey.com/i/ceva-tedarik-zinciri-cozumleri-ve-t) | forwarder | 17 | 12 | 0 | 0 | Jan:8, Mar:5, Apr:1, May:1, Jun:7, Jul:6, Aug:7, Sep:7, Oct:3 |
+| 10 | [SEAMASTER GLOBAL FORWARDING LIMITED](https://importkey.com/i/seamaster-global-forwarding-limited) | forwarder | 96 | 53 | 0 | 0 | Jan:27, Feb:21, Mar:5, Apr:17, May:31, Jun:36, Jul:25, Aug:24, Sep:19, Oct:22, Nov:31 |
+| 10 | [HONOUR LANE SHIPPING LTD](https://importkey.com/i/honour-lane-shipping-ltd) | forwarder | 9973 | 4243 | 0 | 0 | Jan:2261, Feb:2404, Mar:2672, Apr:1867, May:2534, Jun:2574, Jul:2419, Aug:2677, Sep:2022, Oct:2724, Nov:2345, Dec:205 |
+| 10 | [HONOUR LANE SHIPPING LIMITED](https://importkey.com/i/honour-lane-shipping-limited) | forwarder | 28023 | 11734 | 0 | 0 | Jan:6685, Feb:6064, Mar:5982, Apr:5222, May:7344, Jun:7746, Jul:8394, Aug:7012, Sep:7142, Oct:6864, Nov:6230, Dec:775 |
+| 10 | [HONOUR LANE SHIPPING LTD WUHAN BRAN](https://importkey.com/i/honour-lane-shipping-ltd-wuhan-bran) | forwarder | 228 | 48 | 0 | 0 | Jan:19, Feb:33, Mar:21, Apr:7, May:24, Jun:57, Jul:41, Aug:34, Sep:80, Oct:46, Nov:48, Dec:20 |
+| 10 | [PT HONOUR LANE SHIPPING](https://importkey.com/i/pt-honour-lane-shipping) | forwarder | 920 | 414 | 0 | 0 | Jan:245, Feb:266, Mar:197, Apr:271, May:199, Jun:201, Jul:207, Aug:318, Sep:198, Oct:145, Nov:246, Dec:13 |
+| 10 | [VMLOG LOGISTICA INTERNACIONAL LTDA](https://importkey.com/i/vmlog-logistica-internacional-ltda) | forwarder | 1025 | 143 | 0 | 0 | Jan:80, Feb:81, Mar:96, Apr:196, May:302, Jun:185, Jul:411, Aug:361, Sep:196, Oct:304, Nov:158, Dec:6 |
+| 10 | [TCI CARRIERS BVBA](https://importkey.com/i/tci-carriers-bvba) | forwarder | 14 | 20 | 0 | 0 | Jan:2, Feb:1, Mar:3, Apr:6, May:7, Jun:4, Aug:4, Sep:1, Nov:9 |
+| 10 | [DAHNAY LOGISTICS PVT LTD](https://importkey.com/i/dahnay-logistics-pvt-ltd) | forwarder | 4166 | 1674 | 0 | 0 | Jan:1010, Feb:711, Mar:881, Apr:829, May:1101, Jun:961, Jul:952, Aug:1112, Sep:1172, Oct:819, Nov:889, Dec:174 |
+| 10 | [GRANDLINK LOGISTICS CO LTD](https://importkey.com/i/grandlink-logistics-co-ltd) | forwarder | 517 | 191 | 0 | 0 | Jan:106, Feb:109, Mar:102, Apr:111, May:80, Jun:146, Jul:122, Aug:152, Sep:126, Oct:98, Nov:132, Dec:9 |
+| 10 | [FREIGHT CONNECTION PHILS INC](https://importkey.com/i/freight-connection-phils-inc) | forwarder | 4 | 12 | 0 | 0 | Jan:2, Feb:16, Mar:4, Jun:3, Aug:1, Sep:1, Oct:2 |
+| 10 | [NEW CHAIN LOGISTICS CO LTD](https://importkey.com/i/new-chain-logistics-co-ltd) | forwarder | 5796 | 2427 | 0 | 0 | Jan:1380, Feb:1305, Mar:1377, Apr:1298, May:1495, Jun:1762, Jul:1657, Aug:1517, Sep:1374, Oct:1488, Nov:1199, Dec:218 |
+| 10 | [JOO SUNG SEA AIR CO LTD](https://importkey.com/i/joo-sung-sea-air-co-ltd) | forwarder | 2711 | 947 | 0 | 0 | Jan:525, Feb:355, Mar:413, Apr:586, May:440, Jun:416, Jul:638, Aug:714, Sep:657, Oct:760, Nov:511, Dec:69 |
+| 10 | [BELL LINK INTERNATIONAL INC](https://importkey.com/i/bell-link-international-inc) | forwarder | 233 | 76 | 0 | 0 | Jan:46, Feb:34, Mar:30, Apr:24, May:55, Jun:42, Jul:59, Aug:58, Sep:61, Oct:48, Nov:64, Dec:2 |
+| 10 | [WILSON SPORTING GOODS CO](https://importkey.com/i/wilson-sporting-goods-co) | us_importer | 372 | 0 | 0 | 0 | Sep:27, Oct:142, Nov:180, Dec:23 |
+| 10 | [STX LLC](https://importkey.com/i/stx-llc) | us_importer | 70 | 44 | 0 | 0 | Jan:21, Feb:14, Mar:16, Apr:11, May:8, Jun:10, Jul:7, Aug:12, Sep:19, Oct:18, Nov:17, Dec:4 |
+| 10 | [KWIK GOAL LTD](https://importkey.com/i/kwik-goal-ltd) | us_importer | 27 | 20 | 0 | 0 | Jan:9, Feb:7, Mar:5, Apr:3, May:4, Jun:10, Jul:13, Aug:9, Sep:9, Oct:5, Nov:4 |
+| 10 | [MARKWORT SPORTING GOODS CO](https://importkey.com/i/markwort-sporting-goods-co) | us_importer | 1 | 2 | 0 | 0 | Jun:1, Sep:1 |
+| 10 | [SCHEELS ALL SPORTS INC](https://importkey.com/i/scheels-all-sports-inc) | us_importer | 19 | 28 | 0 | 0 | Jan:20, Feb:11, Mar:7, Apr:10, May:8, Jun:9, Jul:17, Aug:1, Sep:6, Oct:5, Nov:7 |
+| 10 | [ADIDAS AMERICA INC](https://importkey.com/i/adidas-america-inc) | us_importer | 452 | 136 | 0 | 0 | Jan:83, Feb:32, Mar:53, Apr:62, May:75, Jun:68, Jul:76, Aug:73, Sep:105, Oct:92, Nov:178, Dec:4 |
+| 10 | [WORLD RUGBY SHOP](https://importkey.com/i/world-rugby-shop) | us_importer | 10 | 9 | 0 | 0 | Jan:5, Feb:1, Mar:1, Apr:4, May:3, Jun:3, Jul:3, Aug:1, Sep:3, Oct:4, Nov:2 |
+| 10 | [HALO BRANDED SOLUTIONS INC](https://importkey.com/i/halo-branded-solutions-inc) | us_importer | 17 | 15 | 0 | 0 | Jan:11, Feb:14, Mar:1, Apr:5, May:4, Jun:4, Jul:2, Aug:6, Sep:5, Oct:4, Nov:2 |
+| 10 | [GEIGER BROS](https://importkey.com/i/geiger-bros) | us_importer | 2 | 4 | 0 | 0 | Jan:3, Feb:1, Mar:4, Apr:1, Jun:1, Aug:1, Sep:1 |
+| 10 | [AAKRON RULE CORP](https://importkey.com/i/aakron-rule-corp) | us_importer | 3 | 18 | 0 | 0 | Jan:3, Feb:10, Mar:9, Apr:1, May:7, Jul:1, Aug:1, Sep:1, Nov:1 |
+| 10 | [LOGOMARK INC](https://importkey.com/i/logomark-inc) | us_importer | 4 | 31 | 0 | 0 | Jan:18, Feb:25, Mar:22, Apr:16, May:5, Aug:2, Sep:1, Oct:1 |
+| 10 | [HASBRO INC](https://importkey.com/i/hasbro-inc) | us_importer | 1234 | 0 | 0 | 0 | May:52, Jun:341, Jul:341, Aug:352, Sep:291, Oct:336, Nov:244, Dec:11 |
+| 10 | [MGA ENTERTAINMENT INC](https://importkey.com/i/mga-entertainment-inc) | us_importer | 968 | 184 | 0 | 0 | Jan:80, Feb:76, Mar:59, Apr:50, May:74, Jun:207, Jul:239, Aug:211, Sep:278, Oct:262, Nov:181, Dec:36 |
+| 10 | [JAKKS PACIFIC INC](https://importkey.com/i/jakks-pacific-inc) | us_importer | 531 | 123 | 0 | 0 | Jan:85, Feb:135, Mar:41, Apr:71, May:147, Jun:183, Jul:204, Aug:163, Sep:150, Oct:87, Nov:126, Dec:5 |
+| 10 | [U S TOY CO INC](https://importkey.com/i/u-s-toy-co-inc) | us_importer | 5 | 11 | 0 | 0 | Jan:7, Feb:3, Mar:2, Apr:1, May:2, Jun:3, Jul:7, Aug:1, Sep:2, Oct:1, Nov:1 |
+| 10 | [NOVELTY INC](https://importkey.com/i/novelty-inc) | us_importer | 173 | 58 | 0 | 0 | Jan:34, Feb:27, Mar:7, Apr:9, May:16, Jun:14, Jul:18, Aug:50, Sep:20, Oct:55, Nov:40, Dec:8 |
+| 10 | [ADIDAS INTERNATIONAL TRADING AG](https://importkey.com/i/adidas-international-trading-ag) | us_importer | 21359 | 10724 | 0 | 0 | Jan:6116, Feb:5575, Mar:6055, Apr:6550, May:7732, Jun:7844, Jul:5711, Aug:5018, Sep:4511, Oct:4684, Nov:6050, Dec:1096 |
+| 10 | [SPORTS LICENSING SOLUTIONS](https://importkey.com/i/sports-licensing-solutions) | us_importer | 6 | 8 | 0 | 0 | Jan:5, Feb:2, Mar:2, Apr:1, Aug:1, Nov:5 |
+| 10 | [GRAIN MARKET LLC](https://importkey.com/i/grain-market-llc) | us_importer | 62 | 22 | 0 | 0 | Jan:8, Feb:12, Mar:10, Apr:10, May:19, Jun:16, Jul:12, Aug:8, Sep:16, Oct:21, Nov:17 |
+| 10 | [SAVI INTERNATIONAL](https://importkey.com/i/savi-international) | maker | 5 | 4 | 0 | 0 | Jan:2, Mar:2, Apr:2, May:3, Jul:2, Aug:2, Oct:1, Nov:2 |
+| 10 | [WORLDWIDE CRICKET COMPANY PRIVATE LIMITED](https://importkey.com/i/worldwide-cricket-company-private) | maker | 1 | 1 | 0 | 0 | Aug:1 |
+| 10 | [SHEIKHAN SPORTS](https://importkey.com/i/sheikhan-sports) | maker | 2 | 1 | 0 | 0 | Sep:1, Oct:1 |
+| 10 | [SHANGHAI MERIT IMP EXPCOLTD](https://importkey.com/i/shanghai-merit-imp-expcoltd) | trader | 2 | 2 | 0 | 0 | Feb:2, Mar:1, Apr:1, Jun:2, Jul:3, Sep:1, Oct:1 |
+| 10 | [WUXI BUYER INTERNATIONAL TRADE CO](https://importkey.com/i/wuxi-buyer-international-trade-co) | trader | 3 | 3 | 0 | 0 | Jan:2, Feb:1, Mar:3, Apr:2, May:1, Jun:3, Jul:2, Aug:1, Oct:1, Nov:1 |
+| 10 | [VKING VIET NAM RUBBER PLASTIC](https://importkey.com/i/vking-viet-nam-rubber-plastic) | maker | 30 | 42 | 0 | 0 | Jan:23, Feb:31, Mar:23, Apr:30, May:31, Jun:12, Jul:7, Aug:5, Sep:13, Oct:2, Nov:10 |
+| 10 | [VKING RUBBER PLASTIC TECHNOLOGY CO](https://importkey.com/i/vking-rubber-plastic-technology-co) | maker | 1 | 8 | 0 | 0 | Mar:1, Apr:5, May:2, Jul:2, Aug:1 |
+| 10 | [NINGBO PERACLE PET TOYS CO LTD](https://importkey.com/i/ningbo-peracle-pet-toys-co-ltd) | maker | 13 | 9 | 0 | 0 | Jan:5, Feb:5, Apr:3, May:9, Jun:2, Jul:8, Aug:3, Sep:5, Oct:3, Nov:2 |
+| 10 | [PETFECTION PET SUPPLIES CAMBODIA](https://importkey.com/i/petfection-pet-supplies-cambodia) | maker | 1 | 3 | 0 | 0 | Jan:1, Apr:1, Oct:1 |
+| 10 | [SHANGHAI KEDI TOYS CO LTD](https://importkey.com/i/shanghai-kedi-toys-co-ltd) | maker | 5 | 6 | 0 | 0 | Jan:3, Feb:1, Mar:6, May:7, Jun:1, Jul:2, Aug:1, Oct:2, Nov:2 |
+| 10 | [MAOYUAN HONG KONG CO LIMITED](https://importkey.com/i/maoyuan-hong-kong-co-limited) | trader | 18 | 27 | 0 | 0 | Jan:9, Feb:8, Mar:2, Apr:5, May:10, Jun:10, Jul:4, Aug:4, Sep:6, Oct:3, Nov:4, Dec:1 |
+| 10 | [MISAIL INTERNATIONAL TRADING CO L](https://importkey.com/i/misail-international-trading-co-l) | trader | 18 | 12 | 0 | 0 | Jan:6, Feb:1, Mar:2, Apr:3, May:2, Jun:4, Jul:5, Aug:3, Sep:7, Oct:3, Nov:5 |
+| 10 | [KIDS II FAR EAST LTD](https://importkey.com/i/kids-ii-far-east-ltd) | trading_company | 37 | 1899 | 0 | 0 | Jan:316, Feb:23, Mar:3, Apr:7, Jun:1, Aug:2, Sep:19, Oct:16 |
+| 10 | [LOGICAL BRANDS INC](https://importkey.com/i/logical-brands-inc) | us_importer | 25 | 22 | 0 | 0 | Jan:9, Feb:8, Mar:3, Apr:10, May:15, Jun:5, Jul:9, Aug:3, Sep:4, Oct:9, Nov:9 |
+| 10 | [GOFFA INTERNATIONAL CORP](https://importkey.com/i/goffa-international-corp) | us_importer | 51 | 8 | 0 | 0 | Jan:4, Feb:1, Mar:5, Apr:2, Jul:5, Aug:5, Sep:14, Oct:19, Nov:13 |
+| 10 | [AURORA WORLD INC](https://importkey.com/i/aurora-world-inc) | us_importer | 435 | 155 | 0 | 0 | Jan:108, Feb:113, Mar:77, Apr:76, May:105, Jun:105, Jul:91, Aug:96, Sep:113, Oct:99, Nov:122, Dec:5 |
 | 9 | [REMO SPORTS](https://importkey.com/i/remo-sports) | maker | 0 | 0 | 0 | 19 | Jun:1 |
 | 0 | [MACRO GIANT ENTERPRISES CO LTD](https://importkey.com/i/macro-giant-enterprises-co-ltd) | maker | 0 | 11 | 0 | 0 | Jan:4, Feb:2 |
 | 0 | [FLAGHOUSE INC](https://importkey.com/i/flaghouse-inc) | us_importer | 0 | 0 | 0 | 0 |  |
@@ -352,6 +566,241 @@ Companies in the list: 368. Companies with a public import-record page: 344.
 | 0 | [ALAVI SPORTS](https://importkey.com/i/alavi-sports) | maker | 0 | 0 | 0 | 0 |  |
 | 0 | [KOSSAN RUBBER INDUSTRIES BHD](https://importkey.com/i/kossan-rubber-industries-bhd) | maker | 0 | 0 | 0 | 0 |  |
 | 0 | [SPORTING SYNDICATE INTERNATIONAL PRIVATE LIM](https://importkey.com/i/sporting-syndicate-international) | maker (lead) | 0 | 2 | 0 | 0 | Mar:1 |
+| 0 | [SPORTING SYNDICATE PRIVATE LIMITED](https://importkey.com/i/sporting-syndicate-private-limited) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SPORTING SYNDICATE](https://importkey.com/i/sporting-syndicate) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [RUGBY EXPORTS INDIA PVT LTD](https://importkey.com/i/rugby-exports-india-pvt-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [DOUBLE LIFE RUBBER INDUSTRIES](https://importkey.com/i/double-life-rubber-industries) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [RATTAN BROTHERS](https://importkey.com/i/rattan-brothers) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [HANS RAJ MAHAJAN SONS](https://importkey.com/i/hans-raj-mahajan-sons) | maker | 0 | 0 | 0 | 0 | May:1 |
+| 0 | [HANS RAJ MAHAJAN AND SONS](https://importkey.com/i/hans-raj-mahajan-and-sons) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [HANS RAJ MAHAJAN WORLDWIDE](https://importkey.com/i/hans-raj-mahajan-worldwide) | maker | 0 | 0 | 0 | 0 | Apr:1, May:1 |
+| 0 | [MAXWELL EXPORTERS](https://importkey.com/i/maxwell-exporters) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [UNION SPORTS INTL](https://importkey.com/i/union-sports-intl) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SOCCER INTERNATIONAL PRIVATE LIMITED](https://importkey.com/i/soccer-international-private-limite) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [FREEWILL SPORTS PRIVATE LIMITED](https://importkey.com/i/freewill-sports-private-limited) | maker | 0 | 0 | 0 | 0 | Feb:4, Mar:5, Apr:2 |
+| 0 | [FREEWILL SPORTS PVT LTD](https://importkey.com/i/freewill-sports-pvt-ltd) | maker | 0 | 1 | 0 | 0 | Jan:1, Mar:1, Jun:1 |
+| 0 | [WASAN EXPORTS](https://importkey.com/i/wasan-exports) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [KONIKA EXPORTS](https://importkey.com/i/konika-exports) | maker | 0 | 0 | 0 | 0 | May:1, Jun:1 |
+| 0 | [CAMEO SPORTS AGENCIES PVT LTD](https://importkey.com/i/cameo-sports-agencies-pvt-ltd) | maker | 0 | 0 | 0 | 0 | Mar:4, Apr:1, May:1 |
+| 0 | [ONKAR EXPORTS](https://importkey.com/i/onkar-exports) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [ANANDCO SPORTING CORPORATION](https://importkey.com/i/anandco-sporting-corporation) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [ROBINSON SPORTS](https://importkey.com/i/robinson-sports) | maker | 0 | 0 | 0 | 0 | May:1 |
+| 0 | [BEAT ALL SPORTS](https://importkey.com/i/beat-all-sports) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [CEELA INTERNATIONAL](https://importkey.com/i/ceela-international) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [MAURYA EXPORT](https://importkey.com/i/maurya-export) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [POWERHAWKE ENTERPRISES](https://importkey.com/i/powerhawke-enterprises) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [MARSHALL EXPORTS](https://importkey.com/i/marshall-exports) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SAKAY TRADERS](https://importkey.com/i/sakay-traders) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [KARAN INTERNATIONAL](https://importkey.com/i/karan-international) | maker | 0 | 5 | 0 | 0 | Jan:2, Feb:1, Mar:4, Apr:2, May:1, Jul:1 |
+| 0 | [GAG WEARS](https://importkey.com/i/gag-wears) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [BHALLA SPORTS PVT LTD](https://importkey.com/i/bhalla-sports-pvt-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [GARG SPORTS INTERNATIONAL PRIVATE LIMITED](https://importkey.com/i/garg-sports-international-private-l) | maker | 0 | 2 | 0 | 0 |  |
+| 0 | [SAHNI SPORTS PRIVATE LIMITED](https://importkey.com/i/sahni-sports-private-limited) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [SPORTS LAND OVERSEAS PVT LTD](https://importkey.com/i/sports-land-overseas-pvt-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [HIND SPORTS](https://importkey.com/i/hind-sports) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [DEE KAY ENTERPRISES](https://importkey.com/i/dee-kay-enterprises) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [MOHINDRA ENTERPRISES](https://importkey.com/i/mohindra-enterprises) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [RIDDHI-SIDDHI ENTERPRISES](https://importkey.com/i/riddhi-siddhi-enterprises) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [RAJWATI ENTERPRISES](https://importkey.com/i/rajwati-enterprises) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [COSCO (INDIA) LIMITED](https://importkey.com/i/cosco-india-limited) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [LEATHERWARE PVT LTD](https://importkey.com/i/leatherware-pvt-ltd) | maker | 0 | 2 | 0 | 0 | Feb:1, Apr:2, Jun:1 |
+| 0 | [SIALKOT MFG CO](https://importkey.com/i/sialkot-mfg-co) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [DURUS INDUSTRIES PVT LTD](https://importkey.com/i/durus-industries-pvt-ltd) | maker | 0 | 2 | 0 | 0 |  |
+| 0 | [MOLTEX SPORTING GOODS PVT LTD](https://importkey.com/i/moltex-sporting-goods-pvt-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [RELIABLE SPORTS](https://importkey.com/i/reliable-sports) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [ALAAY INDUSTRIES](https://importkey.com/i/alaay-industries) | maker | 0 | 1 | 0 | 0 | Feb:1 |
+| 0 | [CRAFTSMAN PVT LTD](https://importkey.com/i/craftsman-pvt-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [VISION TECHNOLOGIES CORP](https://importkey.com/i/vision-technologies-corp) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [ANWAR KHAWAJA INDUSTRIES PVT LTD](https://importkey.com/i/anwar-khawaja-industries-pvt-ltd) | maker | 0 | 1 | 0 | 0 | Apr:1, May:1, Jun:1 |
+| 0 | [LASER SPORTS PVT LTD](https://importkey.com/i/laser-sports-pvt-ltd) | maker | 0 | 0 | 0 | 0 | Feb:2, May:2, Jun:1 |
+| 0 | [KING RING SPORTS](https://importkey.com/i/king-ring-sports) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [P K SPORTS](https://importkey.com/i/p-k-sports) | maker | 0 | 4 | 0 | 0 | Feb:2, Mar:1 |
+| 0 | [FIVEB SPORTING GOODS MFG CO](https://importkey.com/i/fiveb-sporting-goods-mfg-co) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [ASDI AND ANSI INTERNATIONAL](https://importkey.com/i/asdi-and-ansi-international) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SAFE T SPORTS INTERNATIONAL](https://importkey.com/i/safe-t-sports-international) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [PARWISHA SPORTS](https://importkey.com/i/parwisha-sports) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [MALIK SPORTS](https://importkey.com/i/malik-sports) | maker | 0 | 0 | 0 | 0 | Apr:1 |
+| 0 | [SIMON SPORTS INDUSTRIES](https://importkey.com/i/simon-sports-industries) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [GOAL SPORTS](https://importkey.com/i/goal-sports) | maker | 0 | 2 | 0 | 0 |  |
+| 0 | [SIALKOT DYNAMICS](https://importkey.com/i/sialkot-dynamics) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [LILO SPORTS](https://importkey.com/i/lilo-sports) | maker | 0 | 0 | 0 | 0 | Mar:1 |
+| 0 | [HUGO SPORTS PAK](https://importkey.com/i/hugo-sports-pak) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [BHATTI SPORTS](https://importkey.com/i/bhatti-sports) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [IMANO SPORTS](https://importkey.com/i/imano-sports) | maker | 0 | 0 | 0 | 0 | Mar:1 |
+| 0 | [TATA PAK INDUSTRIES](https://importkey.com/i/tata-pak-industries) | maker | 0 | 3 | 0 | 0 | Feb:1, May:1 |
+| 0 | [MICROTEX CORPORATION](https://importkey.com/i/microtex) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SANYO ENTERPRISES](https://importkey.com/i/sanyo-enterprises) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [ORPHEUS ENTERPRISES PVT LTD](https://importkey.com/i/orpheus-enterprises-pvt-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [FOOTBALL THAI FACTORY CO LTD](https://importkey.com/i/football-thai-factory) | maker | 0 | 0 | 0 | 0 | May:1 |
+| 0 | [MIKASA INDUSTRIES THAILAND CO LTD](https://importkey.com/i/mikasa-industries-thailand-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [HARSON SPORTS CO LTD](https://importkey.com/i/harson-sports-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [VIETNAM WIDE BALL CO LTD](https://importkey.com/i/vietnam-wide-ball-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [DELTA SPORT CORPORATION](https://importkey.com/i/delta-sport) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SUNSEASPORTS VIETNAM COMPANY LIMITED](https://importkey.com/i/sunseasports-vietnam-company-limite) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [TREMON SPORTING GOODS ENTERPRISE](https://importkey.com/i/tremon-sporting-goods-enterprise) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [TAN SINH VIETNAM SPORTS EQUIPMENT](https://importkey.com/i/tan-sinh-vietnam-sports-equipment) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [FAIRDON CAMBODIA LIMITED](https://importkey.com/i/fairdon-cambodia-limited) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SKYLINE BASEBALL PVT LTD](https://importkey.com/i/skyline-baseball-pvt-ltd) | maker | 0 | 0 | 0 | 0 | May:2, Jun:1 |
+| 0 | [JINXIAN ANT SPORTING PRODUCTS CO LTD](https://importkey.com/i/jinxian-ant-sporting-products) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [JIANGYIN MINGDE SPORTS GOODS CO LTD](https://importkey.com/i/jiangyin-mingde-sports-goods-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [YIWU SHUANGSHI SPORTING GOODS CO LTD](https://importkey.com/i/yiwu-shuangshi-sporting-goods-co-l) | maker | 0 | 0 | 0 | 0 | Apr:1 |
+| 0 | [WUXI THREEDING INTERNATIONAL CO LTD](https://importkey.com/i/wuxi-threeding-international) | trading_company | 0 | 0 | 0 | 0 | May:1 |
+| 0 | [SHANGHAI HONGBIN INTERNATIONAL CO LTD](https://importkey.com/i/shanghai-hongbin-international-co-l) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [IPETOY PET PRODUCT MANUFACTURE CO LTD](https://importkey.com/i/ipetoy-pet-product-manufacture) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [QUANZHOU LUCKY STAR LIGHT INDUSTRIAL ARTCRAF](https://importkey.com/i/quanzhou-lucky-star-light-industria) | maker | 0 | 1 | 0 | 0 | Jan:1 |
+| 0 | [DONGGUAN YUANFENG HARDWARE PLASTIC PRODUCTS ](https://importkey.com/i/dongguan-yuanfeng-hardware-plastic) | maker | 0 | 1 | 0 | 0 | Mar:1 |
+| 0 | [DONGGUAN XINJIFU PLASTIC PRODUCTS CO LTD](https://importkey.com/i/dongguan-xinjifu-plastic-products) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [NINGBO HONGMENG INDUSTRY AND TRADE CO LTD](https://importkey.com/i/ningbo-hongmeng-industry-and-trade) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [JINHUA CHUANG XIANG LEI TOYS CO LTD](https://importkey.com/i/jinhua-chuang-xiang-lei-toys-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [HUIZHOU WODONG SPORTING GOODS CO LTD](https://importkey.com/i/huizhou-wodong-sporting-goods-co-lt) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [TAIZHOU DINGXIANG LEISURE PRODUCT CO LTD](https://importkey.com/i/taizhou-dingxiang-leisure-product-c) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [CIXI RUIFENG COMMODITY CO LTD](https://importkey.com/i/cixi-ruifeng-commodity-co-ltd) | maker | 0 | 0 | 0 | 0 | Mar:1, Jul:2 |
+| 0 | [ZHEJIANG ZHIGAO SPORTING GOODS CO LTD](https://importkey.com/i/zhejiang-zhigao-sporting-goods-co) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [JIANGYIN QIANDING IMP AND EXP TRADE CO LTD](https://importkey.com/i/jiangyin-qianding-imp-and-exp-trade) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [FUZHOU MAOZEN IMPORT AND EXPORT CO LTD](https://importkey.com/i/fuzhou-maozen-import-and-export-co) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [SHANGHAI FANTASTIC PRODUCT CO LTD](https://importkey.com/i/shanghai-fantastic-product-co-ltd) | trading_company | 0 | 7 | 0 | 0 | Mar:4, Apr:14 |
+| 0 | [NINGBO MILUCKY CRAFTWORK CO LTD](https://importkey.com/i/ningbo-milucky-craftwork-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [JINHUA MEIYANG CRAFTS CO LTD](https://importkey.com/i/jinhua-meiyang-crafts-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [NINGBO SHINY FLY INDUSTRIAL CO LTD](https://importkey.com/i/ningbo-shiny-fly-industrial-co-ltd) | maker | 0 | 0 | 0 | 0 | Feb:1 |
+| 0 | [YANGZHOU AIXINI INTERNATIONAL TRADE IMPORT A](https://importkey.com/i/yangzhou-aixini-international-trade) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [EVERFIT SPORTING GOODS CO LTD](https://importkey.com/i/everfit-sporting-goods-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [HUGO CREATION INDL LTD](https://importkey.com/i/hugo-creation-indl-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [CHANGXING HUABAO PET TOYS CO LTD](https://importkey.com/i/changxing-huabao-pet-toys-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SUZHOU OFFER GIFTS CO LTD](https://importkey.com/i/suzhou-offer-gifts-co-ltd) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [NANJING WELLSON SPORTING GOODS CO](https://importkey.com/i/nanjing-wellson-sporting-goods-co) | maker | 0 | 1 | 0 | 0 | Jun:2 |
+| 0 | [SHANGHAI AMERICA DIRECT IMPORT](https://importkey.com/i/shanghai-america-direct-import) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [YIWU SANSHENG TOYS CO LTD](https://importkey.com/i/yiwu-sansheng-toys-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [NINGBO SAILING IMPORT EXPORT CO LTD](https://importkey.com/i/ningbo-sailing-import-export-co-ltd) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [MILLION SPORTS SHENZHEN CO LTD](https://importkey.com/i/million-sports-shenzhen-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [ZHAOQING KAWAGOE SPORTS IND CO LTD](https://importkey.com/i/zhaoqing-kawagoe-sports-ind-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [YAYORK PLASTICAL PRODUCTS SHENZHEN](https://importkey.com/i/yayork-plastical-products-shenzhen) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SHENZHEN HUIYIHAO PACKING MATERIAL CO LTD](https://importkey.com/i/shenzhen-huiyihao-packing-material) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [YANGZHOU SUNRISE IMP AND EXP CO LTD](https://importkey.com/i/yangzhou-sunrise-imp-and-exp-co-ltd) | trading_company | 0 | 1 | 0 | 0 |  |
+| 0 | [DONGGUAN I AM FLYING INDUSTRY CO LTD](https://importkey.com/i/dongguan-i-am-flying-industry-co-lt) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [GUANGZHOU PLANET INFLATABLES LTD](https://importkey.com/i/guangzhou-planet-inflatables-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [KUG WAY CO LTD](https://importkey.com/i/kug-way-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [JSS SPORTS CO LTD](https://importkey.com/i/jss-sports-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [DENG SHUENN INDUSTRIAL CO LTD](https://importkey.com/i/deng-shuenn-industrial-co-ltd) | maker | 0 | 0 | 0 | 0 | Apr:1 |
+| 0 | [TOP ASIA SPORTS ENTERPRISE CO LTD](https://importkey.com/i/top-asia-sports-enterprise-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [PONDEROSA INTERNATIONAL CORP](https://importkey.com/i/ponderosa-international-corp) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [PRO SUPEX INDUSTRY CO LTD](https://importkey.com/i/pro-supex-industry-co-ltd) | maker | 0 | 0 | 0 | 0 | May:1 |
+| 0 | [GITEI ENTERPRISE COMPANY](https://importkey.com/i/gitei-enterprise-company) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [Y-T INDUSTRIAL CO LTD](https://importkey.com/i/y-t-industrial-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [KENJITEK CO LTD](https://importkey.com/i/kenjitek-co-ltd) | maker | 0 | 0 | 0 | 0 | Jul:1 |
+| 0 | [SUCCESSFUL MAT CO LTD](https://importkey.com/i/successful-mat-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [HUNTER HAWK INDUSTRIAL CORP](https://importkey.com/i/hunter-hawk-industrial-corp) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [CHIN JOU ENTERPRISE CO LTD](https://importkey.com/i/chin-jou-enterprise-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [GELTEC INDUSTRY LTD](https://importkey.com/i/geltec-industry-ltd) | maker | 0 | 2 | 0 | 0 | Feb:1 |
+| 0 | [E-TAY INDUSTRIAL CO LTD](https://importkey.com/i/e-tay-industrial-co-ltd) | maker | 0 | 7 | 0 | 0 | Jan:2, Mar:2, Jun:1, Jul:2 |
+| 0 | [MANKUNG ENTERPRISE CO LTD](https://importkey.com/i/mankung-enterprise-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [YEH HER YOW PLASTIC CO LTD](https://importkey.com/i/yeh-her-yow-plastic-co-ltd) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [CHANG LI CHILDREN'S CO LTD](https://importkey.com/i/chang-li-children-s-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SZEKAI CO LTD](https://importkey.com/i/szekai-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [DOGGY CHEWS INTERNATIONAL CO LTD](https://importkey.com/i/doggy-chews-international-co-ltd) | maker | 0 | 2 | 0 | 0 |  |
+| 0 | [PRONIX INDUSTRIES INC](https://importkey.com/i/pronix-industries-inc) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [OKAY ENTERPRISE CO LTD](https://importkey.com/i/okay-enterprise-co-ltd) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [VERTEX INTERNATIONAL CO LTD](https://importkey.com/i/vertex-international-co-ltd) | maker | 0 | 2 | 0 | 0 |  |
+| 0 | [YUAN CHI SPORTS ENTERPRISE CO LTD](https://importkey.com/i/yuan-chi-sports-enterprise-co-ltd) | maker | 0 | 11 | 0 | 0 | Feb:1, Mar:14 |
+| 0 | [PRO-SUPRA INTERNATIONAL CORP](https://importkey.com/i/pro-supra-international-corp) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [QING YUE INTERNATIONAL LTD](https://importkey.com/i/qing-yue-international-ltd) | maker | 0 | 1 | 0 | 0 | Jul:1 |
+| 0 | [TONG DA SPORTING GOODS CO LTD](https://importkey.com/i/tong-da-sporting-goods-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [LABOTA CO LTD](https://importkey.com/i/labota-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [PERLA CO LTD](https://importkey.com/i/perla) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [HOTON PET SUPPLIER CO LTD](https://importkey.com/i/hoton-pet-supplier-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [IMC GLOBAL INC](https://importkey.com/i/imc-global-inc) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [TAN PHAT LOGISTICS SERVICES CO LTD](https://importkey.com/i/tan-phat-logistics-services-co-ltd) | forwarder | 0 | 0 | 0 | 0 |  |
+| 0 | [SHANGHAI KEYUN LOGISTICS CO LTD NI](https://importkey.com/i/shanghai-keyun-logistics-co-ltd-ni) | forwarder | 0 | 0 | 0 | 0 |  |
+| 0 | [KEYUN TOTAL LOGISITICS GROUP](https://importkey.com/i/keyun-total-logisitics-group) | forwarder | 0 | 0 | 0 | 0 |  |
+| 0 | [FRANCO VAGO SHIPPING SHANGHAI LTD](https://importkey.com/i/franco-vago-shipping-shanghai-ltd) | forwarder | 0 | 2 | 0 | 0 | Jun:1 |
+| 0 | [TIANJIN GANGHANG SHIPPING AGENCY CO](https://importkey.com/i/tianjin-ganghang-shipping-agency-co) | forwarder | 0 | 4 | 0 | 0 | Jul:1 |
+| 0 | [BANKS LLOYD SHIPPING LTD](https://importkey.com/i/banks-lloyd-shipping-ltd) | forwarder | 0 | 4 | 0 | 0 | Jan:2, Mar:1 |
+| 0 | [BORUSAN LOJISTIK DAGITIM DEPOLAMA T](https://importkey.com/i/borusan-lojistik-dagitim-depolama-t) | forwarder | 0 | 0 | 0 | 0 |  |
+| 0 | [BORUSAN LOJISTIK DAGITIM DEPOLAMA TASIMACILI](https://importkey.com/i/borusan-lojistik-dagitim-depolama-t) | forwarder | 0 | 0 | 0 | 0 |  |
+| 0 | [ROBOTZONE LLC](https://importkey.com/i/robotzone-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [SPARKFUN ELECTRONICS](https://importkey.com/i/sparkfun-electronics) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [ADAFRUIT INDUSTRIES LLC](https://importkey.com/i/adafruit-industries-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [POLOLU CORPORATION](https://importkey.com/i/pololu-corporation) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [BANEBOTS LLC](https://importkey.com/i/banebots-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [IGUS INC](https://importkey.com/i/igus-inc) | us_importer | 0 | 61 | 0 | 0 | Jan:2, Mar:2, Apr:3 |
+| 0 | [MISUMI USA INC](https://importkey.com/i/misumi-usa-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [UBTECH ROBOTICS CORP](https://importkey.com/i/ubtech-robotics-corp) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [DTI SPORTS](https://importkey.com/i/dti-sports) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [SPORTOGO INC](https://importkey.com/i/sportogo-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [PALOS SPORTS INC](https://importkey.com/i/palos-sports-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [SPORTS IMPORTS INC](https://importkey.com/i/sports-imports-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [RAWLINGS SPORTING GOODS COMPANY INC](https://importkey.com/i/rawlings-sporting-goods-company-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [RAWLINGS SPORTING GOODS CO INC](https://importkey.com/i/rawlings-sporting-goods-co-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [RUSSELL BRANDS LLC](https://importkey.com/i/russell-brands-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [VERUS SPORTS INC](https://importkey.com/i/verus-sports-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [AMERICAN EDUCATIONAL PRODUCTS LLC](https://importkey.com/i/american-educational-products-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [KAPLAN EARLY LEARNING COMPANY](https://importkey.com/i/kaplan-early-learning-company) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [HAND2MIND INC](https://importkey.com/i/hand2mind-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [LEARNING RESOURCES INC](https://importkey.com/i/learning-resources-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [US GAMES](https://importkey.com/i/us-games) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [MARTIN SPORTS INC](https://importkey.com/i/martin-sports-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [SPORT DESIGN INC](https://importkey.com/i/sport-design-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [SKLZ](https://importkey.com/i/sklz) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [CHAMPRO SPORTS](https://importkey.com/i/champro-sports) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [SPORTS INVASION](https://importkey.com/i/sports-invasion) | us_importer | 0 | 1 | 0 | 0 |  |
+| 0 | [DIAMOND SPORTS](https://importkey.com/i/diamond-sports) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [PRIDE SPORTS](https://importkey.com/i/pride-sports) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [VIZARI SPORTS](https://importkey.com/i/vizari-sports) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [FGL SPORTS LTD](https://importkey.com/i/fgl-sports-ltd) | us_importer | 0 | 3 | 0 | 0 | Jan:3, Jun:2, Jul:2 |
+| 0 | [CANADIAN TIRE CORPORATION LIMITED](https://importkey.com/i/canadian-tire-corporation-limited) | us_importer | 0 | 3617 | 0 | 0 | Jan:364, Feb:433, Mar:464, Apr:500, May:597, Jun:184 |
+| 0 | [RUGBY IMPORTS LTD](https://importkey.com/i/rugby-imports-ltd) | us_importer | 0 | 1 | 0 | 0 |  |
+| 0 | [RUGBY IMPORTS DIRECT](https://importkey.com/i/rugby-imports-direct) | us_importer | 0 | 2 | 0 | 0 | Jun:1 |
+| 0 | [RUGBY IMPORTS DIRECT A C](https://importkey.com/i/rugby-imports-direct-a-c) | us_importer | 0 | 1 | 0 | 0 | Apr:2 |
+| 0 | [BDA INC](https://importkey.com/i/bda-inc) | us_importer | 0 | 0 | 0 | 0 | Mar:1 |
+| 0 | [PROFORMA](https://importkey.com/i/proforma) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [LEEDS](https://importkey.com/i/leeds) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [NORWOOD PROMOTIONAL PRODUCTS LLC](https://importkey.com/i/norwood-promotional-products-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [BIC GRAPHIC USA](https://importkey.com/i/bic-graphic-usa) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [HIGH CALIBER LINE](https://importkey.com/i/high-caliber-line) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [BULLET LINE LLC](https://importkey.com/i/bullet-line-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [EVANS MANUFACTURING INC](https://importkey.com/i/evans-manufacturing-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [ETS EXPRESS INC](https://importkey.com/i/ets-express-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [GOLD BOND INC](https://importkey.com/i/gold-bond-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [PRIME RESOURCES CORP](https://importkey.com/i/prime-resources-corp) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [AIR AD PROMOTIONS INC](https://importkey.com/i/air-ad-promotions-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [BEST PROMOTION USA](https://importkey.com/i/best-promotion-usa) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [BALLOON INNOVATIONS INC](https://importkey.com/i/balloon-innovations-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [MATTEL INC](https://importkey.com/i/mattel-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [POOF SLINKY LLC](https://importkey.com/i/poof-slinky-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [SWIMWAYS CORP](https://importkey.com/i/swimways-corp) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [AQUA LEISURE INDUSTRIES INC](https://importkey.com/i/aqua-leisure-industries-inc) | us_importer | 0 | 1 | 0 | 0 |  |
+| 0 | [RHODE ISLAND NOVELTY INC](https://importkey.com/i/rhode-island-novelty-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [ORIENTAL TRADING CO INC](https://importkey.com/i/oriental-trading-co-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [PLAYMONSTER LLC](https://importkey.com/i/playmonster-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [TOYSMITH](https://importkey.com/i/toysmith) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [WINDY CITY NOVELTIES INC](https://importkey.com/i/windy-city-novelties-inc) | us_importer | 0 | 2 | 0 | 0 | Apr:4 |
+| 0 | [PLAY VISIONS INC](https://importkey.com/i/play-visions-inc) | us_importer | 0 | 3 | 0 | 0 | Jan:1, Mar:1 |
+| 0 | [LITTLE TIKES COMPANY](https://importkey.com/i/little-tikes-company) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [TEDCO INC](https://importkey.com/i/tedco-inc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [TEDCO TOYS](https://importkey.com/i/tedco-toys) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [INDIAN INDUSTRIES INC DBA](https://importkey.com/i/indian-industries-inc-dba) | us_importer | 0 | 7 | 0 | 0 | Jan:6, Mar:1, Jun:5 |
+| 0 | [RAVE SPORTS](https://importkey.com/i/rave-sports) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [GARED HOLDINGS LLC](https://importkey.com/i/gared-holdings-llc) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [SCHUTT SPORTS](https://importkey.com/i/schutt-sports) | us_importer | 0 | 0 | 0 | 0 |  |
+| 0 | [US RUGBY FOUNDATION](https://importkey.com/i/us-rugby-foundation) | us_importer | 0 | 1 | 0 | 0 |  |
+| 0 | [MOLTEX SOCCER TECHNOLOGY](https://importkey.com/i/moltex-soccer-technology) | maker | 0 | 0 | 0 | 0 | Mar:1, Apr:1, Jul:1 |
+| 0 | [PUTIAN YUTONG TRADING CO LTD](https://importkey.com/i/putian-yutong-trading-co-ltd) | trader | 0 | 4 | 0 | 0 | Jan:3, Jul:1 |
+| 0 | [SUNSEA FUJIANGARMENTS CO LTD](https://importkey.com/i/sunsea-fujiangarments-co-ltd) | maker | 0 | 1 | 0 | 0 | Jan:1 |
+| 0 | [SURGE POWER SPORTING GOODS CO LTD](https://importkey.com/i/surge-power-sporting-goods-co-ltd) | maker | 0 | 0 | 0 | 0 | Jul:1 |
+| 0 | [COMECI ASIA LIMITED](https://importkey.com/i/comeci-asia-limited) | trader | 0 | 0 | 0 | 0 | Jul:1 |
+| 0 | [I TAO PET SUPPLIES CAMBODIA CO LTD](https://importkey.com/i/i-tao-pet-supplies-cambodia-co-ltd) | maker | 0 | 35 | 0 | 0 | Jan:11, Mar:2, Apr:4, Jun:5 |
+| 0 | [MOLTEN CORPORATION](https://importkey.com/i/molten-corporation) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [MIKASA CORPORATION](https://importkey.com/i/mikasa-corporation) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [MOLTEN VIETNAM CO LTD](https://importkey.com/i/molten-vietnam-co-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [MITRE SPORTS INTERNATIONAL LTD](https://importkey.com/i/mitre-sports-international-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [PENTLAND BRANDS LIMITED](https://importkey.com/i/pentland-brands-limited) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [KOOKABURRA SPORT PTY LTD](https://importkey.com/i/kookaburra-sport-pty-ltd) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [CANTERBURY OF NEW ZEALAND](https://importkey.com/i/canterbury-of-new-zealand) | maker | 0 | 0 | 0 | 0 | Jul:1 |
+| 0 | [UHLSPORT GMBH](https://importkey.com/i/uhlsport-gmbh) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [TOGU GMBH](https://importkey.com/i/togu-gmbh) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [STAG INTERNATIONAL](https://importkey.com/i/stag-international) | maker | 0 | 0 | 0 | 0 |  |
+| 0 | [SHEELA FOAM LIMITED](https://importkey.com/i/sheela-foam-limited) | maker | 0 | 1 | 0 | 0 |  |
+| 0 | [LI & FUNG (TRADING) LIMITED](https://importkey.com/i/li-fung-trading-limited) | trading_company | 0 | 0 | 0 | 0 |  |
+| 0 | [SPORTING SYNDICATE INTERNATONAL PVT](https://importkey.com/i/sporting-syndicate-internatonal-pvt) | maker | 0 | 1 | 0 | 0 |  |
 
 ## Newest records of the 25 companies with the highest signal
 
@@ -392,6 +841,10 @@ Plush toys Hidden buyers in season. Disney goods.
 - 2026-11-17 | buyer: (hidden) | CARTOON BADGE HS CODE 7117.19.20 PO L981849 2 UPC 401060911228 QTY 4CTNS1000PCS SHIPPE R X | Vung Tau, Vietnam > Los Angeles, Califor | MAEU279303439 | score 23
 - 2026-11-17 | buyer: (hidden) | INVOICE XXXXXXXXXXXXX POL9720437 STYLE10001 14476 DESCRIPTION Q326 ICMN SHRTS BLK L 60 COT | Vung Tau, Vietnam > Los Angeles, Califor | MAEU279303439 | score 23
 
+### DONGGUAN GUANGFA RUBBER PRODUCTS CO LTD (signal 66)
+NBR and EVA foam products and toys
+- 2026-11-10 | buyer: (hidden) | C&R BASEBALL SET 9506919000 | Busan, South Korea > New York/Newark Area | MAEU276805529 | score 23
+
 ### CHUNG HOP PLASTIC PRODUCTS FACTORY (signal 65)
 Plastic toys (HS 9503) 30 rows in season. One hidden-buyer row to Newark (not the piece).
 - 2026-12-01 | buyer: MATTEL CANADA INC | PLASTIC TOYS H.S.CODE9503.00 MARKET CODE CAN CONTINUE CONSIGNEE TEL. XXXXXXXXXX FAX 905501 | Busan, South Korea > Tacoma, Washington | MAEU279015691 | score 0
@@ -415,6 +868,61 @@ School/PE sporting goods Hidden buyer Jul-Nov 2026. Champion Sports-type goods.
 - 2026-08-29 | buyer: (hidden) | SPORTING GOODS;RAPID BALL RETURN;BASKETBALL C OACH'S BOARD BW | Yantian, China > New York/Newark Area | COSU6507589840 | score 31
 - 2026-07-19 | buyer: (hidden) | SPORTING GOODS;RAPID BALL RETURN;SOCCER COACH 'S BOARD BW;DSG | Yantian, China > New York/Newark Area | COSU6502230020 | score 28
 - 2026-07-19 | buyer: (hidden) | SPORTING GOODS;RAPID BALL RETURN;SOCCER COACH 'S BOARD BW;DSG | Yantian, China > New York/Newark Area | COSU6502230020 | score 28
+
+### SANSPAREILS GREENLANDS PVT LTD (signal 54)
+SG cricket balls and gear; Oct 2026 row with hidden buyer
+- 2026-11-16 | buyer: AMAZON SERVICES SCK8 | SPORTS GOODS CRICKET EQUIPMENT | Shanghai, China > Oakland, California | HLCUBO12608DGRP8 | score 0
+- 2026-10-13 | buyer: (hidden) | SPORTS GOODS CRICKET EQUIPMENT | Jawaharlal Nehrul, I > New York, New York | OOLU8882696830 | score 28
+- 2026-09-30 | buyer: GLOBALCRICKETSTORELLC | SPORTSGOODSCRICKETEQUIPMENT | Mundra, India > New York, New York | COSU6463878540 | score 0
+- 2026-07-22 | buyer: CRICKET STORE EDMONTON INC | SPORTS GOODS | Cristobal, Panama > Coral Bay, Virgin Is | MEDUXO938955 | score 0
+- 2026-06-02 | buyer: BEST CRICKET STORE INC | SPORTS GOODS CRICKET EQUIPMENT | Pipavav, India > New York/Newark Area | MAEU269295559 | score 0
+
+### COMBIFREIGHT OU (signal 54)
+Furniture (sleeper nests) to Savannah; only buyer ASF GLOBAL LLC
+- 2026-11-24 | buyer: ASF GLOBAL LLC | FURNITURE (SLEEPER NESTS) INVOICE XXXXXX, 21.10.2026 POXXXXXXXXXXXXX INVOICE XXXXXX, 21.10 | Hamburg, Germany > Savannah, Georgia | HLCUTL1261010692 | score 28
+- 2026-09-29 | buyer: ASF GLOBAL LLC | FURNITURE (SLEEPER NESTS) INVOICE XXXXXX, 26.08.2026 , POXXXXXXXXXX INVOICE XXXXXX, 26.08. | Hamburg, Germany > Savannah, Georgia | HLCUTL1260811424 | score 28
+- 2026-09-29 | buyer: ASF GLOBAL LLC | FURNITURE FURNITURE (SLEEPER NESTS) INVOICE XXXXXX, 28.08.2026 POXXXXXXXXXX | Hamburg, Germany > Savannah, Georgia | HLCUTL1260811658 | score 28
+- 2026-09-15 | buyer: ASF GLOBAL LLC | FURNITURE FURNITURE (SLEEPER NESTS) INVOICE XXXXXX, 07.08.2026 POXXXXXXXXXX | 42876 > Savannah, Georgia | HLCUTL1260712228 | score 28
+- 2026-08-30 | buyer: ASF GLOBAL LLC | FURNITURE (SLEEPER NESTS) INVOICE XXXXXX, 31.07.2026 POXXXXXXXXXX | 42876 > Savannah, Georgia | HLCUTL1260712217 | score 28
+
+### SPORTING SYNDICATE INTERNATIONAL PVT LTD (signal 53)
+Bill spelling of the known lead (truncated SPORTING SYNDICATE INTERNATIONAL PV); 2026 rugby ball and sports goods shipments
+- 2026-09-30 | buyer: INDESCO RHINO | INFLATABLE BALL MADE OF SYNTHETIC RUBBER RUG BY BALL | Jawaharlal Nehrul, I > New York, New York | CMDUAMC2595499 | score 26
+- 2026-09-29 | buyer: THE SOCCER WALL COMPANY | OTHERS SPORTS GOODS: TRAINING CONE // HS CODE : 95069190, 42021290, 95069990 | Jawaharlal Nehrul, I > New York/Newark Area | HLCUBO1260823976 | score 24
+- 2026-06-27 | buyer: THE CROQUET STORE OAKLEY WOODS CR | OTHERS SPORTS GOODS:SETS OF FLAGS (METALFLAG STAFFS)OTHERS SPORTS GOODS:CROQUET MALLETOTHE | Colombo, Sri Lanka > New York, New York | CMDUAMC2528952 | score 10
+- 2026-02-05 | buyer: ENNOVATIVE IMPEX | SPORTS GOODS | Jawaharlal Nehrul, I > Jacksonville, Florid | MEDUP4843272 | score 0
+
+### HUIZHOU DOUBLE STAR SPORTS GOODS CO LTD (signal 53)
+sports goods, beanbag sets
+- 2026-10-30 | buyer: (hidden) | HTS#9506400000 PO#XXXXXXXX JOOLA IPONG CARBON FIBER TABLE TENNIS BALL CATCH NET - PRACTICE | Yantian, China > New York/Newark Area | MEDUAAT15319 | score 20
+- 2026-10-30 | buyer: (hidden) | HTS#9506996080 PO#XXXXXXXX JOOLA BEN JOHNS PI XXXXXXXX SET - MADE WITH REINFORCED FIBERGLA | Yantian, China > New York/Newark Area | MEDUAAT15319 | score 27
+- 2026-10-24 | buyer: (hidden) | HTS#9506400000 PO#XXXXXXXX JOOLA INSIDE 13 - PROFESSIONAL MDF INDOOR TABLE TENNIS TABLE WI | Hai Phong, Vietnam > Los Angeles, Califor | MEDUAHU23702 | score 23
+- 2026-10-06 | buyer: SHIMMY COM LLC | SAKAMI 7FT 2 IN 1 MULTI GAMES TABLE- NATURAL- SAMPLE HS CODE:9504909000 "THIS SHIPMENT CON | Kingston, Jamaica > San Juan, Puerto Ric | CMDUHKA2674189 | score 0
+- 2026-09-28 | buyer: (hidden) | GOSPORTS 8 FT PORTABLE POOL TABLE NO ASSEMB LY REQUIRED FOLDING BILLIARD TABLE IN OAK P O6 | Yantian, China > Los Angeles, Califor | MAEU721644050 | score 26
+
+### ALTRANS FAST CARGO (signal 53)
+Ceramic tiles and aircraft parts, Valencia to Miami/St Thomas for ASF GLOBAL LLC
+- 2026-11-06 | buyer: ASF GLOBAL LLC | OTHER PARTS OF AEROPLANES HELICOPTERS OR XXX CIVIL AIRCRAFT PARTS | Valencia, Spain > Charlotte Amalie, Vi | YMJAT912013279 | score 27
+- 2026-10-12 | buyer: ASF GLOBAL LLC | FLAGS AND PAVING HEARTH OR WALL TILES CERAMIC TILES 4504033751 | Valencia, Spain > Charlotte Amalie, Vi | YMJAT912013122 | score 27
+- 2026-10-12 | buyer: ASF GLOBAL LLC | FLAGS AND PAVING HEARTH OR WALL TILES CERAMIC TILES 4504033750 | Valencia, Spain > Charlotte Amalie, Vi | YMJAT912013122 | score 27
+- 2026-08-27 | buyer: CARGOTRANS INC | BEAUTY SKIN CARE PREPARATION NESOI BATHROOM ITEMS | Valencia, Spain > Charlotte Amalie, Vi | YMJAT912012957 | score 0
+- 2026-08-11 | buyer: CARGOTRANS INC | PREPARATIONS FOR USE ON THE HAIR NESOI BATHROOM ITEMS | Valencia, Spain > Charlotte Amalie, Vi | YMJAT912012911 | score 0
+
+### JUST PLAY HK LIMITED (signal 52)
+Toys
+- 2026-12-02 | buyer: (hidden) | PLASTIC TOYS TOYS (OTHER, OTHER, OTHER TOYS) VENDOR STYLE : XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Yantian, China > Houston, Texas | MEDUAKQ48896 | score 24
+- 2026-12-02 | buyer: (hidden) | PLASTIC TOYS TOYS (OTHER, OTHER, OTHER TOYS) VENDOR STYLE : 88519 DDP-FI MINNIE BOW- TIQUE | Yantian, China > Houston, Texas | MEDUAKQ48896 | score 24
+- 2026-12-02 | buyer: (hidden) | PLASTIC TOYS TOYS (OTHER, OTHER, OTHER TOYS) VENDOR STYLE : 89676 DDP-FI MINNIE BOW-LINER  | Yantian, China > Houston, Texas | MEDUAKQ48896 | score 24
+- 2026-12-02 | buyer: (hidden) | PLUSH TOYS TOYS (OTHER, OTHER, OTHER TOYS) VE NDOR STYLE : 28059-DDP-FI FURREAL WAG-A-LOTS | Busan, South Korea > Houston, Texas | MEDUAIN15480 | score 20
+- 2026-12-02 | buyer: (hidden) | PLASTIC TOYS TOYS (OTHER, OTHER, OTHER TOYS) VENDOR STYLE : 44599 DDP-FI DISNEY DOORABLES  | Yantian, China > Houston, Texas | MEDUAKQ48896 | score 24
+
+### JIAOWAY SPORTING GOODS NANJING CO LTD (signal 45)
+sporting goods (address seen on Wilson shipments via MOL consolidation)
+- 2026-06-17 | buyer: (hidden) | BASKETBALLCYDOORAMS COLLECTFREIGHT COLLECTINV OICECREDIT PARTY WILSON SPORTING GOODS CO.AT | Yangshan, China > Los Angeles, Califor | MAEU270107700 | score 31
+- 2026-06-17 | buyer: (hidden) | BASKETBALLCYDOORAMS COLLECTFREIGHT COLLECTINV OICECREDIT PARTY WILSON SPORTING GOODS CO.AT | Yangshan, China > Los Angeles, Califor | MAEU270107700 | score 31
+- 2026-06-03 | buyer: (hidden) | BASKETBALL CYDOOR AMS COLLECT FREIGHT COLLECT INVOICECREDIT PARTY XXXXXXXXXXXXXXXXXXXXXXXX | Yangshan, China > Los Angeles, Califor | MAEU269893979 | score 26
+- 2026-05-27 | buyer: (hidden) | BASKETBALLVOLLEYBALLSOCCER BALLAMS COLLECTFRE IGHT COLLECTINVOICECREDIT PARTY WILSON SPORT | Yangshan, China > Los Angeles, Califor | MAEU269893155 | score 0
+- 2025-11-05 | buyer: (hidden) | BASKETBALL CYDOOR SC AMS COLLECT FRE IGHT COLLECT INVOICECREDIT PARTY WILSON SPOR TING GOO | Busan, South Korea > Los Angeles, Califor | MAEU259724567 | score 0
 
 ### S&S WORLDWIDE INC (signal 40)
 School-PE distributor.
@@ -471,58 +979,6 @@ Inflatable animal balls, giant balls, bowling sets, PE vests
 - 2026-10-09 | buyer: EVERRICH INDUSTRIES INC | SPORTING GOODS (VEST MESH ADULT) | Kao Hsiung, China > Los Angeles, Califor | YMJAW209234437 | score 0
 - 2026-04-16 | buyer: EVERRICH INDUSTRIES INC | SPORTING GOODS HS CODE:. | Taibei, China > Los Angeles, Califor | WHLC001GX08871 | score 0
 
-### K K INTELLIGENT TECHNOLOGY INC (signal 40)
-MATRIX robotics kits (MissionGO, Mini Essential Kit)
-- 2026-10-26 | buyer: US ENGINEERING LEAGUE | MATRIX MISSIONGO SET | Taibei, China > Los Angeles, Califor | EGLV003601232522 | score 0
-- 2026-06-24 | buyer: US ENGINEERING LEAGUE | MA321 (KGS) MATRIX MISSIONGO SET MR0001 SUM OV2 MATRIX MINI ESSENTIAL KIT SUMOV2 24 C TNS  | Kao Hsiung, China > Los Angeles, Califor | CMDUTWN1038000 | score 0
-
-### FOR INSPIRATION AND RECOGNITION OF (FIRST) (signal 40)
-Field management system (FMS) equipment, robot game accessories and field parts, medals
-- 2026-11-19 | buyer: FOR INSPIRATION AND RECOGNITION OF | FIELD MANAGEMENT SYSTEM | Shanghai, China > New York/Newark Area | OOLU4126378850 | score 0
-
-### B S N SPORTS LLC / BSN SPORTS INC (signal 40)
-Team and PE sporting goods (US Games brand)
-- 2026-11-14 | buyer: B S N SPORTS LLC | FLAG BELTS ADULT BLUE9506.99.2000 NEW DAY/NIG HT SIDELINE MARKERS 11PCS SET9506992000 NUMB | Singapore, Singapore > Long Beach, Californ | ONEYYGNG17465300 | score 0
-- 2026-08-28 | buyer: B S N SPORTS LLC | HS CODE 9506.99.2000 BSN SPORTS DIAGONAL CHAI N SET TRIPLE THREAT BELT W RED FLAG SM TRIPL | Singapore, Singapore > Los Angeles, Califor | ONEYYGNG12190700 | score 0
-- 2026-05-24 | buyer: B S N SPORTS LLC | HS CODE 4203.21.00 BASEBALL GLOVES . | Kao Hsiung, China > Los Angeles, Califor | HDMUMNLM41740301 | score 0
-- 2026-02-23 | buyer: B S N SPORTS LLC | HS CODE BASEBALL GLOVES | Kao Hsiung, China > Los Angeles, Califor | YMJAW405118919 | score 0
-
-### S S WORLDWIDE INC (signal 40)
-Crafts, PE and recreation goods
-- 2026-11-27 | buyer: S S WORLDWIDE INC | "SANSEI" AMUSEMENT RIDE EQUIPMENT FORSAINT LO UIS ZOO WILDCARE PARK. PART OF THE OBSERVATI | Kobe, Japan > Los Angeles, Califor | ONEYTYOGM0883800 | score 0
-- 2026-11-12 | buyer: S S WORLDWIDE INC | XXXXXX AMUSEMENT RIDE EQUIPMENT FOR SAINT LOUIS ZOO WILDCARE PARK.PART OF THE OBSERVATION  | Vung Tau, Vietnam > Savannah, Georgia | ZIMUHCM80689463 | score 0
-- 2026-11-12 | buyer: S S WORLDWIDE INC | XXXXXX AMUSEMENT RIDE EQUIPMENT FOR SAINT LOUIS ZOO WILDCARE PARK.PART OF THE OBSERVATION  | Vung Tau, Vietnam > Savannah, Georgia | ZIMUHCM80689463 | score 0
-- 2026-10-22 | buyer: S S WORLDWIDE INC | ''SANSEI'' AMUSEMENT RIDE EQUIPMENT FOR SAINT LOUIS ZOO WILDCARE PARK. | Kobe, Japan > Los Angeles, Califor | ONEYTYOGJ9197500 | score 0
-- 2026-10-22 | buyer: S S WORLDWIDE INC | ''SANSEI'' AMUSEMENT RIDE EQUIPMENT FOR SAINT LOUIS ZOO WILDCARE PARK. | Kobe, Japan > Los Angeles, Califor | ONEYTYOGJ9197500 | score 0
-
-### QUAFTY INC (signal 40)
-physical education products, soft foam balls (Soft-Safe Comet Balls)
-- 2026-11-25 | buyer: TOLEDO P E SUPPLY CO | PHYSICAL EDUCATION PRODUCTS . | Busan, South Korea > Los Angeles, Califor | ONEYXMNGE4688600 | score 0
-- 2026-10-22 | buyer: LAKESHORE LEARNING MATERIALS | PO#XXXXXXXXXX SKU.XXXXXXXXXX SOFT-SAFE COMET BALLS FOB XXXXXX QTY#200EA HTS CODE: 95030000 | Yantian, China > Los Angeles, Califor | MAEU276708108 | score 0
-- 2026-10-22 | buyer: LAKESHORE LEARNING MATERIALS | PO#XXXXXXXXXX SKU.XXXXXXXXXX SOFT-SAFE COMET BALLS FOB XXXXXX QTY#200EA HTS CODE: 95030000 | Yantian, China > Los Angeles, Califor | MAEU276708108 | score 0
-- 2026-10-22 | buyer: LAKESHORE LEARNING MATERIALS | PO#XXXXXXXXXX SKU.XXXXXXXXXX SOFT-SAFE COMET BALLS FOB XXXXXX QTY#200EA HTS CODE: 95030000 | Yantian, China > Los Angeles, Califor | MAEU276708108 | score 0
-- 2026-10-05 | buyer: LAKESHORE LEARNING MATERIALS | PO#XXXXXXXXXX SKU.XXXXXXXXXX EASY CATCH PLAYBALL FOB XXXXXX QTY#486EA HTS CODE: 9503000073 | Yantian, China > Los Angeles, Califor | MAEU276108374 | score 0
-
-### WUXI CIDSEN SPORTING GOODS CO LTD (signal 40)
-inflatable balls, rubber balls, basketball, volleyball, softball
-- 2026-11-30 | buyer: BADEN SPORTS INC | INFLATABLE BALLS BASKETBALL RUBBER BALL VOLLEYBALL SOFTBALL BASEBALL XXXXXXXXXXXXXXXXXXXXX | Shanghai, China > Charleston, South Ca | YMJAE237084996 | score 0
-- 2026-06-10 | buyer: BADEN SPORTS INC | BASKETBALL 8.5"PLAYGROUND BALL | Shanghai, China > Los Angeles, Califor | CMDUCHN3358873 | score 0
-- 2026-06-02 | buyer: BADEN SPORTS INC | INFLATABLE BALLS RUBBER BALL BASKETBALL XXXXXXXXXXXXXXXXXXXXXX OFFICE XXXXXXXXXXXX SHANN.M | Shanghai, China > Charleston, South Ca | YMJAE237057457 | score 0
-- 2026-03-21 | buyer: BADEN SPORTS INC | BASKETBALL/RUBBER BALL | Shanghai, China > Norfolk, Virginia | CMDUCHN3092171 | score 0
-
-### NANTONG TOP ASIA COMPANY LIMITED (signal 40)
-balls, sandbags, plyo boxes, fitness gear
-- 2026-10-04 | buyer: 360 ATHLETICS INC | BALL SANDBAG BAR PLYO BOX KETTLEBELL RACK ATTAVHMENT ROLLER LADDER LATEX STRENGTH BAND DUM | Shanghai, China > Seattle, Washington | ZIMUNTG3004461 | score 0
-- 2026-10-04 | buyer: 360 ATHLETICS INC | BALL SANDBAG BAR PLYO BOX KETTLEBELL RACK ATTAVHMENT ROLLER LADDER LATEX STRENGTH BAND DUM | Shanghai, China > Seattle, Washington | ZIMUNTG3004461 | score 0
-- 2026-05-21 | buyer: 360 ATHLETICS | FITNESS EQUIPMENTS BAR PLYO BOX ATTACHMENT BALL RACK KETTLEBELL LATEX STRENGTH BAND ROPE S | Shanghai, China > Seattle, Washington | ZIMUNTG3004301 | score 0
-- 2026-05-16 | buyer: CANADIAN GYM CURATORS LTD | PLATE DUMBBELL BARBELL BALL HANDLE | Shanghai, China > Seattle, Washington | MEDUWR585136 | score 0
-- 2026-05-16 | buyer: CANADIAN GYM CURATORS LTD | PLATE DUMBBELL BARBELL BALL HANDLE | Shanghai, China > Seattle, Washington | MEDUWR585136 | score 0
-
-### SHANGHAI WELLBALL INDUSTRIAL CO LTD (signal 40)
-rubber balls
-- 2026-10-30 | buyer: THINK DEZIGN LLC | RUBBER BALL . . . . . . EISU8240097 001 . | Shanghai, China > Long Beach, Californ | EGLV142651676170 | score 0
-- 2026-05-12 | buyer: THINK DEZIGN LLC | RUBBER BALL . . . . . . CAAU6149074 001 . | Shanghai, China > Long Beach, Californ | OOLU2167671880 | score 0
-
 ## Companies with no public import-record page
 
-KANATEX INDUSTRIAL CO LTD, HO TONG RUBBER BALL WORKS CO LTD, KEN YO INTERNATIONAL CO LTD, TOYO INDUSTRY CO LTD, TAI KAI ENTERPRISE CO LTD, EVERRICH INDUSTRIES, MING GHIANG ENTERPRISES, MING HONG PLASTIC INDUSTRY CO LTD, BP-TOYS CO LTD, GOOD GREEN PRODUCTS CORP, ACRON INDUSTRIAL CO LTD, SKC ENTERPRISE CO LTD, SPORTSTAR ENTERPRISE CO LTD, PAO WANG ENTERPRISE CO, YU TAI CO LTD, CHIUN-HAN, GIGA ROBOTICS, MING GHIANG ENTERPRISES CO LTD, SHANTOU LEKO KIDS SPORTS PRODUCTS, SHENZHEN MINGLI TOY MAKING CO LTD, HUIZHOU YIKAI RUBBER TECHNOLOGY CO, WEIJUN TOY CO LTD, XIAMEN QYH-PROMO TRADE CO LTD, CHIAO FU ENTERPRISES CO LTD
+KANATEX INDUSTRIAL CO LTD, HO TONG RUBBER BALL WORKS CO LTD, KEN YO INTERNATIONAL CO LTD, TOYO INDUSTRY CO LTD, TAI KAI ENTERPRISE CO LTD, EVERRICH INDUSTRIES, MING GHIANG ENTERPRISES, MING HONG PLASTIC INDUSTRY CO LTD, BP-TOYS CO LTD, GOOD GREEN PRODUCTS CORP, ACRON INDUSTRIAL CO LTD, SKC ENTERPRISE CO LTD, SPORTSTAR ENTERPRISE CO LTD, PAO WANG ENTERPRISE CO, YU TAI CO LTD, CHIUN-HAN, GIGA ROBOTICS, MING GHIANG ENTERPRISES CO LTD, SHANTOU LEKO KIDS SPORTS PRODUCTS, SHENZHEN MINGLI TOY MAKING CO LTD, HUIZHOU YIKAI RUBBER TECHNOLOGY CO, WEIJUN TOY CO LTD, XIAMEN QYH-PROMO TRADE CO LTD, CHIAO FU ENTERPRISES CO LTD, SPORTS SYNDICATE (INDIA) PRIVATE LIMITED, SPORTS SYNDICATE PRIVATE LIMITED, SYNDICATE SPORTS PRIVATE LIMITED, SPORTING SYNDICATE TRAINING & AIDS, SPORTS4U (INDIA) PRIVATE LIMITED, RUGBY EXPORTS INDIA PRIVATE LIMITED, UNION SPORTS INTERNATIONAL, EM CEE CEE SPORTS AGENCIES PVT LTD, HIKE INTERNATIONAL, H R SPORTS INDUSTRIES, STARFISH SPORTS, ROVIA SPORTS, A G ENTERPRISES, G & T INTERNATIONAL, RAJ INTERNATIONAL EXPORTS, VERMA EXPORTS, R K SPORTS, HANSON SPORTS INDUSTRY, LETGO SPORTS, M Y MAHAJAN & CO, AR VEE INTERNATIONAL, REBEL SPORTS, JPS OVERSEAS, KAREZ SPORTS, VASTRO, NEW JULLUNDUR SPORTS, DIAJARA INTERNATIONAL, VIR BROTHERS, M C N SPORTS, DHIR ENTERPRISES, DHIR SPORTING CORPORATION, VINAY INDUSTRIES, NAGORY INDIA, PARKASH LEATHER COMPANY, RONIN EXPORTS PRIVATE LIMITED, KINGSTON ENTERPRISES, HANGU IMPEX, WARYAM SPORTS CO, SPARTAN SPORTS INDUSTRIES, BHASEEN SPORTS PVT LTD, LORDZ SPORTS, RPS INTERNATIONAL, DICKY WORLD SPORTS, SUNRISE SPORTS CREATIONS, KHORANA SPORTS INDUSTRIES, PILOT SPORTS, R M S OVERSEAS, REDZ SPORTS INTERNATIONAL, IMPERIAL SPORTS PRIVATE LIMITED, WELLDONE SPORTS, CSR SPORTS, BRUCE & CO, RUGBYBALLS WORLDWIDE, KRANTI SPORTS INDUSTRIES, RAJINDRA SPORTS INTERNATIONAL, MONIKA SPORTS INDUSTRIES, A P G SPORTS INDUSTRIES, GOLDEN SPORTS AND GAMES, BIPAN SPORTS INDUSTRIES, PIONEER SPORTS WORKS PRIVATE LIMITED, VINEX ENTERPRISES PRIVATE LIMITED, MITTAL RUBBER PVT LTD, NUWAY ENTERPRISES, BHAVYA SPORTS INDUSTRIES, TOON SPORTS, WINSTON SPORTS, PANKAJ SPORTS, BHAWANA ENTERPRISES, AB INDIA, KWALITY BALLS INDUSTRIES, KULDEEP SPORTS, KHALID AND CO, MAXIMA INDUSTRIES, RATRA SPORTS, EMRIZE INDUSTRIES, TOP SCORE INTERNATIONAL, PATOLA SPORTS, PRIDE TRUST, ZERA SPORTS, ASI SOCCER COMPANY, ALLIED SPORTS, TALHA ENTERPRISES, HARSON SPORTING GOODS INDUSTRIES THAILAND CO LTD, GRAND SPORT GROUP CO LTD, DONG LUC JOINT STOCK COMPANY, ANH DUC SPORTS COMPANY LIMITED, HAI PHONG LEATHER PRODUCTS AND FOOTWEAR COMPANY, HAGAN SPORTS CO LTD, PT INKOR BOLA PACIFIC, RUBASIA RUBBERTECH INDUSTRIES SDN BHD, DINGYUAN COUNTY XINYU SPORTS CO LTD, DONGGUAN OXI SPORTS PRODUCTS CO LTD, JIANGYIN HONGJIAN STATIONERY AND SPORTS GOODS CO LTD, JIANGXI ZHONGXING SPORTING GOODS CO LTD, HENAN HUIBO SPORTS GOODS CO LTD, YIWU WEIBU SPORTS GOODS FACTORY, YIWU MIK SPORTS PRODUCTS FACTORY, XINCHANG SHAXI TOWN AOLISHI BALL MANUFACTORY, YIWU JITE SPORTS PRODUCTS CO LTD, NANJING XIANGYE SPORTS TECHNOLOGY CO LTD, TELAMON SPORTS GOODS SHANGHAI CO LTD, GOOD IDEA PROMOTION LIMITED, DONGGUAN JULISHENG NEW MATERIAL TECHNOLOGY CO LTD, FUZHOU DACHION IMPORT AND EXPORT CO LTD, HUIZHOU HONGCHENG PLASTIC PRODUCTS CO LTD, DONGGUAN XINSHUNCHENG SPORTS PRODUCTS CO LTD, JINHUA XINCHEN PLASTIC CO LTD, YIWU CITY LIANGDIAN TOYS CO LTD, SIHONG JUCHENG SPORTING GOODS CO LTD, NANYANG CHUANHONG TRADING CO LTD, NINGBO DELSON ROTATIONAL MOULDING CO LTD, ZHUHAI BEYOND ROTOMOULDING PRODUCTS CO LTD, DONGYANG QIAOSHI SPORTING GOODS FACTORY, FENGHUA RISING SUN WOOD INDUSTRY CO LTD, SIHONG COUNTY HESHENG SPORTS GOODS CO LTD, SHAOXING BESTE PET SUPPLIES CO LTD, SHANTOU SHENGXINDA TOY CO LTD, FUZHOU SHOO IN IMP AND EXP CO LTD, JIANGXI HAND BY HAND E COMMERCE CO LTD, YANGZHOU EMILY IMPORT AND EXPORT CO LTD, MAPLE TOYS INTL LTD, CHANGXING YUAO IMP AND EXP CO LTD, CHENZHOU QUNYAO SPORTS GOODS CO LTD, TIANCHANG WENYANG CRAFTS CO LTD, SHENZHEN DINGSHENG TOYS CO LTD, ZHONGSHAN TLON PET AND GIFTS CO LTD, NINGBO BONITOBALL CO LIMITED, QUANZHOU RUIQI CRAFT CO LTD, NINGBO SHIGAO SPORTS GOODS CO LTD, HANGZHOU GFF IMPORT AND EXPORT CO LTD, HENAN ZUOMAN INDUSTRIAL CO LTD, DONGGUAN CITYJIAHENG TOYS CO LTD, KIDZONE PARTY SUPPLY LIMITED, ACE SQUEEZIES MFG, QINGDAO YUANCHE INTERNATIONAL TRADE CO LTD, DONGGUAN XICHENG RUBBER AND PLASTIC CO LTD, NANJING SONNY IMP AND EXP CO LTD, STINGRAY INTERNATIONAL CO LTD, FOAM MAX ENTERPRISE CO LTD, YOW LI FENG INDUSTRIAL CO LTD, HENG FULL ENTERPRISE CO LTD, I-SPRINT ENTERPRISE CO LTD, TAIWAN AGE CO LTD, TWOU TSON ENTERPRISE CO LTD, NIMATSU TAIWAN CORPORATION, RUBTEK INDUSTRIAL CORP, TIEN HSIN CHEMICAL INDUSTRIAL CO LTD, TCT-SCAN CORP, FLOORBALL TECHNOLOGY CO, AN DIANN ENTERPRISE CO LTD, AN SHUEN INTERNATIONAL CO LTD, PAHLI RESIN CHEMICAL CO LTD, CHAMPION SHINE ENTERPRISE CO LTD, EAST DRAGON ESTABLISHED LTD, ACRO WORK INTERNATIONAL CORPORATION, MULTI-GAINS ENRICHMENT CO LTD, ANTELOPE ENTERPRISE CO LTD, HUANG GUAN PLASTIC CO LTD, CHAINLUSEN ENTERPRISE CO LTD, GENNA COMPANY LTD, ALL ELEMENTS CORP, STARLIKE INTERNATIONAL LTD, TUNG-YU PLASTIC CO LTD, YII CHERNG INTERNATIONAL LTD, P GREAT ENTERPRISE CO LTD, FOAMTY CORP, JERN CHOW ENTERPRISE CO LTD, T K CHIN COMPANY LTD, TONG MING INDUSTRIAL CO LTD, EVERAISE PET PRODUCTS CORPORATION, PRECESSION ENTERPRISE CO LTD, YEUHUANG INDUSTRIAL CO LTD, AUSPICIOUS RUBBER CO LTD, GOOD KIDS TOY CO, UNIT-CRAFT CO LTD, SHIN DORN PLASTIC TOY CO LTD, GRAYS OF CAMBRIDGE (PAKISTAN) (PVT) LTD, SHERRIN, BURLEY SEKEM, STEEDEN

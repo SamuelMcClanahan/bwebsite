@@ -206,6 +206,7 @@ def write_report(rows: list[dict]) -> list[dict]:
     L += ["", "How to read a line here (round 6 judge, 2026-12-09):", "",
           "- Code 9506624040 (footballs; importers of rugby balls use this code), entry Chicago or Cleveland, unlading Norfolk, 1 or 2 entries, 8,000 to 34,000 pieces: the lot is most likely AndyMark's. No such line from India was at Norfolk from June 2025 to October 2026.",
           "- The same code with entry Norfolk, Charleston or Savannah: a buyer at the east coast. Against AndyMark.",
+          "- A small India ball line with entry Norfolk and unlading Norfolk (500 to 1,200 balls each month): most likely Net World Sports (maker Wintex Exports). It is not the lot.",
           "- The same code with entry Minneapolis (with Omaha) or St. Louis (with Kansas City): a buyer near Omaha. Against AndyMark.",
           "- Code 9506624080 (soccer balls), entry Chicago, unlading Norfolk, approximately $2.75 for each ball: this is a regular importer (most likely Champro Sports). It is not the lot.",
           "- A ball code with entry Boston and 8,000 pieces or more in 1 or 2 entries: possibly FIRST's own lot for the kits (in 2025 FIRST's lot of 40,000 FUEL entered at Boston in the same month as AndyMark's first lot; 40,000 for approximately 3,700 teams agrees with the kit of 10). Pieces divided by 3,700 gives the kit count.",
