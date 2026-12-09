@@ -557,6 +557,28 @@ Corrections (my statements that were wrong or too strong):
 
 State after 14 rounds: the trade records, the statistics and the community are read as far as ordinary public access permits. The open tests are the steps for a person (section 0.9: India customs page; bill weight; India export row) and the dated sources (India statistics for October, Census file of 2027-01-07, FIRST blog before kickoff).
 
+### 0.13 India customs page: first try by the user (2026-12-09)
+
+The user entered shipping bill 6932765, date 17-09-2026, on the public ICEGATE page with the locations INMUN1, INLDH6, INJUC6, INQRH6 and INQRP6. Result: "No Record Available" (visible on the screenshots for INJUC6, INQRH6 and INQRP6). No record was found.
+
+What this means:
+
+- It does not refute the lead. The page needs the correct customs location. The 5 codes were my best guesses, and 4 of them came from lists that are not official.
+- The number and the date are correct (LIKELY). Other bills in the saved data show the same national number series: 6881712 on 2026-09-16; 6927401, 6927474 and 6927484 on 2026-09-17 (same forwarder, Solitaire Logistic); 7017908 on 2026-09-21.
+- Possible reasons: the bill was filed at a different location (a different inland depot in Punjab or near Delhi); or the public page shows only a limited time period; or the public page gives no data without a login.
+
+Control tests (they show if the page works for a bill of this age):
+
+| Location | Shipping bill | Date | Source of the control |
+|---|---|---|---|
+| INNSA1 (Nhava Sheva) | 6881712 | 16-09-2026 | Maxwel Exporters (Jalandhar) to Champion Sports, sailed from Nhava Sheva |
+| INMUN1 (Mundra) | 7548940 | 07-10-2026 | Maxwel Exporters, sailed from Mundra |
+| INMUN1 (Mundra) | 6927401 | 17-09-2026 | Solitaire Logistic to ASF Global, pipe stands, same day as the Norfolk lot |
+
+If a control gives a record, the page works, and only the location of bill 6932765 is missing. If no control gives a record, the page does not serve these bills to the public, and this test is closed.
+
+Round 15 (3 lanes: official list of location codes; where this forwarder and maker file their bills; how the page behaves) started on 2026-12-09.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
