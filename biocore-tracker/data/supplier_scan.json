@@ -435305,5 +435305,903 @@
   "scanned": "2026-12-09T14:38:38Z",
   "found": false,
   "given_slug": "china-ningbo-garden-bath-articles-co-ltd"
+ },
+ {
+  "name": "CHUANGXINDA PACKING COMPANY",
+  "role": "maker or trader",
+  "country": "China, Shenzhen, Guangdong",
+  "products": "[\"Soft EVA Balls for Kids Diameter: 55mm\", \"2013 Popular Magic Eraser Sponge (CXD006)\", \"2013 Hottest Cleaning Sponge (CXD005)\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "chuangxinda-packing-company"
+ },
+ {
+  "name": "CISHA-CHINA CORPORATION",
+  "role": "maker or trader",
+  "country": "China, Shanghai, Shanghai",
+  "products": "[\"Basketball\", \"Volleyball\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "cisha-china-corporation"
+ },
+ {
+  "name": "COCOWIN ENTERPRISE LIMITED",
+  "role": "maker or trader",
+  "country": "China, Ningbo, Zhejiang",
+  "products": "[\"Puffer Ball\", \"9\\\" Sports Puffer Ball\", \"Puffer Ball - 2\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "cocowin-enterprise-limited"
+ },
+ {
+  "name": "DALIAN ALLRISE PET PRODUCTS CO LTD",
+  "role": "maker or trader",
+  "country": "China, Dalian, Liaoning",
+  "products": "[\"Healthy Ediable Catnip Rugby Ball Cat Kitty Toy\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dalian-allrise-pet-products-co-ltd"
+ },
+ {
+  "name": "DEZHOU EAGLE FITNESS EQUIPMENT CO LTD",
+  "role": "trader",
+  "country": "China, city not shown",
+  "products": "[\"Exercise Gym Anti-Burst Inflatable Custom Logo PVC Balance Yoga Ball\", \"Home Exercise Equipment Sports Gym Peanut Yoga Ball\", \"Women Adult Exercise Body Building Massage Yoga Ball Fitness Equipment\", \"Exercise PVC Yoga Balance Ball/Yoga Exercise Ball\", \"Whol",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "dezhou-eagle-fitness-equipment-co-ltd",
+  "slug": "dezhou-eagle-fitness-equipment-co-l",
+  "url": "https://importkey.com/i/dezhou-eagle-fitness-equipment-co-l",
+  "chart": {
+   "Mar 2020": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2020-03-28",
+     "shipper": "DEZHOU EAGLE FITNESS EQUIPMENT CO L",
+     "consignee": "C K TRADING CO",
+     "description": "PILATES EQUIPMENT",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "SMLMTSXN0A278200",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-eagle-fitness-equipment-co-l",
+     "page_role": "trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (C K TRADING CO)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DEZHOU KASUNG FITNESS EQUIPMENT CO LTD",
+  "role": "maker or trader",
+  "country": "China, Dezhou, Shandong",
+  "products": "[\"Good Quality EPP Peanut Massage Ball (double & single) (SA38-E)\", \"Top Quality Synrgy360 Fitness Equipment (S-3001)\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "dezhou-kasung-fitness-equipment-co-ltd",
+  "slug": "dezhou-kasung-fitness-equipment-co",
+  "url": "https://importkey.com/i/dezhou-kasung-fitness-equipment-co",
+  "chart": {
+   "Aug 2020": "1",
+   "Sep 2021": "3",
+   "May 2022": "2",
+   "Jun 2022": "2",
+   "Nov 2022": "1",
+   "May 2023": "1",
+   "Oct 2023": "1",
+   "Nov 2023": "1",
+   "Dec 2023": "1",
+   "Jun 2024": "1",
+   "Oct 2024": "1",
+   "Nov 2024": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2024-11-18",
+     "shipper": "DEZHOU KASUNG FITNESS EQUIPMENT CO",
+     "consignee": "IKEDDI FASHION INC",
+     "description": "PILATES ALUMINUM REFORMER PILATES REFORME R ACCESSORY BOX",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "WHLC031E596339",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-kasung-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (IKEDDI FASHION INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP -20: description contains routine part word 'aluminum'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-10-11",
+     "shipper": "DEZHOU KASUNG FITNESS EQUIPMENT CO",
+     "consignee": "IKEDDI FASHION INC",
+     "description": "PILATES SET",
+     "origin_port": "Ning Bo, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "EGLV143454346728",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-kasung-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (IKEDDI FASHION INC)",
+      "AM +5: origin port ning bo",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-06-27",
+     "shipper": "DEZHOU KASUNG FITNESS EQUIPMENT CO",
+     "consignee": "FIORINI LLC DBA TRUE IRON FITNESS",
+     "description": "FITNESS EQUIPMENT",
+     "origin_port": "Busan, South Korea",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "",
+     "bol": "ONEYTS4QO1614500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-kasung-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FIORINI LLC DBA TRUE IRON FITNESS)",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-12-23",
+     "shipper": "DEZHOU KASUNG FITNESS EQUIPMENT CO",
+     "consignee": "EMPIRE FITNESS LTD",
+     "description": "FITNESS EQUIPMENT",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Charlotte Amalie, Virgin Islands",
+     "hs_code": "",
+     "bol": "OOLU2726821680",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-kasung-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (EMPIRE FITNESS LTD)",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2023-11-19",
+     "shipper": "DEZHOU KASUNG FITNESS EQUIPMENT CO",
+     "consignee": "MINOTAURE NUTRITION INC",
+     "description": "FITNESS EQUIPMENT",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "CMDUTJN0269337",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-kasung-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (MINOTAURE NUTRITION INC)",
+      "AM +3: US port seattle",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DEZHOU MINGYANG FITNESS EQUIPMENT CO LTD",
+  "role": "trader",
+  "country": "China, city not shown",
+  "products": "[\"Factory Wholesale Gym Exercises Double Color Rubber Home Gym Medicine Ball for Hot Selling\", \"Factory Price Natural Rubber Gym Double Color Leather Medicine Ball\", \"Factory Wholesale Gym Exercises Solid Rubber Home Gym Medicine Ball\", \"Vinyl Dumbbell Home Us",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dezhou-mingyang-fitness-equipment-co-ltd"
+ },
+ {
+  "name": "DEZHOU SENRUI FITNESS EQUIPMENT CO LTD",
+  "role": "maker or trader",
+  "country": "China, Dezhou, Shandong",
+  "products": "[\"Yoga Exercise Ball Colorful PU PVC Home Lady Mini Pilates Ball for Studio\", \"Wholesale Colorful PVC Yoga Ball Eco Friendly Yoga Ball for Gym Fitness Exercise Balance Yoga Ball\", \"Wholesale Non Burst Thick PVC Gym Exercise No Slip Pilates 65 Yoga Balance Ball",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "dezhou-senrui-fitness-equipment-co-ltd",
+  "slug": "dezhou-senrui-fitness-equipment-co",
+  "url": "https://importkey.com/i/dezhou-senrui-fitness-equipment-co",
+  "chart": {
+   "Jan 2026": "1",
+   "Feb 2026": "2",
+   "Mar 2026": "2",
+   "Apr 2026": "1",
+   "May 2026": "2",
+   "Jul 2026": "2",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 2,
+  "season_2025": 1,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Feb 2026": "2",
+   "Mar 2026": "2",
+   "Apr 2026": "1",
+   "May 2026": "2",
+   "Jul 2026": "2",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-29",
+     "shipper": "DEZHOU SENRUI FITNESS EQUIPMENT CO",
+     "consignee": "FORTUS PILATES INC",
+     "description": "FITNESS EQUIPMENT (PILATES MACHINE)",
+     "origin_port": "Tianjin, China",
+     "us_port": "Seattle-Tacoma International Airport, Seattle, Washington",
+     "hs_code": "",
+     "bol": "ZIMUXNG7000970",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-senrui-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FORTUS PILATES INC)",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-28",
+     "shipper": "DEZHOU SENRUI FITNESS EQUIPMENT CO",
+     "consignee": "FORTUS PILATES INC",
+     "description": "FITNESS EQUIPMENT (PILATES MACHINE)",
+     "origin_port": "Tianjin, China",
+     "us_port": "Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2172498540",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-senrui-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FORTUS PILATES INC)",
+      "AM +3: US port seattle",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-28",
+     "shipper": "DEZHOU SENRUI FITNESS EQUIPMENT CO",
+     "consignee": "FORTUS PILATES INC",
+     "description": "FITNESS EQUIPMENT (PILATES MACHINE)",
+     "origin_port": "Tianjin, China",
+     "us_port": "Seattle-Tacoma International Airport, Seattle, Washington",
+     "hs_code": "",
+     "bol": "OOLU2329427290",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-senrui-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FORTUS PILATES INC)",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-15",
+     "shipper": "DEZHOU SENRUI FITNESS EQUIPMENT CO",
+     "consignee": "FORTUS PILATES INC",
+     "description": "FITNESS EQUIPMENT (PILATES MACHINE)",
+     "origin_port": "Tianjin, China",
+     "us_port": "Seattle-Tacoma International Airport, Seattle, Washington",
+     "hs_code": "",
+     "bol": "ZIMUXNG7000858",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-senrui-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (FORTUS PILATES INC)",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-05-25",
+     "shipper": "DEZHOU SENRUI FITNESS EQUIPMENT CO",
+     "consignee": "FORTUS PILATES INC",
+     "description": "FITNESS EQUIPMENT (PILATES MACHINE)",
+     "origin_port": "Tianjin, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "MAEU269392806",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dezhou-senrui-fitness-equipment-co",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (FORTUS PILATES INC)",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DINGZHOU BOHUISEN INTERNATIONAL TRADE CO LTD",
+  "role": "trader",
+  "country": "China, city not shown",
+  "products": "[\"Anti-Slip Rubber Weighted Medicine Ball\", \"Rubber Weighted Medicine Ball, Non-Bounce Slam Ball for Core Explosive Fitness Training\", \"Heavy Duty Rubber Slam Medicine Ball, Durable Non-Bounce Workout Weight Ball for Core Strength & Explosive Training\", \"3kg P",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dingzhou-bohuisen-international-trade-co-ltd"
+ },
+ {
+  "name": "DINGZHOU CARON SPORTS CO LTD",
+  "role": "maker or trader",
+  "country": "China, Baoding, Hebei",
+  "products": "[\"Wholesale 2/3/4/5/6/7/8/9/10kg PVC Soft Leather Medicine Wall Ball for Strength Training\", \"Custom Logo Rugby Hit Shiled\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "dingzhou-caron-sports-co-ltd",
+  "slug": "dingzhou-caron-sports-co-ltd",
+  "url": "https://importkey.com/i/dingzhou-caron-sports-co-ltd",
+  "chart": {
+   "Nov 2025": "2",
+   "Jan 2026": "1",
+   "Feb 2026": "1",
+   "Jul 2026": "2",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 2,
+  "season_2025": 3,
+  "months_2026": {
+   "Jan 2026": "1",
+   "Feb 2026": "1",
+   "Jul 2026": "2",
+   "Sep 2026": "1",
+   "Oct 2026": "1"
+  },
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2026-10-24",
+     "shipper": "DINGZHOU CARON SPORTS CO LTD",
+     "consignee": "JIMSTERRAD INC",
+     "description": "SPONGE ANTI FALL PAD 950691,METAL TABLE STAND 830242,HOSE CONNECTOR 400912",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "YMJAW240413516",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dingzhou-caron-sports-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (JIMSTERRAD INC)",
+      "AM +8: US port long beach",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-09-01",
+     "shipper": "DINGZHOU CARON SPORTS CO LTD",
+     "consignee": "RK FASTENER AND SUPPLY LLC",
+     "description": "CRASH MAT",
+     "origin_port": "Busan, South Korea",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "",
+     "bol": "HLCUTS12607DJTB0",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dingzhou-caron-sports-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 30,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (RK FASTENER AND SUPPLY LLC)",
+      "AM +3: US port tacoma",
+      "GP +20: arrival date is in the 2027-season window",
+      "GP +10: arrival month is one in which game pieces arrived in past years"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-05",
+     "shipper": "DINGZHOU CARON SPORTS CO LTD",
+     "consignee": "TRAVERSE FITNESS INC",
+     "description": "NINJA BLOCKS POLE PADDING CRASH MAT HS CODE :9506919000",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE :9506919000",
+     "bol": "EGLV141600459173",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dingzhou-caron-sports-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TRAVERSE FITNESS INC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-07-05",
+     "shipper": "DINGZHOU CARON SPORTS CO LTD",
+     "consignee": "TRAVERSE FITNESS INC",
+     "description": "NINJA BLOCKS POLE PADDING CRASH MAT HS CODE :9506919000",
+     "origin_port": "Shanghai, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE :9506919000",
+     "bol": "EGLV141600459173",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dingzhou-caron-sports-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 20,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": true,
+     "why": [
+      "AM -45: the record names a different buyer (TRAVERSE FITNESS INC)",
+      "AM +3: origin port shanghai",
+      "AM +1: US port new york",
+      "GP +20: arrival date is in the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2026-02-12",
+     "shipper": "DINGZHOU CARON SPORTS CO LTD",
+     "consignee": "AWS CUSTOM DESIGN LLC",
+     "description": "COLUMN PAD",
+     "origin_port": "Ching Tao, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "ONEYTAOG04046700",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dingzhou-caron-sports-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (AWS CUSTOM DESIGN LLC)",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   }
+  ],
+  "signal": 10,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DIPOND IMPORT AND EXPORT CO LTD",
+  "role": "maker or trader",
+  "country": "China, city not shown",
+  "products": "[\"Mini Flash Ball (DP-101H)\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dipond-import-and-export-co-ltd"
+ },
+ {
+  "name": "DONGGUAN ATOP TECH CO LTD",
+  "role": "maker or trader",
+  "country": "China, Dongguan, Guangdong",
+  "products": "[\"Outdoor Dog Toys Interactive Pet Toys with Grab Sheets for Dogs Outdoor Training Soccer Pet Crunch Balls\", \"Dog Toy Rubber Ball Chew Dispenser Leakage Food Play Ball Interactive Pet Dental Teething Training Toy\", \"Compound Milling Machinecnc Computer Numeric",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dongguan-atop-tech-co-ltd"
+ },
+ {
+  "name": "DONGGUAN INCHOL PET PRODUCTS CO LTD",
+  "role": "maker or trader",
+  "country": "China, Dongguan, Guangdong",
+  "products": "[\"Custom Sound Vinyl Spike Ball Anti-Chew Toy/Pet Toy\", \"Pet Vocal Vinyl Thorn Ball Bite Resistant Toy\", \"Et Vocal Vinyl Spiky Ball Bite Resistant Toy/Various Colors/Wholesale/Dog Toy\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dongguan-inchol-pet-products-co-ltd"
+ },
+ {
+  "name": "DONGGUAN LIJIEFA INFLATABLE PRODUCTS COMPANY",
+  "role": "maker or trader",
+  "country": "China, Dongguan, Guangdong",
+  "products": "[\"Water Walking Ball\", \"Inflatable Teeter Totter\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "dongguan-lijiefa-inflatable-products-company",
+  "slug": "dongguan-lijiefa-inflatable-product",
+  "url": "https://importkey.com/i/dongguan-lijiefa-inflatable-product",
+  "chart": {
+   "Feb 2016": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2016-02-29",
+     "shipper": "DONGGUAN LIJIEFA INFLATABLE PRODUCT",
+     "consignee": "POLAR PRODUCTS INC",
+     "description": "UNIVERAL BLADDER PVC CONNECTER HS CODE:40169990.90 HS CODE:39174000.00",
+     "origin_port": "Yantian, China",
+     "us_port": "New York/Newark Area, Newark, New Jersey",
+     "hs_code": "HS CODE:40169990.90,HS CODE:39174000.00",
+     "bol": "HJSCSZP5G6266500",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-lijiefa-inflatable-product",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (POLAR PRODUCTS INC)",
+      "AM +4: origin port yantian",
+      "AM +1: US port new york",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'pvc'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DONGGUAN ZHENGXIN COMMERCIAL CO LTD",
+  "role": "maker or trader",
+  "country": "China, Dongguan, Guangdong",
+  "products": "[\"Juggling Balls\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": true,
+  "given_slug": "dongguan-zhengxin-commercial-co-ltd",
+  "slug": "dongguan-zhengxin-commercial-co-ltd",
+  "url": "https://importkey.com/i/dongguan-zhengxin-commercial-co-ltd",
+  "chart": {
+   "Oct 2024": "1",
+   "Mar 2025": "1"
+  },
+  "latest_cartons": null,
+  "season_2026": 0,
+  "season_2025": 0,
+  "months_2026": {},
+  "records": [
+   {
+    "rec": {
+     "arrival_date": "2025-03-02",
+     "shipper": "DONGGUAN ZHENGXIN COMMERCIAL CO LTD",
+     "consignee": "DFS NORTH AMERICA A DIVISION",
+     "description": "11.116 PCS. 188 CARTONS 8.67 CBM. STUFFED T OYS-PLUSH TOYS HS NR. 9503.0041 AS PERPO 115 AND IBTT SO 1469 DFS NORTH AMERICA PO 1969 56DFS USA",
+     "origin_port": "Yantian, China",
+     "us_port": "Los Angeles, California",
+     "hs_code": "",
+     "bol": "HLCUSZX2501BAVY6",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-zhengxin-commercial-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DFS NORTH AMERICA A DIVISION)",
+      "AM +4: origin port yantian",
+      "AM +8: US port los angeles",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2025-02-21",
+     "shipper": "DONGGUAN JIATONG FURNITURE CO LTD",
+     "consignee": "DONGGUAN",
+     "description": "COFFEE TABLE HTS CODE 9403608081 ACI SPO WHS-68923-38461458",
+     "origin_port": "Shanghai, China",
+     "us_port": "Tacoma, Washington",
+     "hs_code": "HTS CODE 9403608081,HS-68923",
+     "bol": "HLCUSHA250141278",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-zhengxin-commercial-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DONGGUAN)",
+      "AM +3: origin port shanghai",
+      "AM +3: US port tacoma",
+      "GP -60: arrival date is outside the 2027-season window"
+     ]
+    }
+   },
+   {
+    "rec": {
+     "arrival_date": "2024-10-16",
+     "shipper": "DONGGUAN ZHENGXIN COMMERCIAL CO LTD",
+     "consignee": "DFS NORTH AMERICA A DIVISION OF",
+     "description": "7932 PCS. 189CARTONS APPROX. 10,66 CBM. STU FFED TOYS-PLUSH TOYS HS NR. 9503.0041 AS PER PO 101533 AND IBTT OC 37220 DFS NORTH AMERI CA PO TBA! SHIPMENT FROM YANTIAN TO TORRANCE , CALIFORNIA,USA - DAP DELIVERY",
+     "origin_port": "Yantian, China",
+     "us_port": "Long Beach, California",
+     "hs_code": "",
+     "bol": "HDMUSZPM89946100",
+     "source": "importkey",
+     "source_url": "https://importkey.com/i/dongguan-zhengxin-commercial-co-ltd",
+     "page_role": "maker or trader",
+     "first_seen": "2026-12-09T14:38:38Z"
+    },
+    "score": {
+     "andymark": 0,
+     "game_piece": 0,
+     "combined": 0,
+     "label": "WEAK",
+     "direct": false,
+     "in_window": false,
+     "why": [
+      "AM -45: the record names a different buyer (DFS NORTH AMERICA A DIVISION OF)",
+      "AM +4: origin port yantian",
+      "AM +8: US port long beach",
+      "GP -60: arrival date is outside the 2027-season window",
+      "GP +12: description contains 'toy'"
+     ]
+    }
+   }
+  ],
+  "signal": 0,
+  "best_score": 0,
+  "hidden_buyers": 0
+ },
+ {
+  "name": "DONGYANG SHUANGFENG HOTFIXTAPE CO LTD",
+  "role": "maker or trader",
+  "country": "China, Jinhua, Zhejiang",
+  "products": "[\"Nby-1-2 FDA Approved TPE & Silicone Training Material Yoga Training Balls Peanut Shape Massage Balls\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dongyang-shuangfeng-hotfixtape-co-ltd"
+ },
+ {
+  "name": "DONGYANG XINYUAN HOUSEHOLD PRODUCTS CO LTD",
+  "role": "maker or trader",
+  "country": "China, Jinhua, Zhejiang",
+  "products": "[\"Creative 25cm Cotton Sports Simulation Football and Rugby Plush Toy\", \"Cute 25cm PP Filled Rugby Ball Doll Stuffed Plush Toys\", \"Sports Throw Pillows Basketball Softball Football Soccer Volleyball Tennis Pillow Fluffy Stuffed Plush Cushion Gift for Senior Ni",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dongyang-xinyuan-household-products-co-ltd"
+ },
+ {
+  "name": "DOUBLE WINNER CO LTD",
+  "role": "maker or trader",
+  "country": "China, Nantong, Jiangsu",
+  "products": "[\"Basketball\", \"Machine-Stitched Soccerball -2\", \"Machine-Stitched Soccerball -1\", \"Machine-Stitched Soccerball\", \"Volleyball - 1\", \"Volleyball - 3\", \"Volleyball - 2\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "double-winner-coltd"
+ },
+ {
+  "name": "DPABROAD GLOBAL INTERNATIONAL LIMITED",
+  "role": "maker or trader",
+  "country": "China, city not shown",
+  "products": "[\"Basketball\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dpabroad-global-international-limited"
+ },
+ {
+  "name": "DRAGON TAI CO LTD",
+  "role": "maker or trader",
+  "country": "China, Shenzhen, Guangdong",
+  "products": "[\"EVA Frisbee - 2\", \"EVA Frisbee - 3\", \"PU Foam Frisbee\"]",
+  "scanned": "2026-12-09T14:38:38Z",
+  "found": false,
+  "given_slug": "dragon-tai-co-ltd"
  }
 ]
