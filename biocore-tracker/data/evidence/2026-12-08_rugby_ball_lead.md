@@ -99,3 +99,28 @@ CBP FOIA: https://www.cbp.gov/site-policy-notices/foia
 > Effective January 22, 2026, CBP is no longer accepting hard copy (mail/fax/email) Freedom of Information Act (FOIA) request for CBP records. ... submit your records request through the CBP SecureRelease portal or www.FOIA.gov.
 
 No FOIA request was submitted. The exact-bill request remains drafted in `FOIA_REQUEST_DRAFTS.md`, Request D.
+
+## 8. ONE tracking and other browser checks (2026-12-09)
+
+Ocean Network Express Cargo Tracking, bill `ONEYTPEG87645700`; ONE requires the last 12 characters, `TPEG87645700`:
+
+> Total 2 results
+> NYKU8530080 | 40'DRY ST. 12,659.300 KGS | COLUMBUS, OH | NS RAIL - COLUMBUS RICKENBACKER (RAILRAMP) | Unloaded from rail at inbound rail destination | 2026-12-07 17:17 | TACOMA, WA, UNITED STATES | 2026-11-18 22:11
+> TLLU6118297 | 40'DRY ST. 8,008.590 KGS | COLUMBUS, OH | NS RAIL - COLUMBUS RICKENBACKER (RAILRAMP) | Gate Out from Inbound CY for Delivery to Consignee | 2026-12-09 12:23 | TACOMA, WA, UNITED STATES | 2026-11-18 22:11
+
+Total: 20,667.890 kg. Source: https://www.one-line.com/one-ecom/manage-shipment/cargo-tracking?trakNoParam=TPEG87645700
+
+ImportDoor home search:
+
+> ASF GLOBAL — 242 shipments
+> ASF GLOBAL LLC — 165 shipments
+> Data through October 2026 · updated monthly
+
+Opening ASF GLOBAL produced a Select Plan dialog. The free plan includes profiles, while bill-of-lading details are listed under the paid Starter plan. No shipment details were read. The requested account searches remain undone.
+
+Taiwan GA30E: direct connections timed out. The official form copy says:
+
+> The preliminary trade statistics for 2026/11 will be released before 10 a.m. on 2026/12/10
+> Quantity statistics are available only for 11-digit commodity codes.
+
+The form has `maxYear=2026`, `maxMonth=10`, and a CAPTCHA. No GA30 monthly result was obtained.

@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 33 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.33). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 33 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.34). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -1864,7 +1864,26 @@ Approximately 25 classes got their first try in this round (trademark copies, pr
 
 **Judgement of the judge:** stop the name rounds and the network rounds. They cannot add the buyer field. The tests that can decide are: the Census file of 2027-01-07, the person steps (India customs manifest search with event `SDM` and bill `CEI0349988`; carrier tracking by bill `CEI0349988`), the FIRST post about the kit box, and the kickoff.
 
-### 0.33 The official KitBot shopping list of 2026-12-09 (read at the request of the user)
+### 0.33 Browser checks: ImportDoor, Taiwan GA30 and ONE tracking (2026-12-09)
+
+**ONE bill `ONEYTPEG87645700` (entered as required without `ONEY`: `TPEG87645700`).** The official Cargo Tracking page returned 2 containers, not 1:
+
+| Container | Weight | Latest place | Latest event | POD / vessel arrival |
+|---|---:|---|---|---|
+| NYKU8530080 | 12,659.300 kg | COLUMBUS, OH; NS RAIL - COLUMBUS RICKENBACKER (RAILRAMP) | Unloaded from rail at inbound rail destination, 2026-12-07 17:17 | TACOMA, WA, UNITED STATES; 2026-11-18 22:11 |
+| TLLU6118297 | 8,008.590 kg | COLUMBUS, OH; NS RAIL - COLUMBUS RICKENBACKER (RAILRAMP) | Gate Out from Inbound CY for Delivery to Consignee, 2026-12-09 12:23 | TACOMA, WA, UNITED STATES; 2026-11-18 22:11 |
+
+Total weight: **20,667.890 kg**. Final inland place shown: **Columbus, Ohio**. This confirms and extends the earlier tracking note; it is not Kokomo, Joliet or Indianapolis. If the public 1,331-carton count covers both containers, the average is approximately 15.53 kg per carton. (CONFIRMED for carrier fields; the carton-average calculation assumes the count covers both.)
+
+Source: `https://www.one-line.com/one-ecom/manage-shipment/cargo-tracking?trakNoParam=TPEG87645700`.
+
+**ImportDoor.** Its home search found importer `ASF GLOBAL` (242 shipments) and `ASF GLOBAL LLC` (165 shipments), but opening the company history produced a plan/account dialog. The public importer directory did not provide the requested consignee/shipper filter. No house bill, notify party or weight was obtained, and no `KOKOMO` or `ANDYMARK` match was visible. ImportDoor labels its current data as **through October 2026**, so the Norfolk arrival of 2026-11-09 is outside its current data even after sign-in. The requested SOLITAIRE LOGISTIC and SPORTING SYNDICATE searches still need an account. (CONFIRMED)
+
+**Taiwan GA30.** Direct browser and command-line connections to `portal.sw.nat.gov.tw/APGA/GA30E` timed out. A public reader copy of the official page confirms that the form requires a CAPTCHA and that quantity is available only for 11-digit commodity codes. Its current form has maximum month `2026-10` and says November 2026 preliminary statistics will be released before 10 a.m. on 2026-12-10. Thus the requested November values are not yet published, and the August-October pieces/kilograms were not obtained in this session. (CONFIRMED)
+
+**Effect on the estimates (added by the tracker session, 2026-12-09):** section 0.24 gave this test: "Columbus, Ohio closes the Sporting King lot." The carrier page shows Columbus, Ohio for the 2 containers. Thus the Sporting King lot is closed as a rival (before: approximately 1%; now: below 0.5%, GUESS). The most probable buyer stays the net system company near Columbus (LIKELY). The lead does not change by a measurable amount (56% and approximately 32%, GUESS). Correction of my instruction: I called the ImportDoor step a free account step. The bill details are in a paid plan, so this step has no value without payment. The Taiwan statistics for November come on 2026-12-10; the portal refuses this session, so only a person can read them.
+
+### 0.34 The official KitBot shopping list of 2026-12-09 (read at the request of the user)
 
 Sources: the FRC blog post "2027 KitBot Shopping List" (FIRST staff, 2026-12-09), read through its copy in the Chief Delphi thread 526876 (15 posts), and the file `2027-kitbot-spacers.zip` that the blog post links (FIRST file store, last change 2026-12-09 14:29 GMT).
 
@@ -1981,7 +2000,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 | Company | Record | Result |
 |---|---|---|
-| Sporting King (Taiwan) | 2026-11-18, Kaohsiung > Tacoma, 1,331 cartons, ONEYTPEG87645700 | Approximately 1% (GUESS; round 24, section 0.24; before: 5%). The maker makes nets and sports hardware, no balls (LIKELY). The maker is the shipper on a carrier bill; AndyMark's Taiwan lane shows IFS to ASF (LIKELY). Probable buyer: Sports Imports, a net system company near Columbus, Ohio (approximately 50%, GUESS). The tracking note (rail to Columbus, Ohio; 12,659 kg) was not read again: the carrier page needs a browser. |
+| Sporting King (Taiwan) | 2026-11-18, Kaohsiung > Tacoma, 1,331 cartons, ONEYTPEG87645700 | Approximately 1% (GUESS; round 24, section 0.24; before: 5%). The maker makes nets and sports hardware, no balls (LIKELY). The maker is the shipper on a carrier bill; AndyMark's Taiwan lane shows IFS to ASF (LIKELY). Probable buyer: Sports Imports, a net system company near Columbus, Ohio (approximately 50%, GUESS). **Closed on 2026-12-09 (section 0.33):** the user read the carrier page: 2 containers (12,659.3 kg and 8,008.59 kg), rail to Columbus, Ohio, gate out for delivery on 2026-12-09. Now below 0.5% (GUESS). |
 | Build Ray Enterprise (Taiwan) | 2026-11-17, Kaohsiung > Los Angeles, text masked "... SET", EGLV003601341738 | Not AndyMark (LIKELY). Its hidden buyer was there in July 2026 too, for ballet bars. The company makes exercise equipment. |
 | Bigfun (Vietnam) | retail toys | Not the piece. |
 
@@ -2028,8 +2047,8 @@ The 3 steps in section 0 come first. Then:
 4. **Panjiva** (account): notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL.
 0. **India customs public page (ICEGATE)**: the steps are in section 0.9. Free, no login, approximately 5 minutes.
 8. **Carrier tracking of the Norfolk bill (added in round 33)**: open the tracking page of CMA CGM (cma-cgm.com) in a browser, bill `CEI0349988` (then container `FSCU8311034`). Read the place of delivery and each rail or truck move in the USA before 2026-12-04. A delivery near Indianapolis or Chicago is a plus for AndyMark.
-6. **Carrier tracking of the Sporting King bill**: open the Cargo Tracking page of Ocean Network Express (one-line.com) in a browser, bill `ONEYTPEG87645700`. Read the final place of delivery and the weight (section 0.24).
-7. **ImportDoor (free account), PortExaminer search form, USPTO trademark search**: 3 optional steps of round 25. The details are at the end of section 0.25.
+6. **Carrier tracking of the Sporting King bill**: open the Cargo Tracking page of Ocean Network Express (one-line.com) in a browser, bill `ONEYTPEG87645700`. Read the final place of delivery and the weight (section 0.24). **Done by the user on 2026-12-09: Columbus, Ohio; 20,667.89 kg in 2 containers (section 0.33).**
+7. **ImportDoor (the user tried it on 2026-12-09: the bill details are in a paid plan, and the data stops at October 2026; section 0.33), PortExaminer search form, USPTO trademark search**: 3 optional steps of round 25. The details are at the end of section 0.25.
 5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. Request D (the Norfolk bill) is the most useful one. The chance of an answer before kickoff is less than 10%.
 
 ## 10. Limits
