@@ -69367,125 +69367,141 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls and rugby equipment",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "REBEL SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls, leather and PVC footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "JPS OVERSEAS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby, basketballs, net, soccer, Aussie rules balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "KAREZ SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "VASTRO",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rubber rugby balls, footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "NEW JULLUNDUR SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby league balls, netballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "DIAJARA INTERNATIONAL",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls, basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "VIR BROTHERS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Vibro Sports brand; rugby, basket, footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "M C N SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Leather basketballs, PU soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "DHIR ENTERPRISES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Dixon rubber basketballs, footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "DHIR SPORTING CORPORATION",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "VINAY INDUSTRIES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Leather basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "NAGORY INDIA",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Leather basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "PARKASH LEATHER COMPANY",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PU basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "MARSHALL EXPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Leather basketballs (ImportKey marshall-exports is an unrelated name)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "marshall-exports",
   "url": "https://importkey.com/i/marshall-exports",
   "chart": {
    "Jan 2019": "3"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -69503,7 +69519,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/marshall-exports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69585,22 +69601,25 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SAKAY TRADERS",
   "role": "trading_company",
   "country": "India, Jalandhar",
   "products": "Basketballs, net balls; US buyer Booshie Inc",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "sakay-traders",
   "slug": "sakay-traders",
   "url": "https://importkey.com/i/sakay-traders",
   "chart": {
    "Feb 2025": "1",
    "Mar 2025": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -69618,7 +69637,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sakay-traders",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69652,7 +69671,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sakay-traders",
      "page_role": "trading_company",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69683,61 +69702,69 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "WARYAM SPORTS CO",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PU/PVC soccer balls, basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SPARTAN SPORTS INDUSTRIES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Basketballs, football equipment",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "BHASEEN SPORTS PVT LTD",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Basketballs, sports goods",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "LORDZ SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Basketballs, net balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "RPS INTERNATIONAL",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Netballs, synthetic rubber footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "JPS INTERNATIONAL",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Net balls (ImportKey jps-international is a Guatemala firm)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "jps-international",
   "url": "https://importkey.com/i/jps-international",
   "chart": {
    "Nov 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -69757,7 +69784,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jps-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69783,8 +69810,9 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Net balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "karan-international",
   "url": "https://importkey.com/i/karan-international",
   "chart": {
@@ -69798,6 +69826,7 @@
    "May 2026": "1",
    "Jul 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 5,
   "months_2026": {
@@ -69822,7 +69851,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/karan-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69850,7 +69879,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/karan-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69878,7 +69907,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/karan-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69906,7 +69935,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/karan-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69934,7 +69963,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/karan-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -69962,37 +69991,42 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PVC inflatable footballs, soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SUNRISE SPORTS CREATIONS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PU soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "KHORANA SPORTS INDUSTRIES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PU soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "GAG WEARS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Promotional PU soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "gag-wears",
   "url": "https://importkey.com/i/gag-wears",
   "chart": {
    "Sep 2016": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -70010,7 +70044,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/gag-wears",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70037,128 +70071,144 @@
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Inflatable PU and synthetic soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "R M S OVERSEAS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rubber street soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "REDZ SPORTS INTERNATIONAL",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Footballs, football equipment",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "IMPERIAL SPORTS PRIVATE LIMITED",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "WELLDONE SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PU inflatable footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "CSR SPORTS",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Kids footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "BRUCE & CO",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Bruco footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "RUGBYBALLS WORLDWIDE",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls and equipment",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "KRANTI SPORTS INDUSTRIES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls, volleyballs, footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "RAJINDRA SPORTS INTERNATIONAL",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls, sports goods",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "MONIKA SPORTS INDUSTRIES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Rugby balls, sports goods (est. 1991)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "A P G SPORTS INDUSTRIES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Cricket, hockey, soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "GOLDEN SPORTS AND GAMES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Sports balls (est. 1958)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "BIPAN SPORTS INDUSTRIES",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "PU and synthetic footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "PIONEER SPORTS WORKS PRIVATE LIMITED",
   "role": "maker",
   "country": "India, Jalandhar",
   "products": "Sports equipment (Nakodar Road)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "BHALLA INTERNATIONAL",
   "role": "maker",
   "country": "India, Meerut",
   "products": "Vinex brand; medicine balls, basketballs, PE gear; Nov-Dec 2026 shipments to Gopher, Litania; Brybelly Indiana",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "bhalla-international",
   "slug": "bhalla-international",
   "url": "https://importkey.com/i/bhalla-international",
   "chart": {
@@ -70176,6 +70226,7 @@
    "Nov 2026": "199",
    "Dec 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 366,
   "season_2025": 3,
   "months_2026": {
@@ -70206,7 +70257,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70238,7 +70289,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70268,7 +70319,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70298,7 +70349,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70328,7 +70379,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70355,8 +70406,9 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "PVC sports balls, athletic equipment",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "bhalla-sports-pvt-ltd",
   "slug": "bhalla-sports-pvt-ltd",
   "url": "https://importkey.com/i/bhalla-sports-pvt-ltd",
   "chart": {
@@ -70367,6 +70419,7 @@
    "Jan 2021": "4",
    "Apr 2021": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -70384,7 +70437,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70415,7 +70468,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70445,7 +70498,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70476,7 +70529,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70507,7 +70560,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhalla-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70533,16 +70586,18 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "Medicine balls (rubber), basketballs, soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "GARG SPORTS INTERNATIONAL PRIVATE LIMITED",
   "role": "maker",
   "country": "India, Meerut",
   "products": "PVC kids softy footballs, PE gear; Dec 2025 row with hidden buyer (kids parachute)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "garg-sports-international-private-l",
   "slug": "garg-sports-international-private-l",
   "url": "https://importkey.com/i/garg-sports-international-private-l",
   "chart": {
@@ -70550,6 +70605,7 @@
    "Nov 2025": "1",
    "Dec 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 2,
   "months_2026": {},
@@ -70567,7 +70623,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/garg-sports-international-private-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 17,
@@ -70597,7 +70653,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/garg-sports-international-private-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70627,7 +70683,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/garg-sports-international-private-l",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70654,8 +70710,9 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "Athletics and PE equipment; buyer Clean Run Productions",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "sahni-sports-private-limited",
   "slug": "sahni-sports-private-limited",
   "url": "https://importkey.com/i/sahni-sports-private-limited",
   "chart": {
@@ -70706,6 +70763,7 @@
    "Apr 2025": "1",
    "Dec 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {},
@@ -70723,7 +70781,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sahni-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70752,7 +70810,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sahni-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70783,7 +70841,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sahni-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70813,7 +70871,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sahni-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70843,7 +70901,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sahni-sports-private-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70871,13 +70929,15 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "Gym balls, medicine balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "sports-land-overseas-pvt-ltd",
   "slug": "sports-land-overseas-pvt-ltd",
   "url": "https://importkey.com/i/sports-land-overseas-pvt-ltd",
   "chart": {
    "Feb 2017": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -70895,7 +70955,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sports-land-overseas-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70923,8 +70983,9 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "SG cricket balls and gear; Oct 2026 row with hidden buyer",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "sanspareils-greenlands-pvt-ltd",
   "slug": "sanspareils-greenlands-pvt-ltd",
   "url": "https://importkey.com/i/sanspareils-greenlands-pvt-ltd",
   "chart": {
@@ -70938,6 +70999,7 @@
    "Oct 2026": "1",
    "Nov 2026": "1"
   },
+  "latest_cartons": 1,
   "season_2026": 3,
   "season_2025": 1,
   "months_2026": {
@@ -70964,7 +71026,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanspareils-greenlands-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -70995,7 +71057,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanspareils-greenlands-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 17,
@@ -71027,7 +71089,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanspareils-greenlands-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71058,7 +71120,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanspareils-greenlands-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71087,7 +71149,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanspareils-greenlands-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71114,8 +71176,9 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "PVC and PU footballs",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "hind-sports",
   "slug": "hind-sports",
   "url": "https://importkey.com/i/hind-sports",
   "chart": {
@@ -71123,6 +71186,7 @@
    "Mar 2021": "2",
    "Aug 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {},
@@ -71140,7 +71204,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hind-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71170,7 +71234,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hind-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71201,7 +71265,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hind-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71228,21 +71292,24 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "Soccer balls, PU footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "DEE KAY ENTERPRISES",
   "role": "maker",
   "country": "India, Meerut",
   "products": "Rubber balls, volleyballs, inflatable footballs",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "dee-kay-enterprises",
   "url": "https://importkey.com/i/dee-kay-enterprises",
   "chart": {
    "Oct 2018": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -71260,7 +71327,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/dee-kay-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71286,37 +71353,42 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "Futsal and footballs, rubber balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "BHAVYA SPORTS INDUSTRIES",
   "role": "maker",
   "country": "India, Meerut",
   "products": "PU footballs, PVC volleyballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "TOON SPORTS",
   "role": "maker",
   "country": "India, Meerut",
   "products": "PVC and PU volleyballs, soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "MOHINDRA ENTERPRISES",
   "role": "maker",
   "country": "India, Meerut",
   "products": "Volleyballs, footballs, shooting balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "mohindra-enterprises",
   "url": "https://importkey.com/i/mohindra-enterprises",
   "chart": {
    "Oct 2018": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -71334,7 +71406,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/mohindra-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71360,32 +71432,36 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "PU volleyballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "PANKAJ SPORTS",
   "role": "maker",
   "country": "India, Meerut",
   "products": "Basketballs, inflatable footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "BHAWANA ENTERPRISES",
   "role": "maker",
   "country": "India, Meerut",
   "products": "Rubber volleyballs, plastic hockey balls, footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "RIDDHI-SIDDHI ENTERPRISES",
   "role": "maker",
   "country": "India, Meerut",
   "products": "PVC soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "riddhi-siddhi-enterprises",
   "url": "https://importkey.com/i/riddhi-siddhi-enterprises",
   "chart": {
@@ -71393,6 +71469,7 @@
    "May 2022": "1",
    "Nov 2024": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -71410,7 +71487,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/riddhi-siddhi-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71439,7 +71516,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/riddhi-siddhi-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71469,7 +71546,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/riddhi-siddhi-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71494,22 +71571,25 @@
   "role": "maker",
   "country": "India, Meerut",
   "products": "PVC volleyballs, leather balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "RAJWATI ENTERPRISES",
   "role": "maker",
   "country": "India, Meerut",
   "products": "Leather medicine balls, shooting balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "rajwati-enterprises",
   "url": "https://importkey.com/i/rajwati-enterprises",
   "chart": {
    "Oct 2020": "2",
    "Feb 2021": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -71527,7 +71607,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rajwati-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71557,7 +71637,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/rajwati-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71585,13 +71665,15 @@
   "role": "maker",
   "country": "India, Delhi / Gurugram",
   "products": "Inflatable balls (soccer, volley, basketballs), FIBA partner",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "cosco-india-limited",
   "slug": "cosco-india-limited",
   "url": "https://importkey.com/i/cosco-india-limited",
   "chart": {
    "Jun 2019": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -71609,7 +71691,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/cosco-india-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71635,24 +71717,27 @@
   "role": "maker",
   "country": "India, Delhi",
   "products": "PVC and plastic balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "KULDEEP SPORTS",
   "role": "maker",
   "country": "India, New Delhi",
   "products": "PU volleyballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "LEATHERWARE PVT LTD",
   "role": "maker",
   "country": "Pakistan, Sialkot (Daska Road)",
   "products": "athletic sport balls and footballs; ships to Molten USA, Ball Bounce and Sport, New Balance",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "leatherware-pvt-ltd",
   "url": "https://importkey.com/i/leatherware-pvt-ltd",
   "chart": {
@@ -71662,6 +71747,7 @@
    "Apr 2026": "2",
    "Jun 2026": "1"
   },
+  "latest_cartons": 467,
   "season_2026": 0,
   "season_2025": 2,
   "months_2026": {
@@ -71683,7 +71769,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/leatherware-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71712,7 +71798,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/leatherware-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71741,7 +71827,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/leatherware-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71771,7 +71857,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/leatherware-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71800,7 +71886,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/leatherware-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71827,8 +71913,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot (Muzaffarpur)",
   "products": "balls (incl. boccia balls), sports goods",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "agfo-sports",
   "url": "https://importkey.com/i/agfo-sports",
   "chart": {
@@ -71843,6 +71930,7 @@
    "Aug 2026": "1",
    "Sep 2026": "1"
   },
+  "latest_cartons": 11,
   "season_2026": 2,
   "season_2025": 6,
   "months_2026": {
@@ -71869,7 +71957,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/agfo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71900,7 +71988,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/agfo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71932,7 +72020,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/agfo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71962,7 +72050,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/agfo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -71991,7 +72079,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/agfo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72018,14 +72106,16 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "artificial leather soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "sportica-group",
   "url": "https://importkey.com/i/sportica-group",
   "chart": {
    "Dec 2025": "1",
    "Nov 2026": "1"
   },
+  "latest_cartons": 71,
   "season_2026": 1,
   "season_2025": 1,
   "months_2026": {
@@ -72045,7 +72135,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sportica-group",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72076,7 +72166,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sportica-group",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72103,8 +72193,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot (Capital Road)",
   "products": "sports goods; buyer Harrow Sports",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "sialkot-mfg-co",
   "url": "https://importkey.com/i/sialkot-mfg-co",
   "chart": {
@@ -72147,6 +72238,7 @@
    "Jul 2025": "2",
    "Sep 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {},
@@ -72164,7 +72256,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72194,7 +72286,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72223,7 +72315,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72253,7 +72345,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72282,7 +72374,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72309,8 +72401,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "durus-industries-pvt-ltd",
   "url": "https://importkey.com/i/durus-industries-pvt-ltd",
   "chart": {
@@ -72329,6 +72422,7 @@
    "Sep 2025": "1",
    "Oct 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 2,
   "months_2026": {},
@@ -72346,7 +72440,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/durus-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72376,7 +72470,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/durus-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72407,7 +72501,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/durus-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72437,7 +72531,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/durus-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72468,7 +72562,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/durus-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72495,8 +72589,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot (Kashmir Road)",
   "products": "soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "moltex-sporting-goods-pvt-ltd",
   "url": "https://importkey.com/i/moltex-sporting-goods-pvt-ltd",
   "chart": {
@@ -72536,6 +72631,7 @@
    "Jul 2021": "5",
    "Jun 2024": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -72553,7 +72649,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/moltex-sporting-goods-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72583,7 +72679,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/moltex-sporting-goods-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72613,7 +72709,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/moltex-sporting-goods-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72643,7 +72739,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/moltex-sporting-goods-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72673,7 +72769,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/moltex-sporting-goods-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72700,8 +72796,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "balls; shipped to Flaghouse Inc",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "reliable-sports",
   "url": "https://importkey.com/i/reliable-sports",
   "chart": {
@@ -72722,6 +72819,7 @@
    "Oct 2022": "1",
    "Sep 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {},
@@ -72739,7 +72837,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/reliable-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72770,7 +72868,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/reliable-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72800,7 +72898,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/reliable-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72830,7 +72928,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/reliable-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72861,7 +72959,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/reliable-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72888,8 +72986,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "alaay-industries",
   "url": "https://importkey.com/i/alaay-industries",
   "chart": {
@@ -72897,6 +72996,7 @@
    "Aug 2025": "1",
    "Feb 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {
@@ -72916,7 +73016,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alaay-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72946,7 +73046,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alaay-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -72976,7 +73076,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alaay-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73006,7 +73106,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alaay-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73036,7 +73136,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alaay-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73063,8 +73163,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer goods and balls; buyers Kwik Goal, Pulse Sports",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "jsd-sports-pvt-ltd",
   "url": "https://importkey.com/i/jsd-sports-pvt-ltd",
   "chart": {
@@ -73078,6 +73179,7 @@
    "Sep 2026": "1",
    "Oct 2026": "1"
   },
+  "latest_cartons": 357,
   "season_2026": 3,
   "season_2025": 1,
   "months_2026": {
@@ -73105,7 +73207,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jsd-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73136,7 +73238,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jsd-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73166,7 +73268,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jsd-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73196,7 +73298,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jsd-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73226,7 +73328,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/jsd-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73253,13 +73355,15 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "footballs and gloves; ships to Voit Corporation (Texas)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "craftsman-pvt-ltd",
   "url": "https://importkey.com/i/craftsman-pvt-ltd",
   "chart": {
    "Apr 2020": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -73277,7 +73381,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/craftsman-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73304,8 +73408,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sports goods, probably balls; ships to Voit Corporation",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "madrigal-sports-pvt-ltd",
   "url": "https://importkey.com/i/madrigal-sports-pvt-ltd",
   "chart": {
@@ -73320,6 +73425,7 @@
    "Sep 2026": "1",
    "Nov 2026": "1"
   },
+  "latest_cartons": 559,
   "season_2026": 3,
   "season_2025": 3,
   "months_2026": {
@@ -73346,7 +73452,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/madrigal-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73376,7 +73482,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/madrigal-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73406,7 +73512,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/madrigal-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73437,7 +73543,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/madrigal-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73466,7 +73572,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/madrigal-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73494,8 +73600,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "inflatable balls and sports goods; buyers adidas, Puma, STX",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "awan-sports-industries-pvt-ltd",
   "slug": "awan-sports-industries-pvt-ltd",
   "url": "https://importkey.com/i/awan-sports-industries-pvt-ltd",
   "chart": {
@@ -73513,6 +73620,7 @@
    "Nov 2026": "6",
    "Dec 2026": "1"
   },
+  "latest_cartons": 621,
   "season_2026": 46,
   "season_2025": 81,
   "months_2026": {
@@ -73543,7 +73651,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/awan-sports-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73574,7 +73682,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/awan-sports-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73605,7 +73713,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/awan-sports-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73635,7 +73743,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/awan-sports-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73665,7 +73773,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/awan-sports-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73692,8 +73800,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot (Kashmir Road)",
   "products": "custom sports balls and teamwear; buyers adidas, Life Wear",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "capital-sports-corporation-pvt-ltd",
   "slug": "capital-sports-corporation-pvt-ltd",
   "url": "https://importkey.com/i/capital-sports-corporation-pvt-ltd",
   "chart": {
@@ -73710,6 +73819,7 @@
    "Oct 2026": "4",
    "Nov 2026": "1"
   },
+  "latest_cartons": 5960,
   "season_2026": 11,
   "season_2025": 9,
   "months_2026": {
@@ -73739,7 +73849,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/capital-sports-corporation-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73768,7 +73878,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/capital-sports-corporation-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73800,7 +73910,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/capital-sports-corporation-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73829,7 +73939,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/capital-sports-corporation-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73858,7 +73968,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/capital-sports-corporation-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73884,8 +73994,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot (Daska Road, Jaserwala)",
   "products": "footballs (claims FIFA Quality Pro balls)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "kicker-sports",
   "slug": "kicker-sports",
   "url": "https://importkey.com/i/kicker-sports",
   "chart": {
@@ -73900,6 +74011,7 @@
    "Aug 2026": "1",
    "Nov 2026": "2"
   },
+  "latest_cartons": 26,
   "season_2026": 3,
   "season_2025": 4,
   "months_2026": {
@@ -73927,7 +74039,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/kicker-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73957,7 +74069,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/kicker-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -73987,7 +74099,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/kicker-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74017,7 +74129,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/kicker-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74046,7 +74158,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/kicker-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74072,8 +74184,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sports goods; buyer SFG Sports Inc (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "pak-gilani-industries",
   "slug": "pak-gilani-industries",
   "url": "https://importkey.com/i/pak-gilani-industries",
   "chart": {
@@ -74083,6 +74196,7 @@
    "Aug 2026": "1",
    "Nov 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 2,
   "season_2025": 1,
   "months_2026": {
@@ -74105,7 +74219,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pak-gilani-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74136,7 +74250,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pak-gilani-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74167,7 +74281,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pak-gilani-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74197,7 +74311,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pak-gilani-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74227,7 +74341,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/pak-gilani-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74254,8 +74368,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot (Pasrur Road)",
   "products": "footballs, over 4 million balls per year; buyer Senda Athletics",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "vision-technologies-corp",
   "url": "https://importkey.com/i/vision-technologies-corp",
   "chart": {
@@ -74265,6 +74380,7 @@
    "Jan 2024": "1",
    "Feb 2024": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -74282,7 +74398,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/vision-technologies-corp",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74312,7 +74428,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/vision-technologies-corp",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74342,7 +74458,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/vision-technologies-corp",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74371,7 +74487,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/vision-technologies-corp",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74401,7 +74517,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/vision-technologies-corp",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74427,8 +74543,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "hand-stitched, machine-stitched and thermo-bonded footballs (since 1952)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "anwar-khawaja-industries-pvt-ltd",
   "url": "https://importkey.com/i/anwar-khawaja-industries-pvt-ltd",
   "chart": {
@@ -74464,6 +74581,7 @@
    "May 2026": "1",
    "Jun 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 1,
   "months_2026": {
@@ -74485,7 +74603,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74514,7 +74632,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74543,7 +74661,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74572,7 +74690,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74602,7 +74720,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-industries-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74628,8 +74746,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "hockey sticks, rackets, sports goods (AKI group)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "anwar-khawaja-composites",
   "url": "https://importkey.com/i/anwar-khawaja-composites",
   "chart": {
@@ -74639,6 +74758,7 @@
    "May 2026": "2",
    "Sep 2026": "1"
   },
+  "latest_cartons": 40,
   "season_2026": 1,
   "season_2025": 1,
   "months_2026": {
@@ -74661,7 +74781,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-composites",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74692,7 +74812,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-composites",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74721,7 +74841,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-composites",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74751,7 +74871,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-composites",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74781,7 +74901,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/anwar-khawaja-composites",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74808,13 +74928,15 @@
   "role": "maker",
   "country": "Pakistan, Sialkot (Daska Road)",
   "products": "soccer balls, volleyballs, handballs, apparel",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "talon-sports-pvt-ltd",
   "url": "https://importkey.com/i/talon-sports-pvt-ltd",
   "chart": {
    "Aug 2026": "1"
   },
+  "latest_cartons": 26,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -74834,7 +74956,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/talon-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74861,8 +74983,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "footballs and sports goods",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "alberta-sports-pvt-ltd",
   "url": "https://importkey.com/i/alberta-sports-pvt-ltd",
   "chart": {
@@ -74871,6 +74994,7 @@
    "May 2026": "1",
    "Aug 2026": "1"
   },
+  "latest_cartons": 19,
   "season_2026": 1,
   "season_2025": 1,
   "months_2026": {
@@ -74892,7 +75016,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alberta-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74923,7 +75047,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alberta-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74953,7 +75077,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alberta-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -74982,7 +75106,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/alberta-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75010,8 +75134,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sports goods; ships to Bounce Athletics",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "laser-sports-pvt-ltd",
   "url": "https://importkey.com/i/laser-sports-pvt-ltd",
   "chart": {
@@ -75042,6 +75167,7 @@
    "May 2026": "2",
    "Jun 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -75063,7 +75189,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/laser-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75093,7 +75219,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/laser-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75123,7 +75249,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/laser-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75153,7 +75279,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/laser-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75183,7 +75309,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/laser-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75210,22 +75336,25 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sports goods; 2024 shipment to Gopher Sport",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "KING RING SPORTS",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer goods; ships to Casa Soccer",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "king-ring-sports",
   "url": "https://importkey.com/i/king-ring-sports",
   "chart": {
    "Jun 2022": "1",
    "Mar 2023": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -75243,7 +75372,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/king-ring-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75272,7 +75401,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/king-ring-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75300,8 +75429,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sports goods, balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "p-k-sports",
   "url": "https://importkey.com/i/p-k-sports",
   "chart": {
@@ -75348,6 +75478,7 @@
    "Feb 2026": "2",
    "Mar 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 4,
   "months_2026": {
@@ -75368,7 +75499,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/p-k-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75397,7 +75528,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/p-k-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75426,7 +75557,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/p-k-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75455,7 +75586,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/p-k-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75484,7 +75615,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/p-k-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75510,8 +75641,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sports goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "comet-sports-pvt-ltd",
   "url": "https://importkey.com/i/comet-sports-pvt-ltd",
   "chart": {
@@ -75522,6 +75654,7 @@
    "Jul 2026": "1",
    "Sep 2026": "1"
   },
+  "latest_cartons": 13,
   "season_2026": 1,
   "season_2025": 4,
   "months_2026": {
@@ -75545,7 +75678,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/comet-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75576,7 +75709,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/comet-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75605,7 +75738,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/comet-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75634,7 +75767,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/comet-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75663,7 +75796,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/comet-sports-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75689,8 +75822,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "fiveb-sporting-goods-mfg-co",
   "url": "https://importkey.com/i/fiveb-sporting-goods-mfg-co",
   "chart": {
@@ -75776,6 +75910,7 @@
    "Apr 2025": "1",
    "May 2025": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -75793,7 +75928,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fiveb-sporting-goods-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75822,7 +75957,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fiveb-sporting-goods-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75851,7 +75986,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fiveb-sporting-goods-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75880,7 +76015,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fiveb-sporting-goods-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75909,7 +76044,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/fiveb-sporting-goods-mfg-co",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -75936,8 +76071,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (found in ball shipment search)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "new-in-international",
   "url": "https://importkey.com/i/new-in-international",
   "chart": {
@@ -75947,6 +76083,7 @@
    "Jun 2026": "1",
    "Sep 2026": "1"
   },
+  "latest_cartons": 1739,
   "season_2026": 1,
   "season_2025": 1,
   "months_2026": {
@@ -75969,7 +76106,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/new-in-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76000,7 +76137,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/new-in-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76030,7 +76167,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/new-in-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76060,7 +76197,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/new-in-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76090,7 +76227,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/new-in-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76117,14 +76254,16 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (found in ball shipment search)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "asdi-and-ansi-international",
   "url": "https://importkey.com/i/asdi-and-ansi-international",
   "chart": {
    "Oct 2017": "1",
    "Apr 2021": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -76142,7 +76281,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/asdi-and-ansi-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76172,7 +76311,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/asdi-and-ansi-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76199,8 +76338,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "safe-t-sports-international",
   "url": "https://importkey.com/i/safe-t-sports-international",
   "chart": {
@@ -76219,6 +76359,7 @@
    "Mar 2025": "3",
    "Jun 2025": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -76236,7 +76377,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/safe-t-sports-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 16,
@@ -76266,7 +76407,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/safe-t-sports-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76295,7 +76436,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/safe-t-sports-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 16,
@@ -76325,7 +76466,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/safe-t-sports-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76354,7 +76495,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/safe-t-sports-international",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76380,14 +76521,16 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "parwisha-sports",
   "url": "https://importkey.com/i/parwisha-sports",
   "chart": {
    "Nov 2020": "1",
    "Dec 2020": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -76405,7 +76548,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/parwisha-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76434,7 +76577,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/parwisha-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76460,8 +76603,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "malik-sports",
   "url": "https://importkey.com/i/malik-sports",
   "chart": {
@@ -76477,6 +76621,7 @@
    "Mar 2025": "1",
    "Apr 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -76496,7 +76641,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/malik-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76525,7 +76670,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/malik-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76556,7 +76701,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/malik-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76588,7 +76733,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/malik-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76617,7 +76762,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/malik-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76645,8 +76790,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "simon-sports-industries",
   "url": "https://importkey.com/i/simon-sports-industries",
   "chart": {
@@ -76669,6 +76815,7 @@
    "Jul 2020": "2",
    "Jul 2022": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -76686,7 +76833,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/simon-sports-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76715,7 +76862,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/simon-sports-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76744,7 +76891,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/simon-sports-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76773,7 +76920,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/simon-sports-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76802,7 +76949,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/simon-sports-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76828,8 +76975,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "goal-sports",
   "url": "https://importkey.com/i/goal-sports",
   "chart": {
@@ -76842,6 +76990,7 @@
    "Sep 2024": "2",
    "Aug 2025": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 2,
   "months_2026": {},
@@ -76859,7 +77008,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/goal-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76889,7 +77038,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/goal-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76919,7 +77068,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/goal-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76949,7 +77098,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/goal-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -76978,7 +77127,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/goal-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77004,8 +77153,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "sialkot-dynamics",
   "url": "https://importkey.com/i/sialkot-dynamics",
   "chart": {
@@ -77028,6 +77178,7 @@
    "Jun 2022": "1",
    "Jul 2022": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -77045,7 +77196,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-dynamics",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77074,7 +77225,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-dynamics",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77103,7 +77254,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-dynamics",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77132,7 +77283,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-dynamics",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77161,7 +77312,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sialkot-dynamics",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77187,8 +77338,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "spry-sports-corporation",
   "url": "https://importkey.com/i/spry-sports-corporation",
   "chart": {
@@ -77205,6 +77357,7 @@
    "Oct 2026": "6",
    "Nov 2026": "2"
   },
+  "latest_cartons": 168,
   "season_2026": 20,
   "season_2025": 3,
   "months_2026": {
@@ -77234,7 +77387,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/spry-sports-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77264,7 +77417,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/spry-sports-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77294,7 +77447,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/spry-sports-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77324,7 +77477,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/spry-sports-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77354,7 +77507,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/spry-sports-corporation",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77381,8 +77534,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "lilo-sports",
   "url": "https://importkey.com/i/lilo-sports",
   "chart": {
@@ -77433,6 +77587,7 @@
    "Jul 2025": "1",
    "Mar 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -77452,7 +77607,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/lilo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77482,7 +77637,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/lilo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77512,7 +77667,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/lilo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77543,7 +77698,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/lilo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77574,7 +77729,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/lilo-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77601,8 +77756,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "hugo-sports-pak",
   "url": "https://importkey.com/i/hugo-sports-pak",
   "chart": {
@@ -77615,6 +77771,7 @@
    "Apr 2022": "1",
    "Nov 2022": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -77632,7 +77789,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hugo-sports-pak",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77661,7 +77818,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hugo-sports-pak",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77691,7 +77848,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hugo-sports-pak",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77721,7 +77878,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hugo-sports-pak",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77750,7 +77907,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/hugo-sports-pak",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77776,8 +77933,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "bhatti-sports",
   "url": "https://importkey.com/i/bhatti-sports",
   "chart": {
@@ -77826,6 +77984,7 @@
    "Nov 2021": "1",
    "Dec 2021": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -77843,7 +78002,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhatti-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77872,7 +78031,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhatti-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77901,7 +78060,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhatti-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77930,7 +78089,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhatti-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77959,7 +78118,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/bhatti-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -77985,8 +78144,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "imano-sports",
   "url": "https://importkey.com/i/imano-sports",
   "chart": {
@@ -78000,6 +78160,7 @@
    "Jul 2025": "1",
    "Mar 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -78019,7 +78180,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/imano-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78049,7 +78210,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/imano-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78078,7 +78239,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/imano-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78108,7 +78269,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/imano-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78139,7 +78300,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/imano-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78166,14 +78327,16 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "sanali-sports",
   "url": "https://importkey.com/i/sanali-sports",
   "chart": {
    "Oct 2025": "1",
    "Aug 2026": "2"
   },
+  "latest_cartons": 249,
   "season_2026": 2,
   "season_2025": 1,
   "months_2026": {
@@ -78193,7 +78356,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanali-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78223,7 +78386,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanali-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78253,7 +78416,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanali-sports",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78279,13 +78442,15 @@
   "role": "maker",
   "country": "Pakistan, Sialkot (Daska Road)",
   "products": "hand-sewn and machine soccer balls, volleyballs, handballs, rugby balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "eureka-industries",
   "url": "https://importkey.com/i/eureka-industries",
   "chart": {
    "Sep 2026": "1"
   },
+  "latest_cartons": 9,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -78305,7 +78470,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/eureka-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78332,8 +78497,9 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer, rugby, volley and basketballs",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "tata-pak-industries",
   "url": "https://importkey.com/i/tata-pak-industries",
   "chart": {
@@ -78362,6 +78528,7 @@
    "Feb 2026": "1",
    "May 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 3,
   "months_2026": {
@@ -78382,7 +78549,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tata-pak-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78412,7 +78579,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tata-pak-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78442,7 +78609,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tata-pak-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78472,7 +78639,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tata-pak-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78502,7 +78669,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tata-pak-industries",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78530,22 +78697,25 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "volleyballs, rugby balls, soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "MICROTEX CORPORATION",
   "role": "maker",
   "country": "Pakistan, Sialkot (Roras Road)",
   "products": "volleyballs, soccer balls, gloves",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "microtex",
   "url": "https://importkey.com/i/microtex",
   "chart": {
    "Oct 2016": "1",
    "Sep 2017": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -78563,7 +78733,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/microtex",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78593,7 +78763,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/microtex",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78623,7 +78793,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/microtex",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78650,48 +78820,54 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer, hand, volley, futsal and beach balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "EMRIZE INDUSTRIES",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "American footballs, soccer and rugby balls, apparel",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "TOP SCORE INTERNATIONAL",
   "role": "maker",
   "country": "Pakistan, Punjab (Sialkot)",
   "products": "soccer, beach, promotional, rugby balls and American footballs",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "PATOLA SPORTS",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer balls, sportswear, bags",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "PRIDE TRUST",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer, promotional, basket and volley balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "SANYO ENTERPRISES",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer, volley and handballs, gloves, sportswear",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "sanyo-enterprises",
   "url": "https://importkey.com/i/sanyo-enterprises",
   "chart": {
@@ -78699,6 +78875,7 @@
    "Aug 2018": "1",
    "Sep 2018": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -78716,7 +78893,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanyo-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78745,7 +78922,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanyo-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78774,7 +78951,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sanyo-enterprises",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78800,45 +78977,51 @@
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer balls (since 1988)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "ASI SOCCER COMPANY",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "ALLIED SPORTS",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "football, handball, rugby balls",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "TALHA ENTERPRISES",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "sports goods and balls (directory listing)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "ORPHEUS ENTERPRISES PVT LTD",
   "role": "maker",
   "country": "Pakistan, Sialkot",
   "products": "soccer, futsal and rugby balls; apparel",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "orpheus-enterprises-pvt-ltd",
   "url": "https://importkey.com/i/orpheus-enterprises-pvt-ltd",
   "chart": {
    "Oct 2024": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -78856,7 +79039,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/orpheus-enterprises-pvt-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78882,8 +79065,9 @@
   "role": "maker",
   "country": "Thailand, Nonthaburi",
   "products": "tennis balls and sports balls; buyers Wilson, Babolat, Diadem",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "asia-sports-co-ltd",
   "slug": "asia-sports-co-ltd",
   "url": "https://importkey.com/i/asia-sports-co-ltd",
   "chart": {
@@ -78900,6 +79084,7 @@
    "Oct 2026": "13",
    "Nov 2026": "10"
   },
+  "latest_cartons": 6124,
   "season_2026": 41,
   "season_2025": 7,
   "months_2026": {
@@ -78929,7 +79114,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/asia-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78962,7 +79147,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/asia-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -78994,7 +79179,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/asia-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79026,7 +79211,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/asia-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79057,7 +79242,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/asia-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79085,13 +79270,15 @@
   "role": "maker",
   "country": "Thailand, Samut Prakan",
   "products": "sporting goods balls (HS 95); 2024 shipment to BSN Sports",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "ball-r-us-co-ltd",
   "url": "https://importkey.com/i/ball-r-us-co-ltd",
   "chart": {
    "Nov 2026": "1"
   },
+  "latest_cartons": 44,
   "season_2026": 1,
   "season_2025": 0,
   "months_2026": {
@@ -79111,7 +79298,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/ball-r-us-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79139,8 +79326,9 @@
   "role": "maker",
   "country": "Thailand, Bangkok",
   "products": "FBT brand footballs, volleyballs, rugby balls, sports goods",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "football-thai-factory",
   "url": "https://importkey.com/i/football-thai-factory",
   "chart": {
@@ -79148,6 +79336,7 @@
    "Oct 2024": "3",
    "May 2026": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {
@@ -79167,7 +79356,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/football-thai-factory",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79197,7 +79386,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/football-thai-factory",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79226,7 +79415,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/football-thai-factory",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79253,8 +79442,9 @@
   "role": "maker",
   "country": "Thailand, Rayong (Pluak Daeng)",
   "products": "Mikasa volleyballs and sports balls; ships to Mikasa USA",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "mikasa-industries-thailand-co-ltd",
   "url": "https://importkey.com/i/mikasa-industries-thailand-co-ltd",
   "chart": {
@@ -79277,6 +79467,7 @@
    "Apr 2019": "2",
    "Jul 2024": "5"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -79294,7 +79485,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/mikasa-industries-thailand-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79324,7 +79515,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/mikasa-industries-thailand-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79354,7 +79545,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/mikasa-industries-thailand-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79384,7 +79575,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/mikasa-industries-thailand-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79415,7 +79606,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/mikasa-industries-thailand-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79441,16 +79632,18 @@
   "role": "maker",
   "country": "Thailand",
   "products": "sports balls; past supplier of Gopher Sport (2009-2018)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "HARSON SPORTS CO LTD",
   "role": "maker",
   "country": "Thailand",
   "products": "sports balls (Harson group)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "harson-sports-co-ltd",
   "url": "https://importkey.com/i/harson-sports-co-ltd",
   "chart": {
@@ -79487,6 +79680,7 @@
    "Nov 2018": "1",
    "Aug 2024": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -79504,7 +79698,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/harson-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79534,7 +79728,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/harson-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79567,7 +79761,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/harson-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79600,7 +79794,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/harson-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79633,7 +79827,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/harson-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79663,16 +79857,18 @@
   "role": "maker",
   "country": "Thailand, Bangkok",
   "products": "sports balls and sportswear (Grand Sport brand)",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "PLUS ONE SPORTS CO LTD",
   "role": "maker",
   "country": "Vietnam",
   "products": "sporting goods; buyers Wilson Sporting Goods, Russell",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "plus-one-sports-co-ltd",
   "slug": "plus-one-sports-co-ltd",
   "url": "https://importkey.com/i/plus-one-sports-co-ltd",
   "chart": {
@@ -79690,6 +79886,7 @@
    "Nov 2026": "26",
    "Dec 2026": "2"
   },
+  "latest_cartons": 94,
   "season_2026": 99,
   "season_2025": 15,
   "months_2026": {
@@ -79720,7 +79917,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/plus-one-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79752,7 +79949,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/plus-one-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79785,7 +79982,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/plus-one-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79817,7 +80014,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/plus-one-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79849,7 +80046,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/plus-one-sports-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79878,8 +80075,9 @@
   "role": "maker",
   "country": "Vietnam",
   "products": "balls (HS 95); Vietnam unit of Wide Ball group",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "vietnam-wide-ball-co-ltd",
   "url": "https://importkey.com/i/vietnam-wide-ball-co-ltd",
   "chart": {
@@ -79887,6 +80085,7 @@
    "Apr 2017": "1",
    "Jun 2017": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -79904,7 +80103,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/vietnam-wide-ball-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79936,7 +80135,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/vietnam-wide-ball-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79970,7 +80169,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/vietnam-wide-ball-co-ltd",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -79999,16 +80198,18 @@
   "role": "maker",
   "country": "Vietnam, Ho Chi Minh City",
   "products": "hand-sewn and laminated soccer balls, volleyballs; exports to US",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "DELTA SPORT CORPORATION",
   "role": "maker",
   "country": "Vietnam",
   "products": "hand-sewn and machine soccer, handball, futsal balls",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "delta-sport",
   "url": "https://importkey.com/i/delta-sport",
   "chart": {
@@ -80019,6 +80220,7 @@
    "May 2016": "1",
    "Jun 2016": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -80036,7 +80238,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/delta-sport",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80065,7 +80267,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/delta-sport",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80094,7 +80296,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/delta-sport",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80123,7 +80325,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/delta-sport",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80152,7 +80354,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/delta-sport",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80180,8 +80382,9 @@
   "role": "maker",
   "country": "Vietnam, Tay Ninh",
   "products": "sporting goods; buyers Franklin Sports, Marucci",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "tin-duc-vietnam-company-limited",
   "slug": "tin-duc-vietnam-company-limited",
   "url": "https://importkey.com/i/tin-duc-vietnam-company-limited",
   "chart": {
@@ -80198,6 +80401,7 @@
    "Nov 2026": "4",
    "Dec 2026": "2"
   },
+  "latest_cartons": 489,
   "season_2026": 24,
   "season_2025": 11,
   "months_2026": {
@@ -80227,7 +80431,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tin-duc-vietnam-company-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80258,7 +80462,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tin-duc-vietnam-company-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80289,7 +80493,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tin-duc-vietnam-company-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80319,7 +80523,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tin-duc-vietnam-company-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80349,7 +80553,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tin-duc-vietnam-company-limited",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80376,14 +80580,16 @@
   "role": "maker",
   "country": "Vietnam, Nam Dinh",
   "products": "sporting goods (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "sunseasports-vietnam-company-limite",
   "url": "https://importkey.com/i/sunseasports-vietnam-company-limite",
   "chart": {
    "Apr 2025": "1",
    "Jun 2025": "5"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -80401,7 +80607,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sunseasports-vietnam-company-limite",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80430,7 +80636,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/sunseasports-vietnam-company-limite",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80457,8 +80663,9 @@
   "role": "maker",
   "country": "Vietnam, Tay Ninh",
   "products": "rubber sporting goods",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "tremon-sporting-goods-enterprise",
   "url": "https://importkey.com/i/tremon-sporting-goods-enterprise",
   "chart": {
@@ -80467,6 +80674,7 @@
    "Aug 2022": "7",
    "Mar 2024": "1"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -80484,7 +80692,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tremon-sporting-goods-enterprise",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80515,7 +80723,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tremon-sporting-goods-enterprise",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80546,7 +80754,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tremon-sporting-goods-enterprise",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80577,7 +80785,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tremon-sporting-goods-enterprise",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80605,21 +80813,24 @@
   "role": "maker",
   "country": "Vietnam, Thu Dau Mot (Binh Duong)",
   "products": "sports nets, balls, apparel",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "TAN SINH VIETNAM SPORTS EQUIPMENT",
   "role": "maker",
   "country": "Vietnam",
   "products": "sports equipment (product line not confirmed)",
-  "scanned": "2026-12-09T02:11:57Z",
+  "scanned": "2026-12-09T22:23:00Z",
   "found": true,
+  "given_slug": "",
   "slug": "tan-sinh-vietnam-sports-equipment",
   "url": "https://importkey.com/i/tan-sinh-vietnam-sports-equipment",
   "chart": {
    "Jun 2021": "2"
   },
+  "latest_cartons": null,
   "season_2026": 0,
   "season_2025": 0,
   "months_2026": {},
@@ -80637,7 +80848,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tan-sinh-vietnam-sports-equipment",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80666,7 +80877,7 @@
      "source": "importkey",
      "source_url": "https://importkey.com/i/tan-sinh-vietnam-sports-equipment",
      "page_role": "maker",
-     "first_seen": "2026-12-09T02:11:57Z"
+     "first_seen": "2026-12-09T22:23:00Z"
     },
     "score": {
      "andymark": 0,
@@ -80692,8 +80903,9 @@
   "role": "maker",
   "country": "Vietnam, Hai Phong",
   "products": "soccer balls, leather goods",
-  "scanned": "2026-12-09T02:11:57Z",
-  "found": false
+  "scanned": "2026-12-09T22:23:00Z",
+  "found": false,
+  "given_slug": ""
  },
  {
   "name": "FAIRDON CAMBODIA LIMITED",
