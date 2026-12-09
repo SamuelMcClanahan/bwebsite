@@ -2038,6 +2038,12 @@ A size 5 rugby ball (approximately 11.4 in long, 7.3 to 7.8 in across) fits in t
 
 **Grey areas of the lanes (no breach):** one lane downloaded a CAD file of 203.6 MB from a public FIRST link and read only drawings; the FIRST file host has no robots file (HTTP 400), and one lane continued with links that public FIRST pages give; the wheel widths come from search snippets only.
 
+**Checks after the round (2026-12-09, main session):**
+
+- The official brand images that the lane did not examine (the BIOCORE email header image and the BIOCORE wallpaper card, from links on FIRST pages) show only the known logo: a yellow oval with 2 pointed ends in the centre of 4 blue corner shapes. The oval is 1.59 times as long as it is wide in the image. This is not new (section 0.3 and its correction: the ratio does not separate a rugby ball from an American football or a general oval).
+- The header image of the KitBot post is a general drawing (a drive base, 6 wheels, hole strips, screws, gears). It shows no mechanism and no piece.
+- The India export statistics for October 2026 are not published (checked at 21:55 UTC; the newest month is September 2026).
+
 **The next dated official sources (the tracker polls them 2 times each day):**
 
 | Date | Source | What it can give |
