@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 18 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.18). My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 19 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece (range of the judges: 53 to 56%), and approximately 50% that the container of 2026-11-09 is for AndyMark (sections 0.6 to 0.19). My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -852,6 +852,51 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 2. Open `https://web.archive.org/web/20261014010811/https://community.firstinspires.org/2026-pre-orders-for-2027-scoring-elements` and compare the text with the post of today.
 
 **Changes in the tracker:** `suppliers.json` has 49 more companies (1,046). The poll list has 8 more pages (Bhalla International, Gopher, School Specialty, Baden Sports, ASF Asia Shanghai, Continental Chemical, Leader Premiums, Seven Seas Freight).
+
+### 0.19 Round 19: official export statistics and US port data (2026-12-09)
+
+3 lanes, 3 skeptics, 1 judge. Full result: scratchpad file `round19_result.json` (not in the repository). All estimates are GUESS.
+
+**Result: no visible lot competes with the lead. The test is weak.**
+
+| Source | What it gave | Level |
+|---|---|---|
+| Taiwan customs statistics portal (by country and code) | Connection reset at the first try. Stopped. | LIKELY (no log saved) |
+| Taiwan trade administration statistics site | Proxy error at the first try. Stopped. | LIKELY |
+| Taiwan Ministry of Finance database | Answered. It gives world totals for each 6-digit code only (no country, no weight, no count). Newest month: October 2026. | CONFIRMED |
+| China customs, Vietnam customs, UN Comtrade, ITC Trade Map, State Bank of Pakistan | Refused or gave no data at the first try. Stopped. | CONFIRMED |
+| Pakistan Bureau of Statistics | World total for footballs only. Autumn 2026 is lower than autumn 2025. | CONFIRMED |
+| US Census 10-digit file (import side), January 2025 to October 2026 | Read again. See the calibration below. | CONFIRMED |
+
+**Calibration with the 2026 piece (FUEL):**
+
+- The Taiwan world totals cannot see a FUEL lot. One lot was approximately $79,000. The toy code 9503.00 has approximately $23.5 million each month. (LIKELY, arithmetic)
+- The US Census file can see a FUEL lot: Taiwan, entry Chicago, unlading Los Angeles, 1 entry, 39,480 pieces, $78,960, 9,870 kg. This line is in November 2025 and January 2026 under code 9503000071, and one more time in January 2026 under code 9503000090. Thus FUEL used 2 codes. Approximately 3 of 6 lots show as a clean line. (CONFIRMED)
+- The October 2025 file had no FUEL line. The first lot arrived at Los Angeles on 2025-10-29 and its entry was in November. Thus a Taiwan lot of 2026 on the same time plan shows first in the November 2026 file (2027-01-07). (LIKELY)
+
+**What the US file shows for August to October 2026:**
+
+- No Taiwan toy line with entry at Chicago looks like FUEL. The largest line of code 9503000071 has 2,504 pieces. (CONFIRMED)
+- This excludes only an early Taiwan lot. It corrects section 7, candidate 3: "No Taiwan lot in the Census data to October 2026" is weak evidence.
+- One new line: Taiwan, code 9506696020 (balls, not inflatable), entry and unlading in the Cleveland district (this district includes Indianapolis), August 2026, 1 entry, 6,720 pieces, $98,112 (approximately $14.60 each), mode "other" (not sea, not air), no weight. The state file shows Indiana for the same value. (CONFIRMED) At $14.60 customs value, a $70 kit has less than 2 pieces. That does not agree with "a robot holds more than 1, and the kit has more than that". Estimate that this line is the piece: approximately 2%. Round 20 examines this line.
+- India: the September rugby balls are not in the October US data. That is usual. Control: the Savi lot that arrived at Savannah on 2026-08-22 is in the August file (17,254 balls, $6.02 each). Thus the Norfolk lot will most likely show in the November file. (LIKELY)
+- Norfolk: India balls of code 9506.62 had 0 to 8,632 kg each month (4,116 kg in August 2026, 8,632 kg in September 2026, from known small importers). A lot of 5 to 10 t in November will show, but not as a clean line. (CONFIRMED)
+
+**Limits of the statistics**
+
+- No statistic names a buyer or a shipper.
+- The US files show the month of the customs entry, not of the arrival.
+- Lots with the same code, country and districts in one month go into one line.
+- Informal and courier entries are not in the file. This is the most likely reason that the air sample of December 2025 does not show. (Correction: I wrote before that the reason was a value limit.)
+- The quantity unit can be a carton or a set. Divide the kg by the quantity before you read a value for each piece.
+- November 2026 comes on 2027-01-07. December 2026 comes on 2027-02-04, after kickoff. If the entry of the Norfolk lot was in December, the statistics will not show it before kickoff.
+- The Census API (api.census.gov) now needs a key. The bulk files need no key. The tracker uses the bulk files only.
+
+**Estimates after round 19:** hidden Taiwan lot 7% (before 8%); hidden China lot 4% (no change; no China data that can be used); piece is the SSI rugby-shape ball 55% (no change); container is AndyMark's 50% (no change).
+
+**Step for a person (new):** the Taiwan customs statistics portal (`portal.sw.nat.gov.tw`, function GA30) in a browser: exports to the United States by 11-digit code for 9503.00, 9506.62 and 9506.69. First the months 2025-09 to 2026-01 (the FUEL lots must show as approximately 39,480 pieces and 9,870 kg). Then 2026-08 to 2026-11. A line of the FUEL type in late 2026 is a competing Taiwan lot.
+
+**Changes in the tracker:** `census_detail.py` now keeps Taiwan, China and Vietnam lines with entry and unlading in the Cleveland district or the Chicago district (the store gets these lines from the next new month). The limits text of its report is corrected.
 
 ## 1. Facts about the piece
 

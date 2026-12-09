@@ -51,7 +51,8 @@ HS_NAME = {"9506624040": "footballs", "9506624080": "soccer balls", "9506628020"
            "9503000071": "toys (FUEL code 1)", "9503000090": "toys (FUEL code 2)", "9503000073": "toys"}
 # AndyMark pairs (entry, unlading) and FIRST pairs
 PAIRS = {("39", "27"), ("41", "27"), ("39", "14"), ("41", "14"), ("14", "14"), ("04", "04"),
-         ("10", "10"), ("01", "01"), ("39", "10"), ("41", "10"), ("04", "10")}
+         ("10", "10"), ("01", "01"), ("39", "10"), ("41", "10"), ("04", "10"),
+         ("41", "41"), ("39", "39")}   # round 19: Taiwan ball line with entry and unlading Indianapolis (41/41), August 2026
 FIELDS = ["hs", "cty", "de", "du", "ym", "cards", "qty", "val", "air_val", "air_kg", "ves_val", "ves_kg"]
 FIRST_MONTH = "202506"
 
@@ -233,7 +234,7 @@ def write_report(rows: list[dict]) -> list[dict]:
         if r["cty"] == "5330" and r["hs"][:6] in ("950662", "950669") and r["ym"] in months[-6:] \
                 and (r["du"] == "14" or r["de"] in ("39", "41", "14")):
             L.append(f"| {r['ym']} | {r['hs']} {HS_NAME.get(r['hs'], '')} | {DIST.get(r['de'], r['de'])} | {DIST.get(r['du'], r['du'])} | {r['cards']} | {r['qty']:,} | {r['val']:,} | {per(r['val'], r['qty'])} | {r['air_kg']:,} | {r['ves_kg']:,} |")
-    L += ["", "Limits: the file has no importer name and no state. A lot of less than 2,500 USD is not in the file. The month is the month of the customs entry, which can be 1 to 5 weeks after the arrival of the ship.", ""]
+    L += ["", "Limits: the file has no importer name and no state. Informal and courier entries are not in the file (thus an air sample does not show). The quantity unit can be a carton or a set: divide the kg by the quantity before you read a value for each piece. A line with mode \"other\" has no weight. The month is the month of the customs entry, which can be 1 to 5 weeks after the arrival of the ship.", ""]
     REPORT.write_text("\n".join(L), encoding="utf8")
     return fl
 
