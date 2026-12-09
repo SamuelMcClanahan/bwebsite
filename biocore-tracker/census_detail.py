@@ -144,10 +144,18 @@ def per(a: int, b: int, nd: int = 2) -> str:
 def flags(rows: list[dict]) -> list[dict]:
     """India ball lots that can be the Norfolk rugby ball lot."""
     out = []
+    # Lines (code, entry, unlading) that were in 2 or more months before the Norfolk lot: a regular importer.
+    seen = {}
+    for r in rows:
+        if r["cty"] == "5330" and r["ym"] < "202610":
+            seen.setdefault((r["hs"], r["de"], r["du"]), set()).add(r["ym"])
     for r in rows:
         if r["cty"] != "5330" or r["hs"][:6] not in ("950662", "950669") or r["ym"] < "202610":
             continue
         score, why = 0, []
+        if len(seen.get((r["hs"], r["de"], r["du"]), ())) >= 2:
+            score -= 30
+            why.append("regular line: the same code and districts were in 2 or more earlier months")
         if r["du"] == "14":
             score += 40
             why.append("unlading Norfolk")
@@ -160,6 +168,9 @@ def flags(rows: list[dict]) -> list[dict]:
         if r["hs"] in ("9506628060", "9506624040"):
             score += 15
             why.append("code for rugby or football shape balls")
+        if r["hs"] == "9506624040" and r["du"] == "14":
+            score += 20
+            why.append("football code at Norfolk: not seen from June 2025 to October 2026")
         if r["ves_kg"] >= 4000:
             score += 10
             why.append("4,000 kg or more by sea")
