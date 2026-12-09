@@ -2,7 +2,7 @@
 
 Status date: 2026-12-09. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 6 search rounds with skeptic checks: approximately 55% that this is the BIOCORE piece, and approximately 53% that the container of 2026-11-09 is for AndyMark. My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 7 search rounds with skeptic checks: approximately 57% that this is the BIOCORE piece, and approximately 54% that the container of 2026-11-09 is for AndyMark. My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -174,6 +174,36 @@ The test that can decide before kickoff: the Census 10-digit file for November 2
 A second test in the same file: FIRST's own lot. In 2025, FIRST got its own lot of the 2026 piece under its own name (bills of 2025-11-12, Macro Giant to FIRST; Census line of November 2025: entry Boston, 40,000 pieces, which agrees with a kit of 10 for approximately 3,700 teams). In 2026, FIRST's name is visible (bill of 2026-11-19, field management system), but no ball lot for FIRST is visible to 2026-12-09. (CONFIRMED) Possible reasons: the kit lot comes later, or it comes through AndyMark, or it came by air. If a ball line from India with entry at Boston is in the November or December file, the pieces divided by approximately 3,700 teams gives the kit count. The script gives an alert for such a line. The poll reads FIRST's pages on ImportKey: a row from the maker to FIRST is a proof of the lead.
 
 The judge of round 6 says that the search in trade data is almost dry. The sources that remain are in the table of section 0.3 ("What is still missing").
+
+### 0.5 Results of round 7 (2026-12-09, history: 3 lanes, skeptics, 1 final judge)
+
+Estimate after round 7: rugby-shape ball 57%, round inflatable ball from a different maker 14%, foam oval or seed 10%, rigid plastic seed 8%, fabric piece 5%, other 6%. The container is AndyMark's: 54%. (GUESS)
+
+| Fact | Level | Effect |
+|---|---|---|
+| The record of 2025-12-09 is the only row from India to AndyMark on the India page. The 2 other rows (2024-01-11) are AndyMark exports to a buyer in India (FTC tiles and a game set). | CONFIRMED | The rugby ball is a special purchase, not regular supply. |
+| The FTC 2026-27 game set (am-5850, on sale from April 2026) has "Pollen", "Nectar" and "Flower Pipe". It has no rugby ball. | CONFIRMED | The FTC game is not the reason for the rugby ball. Plus for the lead. |
+| FIRST's blog of 2026-08-26: before 2026, AndyMark only distributed pieces "already selected and sourced by FIRST". For 2026, FIRST made a request for proposals (from approximately October 2024) and selected AndyMark as supplier. "For the 2027 Season, we have again partnered with AndyMark". | CONFIRMED | AndyMark is the direct buyer from the factory in 2026 and 2027. A row "maker to AndyMark" is the pattern to expect. |
+| FIRST's pre-order post of 2026-06-08: the element is "a custom item manufactured overseas with properties specific to BIOCORE"; "We have done a similar process for BIOCORE". | CONFIRMED | Agrees with a custom ball from a factory in a different country. |
+| AndyMark's FUEL report: "Round 0" samples in different weights went to AndyMark. The first samples from the production tools arrived in early June 2025. Pre-orders opened 5 weeks later (2025-07-09). The first sea lot arrived 2025-10-29. FIRST inspected 3,318 balls of a production batch in Manchester, New Hampshire. | CONFIRMED | Gives the time pattern below. |
+| Makers of past ball pieces (named in the game manuals): 2025 ALGAE "custom made for FIRST by Baden Sports"; 2022 CARGO "custom modified for FIRST by Flaghouse"; 2020 Flaghouse; 2019 Sportime; 2017, 2016, 2012 Gopher; 2026 Macro Giant. | CONFIRMED | All are makers of sports goods. A sports ball maker agrees with the history. No past piece came from India, and no past piece was oval. |
+
+Time pattern, 2026 season against the lead for 2027:
+
+| Step | 2026 season (FUEL) | 2027 season (lead) |
+|---|---|---|
+| Early samples to AndyMark | not dated ("Round 0") | 2025-12-09, by air, rugby ball "ANDYMARK/FIRST" |
+| First samples from production tools | early June 2025 | not visible (New Hampshire had an air lot of inflatable balls from India in May 2026; 30% that it is FIRST's; GUESS) |
+| Pre-orders open | 2025-07-09 | 2026-06-08 |
+| First sea lot arrives | 2025-10-29 | 2026-11-09 (container at Norfolk, buyer not proven) |
+| Kickoff | 2026-01-10 | 2027-01-09 |
+
+Corrections after round 7:
+
+- The link between the 2 New Hampshire air lots of 2026 and FIRST is weak (20% and 30%). In the 2026 season the samples went to AndyMark in Indiana.
+- A search result says that 54 of 140 AndyMark shipments are "from India" (Volza). The page cannot be read. The meaning is not known. It is not used as evidence.
+
+State of the search: the judges of rounds 6 and 7 say that the public trade data is dry for now. New data will come from the automatic poll (a second lot of the maker to ASF Global, a row from the maker to FIRST, a pump or needle product at AndyMark) and from the dated sources in section 0.3.
 
 ## 1. Facts about the piece
 
