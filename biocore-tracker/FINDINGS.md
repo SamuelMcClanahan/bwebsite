@@ -1910,8 +1910,8 @@ Sources: the FRC blog post "2027 KitBot Shopping List" (FIRST staff, 2026-12-09)
 
 1. 18 equal spacers of 2.465 in are the mark of roller axles with wheels. A roller mechanism moves a ball or a soft piece. It does not move a tote or a crate. This agrees with all ball candidates (oval or round). It does not separate the rugby shape from a round ball.
 2. With wheels 1 in wide, the wheel centres are approximately 3.5 in apart. The piece must be larger than approximately 4 to 5 in, or it falls between the wheels. A size 5 rugby ball (approximately 7.5 in across, approximately 11.5 in long) agrees. A small piece does not agree.
-3. If the shipping number of post 12 is true, the 1/5 field lot is a small and light box. This agrees with balls that ship without air, and it is against large foam or rigid pieces that ship at full volume. The number is not checked, and AndyMark can lower its shipping price, so the weight of this point is small (likelihood ratio approximately 1.2 for the inflatable classes).
-4. Effect: a small plus for the inflatable classes (approximately 2 to 3 points for the lead). No skeptic checked this, so the estimate of the header stays at 56% and approximately 32%. The piece is not proven.
+3. The shipping number of post 12 ($27) is not new evidence. **Correction (same day): section 2.1 already holds checkout quotes for the same lot ($33.51 by FedEx Ground to zone 8), and the estimate already uses them.** The number of post 12 agrees with these quotes: the 1/5 field lot is a small and light box.
+4. Effect: the spacer list is a small plus for a piece that rollers can move (a ball). I first wrote "approximately 2 to 3 points for the lead"; a part of that came from point 3, which was counted before. The estimate of the header stays at 56% and approximately 32%. Round 35 checks the spacer geometry against the KitBots of earlier years, with a skeptic. The piece is not proven.
 
 ### 0.35 Round 34: the China and Taiwan supplier gaps, read to the last page (2026-12-09)
 
@@ -1980,7 +1980,7 @@ The overlaps for China are very small ($m \le 4$). Thus the error of each estima
 
 No lane opened a site of the do-not-try list. New sites on the do-not-try list: everychina.com (empty answer), gaden.en.taiwantrade.com (503), hc360.com, 11467.com, atobo.com.cn, cnlinfo.net, globalmarket.com, tootoo.com (no connection).
 
-**Scan result of the round 34 names (complete on 2026-12-09 at approximately 21:35 UTC):** no row fits a game piece lot. Counts: 60 names, 26 with a public record page, 8 with shipments in the season, 1 with a hidden buyer.
+**Scan result of the round 34 names (complete on 2026-12-09 at 21:28 UTC):** no row fits a game piece lot. Counts: 60 names, 26 with a public record page, 8 with shipments in the season, 1 with a hidden buyer.
 
 | Row type | What the rows show |
 |---|---|
