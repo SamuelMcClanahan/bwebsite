@@ -64,15 +64,20 @@ def query(hs, year, month, kind, jar):
     want = "%s-%d" % (MONTHS[month - 1], year)
     if want not in out:
         return None                      # the month is not published (or the page changed)
+    def num(s):
+        s = s.replace(",", "")
+        return float(s) if re.fullmatch(r"-?\d+(\.\d+)?", s) else 0.0
+    usa, total = None, 0.0
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", out, flags=re.S):
         cells = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip()
                  for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, flags=re.S)]
-        if len(cells) >= 4 and cells[1].replace(" ", "").upper() == "USA":
-            def num(s):
-                s = s.replace(",", "")
-                return float(s) if re.fullmatch(r"-?\d+(\.\d+)?", s) else 0.0
-            return num(cells[3]), num(cells[2])
-    return 0.0, 0.0                      # the month is published, the USA has no row
+        if len(cells) >= 4 and re.fullmatch(r"\d+", cells[0]):
+            total += num(cells[3])
+            if cells[1].replace(" ", "").upper() == "USA":
+                usa = (num(cells[3]), num(cells[2]))
+    if total == 0:
+        return None                      # no country has a value: the month is not published
+    return usa if usa else (0.0, 0.0)    # the month is published, the USA has no row
 
 
 def months_to_read():
@@ -135,8 +140,9 @@ def write_report(store):
     q = {k.split("|")[1]: v for k, v in store.items() if k.startswith(MAIN + "|") and k.endswith("|qty")}
     big = [ym for ym in sorted(q) if ym >= "2026-08" and q[ym] >= 25000]
     lines += ["## How to read this", "",
-              "- Usual level for rugby balls to the USA: 2,000 to 16,000 pieces each month, approximately Rs. 330 to 350 for each piece.",
-              "- A month with 25,000 pieces or more, or with more than Rs. 450 for each piece, is a sign of a large or high-value lot.",
+              "- Rugby balls to the USA, August 2024 to August 2026: months with 19,000 pieces or more have Rs. 277 to 339 for each piece (large lots at a low price). Months with less than 11,000 pieces have Rs. 330 to 507.",
+              "- September 2026 has 53,556 pieces at Rs. 485: the largest month, and the only large month with a high price. This is the sign of a large lot of high-value balls.",
+              "- A month with 25,000 pieces or more and more than Rs. 400 for each piece is a sign of a second such lot.",
               "- Months from 2026-08 with 25,000 pieces or more: %s." % (", ".join(big) if big else "none"),
               "- If the BIOCORE lead is correct, more lots must leave India in October to December 2026. A second high month supports the lead.",
               ""]
