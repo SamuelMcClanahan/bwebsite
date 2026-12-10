@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 39 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.40). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 40 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.41). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -19,7 +19,7 @@ Each line has a level:
 | 3 | The exporter number in record 2 (IEC ABDCS2600K) is the tax number (PAN) of Sporting Syndicate International Private Limited. In India the IEC is the PAN. The invoice prefix "SSI" agrees. Thus record 2 is from the same maker as record 1. | CONFIRMED | GST register copy (GSTIN 03ABDCS2600K1ZQ) |
 | 4 | Record 2 has the same India code as record 1: 95066940, rugby ball. | CONFIRMED | records 1 and 2 |
 | 5 | "FREIGHT COLLECT" with SCAC ASFN: the buyer selected the forwarder ASF Global. AndyMark uses ASF Global on its Taiwan lane (house bill ASFNIFS2511032). **Corrected in round 13: my statement that ASF was the agent on AndyMark's 2025 Ningbo lot had no source. That bill (COSU6429710210) shows Macro Giant to AndyMark, with no ASF on it. This link is now WEAK, almost neutral: ASF has approximately 13,600 shipments each year and many clients.** The maker's other US buyers use other forwarders and the port Nhava Sheva. Limit: ASF Global has many other clients in India (candles, furniture, pipe stands, yarn). The forwarder alone is not a proof. | LIKELY | ImportKey pages `asf-global`, `solitaire-logistic-private-limited`, `sporting-syndicate-international` (read 2026-12-08) |
-| 6 | US Census statistics, corrected 2026-12-08 with the 10-digit file. The Indiana sea lot of December 2025 (1,954 kg, $9,251) is 4,224 volleyballs. It is not related. The Indiana air lot of June 2026 ($9,300) is in a line that has lots each month. It is not special. The New Hampshire air lot of May 2026 ($11,487, inflatable balls from India, the only month in 22) stays possible, but the 10-digit file cannot isolate it. | WEAK | `data/CENSUS.md`, Census IMDB files |
+| 6 | US Census statistics, corrected 2026-12-08 with the 10-digit file. The Indiana sea lot of December 2025 (1,954 kg, $9,251) is 4,224 volleyballs. It is not related. The Indiana air lot of June 2026 ($9,300) is in a line that has lots each month. It is not special. The New Hampshire air lot of May 2026 ($11,487, inflatable balls from India, the only month in 22 for code 950662; correction of round 40: New Hampshire also had India balls by air under code 950669 in April 2025 and March 2026) stays possible, but the 10-digit file cannot isolate it. | WEAK | `data/CENSUS.md`, Census IMDB files |
 | 7 | The BIOCORE logo shows a yellow oval shape with 2 pointed ends ("seed"). A rugby ball has this shape. The season theme speaks of seeds. | CONFIRMED (logo); GUESS (link) | FIRST brand material |
 | 8 | An inflatable ball ships without air. This agrees with the very low shipping prices (section 2.1). Teams made the same guess in June 2026. | LIKELY | shipping quotes |
 | 9 | "Similar items may be available from other sources": FIRST used the same sentence in 2025 and 2026. It is standard text. It gives no support for a rugby ball. It only does not disagree. | NO SUPPORT | FIRST blog texts |
@@ -1294,7 +1294,7 @@ Other new facts:
 |---|---|
 | FIRST's robot rule previews for 2027 (Part 1 of 2026-08-31, Part 2 of 2026-10-22) say nothing about the piece, the robot size or the bumpers. Pneumatics: no large change. | CONFIRMED |
 | FIRST's text "ALGAE what happened" (2025-01-10): the maker of the 2025 inflatable ball used a second mould that FIRST had not approved, and FIRST changed the inflation rule. What this means for 2027 is not known: FIRST can avoid inflatable balls after that, or it can control the maker more closely. | CONFIRMED (text); GUESS (meaning) |
-| The BIOCORE trademark filings of 2026 that search pages show belong to other companies (Rowmark, Biotricity). No filing of FIRST was seen. The USPTO search itself was not used. | CONFIRMED (snippets) |
+| The BIOCORE trademark filings of 2026 that search pages show belong to other companies (Rowmark, Biotricity). No filing of FIRST was seen. The USPTO search itself was not used. | LIKELY (snippets only; corrected in round 40: the official gazette data shows more BIOCORE marks of other owners and no mark of FIRST, section 0.41) |
 | In the saved rows, the office code "CEI" in the bill number of the Norfolk lot (CMDU**CEI**0349988) is only on 3 more bills: Universal Sports Industries to Everlast, from Mundra (boxing goods, 2026-10-30 and 2026-12-01). The meaning of the code is not known. | CONFIRMED (data); GUESS (meaning) |
 | The India code 95066940 on the bill is not evidence against an inflatable ball. India puts rugby balls under 9506.69. The air row of 2025-12-09 has the same code and the text "INFLATABLE BALL". The US broker will most likely use 9506.62.40.40 (CBP ruling NY G86598) or a toy code. Do not read the India code as the US code. | CONFIRMED (codes, text); LIKELY (US code) |
 | The record found for ASF Global at the Federal Maritime Commission is an application of 2012 for a new licence. That it has a licence today is LIKELY, not CONFIRMED. Such licences and tariffs do not list clients. | CONFIRMED (text) |
@@ -2358,6 +2358,157 @@ Limits of this rule (all values are GUESS):
 - Limits that stay (a person must read these cases): the "mixed case" (a Norfolk lot line and an Indiana row that do not agree) has no value in the rule; a lot alone in the Champro key at 2.34 to 3.16 USD with no Indiana row reads as a regular importer; small Norfolk lines of different buyers that have 8,000 pieces together read as one lot; if the Savi lot has a different code, the script says O0. The limit of 8,000 pieces is a GUESS.
 - A back-test on the 15 stored months (August 2025 to October 2026) gave O3 in each month: no false O1, O1b or O2.
 
+### 0.41 Round 40: tracking of the Norfolk container, registers, signals before kickoff, and a critic (2026-12-10)
+
+Question: four items were open. (1) Can a public page show the US place of delivery of container FSCU8311034 (bill CMDUCEI0349988)? (2) Do the India design register or the US trademark register show the piece? (3) Is there a public sign before kickoff? (4) Which tests did no round do? 4 lanes, 4 skeptics, 1 judge. Full result: scratchpad folder `round40` (not in the repository). Only claims that the skeptics did not refute are used here.
+
+**Result: no lane gave direct evidence about the piece or about the buyer of the Norfolk container.** The estimates do not change: A = 56% (band 35 to 70%), B = approximately 32% (band 20 to 50%). All numbers are GUESS.
+
+A = the piece is the rugby-shape ball of Sporting Syndicate International. B = the Norfolk container is AndyMark's. Check of consistency: $c = \frac{0.56 - 0.32}{1 - 0.32} \approx 0.353$. This is inside the range 0.30 to 0.36.
+
+**Part 1: tracking of the Norfolk container.**
+
+| Fact | Level | Source |
+|---|---|---|
+| findteu.com (public form, carrier CMA CGM): container type 40 ft high cube, "Updated at 2026-12-08 23:00 UTC". Events: BNSF Omaha "Gate out empty by Truck" 2026-12-04; BNSF Omaha "Gate out full by Inland transport" 2026-12-04; then Los Angeles (Fenix Marine Terminal, CMA CGM PEGASUS, 2026-12-25), Singapore, General Santos (Philippines, 2027-02-10). | CONFIRMED | findteu.com, stored page |
+| The dates from 2026-12-25 are planned dates, not events. | CONFIRMED | dates after 2026-12-10 |
+| All events are a new export cycle. No event is before 2026-12-04. The page has no Norfolk event, no Mundra event and no weight. | CONFIRMED | same page |
+| The box was empty at BNSF Omaha on or before 2026-12-04, 25 days after the Norfolk arrival. Carriers move empty boxes by rail to export ramps such as Omaha. Thus this does not show the place of delivery. | CONFIRMED (date); LIKELY (meaning) | same page; section 0.6 |
+| ldb.co.in and the Mundra page of adaniports.com have a Google reCAPTCHA on the container search. No number was typed. | CONFIRMED | stored pages |
+| shipsgo.com sent the search to a register page and a Cloudflare check. gocomet.com showed "No data" in its carrier list, so no tracking ran. CSX Intermodal (intermodal.com) gave HTTP 403. | CONFIRMED | stored pages and log |
+| Port of Virginia, Norfolk Southern and DP World Mundra have no public container lookup without a login. | LIKELY | search snippets only |
+
+Likelihood ratio for B: 1.0 (GUESS). The Omaha fact was already in this file (section 0.1). Section 0.6 already withdrew it as a plus. The candidate "the box went inland in the Midwest" is approximately 50 to 55% (GUESS). The candidate "delivery near Kokomo, Indianapolis or Chicago" is approximately 30% (GUESS).
+
+**Part 2: registers.**
+
+| Fact | Level | Source |
+|---|---|---|
+| The India Patent Office Journal is public. A plain request gives the list of issues and the PDF files. No captcha. | CONFIRMED | search.ipindia.gov.in/IPOJournal |
+| 25 design parts were read: issues 22/2026 (2026-05-29) to 49/2026 (2026-12-04), without issues 28, 29 and 35. They have 26,089 entries. 476 entries are in class 21. | CONFIRMED | journal text files |
+| Issue 41/2026 (2026-10-09) has 2 designs of Sporting Syndicate International Pvt Ltd, Jalandhar, class 21-02: 495928-001 "Soccer Ball" and 495929-001 "SOCCER BALL". Date of registration 2026-03-24. Priority: none. | CONFIRMED | journal 41/2026, design part |
+| The lane did not read the images of these 2 designs. The main session then read them (journal 41/2026, pages 132363 and 132364): the 2 designs are round soccer balls. 495928-001 is a white ball with a new panel layout. 495929-001 is a white ball with blue and gold print. They are not oval. They are not related to the piece. | CONFIRMED | journal images, read 2026-12-10 |
+| No entry names AndyMark, FIRST, a rugby ball or an oval ball. Image pages have no text, so this is true for the text only. | CONFIRMED | 25 text files |
+| The public eTMOG back end (tm-eog-service.uspto.gov) covers all 101 weekly issues from 2025-01-07 to 2026-12-08. FIRST marks there: DATA DETERMINATION (98551243) and STEM FOR EVERYONE (99118812, registration 8535026 on 2026-11-03). Both are class 41. | CONFIRMED | stored JSON files |
+| AndyMark has one mark there: AM ANDYMARK (98551749, class 9, teaching robots), published 2025-02-11, registered 2025-04-01 (7743054). It is not related to the piece. | CONFIRMED | stored JSON files |
+| BIOCORE, BIOBUZZ, BIOGLOW and BIOCOR marks there belong to other owners (for example Deerland Probiotics, R. Kocher, BioBuzz Networks, Pin Link). No such mark belongs to FIRST or AndyMark. Applications that are not published cannot be read on this route. | CONFIRMED | stored JSON files |
+| USPTO bulk data needs an API key. The weekly TMOG PDF files are 325 to 515 MB. | CONFIRMED | USPTO pages, log |
+| No US, EU or UK design of AndyMark, FIRST or SSI for a ball was found. | LIKELY | 8 snippet searches |
+
+Likelihood ratio for A: 1.0 (GUESS). The 2 SSI designs are round soccer balls (images read). This maker makes many soccer balls. The registers show no design and no mark for the piece.
+
+**Part 3: signals before kickoff.**
+
+| Fact | Level | Source |
+|---|---|---|
+| The Kit of Parts page still says "size and weight tbd" (8 times). | CONFIRMED | firstinspires.org, read 2026-12-10 |
+| The newest FRC post on the kickoff topic page is the KitBot list of 2026-12-09. No "Counting Down to 2027 Kickoff" post exists yet. | CONFIRMED | firstinspires.org, read 2026-12-10 |
+| Relative to kickoff, this is not late. In 2024 the December post came 31 days before kickoff. In 2025 it came 39 days before kickoff. On 2026-12-10 we are 30 days before kickoff. | CONFIRMED (arithmetic) | post dates |
+| The Official Scorer role is still not available in 2027. Field Resetter and Field Supervisor have no 2027 text and no inflation text. The role list has 75 slugs; none names a ball, inflation or a game piece. | CONFIRMED | FIRST role pages |
+| The emcee and announcer page has 20 files. All are REBUILT (2026) or neutral. None names BIOCORE. | CONFIRMED | FIRST emcee page |
+| The Season Specific box started in the 2023 season. The 2022 season had no such box. Thus 2022 gives no base rate for the box size. | CONFIRMED | FIRST post of 2022-09-22 |
+| "Kickoff is Coming" (2024-12-04) has no box size, no piece data and no pump or inflation word. | CONFIRMED | FIRST post |
+| "Algae - What Happened?" (2025-01-10): FIRST ordered 30,000 ALGAE in the first production run. The table shows kit 8,000, fields 2,200, AndyMark team sales 20,000 (total 30,200). Most kit balls went to the FIRST kitting warehouse. The lot was shipped in parts. AndyMark also ordered more ALGAE separately. | CONFIRMED | FIRST post |
+| Meaning of the ALGAE table: it shows the use of the balls, not the importer. One production run can go to FIRST and AndyMark in the same shipments. | LIKELY | same post |
+| No December 2026 report of kit packing, pallets, a ball delivery to AndyMark, seasonal hiring at AndyMark, or pumps for 2027 events was found. No leak was found in the last 7 days. | CONFIRMED (no result in snippets) | 22 searches |
+
+Likelihood ratio for A and for B: 1.0 for each fact (GUESS). Silence on box size, pumps and piece data in December is the normal state.
+
+Note on the ALGAE fact: if FIRST is the importer of record of a part of the 2027 lot, the Census state row can be New Hampshire, not Indiana. The rule of section 0.40, Part 1 already reads both states. No change of the rule.
+
+**Part 4: the critic. A new source class and two model terms.**
+
+| Fact | Level | Source |
+|---|---|---|
+| US Census state export files (state of origin x HS6 x country, each month) are public at `/trade/downloads/<year>/state_exp/hs6_om_m/STHS6M<yymm>.ZIP`. robots.txt permits them. | CONFIRMED | census.gov |
+| New Hampshire exports of code 950300 (toys) to Australia by air: approximately 400 kg in January to October 2025; 535 kg in November 2025; 369 kg in December 2025; 2,527 kg in 2026 to October (approximately 250 kg each month). Thus this is a regular flow, not a signal of the FUEL season. | CONFIRMED | STHS6M2511, 2512, 2610 |
+| New Hampshire 950300 to South Korea by air: 324 kg in November 2025 only. Indiana 950300 to Australia by air: 440 kg in December 2025. Indiana also sends large sea lots of toys to Australia each year. | CONFIRMED | same files |
+| Indiana had 950662 month rows by air in November 2024 (553 kg, country code 5170) and December 2024 (Japan, 399 kg). | CONFIRMED | STHS6M2411, 2412 |
+| 2026 to October: no 950662 row of New Hampshire or Indiana to AU, IL, TR, KR, TW, CN or BR. But Indiana has 950669 rows to IL, KR, TW, AU and BR. Indiana sent 170 kg of 950669 by air to Brazil in December 2025. | CONFIRMED | STHS6M2512, 2610 |
+| New Hampshire imported balls from India by air in 3 of 22 months: code 950669 in April 2025 (80 kg) and March 2026 (411 kg), code 950662 in May 2026 (1,071 kg). | CONFIRMED | data/census/state_in_nh.csv.gz |
+| The 3,318 FUEL balls that were inspected in Manchester, NH, were a production batch on 5 pallets. | CONFIRMED | AndyMark white paper 2026 |
+| The India TIA portal (trade-analytics.commerce.gov.in) has HS8 data by state and district. The extraction needs a captcha. | CONFIRMED | TIA FAQ |
+| niryat.gov.in: TLS name error on both host names. | CONFIRMED | log |
+| The count of 681 cartons gives no round-number signal. | CONFIRMED (arithmetic) | |
+
+Decisions of the judge:
+
+- G11 (New Hampshire air lot of May 2026) stays at 1.15 (GUESS). The critic proposed 1.0 to 1.05. Its control checked New Hampshire only. The FUEL samples of June 2025 possibly went to Indiana. Thus the cut is not supported.
+- The new term "India September excess in the not-B branch" (approximately 1.15 for A) is not accepted. `data/PROBABILITY_MODEL.md` (group G3) excludes it on purpose because it counts the container twice.
+- Net effect: 0. A = 56%, B = approximately 32%.
+
+New free test for 2027-01-07 (GUESS values), with the November 2026 state export file `STHS6M2611.ZIP`:
+
+| Outcome | Likelihood ratio for A | A after | B after |
+|---|---|---|---|
+| E1: a new New Hampshire or Indiana row of code 950662 only (not 950669), 150 kg or more, to a country with an FRC kickoff site | approximately 1.2 (1.1 to 1.3) | 0.60 | 0.34 |
+| E2: New Hampshire 950300 to Australia of 1,000 kg or more, and no 950662 row | approximately 0.7 | 0.47 | 0.27 |
+| E3: neither | 1.0 | 0.56 | 0.32 |
+
+Arithmetic for E1: prior odds of A $= 0.56 / 0.44 = 1.27$. $1.27 \times 1.2 = 1.53$. $A = 1.53 / 2.53 = 0.60$. Box and export evidence is about the type of the piece, thus B moves by the same factor as A: $B = 0.60 \times \frac{0.32}{0.56} = 0.34$.
+
+- Do not use code 950669 in E1. Indiana already has 950669 rows to 5 of the 7 countries.
+- In the 2024 inflatable season no such New Hampshire row came. The test can miss.
+- Apply this test after the box rule and the Census import rule (section 0.40). Do not multiply it with the Census import rule if the two show the same lot.
+
+**Likelihood ratio and estimates after each new fact (all GUESS):**
+
+| New fact | Ratio for A | Ratio for B | A after | B after |
+|---|---|---|---|---|
+| findteu: empty at BNSF Omaha 2026-12-04, new export cycle | 1.0 | 1.0 | 0.56 | 0.32 |
+| SSI designs 495928 and 495929 "Soccer Ball" (images read: round balls) | 1.0 | 1.0 | 0.56 | 0.32 |
+| eTMOG: no FIRST or AndyMark BIO* mark | 1.0 | 1.0 | 0.56 | 0.32 |
+| KoP "tbd", no December post yet, roles and emcee files | 1.0 | 1.0 | 0.56 | 0.32 |
+| ALGAE table: FIRST ordered the full first run | 1.0 | 1.0 | 0.56 | 0.32 |
+| Census state export back-test | 1.0 | 1.0 | 0.56 | 0.32 |
+| NH India air ball rows (3 of 22 months, 2 of them code 950669) | 1.0 (G11 stays) | 1.0 | 0.56 | 0.32 |
+
+**Probability split of the piece (all GUESS):**
+
+| Piece | Estimate |
+|---|---|
+| Rugby-shape inflatable ball from SSI | 56% |
+| Round inflatable ball from a different maker | 12% |
+| Foam oval or seed | 10% |
+| Rigid plastic | 7% |
+| Fabric | 4% |
+| Other (includes a foam sphere of the FUEL type) | 11% |
+
+**Corrections of earlier text:**
+
+- Section 0, row 6 says that the New Hampshire air lot of May 2026 is "the only month in 22". That is true for code 950662 (inflatable balls) only. New Hampshire also imported balls from India by air under code 950669 in April 2025 and March 2026 (CONFIRMED).
+- Section 0.25 lists the 2026 BIOCORE trademark filings of Rowmark and Biotricity as CONFIRMED (snippets). They come from snippets only, so they are LIKELY. The eTMOG data shows more BIOCORE marks of other owners (Deerland Probiotics, R. Kocher) and no mark of FIRST.
+- Section 0.39, Part 3, rank 7 said that the India design journal is "not worth it". It is now read for June to December 2026. It gave 2 "Soccer Ball" designs of SSI. The images show round balls. `data/SOURCE_INVENTORY.md` row 47 says that the India design register "NEEDS A PERSON". That is wrong for the journal: the journal list and the PDF files are public with no captcha.
+- Section 0.39, Part 3, rank 4 asked what FIRST published before kickoff in 2022. The Season Specific box did not exist in 2022 (it started in 2023). No December 2021 post was found.
+- Section 0.39, Part 3, rank 6 (gross weight from a Mundra terminal page): the Adani Mundra page has a reCAPTCHA. It is a step for a person.
+
+**Rule breaches and grey areas of the lanes (I gave the rules; the breaches are my responsibility):**
+
+| Lane | What occurred | Class |
+|---|---|---|
+| Registers | trademarks.justia.com: after the first HTTP 403, a loop sent 6 more owner-page requests (all 403). Rule: stop after one try. | Breach |
+| Registers | The class 21 count (497 in place of 476), "no AndyMark mark" and "no BIO* mark" were wrong in the lane report. The skeptic corrected them. | Report errors |
+| Tracking | The log line "gocomet form submit ... carrier CMA CGM" is misleading. No carrier could be selected, and no tracking ran. | Log error |
+| Tracking | The container number was typed into the forms of findteu.com and shipsgo.com. This is a known number, not a guessed number. shipsgo then sent a register page and a bot check, and the lane stopped. | Grey area |
+| Tracking | "11 of 12 hosts" is wrong: 12 host names (10 domains) were contacted. Norfolk Southern was counted but not contacted. The limit was not exceeded. | Count error |
+| Critic | The request count was 12 requests and 3 searches, not 16. | Count error |
+
+No lane opened a site of the do-not-try list, logged in, solved a captcha, or opened cma-cgm.com, chiefdelphi.com or andymark.com. New sites on the do-not-try list: trademarks.justia.com (HTTP 403), patents.google.com (HTTP 503), shipsgo.com (bot check), www.intermodal.com (HTTP 403), ldb.co.in container search and adaniports.com container tracking (reCAPTCHA), niryat.gov.in (TLS error), trade-analytics.commerce.gov.in data extraction (captcha).
+
+**Next steps for scripts:**
+
+1. Add the Census state export file to `census_watch.py`: read `STHS6M2611.ZIP` on 2027-01-07. Report E1 (code 950662 only) and E2 (New Hampshire 950300 to Australia, 1,000 kg or more). Information only; no alert for 950669.
+2. Poll the KoP page for a change of "size and weight tbd" and the kickoff topic page for a new post, 2 times each day (plan in `round40/signals/poll_plan.md`).
+3. Read the India design journal issues 28, 29 and 35/2026 ("4th docx" part) and issues 46/2025 to 21/2026, one file at a time, in later rounds. Keep the 150 MB limit.
+4. Add the eTMOG search (owner FIRST, owner AndyMark, mark BIOCORE) to a weekly poll. The new weekly issue comes each Tuesday.
+5. Do not repeat the container tracking by script. The public sources are used up.
+
+**Steps for a person:**
+
+1. CMA CGM tracking in a browser: bill `CEI0349988`, then container `FSCU8311034`. Read the place of delivery and each US move from 2026-11-09 to 2026-12-04.
+2. Adani Mundra container tracking (adaniports.com, port Mundra CT4, container `FSCU8311034`) and the LDB container search (ldb.co.in): read the gate-in date and the stuffing place in September 2026. Both have a captcha.
+3. USPTO trademark search (tmsearch) in a browser: owner FIRST and owner AndyMark, filings of 2026 that are not published yet.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -2498,6 +2649,7 @@ The 3 steps in section 0 come first. Then:
 8. **Carrier tracking of the Norfolk bill (added in round 33)**: open the tracking page of CMA CGM (cma-cgm.com) in a browser, bill `CEI0349988` (then container `FSCU8311034`). Read the place of delivery and each rail or truck move in the USA before 2026-12-04. A delivery near Indianapolis or Chicago is a plus for AndyMark.
 6. **Carrier tracking of the Sporting King bill**: open the Cargo Tracking page of Ocean Network Express (one-line.com) in a browser, bill `ONEYTPEG87645700`. Read the final place of delivery and the weight (section 0.24). **Done by the user on 2026-12-09: Columbus, Ohio; 20,667.89 kg in 2 containers (section 0.33).**
 7. **ImportDoor (the user tried it on 2026-12-09: the bill details are in a paid plan, and the data stops at October 2026; section 0.33), PortExaminer search form, USPTO trademark search**: 3 optional steps of round 25. The details are at the end of section 0.25.
+9. **Container search in India (added in round 40)**: the Adani Mundra container tracking (adaniports.com, port Mundra CT4, container `FSCU8311034`) and the Logistics Data Bank container search (ldb.co.in). Read the gate-in date and the stuffing place of September 2026. Each page has a captcha, thus a person must do this. The result does not name the buyer; the value is small.
 5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. Request D (the Norfolk bill) is the most useful one. The chance of an answer before kickoff is less than 10%.
 
 ## 10. Limits
