@@ -6752,9 +6752,9 @@
   },
   {
    "name": "T LITZEN SPORTS",
-   "country": "Canada (Dundas, Ontario) importing through US ports Tacoma and Seattle",
+   "country": "Canada (Dundas, Ontario; LIKELY). It imports through the US ports Tacoma, Seattle, Jacksonville, Philadelphia and Newark",
    "role": "us_importer",
-   "products": "2025-11-12, bill from Sporting Syndicate (Panjiva). ImportKey shows 2026 rows only from other suppliers: Pauline Inc (2026-10-11), Yiwu Hightop (2026-10-08, includes a rugby ball), Siam Ball (2026-08-",
+   "products": "2025-11-12, bill from Sporting Syndicate (Panjiva). ImportKey shows 2026 rows only from other suppliers: Pauline Inc (2026-10-11), Yiwu Hightop (2026-10-08, includes a rugby ball), Siam Ball (2026-08- Round 50 note: this is a Canadian importer. Its lot from Sporting Syndicate of 2025-11-12 is not evidence of a US buyer of the maker.",
    "importkey_slug": "t-litzen-sports",
    "added": "round8:india-data-sites-2"
   },
@@ -59140,6 +59140,654 @@
    "products": "foam exercise mat with low vibration. Note: weak fit. Source: Taiwan Excellence award list",
    "added": "round 45",
    "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SEN ZHI WU ARTS CRAFTS CO LTD",
+   "country": "China, city not given",
+   "role": "maker or trader",
+   "products": "CTE scope: figures, blind boxes, vinyl dolls, designer toys, other trend toys, AI toys, AI companion toys, AI trend toys, other AI toys, food toys, stress (squeeze) toys, other toys. Chinese name: 森之物工艺品有限责任公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Sen-Zhi-Wu-Arts-Crafts-Co-Ltd--9501",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANGHAI DAMAI CULTURE CO LTD",
+   "country": "China, Shanghai",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, collectible cards, cultural and creative goods, licensed merchandise, fridge magnets, acrylic goods, food toys, stress (squeeze) toys, fidget spinners, animal models, die-cast car models, friction and pull-back cars, other toys. Chinese name: 上海达脉文化有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shanghai-Damai-Culture-Co-LTD--9828",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "ZHEJIANG LIYANG INDUSTRY AND TRADE CO LTD",
+   "country": "China, city not given, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: educational toys and games, DIY crafts, play clay, stickers, food toys, stress (squeeze) toys, fidget spinners, animal models, die-cast car models, friction and pull-back cars, other toys. Chinese name: 浙江利洋工贸有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Zhejiang-Liyang-Industry-and-Trade-Co-Ltd--9835",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANTOU CITY MK TOYS CO LTD",
+   "country": "China, Shantou (Chenghai), Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, collectible models, soft toys and dolls, smart toys, educational toys and games, baby toys, board games and cards, electronic and RC toys, outdoor and sports goods, festival goods, party goods, cultural and creative goods, general toys, pet toys, other toys. Chinese name: 汕头市澄海区美佳玩具贸易有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shantou-City-MK-Toys-Co-Ltd-9672",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "NINGBO DREAMGO TOYS CO LTD",
+   "country": "China, Ningbo, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: educational toys and games, other educational toys, wood, bamboo, other wooden toys, baby toys, other baby toys, festival goods, party goods, other party goods, pet toys. Chinese name: 宁波梦翔玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Ningbo-Dreamgo-Toys-Co-Ltd-10983",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "ZHUCHENG PRETTY CRAFTS CO LTD",
+   "country": "China, Zhucheng (Weifang), Shandong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, baby toys, pet toys. Chinese name: 诸城布垒赛特工艺品有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/ZHUCHENG-PRETTY-CRAFTS-CO-LTD-10413",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "YF CORPORATION LIMITED",
+   "country": "China or Hong Kong, city not given",
+   "role": "maker or trader",
+   "products": "CTE scope: blind boxes, vinyl dolls, plastic dolls, pretend-play toys, RC toys, bubble toys, soft dart guns, beach toys, stress (squeeze) toys, die-cast car models, friction and pull-back cars. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/YF-CORPORATION-LIMITED-9678",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "YIWU O CHOICE IMP EXP CO LTD",
+   "country": "China, Yiwu, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, assembly toys, architecture models, building blocks, DIY crafts, wooden crafts, puzzles, licensed goods, fridge magnets, other creative goods, stress (squeeze) toys. Chinese name: 义乌市欧驰进出口有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/YIWU-O-CHOICE-IMP-EXP-Co-Ltd-10143",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "DONGGUAN CITY SITONG TOY GARMENTS CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, plush toys, licensed plush toys, comfort plush toys, other soft toys and dolls, pet toys. Chinese name: 东莞市四通服装玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Dongguan-City-SiTong-Toy-Garments-Co-Ltd-9625",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "JINHUA YIXUAN TOY CO LTD",
+   "country": "China, Jinhua, Zhejiang (city from English name)",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, designer toys, other trend toys, soft toys and dolls, plastic dolls, building blocks, DIY crafts, toy sets, baby toys, general toys, other toys, stress (squeeze) toys, testing and certification service, testing and certification. Chinese name: 怡轩玩具. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Jinhua-Yixuan-Toy-Co-Ltd--9837",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANTOU DONGFA TOYS INDUSTRY CO LTD",
+   "country": "China, Shantou, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, collectible models, soft toys and dolls, smart toys, educational toys and games, baby toys, board games and cards, electronic and RC toys, outdoor and sports goods, festival goods, party goods, cultural and creative goods, amusement goods, general toys, pet toys, other toys. Chinese name: 汕头市东发玩具实业有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shantou-DongFa-Toys-Industry-Co-Ltd-9724",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "SHENZHEN RISING STAR TRADING CO LTD",
+   "country": "China, Shenzhen, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, cultural and creative goods, general toys, pet toys. Chinese name: 深圳利星文化推广有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shenzhen-Rising-Star-Trading-Co-Ltd--9560",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "FOSHAN NANHAI RANHONG JEWELRY CO LTD",
+   "country": "China, Foshan (Nanhai), Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, other trend toys, soft toys and dolls, plush toys, licensed plush toys, cultural and creative goods, licensed goods, licensed accessories, museum goods, creative accessories, stickers, planners, fridge magnets, acrylic goods, other creative goods, general toys, firm in two or more main categories, stress (squeeze) toys. Chinese name: 佛山市南海冉红饰品有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Foshan-Nanhai-Ranhong-Jewelry-Co-Ltd-9856",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "OSUNG TEXTILE",
+   "country": "China, Rushan (Weihai), Shandong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, baby toys, pet toys, other toys. Chinese name: 乳山吾星纤维有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Osung-Textile-10033",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "JIANGSU COMCO OUTDOOR PRODUCTS CO LTD",
+   "country": "China, city not given, Jiangsu",
+   "role": "maker or trader",
+   "products": "CTE scope: baby toys, outdoor and sports goods, festival goods, party goods, amusement goods, pet toys. Chinese name: 江苏锦锐户外用品有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Jiangsu-Comco-Outdoor-Products-Co-Ltd-10229",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "JIAOZUO SHUODA ANIMATION CO LTD",
+   "country": "China, Jiaozuo, Henan (city from English name)",
+   "role": "maker or trader",
+   "products": "CTE scope: blind boxes, vinyl dolls, other trend toys, cloth toys, plush toys, fur toys, electric plush toys, ceramic dolls, doll accessories, licensed plush toys, comfort plush toys, other soft toys and dolls, AI toys, AI trend toys, comfort toys, traditional craft toys, creative accessories, fridge magnets, other creative goods, pet toys. Chinese name: 硕达动漫. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Jiaozuo-Shuoda-Animation-Co-Ltd-9392",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "ANHUI DANU TOY CO LTD",
+   "country": "China, city not given, Anhui",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, soft toys and dolls, pet toys. Chinese name: 安徽檀雨玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; not shown to be linked to DANU INTERNATIONAL LIMITED (in list). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/ANHUI-DANU-TOY-CO-LTD-10018",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "GUANGZHOU 5TOYS CO LTD",
+   "country": "China, Guangzhou, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, cloth toys, plush toys, fur toys, plastic dolls, licensed plush toys, comfort plush toys, other soft toys and dolls, cultural and creative goods, licensed goods, licensed accessories, acrylic goods, storage and display goods, other creative goods, pet toys. Chinese name: 广州五蕴玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Guangzhou-5Toys-Co-LTD--9850",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "NANTONG YOUQIHUI HOME FUMISHING TECHNOLOGY CO LTD",
+   "country": "China, Nantong, Jiangsu",
+   "role": "maker or trader",
+   "products": "CTE scope: figures, blind boxes, cloth toys, plastic dolls, licensed plush toys, other soft toys and dolls, pet toys. Chinese name: 南通悠琦荟家居科技有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; CTE spelling \"fumishing\" kept. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Nantong-youqihui-home-fumishing-technology-Co-Ltd-9885",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "YANGZHOU KINGSTONE TOYS CO LTD",
+   "country": "China, Yangzhou, Jiangsu",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, baby toys, pet toys. Chinese name: 扬州银通玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; not the same as HANGZHOU KINGSTONE SPORTS (in list) (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/YANGZHOU-KINGSTONE-TOYS-CO-LTD-10581",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "ARTOY INDUSTRIAL LIMITED",
+   "country": "China or Hong Kong, city not given",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, collectible models, soft toys and dolls, educational toys and games, general toys, pet toys, other toys. Chinese name: 雅咏实业有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/ARTOY-INDUSTRIAL-LIMITED-10838",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "DONGGUAN AN ER BEIBEI TOYS CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: blind boxes, vinyl dolls, soft toys and dolls, cloth toys, plush toys, electric plush toys, comfort plush toys, licensed goods, museum goods, traditional craft toys, creative accessories, fridge magnets, pet toys. Chinese name: 东莞安儿贝贝玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Dongguan-An-er-Beibei-Toys-Co-Ltd--10537",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "BEIJING RONGSHENG CREATIVE ANIMATION TECHNOLOGIES CO LTD",
+   "country": "China, Beijing",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, soft toys and dolls, smart toys, baby toys, festival goods, party goods, Halloween goods, Christmas goods, Easter goods, cultural and creative goods, general toys, pet toys, other toys, stress (squeeze) toys. Chinese name: 北京绒生创意动漫科技有限公司. Note: possible soft game-piece maker (stress toys and pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Beijing-Rongsheng-Creative-Animation-Technologies-Co-Ltd-10016",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "BEIJING WISFORM TECHNOLOGY CO LTD",
+   "country": "China, Beijing",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, figures, blind boxes, assembly toys, ball-jointed dolls (BJD), designer toys, other trend toys, collectible models, other models, soft toys and dolls, other soft toys and dolls, smart toys, AI toys, AI companion toys, AI trend toys, AI technology solutions, other AI toys, festival goods, party goods, Halloween goods, Christmas goods, Easter goods, other party goods, cultural and creative goods, licensed goods, licensed accessories, museum goods, traditional craft toys, creative accessories, storage and display goods, other creative goods, general toys, firm in two or more main categories, other toys, food toys, stress (squeeze) toys, fidget spinners, animal models, design service, other design service, equipment, materials and packaging, parts, toy raw materials, packaging materials, processing equipment. Chinese name: 北京智型科技有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Beijing-Wisform-Technology-Co-Ltd--10973",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANTOU CHENGHAI DISTRICT LIANXIA MEIGE PLASTIC PRODUCTS FACTORY",
+   "country": "China, Shantou (Chenghai), Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, figures, blind boxes, assembly toys, statues (garage kits), die-cast metal toys, tin toys, vinyl dolls, ball-jointed dolls (BJD), collectible cards, designer toys, other trend toys, educational toys and games, building blocks, electronic learning devices, electronic game devices, video game devices, handheld game devices, game software, audio and video products, DIY crafts, puzzle cubes, chess and card games, plasticine, play clay, magnetic toys, ring puzzles, magic toys, stickers, sand painting, drawing boards, construction toys, toy sets, pretend-play toys, STEM toys, other educational toys, general toys, firm in two or more main categories, other toys, food toys, stress (squeeze) toys, fidget spinners, animal models, die-cast car models, friction and pull-back cars, design service, independent artist, design school or institute, other design service. Chinese name: 汕头市澄海区莲下美格塑料制品厂. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shantou-Chenghai-District-Lianxia-Meige-plastic-products-factory-9310",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "YIWU ZHUYUE CULTURAL AND CREATIVE CO LTD",
+   "country": "China, Yiwu, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, plush toys, electric plush toys, licensed plush toys, smart toys, AI toys, AI companion toys, AI learning toys, AI trend toys, pet toys. Chinese name: 义乌市逐越文化创意有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Yiwu-Zhuyue-Cultural-and-Creative-Co-Ltd--10149",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "HUBEI SHUR HOME GOODS CO LTD",
+   "country": "China, city not given, Hubei",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, other trend toys, collectible models, soft toys and dolls, plush toys, licensed plush toys, smart toys, general toys, pet toys. Chinese name: 湖北淑尔家居用品有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/HUBEI-SHUR-HOME-GOODS-CO-LTD-10902",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "MING SHING PLASTIC METAL FTY LTD",
+   "country": "China or Hong Kong, city not given",
+   "role": "maker or trader",
+   "products": "CTE scope: educational toys and games, magic toys, festival goods, party goods, Halloween goods, Christmas goods, Easter goods, other party goods, other toys, food toys, stress (squeeze) toys. Chinese name: 铭诚塑胶五金厂有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/MING-SHING-PLASTIC-METAL-FTY-LTD-10403",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANGHAI TONGQU THINKING ANIMATION TECHNOLOGY CO LTD",
+   "country": "China, Shanghai",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, collectible models, sci-fi and mecha models, diorama models, soft toys and dolls, plastic dolls, educational toys and games, magnetic toys, pretend-play toys, board games and cards, other cards, electronic and RC toys, light and sound toys, outdoor and sports goods, soft dart guns, general toys, firm in two or more main categories, other toys, stress (squeeze) toys, fidget spinners. Chinese name: 上海童趣思维动漫科技有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shanghai-Tongqu-Thinking-Animation-Technology-Co-Ltd-10049",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "GUANGDONG JIONT ERA DIGITAL TECHNOLOGY CO LTD",
+   "country": "China, city not given, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, soft toys and dolls, smart toys, educational toys and games, wood, bamboo, baby toys, board games and cards, electronic and RC toys, outdoor and sports goods, festival goods, party goods, cultural and creative goods, general toys, pet toys, other toys. Chinese name: 广东省嘉亿联合数码科技有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; CTE spelling \"JIONT\" kept. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/GUANGDONG-JIONT-ERA-DIGITAL-TECHNOLOGY-CO-LTD-9983",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "DONGYANG TAOXIN TOYS CO LTD",
+   "country": "China, Dongyang (Jinhua), Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, plastic dolls, other soft toys and dolls, other toys, stress (squeeze) toys. Chinese name: 东阳市陶心玩具有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Dongyang-Taoxin-Toys-Co-Ltd--10078",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANTOU KAILIXIN TOYS CO LTD",
+   "country": "China, Shantou, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: other educational toys, die-cast car models, general toys, firm in two or more main categories, food toys, stress (squeeze) toys, other toys. Chinese name: 汕头市铠立鑫玩具有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shantou-Kailixin-Toys-Co-LTD-9462",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANDONG JUCHUANG TRENDY TOYS INTERNATIONAL TRADE CO LTD",
+   "country": "China, city not given, Shandong",
+   "role": "maker or trader",
+   "products": "CTE scope: other toys, stress (squeeze) toys. Chinese name: 山东巨创潮玩国际贸易有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shandong-Juchuang-Trendy-Toys-International-Trade-Co-LTD-10490",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "FOSHAN BAOXIN TOY CO LTD NANHAI DISTRICT",
+   "country": "China, Foshan (Nanhai), Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, baby toys, festival goods, party goods, general toys, pet toys, design service. Chinese name: 佛山市南海区宝鑫玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Foshan-Baoxin-Toy-Co-Ltd-Nanhai-District-10479",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "DANMO CHICAURA",
+   "country": "China, Ningbo, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, designer toys, other trend toys, soft toys and dolls, plush toys, licensed plush toys, comfort plush toys, other soft toys and dolls, cultural and creative goods, licensed merchandise, licensed goods, licensed accessories, creative accessories, stickers, planners, fridge magnets, acrylic goods, storage and display goods, other creative goods, general toys, pet toys, design service, design school or institute, other design service. Chinese name: 淡末科技（宁波）有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; CTE English name is a brand; legal name in Chinese. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Danmo-CHICAURA-10660",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "LANXI BOZHONG ARTS CRAFTS CO LTD",
+   "country": "China, Lanxi (Jinhua), Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: stress (squeeze) toys. Chinese name: 兰溪市伯仲工艺品有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Lanxi-bozhong-Arts-Crafts-Co-Ltd--9630",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "XUZHOU JINUOXIN TOYS CO LTD",
+   "country": "China, Xuzhou, Jiangsu",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, cloth toys, plush toys, comfort plush toys, educational toys and games, baby toys, festival goods, party goods, general toys, pet toys, design service. Chinese name: 徐州吉诺信玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Xuzhou-Jinuoxin-Toys-Co-Ltd--10562",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "YANGZHOU JUNWO ARTS CRAFTS CO LTD",
+   "country": "China, Yangzhou, Jiangsu",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, baby toys, cultural and creative goods, general toys, pet toys. Chinese name: 扬州俊娃工艺品有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/YANGZHOU-JUNWO-ARTS-CRAFTS-CO-LTD-9919",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "NANJING JIANGWU INFORMATION TECHNOLOGY DEVELOPMENT CO LTD",
+   "country": "China, Nanjing, Jiangsu",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, festival goods, party goods, cultural and creative goods, pet toys, other toys. Chinese name: 南京匠物信息科技发展有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Nanjing-Jiangwu-Information-Technology-Development-Co-Ltd--10098",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "GAOMI TAO AI TOY CO LTD",
+   "country": "China, Gaomi (Weifang), Shandong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, cloth toys, plush toys, cultural and creative goods, museum goods, pet toys. Chinese name: 高密淘爱玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Gaomi-Tao-ai-Toy-Co-Ltd-10716",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "IIGEN CREATIVE PTE LTD",
+   "country": "Singapore name; Chinese name in Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: cultural and creative goods, licensed goods, stickers, planners, stress (squeeze) toys. Chinese name: 浙江一正文化用品有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball; Chinese name is a different legal entity. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/IIGEN-CREATIVE-PTE-LTD--10048",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SUZHOU GENTLETREASURE TOYS CO LTD",
+   "country": "China, Suzhou, Jiangsu",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, other trend toys, soft toys and dolls, cloth toys, plush toys, fur toys, baby toys, rattles, teethers, crib mobiles, comfort toys, cloth books, cultural and creative goods, licensed goods, museum goods, pet toys, other toys, stress (squeeze) toys. Chinese name: 江苏国泰博创实业有限公司. CTE English name: SuzhouGentletreasureToysCo Ltd. Note: possible soft game-piece maker (stress toys and pet toys in CTE scope); no product is shown as a ball; CTE English name written without spaces (SuzhouGentletreasureToysCo Ltd); Chinese name is a different entity name. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/SuzhouGentletreasureToysCo-Ltd--10080",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "HESHAN HEXIE TOYS CO LTD",
+   "country": "China, Heshan (Jiangmen), Guangdong (city from English name)",
+   "role": "maker or trader",
+   "products": "CTE scope: educational toys and games, building blocks, board games and cards, puzzles, other toys, stress (squeeze) toys. Chinese name: 和谐玩具有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Heshan-Hexie-Toys-Co-Ltd-10426",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "JUMPA LIMITED",
+   "country": "China or Hong Kong, city not given",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, general toys, firm in two or more main categories, other toys, stress (squeeze) toys, fidget spinners, friction and pull-back cars, design service. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/JUMPA-LIMITED-9810",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "CHUANMUJI CULTURAL AND CREATIVE SHENZHEN CO LTD",
+   "country": "China, Shenzhen, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, die-cast metal toys, other toys, stress (squeeze) toys. Chinese name: 川木集文创（深圳）有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Chuanmuji-Cultural-and-Creative-Shenzhen-Co-Ltd--10869",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "YIWU DANYU TOYS CO LTD",
+   "country": "China, Yiwu, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: other toys, stress (squeeze) toys. Chinese name: 义乌市丹宇玩具有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Yiwu-Danyu-Toys-Co-Ltd--10380",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "YIWU XIN AO TOYS CO LTD",
+   "country": "China, Yiwu, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: other toys, stress (squeeze) toys. Chinese name: 义乌市新澳玩具有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Yiwu-Xin-ao-Toys-Co-Ltd--10993",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "HANGZHOU BAOZANG DUODUO BRAND MANAGEMENT CO LTD",
+   "country": "China, Hangzhou, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, other trend toys, diorama models, DIY crafts, cultural and creative goods, other creative goods, pet toys, stress (squeeze) toys, fidget spinners. Chinese name: 杭州宝藏哆哆品牌管理有限公司. Note: possible soft game-piece maker (stress toys and pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Hangzhou-Baozang-Duoduo-Brand-Management-Co-Ltd--10898",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "QUANZHOU NAQI IMPORT AND EXPORT TRADING CO LTD",
+   "country": "China, Quanzhou, Fujian",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, figures, blind boxes, vinyl dolls, soft toys and dolls, other soft toys and dolls, electronic and RC toys, RC toys, electric mechanical toys, festival goods, party goods, Christmas goods, cultural and creative goods, licensed goods, fridge magnets, acrylic goods, other creative goods, general toys, firm in two or more main categories, pet toys. Chinese name: 泉州纳七进出口贸易有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; CTE gives only a Chinese name; English name is my pinyin rendering (GUESS). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/--10700",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "GUANG ZHOU TANGCHAO CULTURE TECHNOLOGY CO LTD",
+   "country": "China, Guangzhou, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: educational toys and games, stress (squeeze) toys. Chinese name: 广州糖潮文化科技有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/GUANG-ZHOU-TANGCHAO-CULTURE-TECHNOLOGY-CO-LTD-10170",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "DONGGUAN MISAIL TOY CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, soft toys and dolls, general toys, pet toys. Chinese name: 东莞市弥赛欧玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Dongguan-Misail-Toy-Co-Ltd--9852",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "TIANCHANG HONGWEI CRAFTS CO LTD",
+   "country": "China, Tianchang (Chuzhou), Anhui",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, baby toys, pet toys. Chinese name: 天长市鸿伟工艺品有限公司. CTE English name: hongwei. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; CTE English name is only \"hongwei\"; English name is my rendering of the Chinese name (GUESS). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/hongwei-10409",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "NINGJIN HAOYU TOYS CO LTD",
+   "country": "China, Ningjin (Xingtai), Hebei",
+   "role": "maker or trader",
+   "products": "CTE scope: educational toys and games, plasticine, play clay, stress (squeeze) toys. Chinese name: 宁晋县浩宇玩具有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball; CTE gives only a Chinese name; English name is my pinyin rendering (GUESS). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/--10613",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "DONGYANG YONGYI PLASTIC TOYS CO LTD",
+   "country": "China, Dongyang (Jinhua), Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: other toys, stress (squeeze) toys. Chinese name: 东阳永谊塑胶制品有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/DONGYANG-YONGYI-PLASTIC-TOYS-CO-LTD-10675",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "DONGGUAN MARVY INDUSTRIAL CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: baby toys, comfort toys, bath toys, other baby toys, festival goods, party goods, Christmas goods, pet toys. Chinese name: 东莞市美辉实业有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Dongguan-Marvy-Industrial-Co-Ltd--10614",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "NANJING FINGERS BLOOM CULTURE AND MEDIA CO LTD",
+   "country": "China, Nanjing, Jiangsu",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, figures, blind boxes, assembly toys, statues (garage kits), die-cast metal toys, tin toys, vinyl dolls, ball-jointed dolls (BJD), collectible cards, designer toys, other trend toys, soft toys and dolls, cloth toys, plush toys, fur toys, electric plush toys, plastic dolls, ceramic dolls, electronic dolls, doll accessories, licensed plush toys, comfort plush toys, other soft toys and dolls, baby toys, rattles, teethers, crawling mats, crib mobiles, comfort toys, cloth books, wall charts, early learning devices, story players, rocking horses, pull-along toys, baby gyms, bath toys, toy instruments, play pens, other baby toys, festival goods, party goods, Halloween goods, Christmas goods, Easter goods, balloons, glow sticks, costumes, children cosmetics, other party goods, cultural and creative goods, licensed merchandise, licensed goods, licensed accessories, museum goods, traditional craft toys, creative accessories, stickers, planners, fridge magnets, acrylic goods, storage and display goods, other creative goods, general toys, firm in two or more main categories, pet toys, design service, independent artist, design school or institute, other design service. Chinese name: 南京指尖弥生文化传媒有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/NANJING-FINGERS-BLOOM-Culture-and-Media-CO-LTD--10932",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "QINGDAO YIJIAYI CULTURAL INDUSTRY DEVELOPMENT CO LTD",
+   "country": "China, Qingdao, Shandong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, designer toys, soft toys and dolls, cloth toys, plush toys, licensed plush toys, comfort plush toys, museum goods, amusement goods, pet toys. Chinese name: 青岛亿佳一文化产业发展有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Qingdao-Yijiayi-Cultural-Industry-Development-Co-Ltd--10208",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "WINNER TECHNOLOGY CO INC",
+   "country": "China, city not given",
+   "role": "maker or trader",
+   "products": "CTE scope: figures, assembly toys, designer toys, other trend toys, AI trend toys, storage and display goods, other creative goods, stress (squeeze) toys, animal models. Chinese name: 汇纳科技股份有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Winner-Technology-Co-Inc--10339",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "JINHUA CHAOYUE TOYS CO LTD",
+   "country": "China, Jinhua, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: other toys, stress (squeeze) toys. Chinese name: 金华市巢越玩具有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Jinhua-Chaoyue-Toys-Co-Ltd--10981",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "YIWU HONGZHUO TOYS CO LTD",
+   "country": "China, Yiwu, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, festival goods, party goods, Halloween goods, Christmas goods, Easter goods, other toys, stress (squeeze) toys. Chinese name: 义乌市鸿卓玩具有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Yiwu-Hongzhuo-Toys-Co-Ltd--10767",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "QINGDAO CARTOON IMAGE TOY CO LTD",
+   "country": "China, Qingdao, Shandong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, baby toys, festival goods, party goods, general toys, pet toys. Chinese name: 青岛漫象玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/QINGDAO-CARTOON-IMAGE-TOY-CO-LTD-10592",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "JINHUA CHANGZHOU CRAFTS CO LTD",
+   "country": "China, Jinhua, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: other toys, stress (squeeze) toys. Chinese name: 金华市昌州工艺品有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Jinhua-Changzhou-Crafts-Co-Ltd--11056",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANTOU PINCHUAN CULTURE CO LTD",
+   "country": "China, Shantou, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: stress (squeeze) toys. Chinese name: 汕头市品川文化有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Shantou-Pinchuan-Culture-Co-Ltd--10304",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "CHAOKAWANJU",
+   "country": "China, Yongjia (Wenzhou), Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: other toys, stress (squeeze) toys. Chinese name: 永嘉县潮咖玩具店. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball; Chinese name says a toy shop (store), not a factory. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Chaokawanju-10491",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "VIVIENNE TAM",
+   "country": "city not given",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, designer toys, other trend toys, soft toys and dolls, cloth toys, plush toys, cultural and creative goods, licensed merchandise, licensed goods, licensed accessories, creative accessories, other creative goods, other toys, stress (squeeze) toys, design service, independent artist. Chinese name: 谭燕玉. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball; fashion designer brand; Chinese name is the designer name. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/VIVIENNE-TAM-11021",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "BAODING CHUANGSHENG ANIMATION CULTURE CO LTD",
+   "country": "China, Baoding, Hebei",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, designer toys, soft toys and dolls, cloth toys, plush toys, comfort plush toys, other soft toys and dolls, baby toys, festival goods, party goods, amusement goods, general toys, pet toys, design service. Chinese name: 保定创盛动漫文化有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; CTE gives only a Chinese name; English name is my pinyin rendering (GUESS). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/10213",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "DONGGUAN BEIBAOJIA CULTURE CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, cloth toys, plush toys, fur toys, electric plush toys, doll accessories, licensed plush toys, comfort plush toys, other soft toys and dolls, comfort toys, licensed goods, museum goods, other creative goods, pet toys. Chinese name: 东莞贝宝家文化有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; CTE gives only a Chinese name; English name is my pinyin rendering (GUESS). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/10539",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "DONGGUAN DONGCHENG TOYS CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, pet toys. Chinese name: 东莞东诚玩具有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball; CTE gives only a Chinese name; English name is my pinyin rendering (GUESS). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/10638",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "BEIJING WANHUAJING TECHNOLOGY CO LTD",
+   "country": "China, Beijing",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, other trend toys, cultural and creative goods, museum goods, other toys, stress (squeeze) toys. Chinese name: 北京万华镜科技有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball; CTE gives only a Chinese name; English name is my pinyin rendering (GUESS). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/10729",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "NINGBO GOOLGI CREATIVE DESIGN CO LTD",
+   "country": "China, Ningbo, Zhejiang",
+   "role": "maker or trader",
+   "products": "CTE scope: soft toys and dolls, educational toys and games, baby toys, pet toys. Chinese name: 宁波高其创意设计有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/NingBo-Goolgi-Creative-Design-Co-ltd--10027",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "ZHONGSHAN TANVIO ELECTRONICS CO LTD",
+   "country": "China, Zhongshan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, baby toys, electronic and RC toys, RC toys, light and sound toys, other RC toys, cultural and creative goods, pet toys. Chinese name: 中山市腾悦电子有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Zhongshan-Tanvio-Electronics-Co-Ltd--10334",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "KOKADO",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: DIY crafts, plasticine, play clay, stress (squeeze) toys. Chinese name: 东莞可卡多礼品有限公司. Note: possible soft game-piece maker (stress toys in CTE scope); no product is shown as a ball; CTE English name is a brand. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/KOKADO-9826",
+   "added": "round 50",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "HUGKIS DONGGUAN CULTURAL INDUSTRIES CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, vinyl dolls, soft toys and dolls, plush toys, licensed plush toys, smart toys, AI toys, pet toys. Chinese name: 东莞皓奇乐文化产业有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Hugkis-Dongguan-Cultural-Industries-Co-Ltd-9549",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "DONGGUAN KANGDA TOYS AND GIFT MANUFACTURING LIMITED",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker or trader",
+   "products": "CTE scope: trend and collectible toys, blind boxes, soft toys and dolls, plush toys, licensed plush toys, smart toys, AI toys, pet toys. Chinese name: 东莞康达玩具礼品有限公司. Note: possible soft game-piece maker (pet toys in CTE scope); no product is shown as a ball. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com), https://www.china-toy-expo.com/exhibitor/Dongguan-Kangda-Toys-and-Gift-Manufacturing-Limited-9548",
+   "added": "round 50",
+   "class": "fabric"
+  },
+  {
+   "name": "ZHEJIANG CHENGPENG INDUSTRY AND TRADE CO LTD",
+   "country": "China, Wuyi (Jinhua), Zhejiang",
+   "role": "maker",
+   "products": "adidas Accessories; in the WC26 section 'accessories, bags and balls'; product not stated. Source: adidas global supplier list July 2026 (xlsx on res.cloudinary.com, adidas-group path); round 26 read it and did not add this name",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "XIAMEN SPARK SPORTS GOODS CO LTD",
+   "country": "China, Xiamen, Fujian",
+   "role": "maker",
+   "products": "adidas Accessories; product not stated. Note: not the same as YIWU SPARK IMPORT AND EXPORT (in list) (LIKELY). Source: adidas global supplier list July 2026 (xlsx on res.cloudinary.com, adidas-group path); round 26 read it and did not add this name",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "CHAOZHOU OXI SPORTING GOODS CO LTD",
+   "country": "China, Chaozhou, Guangdong",
+   "role": "maker",
+   "products": "adidas Accessories (Licensees sheet); product not stated. Note: possible link to DONGGUAN OXI SPORTS PRODUCTS (in list; American footballs), not shown. Source: adidas global supplier list July 2026 (xlsx on res.cloudinary.com, adidas-group path); round 26 read it and did not add this name",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "BEIHAI LONG YI SPORTING GOODS CO LTD",
+   "country": "China, Beihai, Guangxi",
+   "role": "maker",
+   "products": "adidas Accessories (Licensees sheet); product not stated. Source: adidas global supplier list July 2026 (xlsx on res.cloudinary.com, adidas-group path); round 26 read it and did not add this name",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "DONGGUAN CHENGGUAN SPORTS TECHNOLOGY CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker",
+   "products": "adidas Accessories (Licensees sheet); product not stated. Source: adidas global supplier list July 2026 (xlsx on res.cloudinary.com, adidas-group path); round 26 read it and did not add this name",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "XIAMEN ANBO SPORTS GOODS CO LTD",
+   "country": "China, Xiamen, Fujian",
+   "role": "maker",
+   "products": "adidas Accessories (Licensees sheet); product not stated. Source: adidas global supplier list July 2026 (xlsx on res.cloudinary.com, adidas-group path); round 26 read it and did not add this name",
+   "added": "round 50",
+   "class": "other"
+  },
+  {
+   "name": "DONG GUAN GOLDEN PRENE SPORTING GOODS CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker",
+   "products": "adidas Accessories (Primary Suppliers); name suggests neoprene goods. Source: adidas global supplier list July 2026 (xlsx on res.cloudinary.com, adidas-group path); round 26 read it and did not add this name",
+   "added": "round 50",
+   "class": "fabric"
   }
  ]
 }

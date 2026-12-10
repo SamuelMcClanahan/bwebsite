@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 49 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.52). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 50 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.53). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -32,7 +32,7 @@ Facts that make the lead stronger:
 
 | Fact | Level | Source |
 |---|---|---|
-| The record of 2025-12-09 is for FRC BIOCORE and not for a different program. FIRST Tech Challenge 2026-27 uses small plastic balls. The FIRST Global 2026 event was in October 2026. The AndyMark catalog (1,829 products) has no rugby ball and no football. Estimate: 85%. | LIKELY | AndyMark product data, FIRST pages |
+| The record of 2025-12-09 is for FRC BIOCORE and not for a different program. FIRST Tech Challenge 2026-27 uses small plastic balls. The FIRST Global 2026 event was in October 2026. The AndyMark catalog (1,829 products on 2026-12-08; 1,973 product addresses on 2026-12-10, with no rugby ball, football, inflatable or pump in an address) has no rugby ball and no football. Estimate: 85%. | LIKELY | AndyMark product data, FIRST pages |
 | India code 95066940 is the tariff line "Rugby ball". It is the only code on the Norfolk bill. Thus the container is declared as rugby balls. | CONFIRMED | India tariff lists, ImportKey page `asf-global` |
 | ASF Global LLC (SCAC ASFN) is the freight company of the AndyMark FUEL lots: house bill ASFNIFS2511032 on master bill ONEYTPEF80732300. The Norfolk bill has "SCAC CODE : ASFN". | CONFIRMED | Panjiva AndyMark page, ImportKey |
 | The other US buyers of the maker show with their names on their own bills in 2026, on other routes (Indesco Rhino 2026-09-30 Nhava Sheva to New York, DMC Licensing to Los Angeles, The Soccer Wall). No other lot of the maker goes through Solitaire and ASF in the visible records from 2022 to 2026. | LIKELY (few rows are public) | ImportKey company pages |
@@ -3279,7 +3279,7 @@ Correction of the formula (critic): the factor $(1 - q) = 0.99$ was missing in s
 | 5.8 | 0.894 | 0.83 | 0.74 |
 | 8 (high) | 0.921 | 0.87 | 0.80 |
 
-The bands (A 54 to 87%, B 38 to 80%) are wider than the table at the low end. The reason: $q$ can be 0.05 to 0.10 and $c$ is a guess too (critic). The three states are now: B approximately 0.64; A and not B approximately 0.12; not A approximately 0.24.
+The bands (A 54 to 87%, B 38 to 80%; round 49 made them A 54 to 89% and B 38 to 83%, which are the bands in use) are wider than the table at the low end. The reason: $q$ can be 0.05 to 0.10 and $c$ is a guess too (critic). The three states are now: B approximately 0.64; A and not B approximately 0.12; not A approximately 0.24.
 
 Meaning of "A and not B" (12%): the piece is the SSI ball, but this container is a different buyer's lot and AndyMark's lot is not visible. Meaning of "not A" (24%): the air sample of 2025-12 did not become the piece.
 
@@ -3376,7 +3376,7 @@ Limits of the rule: the state is the state that the filer declares. The 10-digit
 - Section 3, line "rail to Chicago (Joliet) > truck to Kokomo": this is LIKELY, from one master bill of the Los Angeles lane and from the entry district of the FUEL lots.
 - Section 0.45 Part 1, "Issues before 46/2025 are not read": out of date. See Part 11.
 - Section 6, the ImportInfo "ROUNDBALL 2026-08-04" snippet: explained in Part 2. It is not an AndyMark bill.
-- `data/PROBABILITY_MODEL.md`: F4 = 1.0; T = 3.5 (1.3 to 8).
+- `data/PROBABILITY_MODEL.md`: F4 = 1.0; T = 3.5 (1.3 to 8; round 49 widened the band to 1.3 to 10, which is the band in use).
 
 **Part 11: round 46. The rest of the India design journal.**
 
@@ -3518,7 +3518,7 @@ If the share of clients in the Chicago area is 0.15, T is 5.9. If it is 0.5, T i
 
 | Who | T |
 |---|---|
-| Round 47, value in use | 3.5 (1.3 to 8) |
+| Round 47, value in use | 3.5 (1.3 to 8; the band in use after round 49 is 1.3 to 10) |
 | Skeptic of the turn lane | 3.5; do not go up |
 | Skeptic of the ramp lane | 2.8 to 3.0 (the box of AndyMark could go to Indianapolis by CSX) |
 | Judge of round 49 | 4.0 (1.5 to 10); A 0.78, B 0.67 |
@@ -3544,7 +3544,7 @@ A person opened Volza, Seair, Eximpedia, Cybex, Export Genius and Zauba in a bro
 | Zauba now has US sea bills (data to 2026-10-30 at least). Its search in the goods text is free. The names are locked. | CONFIRMED (a person) |
 | **A second lot of Sporting Syndicate used the route Mundra to Norfolk in 2026:** arrival 2026-09-25, invoice SSI/26-27/EX5354 of 2026-08-07, training ladders, marker cones and footballs, 2,511 cartons, 6,480 kg, bill OIAGS02200812, order numbers POUS00018384, POUS00018458, POUS00018315. | CONFIRMED (a person) |
 | This lot has a different forwarder (bill prefix OIAG) and a different form of order number ("POUS" plus 8 digits). The 681-carton lot has ASF Global and "PO T32636". Thus the two lots have different buyers. | LIKELY |
-| The buyer of the lot of 2026-09-25 is possibly Net World Sports (Ohio). | GUESS |
+| The buyer of the lot of 2026-09-25 is possibly Net World Sports (Ohio). Round 50: no stored record supports this. The order number form "POUS" is also in a record of a different US buyer (2019), and the one stored Net World Sports record has a different form. Read this line as a weak GUESS only. | GUESS (weak) |
 | Section 0, row 5 said that the maker's other US buyers use the port Nhava Sheva. That is not fully true: one other buyer uses Mundra to Norfolk. The route alone does not point to AndyMark. | correction |
 | The 681-carton lot is not in Zauba yet. The numbers ABDCS2600K (5 bills, the newest of June 2025) and 6932765 give no bill of 2026. | CONFIRMED (a person) |
 
@@ -3595,6 +3595,38 @@ Known limits (the report shows a "read this line by hand" text in each case):
 - The old score table (section 1 of `data/CENSUS_DETAIL.md`) can name a light key line a regular importer. The reading rule decides; the table has a note for such a line.
 
 The 2 stored reports (`data/CENSUS.md`, `data/CENSUS_DETAIL.md`) were written again with no network request. They show the N-table with the present values 0.76 and 0.64. The next request to the Census site is the planned poll on 2027-01-07.
+
+### 0.53 Round 50: the rival lane from Taiwan and China, 81 more supplier names, a fresh web sweep, a critic (2026-12-10)
+
+4 search agents, 4 skeptics and 1 judge. **Result: no new confirmed fact about the piece or about the buyer of the container. A stays at approximately 76%. B stays at approximately 64%. The piece split does not change.** The full result is in the session work folder (`round50_result.json`).
+
+**Part 1. The rival lane (the piece comes from Taiwan or China on AndyMark's usual lane).**
+
+| Fact | Level |
+|---|---|
+| 13 permitted ImportKey pages were read one time each (AndyMark, Macro Giant, International Freight Services (IFS), IFS Taiwan, ASF Global and the Taiwan and China shippers of the AndyMark profile). No visible row names AndyMark, Macro Giant, Kokomo, an "AM-59" number or BIOCORE. | CONFIRMED |
+| The 5 visible IFS rows (2026-11-17 to 2026-12-01) go to Cosmic Express Corp: sockets, wrenches, rubber hose, gear reducers. The IFS month counts did not change (December 2025 to December 2026: 12, 13, 7, 2, 4, 2, 3, 4, 2, 1, 7, 4, 2). | CONFIRMED |
+| The IFS page mixes lanes. Its port panel for 63 rows: Kaohsiung 29, Los Angeles 26, Savannah 22, Shanghai 17, Oakland 8. Most of the 34 rows to ASF Global are LIKELY the lane Shanghai to Savannah. Thus the 7 hidden rows of October 2026 are not necessarily Taiwan freight. | CONFIRMED (panel), LIKELY (meaning) |
+| The pages of AndyMark and Macro Giant have no row after 2026-02-03 (AndyMark's name is hidden in new records). | CONFIRMED |
+| FUEL calendar: the 2 lots on the lane Kaohsiung to Los Angeles arrived 73 and 47 days before kickoff. The same days for the kickoff of 2027 are 2026-10-28 and 2026-11-23. Thus 1 or 2 lots would be in the data now if the piece used this lane. | CONFIRMED (dates) |
+| What the pages show: no such lot in November and December; October is a count of 7 with no visible row. | CONFIRMED |
+| Likelihood ratio of these pages, "piece on the Taiwan lane" against "not on the Taiwan lane": approximately 0.6 (band 0.35 to 0.9). For the China lane: approximately 0.9. | GUESS |
+| The judge does not apply this ratio: most of it is in the estimate already (section 7: no Taiwan-lane bill other than the tiles from 2026-09-12 to 2026-12-01). To apply it again would count the same information 2 times. If it were fully new, A would go from 0.76 to approximately 0.79. | judge |
+| Hidden names weaken this test much. A house bill of AndyMark hides the maker and the buyer. The pages show only the 5 newest rows. | CONFIRMED |
+
+Best rival lots (all GUESS): the 7 hidden IFS rows of October 2026 (approximately 1.5%); 2 AndyMark records from China that ImportInfo counts but does not show (Nansha 2026-08-24; Shanghai to Los Angeles 2026-09-14; approximately 1%); 1 masked row of ASF Asia Shanghai, Shanghai to Norfolk, 2026-12-02, bill CMDUCHN4142742 (approximately 0.5%). All visible Taiwan and China lots together: approximately 3%. No strong rival lot exists.
+
+**Part 2. Supplier names.** The 7 names of the adidas list with no stated product and the 74 exhibitors of the China Toy Expo with pet toys or stress toys are now in `suppliers.json` (81 names; the list has 6,935 companies). The English names of 8 entries are transliterations (GUESS). The scan reads them with the next polls. 20 of them were read by hand on ImportKey: 6 have rows from 2026-08-01, each with a named retail buyer (squeeze toys for a fulfilment firm in Nevada, dog toys, party goods, puzzles, ski goggles, bottles). None is a game piece lot. 9 pages were empty templates: this does not show that the company has no US imports. T LITZEN SPORTS is a Canadian importer that uses 5 US ports (LIKELY); its lot from Sporting Syndicate of 2025-11-12 is not evidence of a US buyer of the maker. The page of the name variant "ASF GLOBAL LLC" exists (it was in the source list already): its 5 newest rows are baby-care goods to Mobile, Alabama, of 2026-12-04.
+
+**Part 3. Fresh web sweep (2026-11-20 to 2026-12-10).** Nothing new about the shape, size, material or count of the piece, and no leak. The FIRST blog has 2 posts in the window (Systemcore shipping details, 2026-12-02; the 2027 KitBot shopping list, 2026-12-09); none describes the piece. One new data point: a search snippet shows that Studica (Canada) lists am-5901 at 99 for the kit quantity and 250 for 1/5 of a field (the currency is not shown; Canadian dollars are LIKELY). The ratio is 2.53; AndyMark's ratio is 169 / 70 = 2.41. These are resale prices. They give no shape information (likelihood ratio 1.0).
+
+**Part 4. Critic.** The stored product data of am-5901 has no true weight (453,139 g is a placeholder), no size and no barcode. The picture is the BIOCORE logo card (its file is LIKELY the same since 2026-06-03). None of the 1,973 product addresses of the AndyMark catalog has the words rugby, football, inflatable or pump (LIKELY; addresses only): this closes the AndyMark half of person step 24. The Census data interface (`api.census.gov`) rejected a robots.txt request: there is no second path to the Census files. A gap of evidence: the tile bill with the text "rail to Joliet" has no saved copy. It is one of the 2 bases of the term "AndyMark freight uses a Chicago ramp" in T (the other base is the entry district Chicago of the FUEL lots). If a new reading does not confirm it, T moves toward approximately 2 and B toward approximately 0.50 to 0.55 (GUESS).
+
+**Corrections made in this file:** section 4 (the tile bill is evidence, not a proof; the form of a Taiwan-lane bill is a hypothesis), section 5 (the peak of the forwarder; the 6 unread bills), section 0.50 (the buyer guess is weak), section 0 (catalog count), sections 0.47 and 0.49 (one band for T and B).
+
+**New work for the scripts:** (1) save the port panel and the month chart of the pages of IFS, IFS Taiwan and ASF Global with each poll, and alert on a new row Kaohsiung to Los Angeles or Tacoma for ASF or on a text with "AM-59"; (2) from 2027-01-09: when the weight of am-5901 changes from the placeholder to a typed value, record it with the count in the variant title (the FUEL listing had a padding factor of approximately 1.48); (3) the Brazil import statistics of December 2026 when they are published.
+
+**New steps for a person (`HUMAN_STEPS.md`):** step 39 (read and save the tile bill ONEYTPEG82101300); new search words in step 38; a wider scope of step 18 (the 7 hidden October rows of the forwarder). Step 26 (the label of a 2026 kit box) is now one of the most useful open steps.
 
 ## 1. Facts about the piece
 
@@ -3660,10 +3692,10 @@ The ship in the user's link, YM UPWARD (IMO 9337468), carried the **last** batch
 - AndyMark has had manifest confidentiality (19 CFR 103.31) since February 2026. (CONFIRMED: ImportYeti flag, start 2026-02-01, no end date.)
 - This hides the buyer name **and** the shipper name on AndyMark's house bills. No public record names AndyMark after 2026-02-03. Macro Giant has no US record after 2026-02-03.
 - The **master bills** stay public. They show "International Freight Services > ASF GLOBAL LLC" and they keep the goods text.
-- Proof: master bill ONEYTPEG82101300, arrival Los Angeles 2026-11-05, text "KK-AM2499 - First Ftc Soft Tiles", 500 cartons, 5,200 kg, ship YM UNIFORMITY 086E, rail to Joliet. This is AndyMark freight (the FTC floor tiles) on the same route as FUEL.
+- Evidence (LIKELY; round 50: no copy of this bill is saved in `data/`, thus it is not a proof): master bill ONEYTPEG82101300, arrival Los Angeles 2026-11-05, text "KK-AM2499 - First Ftc Soft Tiles", 500 cartons, 5,200 kg, ship YM UNIFORMITY 086E, rail to Joliet. This is AndyMark freight (the FTC floor tiles) on the same route as FUEL.
 - FIRST's name is not hidden. FIRST's only 2026 import is field electronics (2026-11-19). No 2027 piece record under FIRST's name yet.
 
-Thus the 2027 piece will most likely show as a master bill "International Freight Services > ASF GLOBAL LLC" with text such as "AM-5901", "AM5901", "KK-AM5901", or one product word with a size in mm.
+Thus, if the 2027 piece comes on the Taiwan lane, it will most likely show as a master bill "International Freight Services > ASF GLOBAL LLC" (a hypothesis; round 50: the ImportKey page of International Freight Services mixes a Taiwan lane and a lane Shanghai to Savannah, thus read the ports of a row before you call it Taiwan freight) with text such as "AM-5901", "AM5901", "KK-AM5901", or one product word with a size in mm.
 
 ## 5. Text search of the carton marks (done 2026-12-08)
 
@@ -3673,8 +3705,8 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 - A true text search of all carton marks is not possible with ordinary public access. The search pages of ImportKey, ImportGenius, ImportYeti and Panjiva need a login or are closed to scripts by robots.txt. The open company pages show only the 5 to 10 newest rows.
 - ImportYeti and ImportGenius returned HTTP 403 to this environment on 2026-12-08.
 - Control test: the known tile bill ("KK-AM2499", "FTC soft tiles") does not appear in any open keyword page. Thus the open keyword pages cannot find AndyMark master bills.
-- International Freight Services (ImportKey): 63 US shipments in 12 months. 34 went to ASF GLOBAL LLC. Shipments each month, December 2025 to December 2026: 12, 13, 7, 2, 4, 2, 3, 4, 2, 1, 7, 4, 2. The peak of 12 and 13 is the FUEL season. October 2026 has a peak of 7. The buyer split of that peak is not visible.
-- 6 master bills International Freight Services > ASF Global of 2026 are not read yet: 4 in the third quarter (40.2 t), 2 in the fourth quarter (approximately 20.8 t, approximately 4 container units). These are the best open lead. A person with a browser can read them (section 9).
+- International Freight Services (ImportKey): 63 US shipments in 12 months. 34 went to ASF GLOBAL LLC. Shipments each month, December 2025 to December 2026: 12, 13, 7, 2, 4, 2, 3, 4, 2, 1, 7, 4, 2. The peak of 12 and 13 is the FUEL season in time only (round 50: the FUEL bills on the maker pages have Macro Giant as shipper; some FUEL master bills can be in the peak, but the peak cannot be mostly FUEL). October 2026 has a peak of 7. The buyer split of that peak is not visible.
+- 6 master bills International Freight Services > ASF Global of 2026 are not read yet: 4 in the third quarter (40.2 t), 2 in the fourth quarter (approximately 20.8 t, approximately 4 container units). These were named the best open lead. Round 50: the values 40.2 t and 20.8 t have no saved source (not verified), and the rows of October are LIKELY in part the lane Shanghai to Savannah. Their chance to be the piece is approximately 1.5% (GUESS). A person with a browser can read them (section 9).
 - Conflict: ImportGenius partner totals show only 1 more container between 2026-09-11 and 2026-12-01 (the tile bill). ImportYeti shows 3 bills in the fourth quarter. One of the two sites is behind.
 - Not verified: a search snippet says that ImportInfo lists an AndyMark "ROUNDBALL" row with an estimated arrival of 2026-08-04. A second agent could not confirm it. **Explained on 2026-12-10: a person read the page. The date 2026-08-04 belongs to a bill of a different consignee that the site merged with AndyMark by error. There is no such AndyMark row (section 0.47 Part 2).**
 

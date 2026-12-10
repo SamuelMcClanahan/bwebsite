@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 38 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 39 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; step 39 is new). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -277,6 +277,7 @@ How to read the result: I compare the prices with the carrier price tables. A lo
 2. Search for the master bill `CMDUCEI0349988`. On 2026-12-09 the site showed 2 records, the two masked.
 3. Open the 2 records. Write down for each: bill type (master or house), house bill number, shipper, consignee, notify party, weight, quantity, goods text, in-bond data.
 4. Also open the 2 AndyMark records of 2026-08-24 (from Nansha) and 2026-09-14 (Shanghai to Los Angeles). Write down the goods text.
+5. Added after round 50: search the forwarder `INTERNATIONAL FREIGHT SERVICES` with the consignee `ASF GLOBAL`. Open each row of October 2026 (the public page counts 7 rows and shows none). Write down for each: the 2 ports, the goods text, the cartons, the weight. A row Kaohsiung to Los Angeles or Tacoma with one product word and a size is a candidate for the piece on the rival lane. A row Shanghai to Savannah is regular freight of the forwarder.
 
 How to read the result: a house bill with an empty consignee field is a sign of a buyer with confidential treatment. AndyMark has that. The regular Illinois ball importer does not have it.
 
@@ -306,7 +307,7 @@ How to read the result: the value divided by approximately Rs. 561 gives the cou
 I can read pictures.
 
 1. The BIOCORE teaser video: make a screenshot of each frame that shows an object that an animal or a machine carries or drops.
-2. The AndyMark page of am-5901: a screenshot of the full page with the picture.
+2. The AndyMark page of am-5901: not necessary now. The picture is the BIOCORE logo card (checked from the stored product data on 2026-12-10). Do this part again only when the picture changes.
 3. The FIRST season page (FIRST CANOPY): a screenshot of the game art.
 
 ### Step 22. China customs statistics
@@ -353,7 +354,7 @@ Present state: A = approximately 76%, B = approximately 64%. Three things are mi
 
 | Step | Task | Looks for | Time | Effect |
 |---|---|---|---|---|
-| 26 | Label of a box that AndyMark or FIRST sent to your team in January 2026 | the place where kits are packed | 2 minutes | Medium: tells if the kits come from Kokomo or from a warehouse near Chicago |
+| 26 | Label of a box that AndyMark or FIRST sent to your team in January 2026 | the place where kits are packed | 2 minutes | Medium to large (round 50: one of the most useful open steps). A packing site near Chicago makes B go up. Kokomo or New Hampshire gives no change. |
 | 27 | Norfolk Southern container trace | the truck firm that took the box at the Landers ramp | 5 minutes | Medium to large (not verified) |
 | 28 | Port of Virginia container page | customs status: released at Norfolk or moved "in bond" to Chicago | 5 minutes | Small to medium (not verified) |
 | 29 | India customs: drawback or incentive status of the shipping bill | the export value, thus the count of balls | 10 minutes | Medium (not verified) |
@@ -365,6 +366,8 @@ Present state: A = approximately 76%, B = approximately 64%. Three things are mi
 | 35 | Pages of the sponsor Haas and of FIRST partners | a photo with the piece | 10 minutes | Small |
 | 36 | Question to AndyMark sales (your decision) | shipping weight and box size of am-5901 | 5 minutes | Medium, if they answer |
 | 37 | Maker's site and catalog | a new rugby ball product that is light, or the words "custom" or "robot" | 10 minutes | Small to medium |
+| 38 | Zauba: free search in the goods text | carton marks, order numbers, the Norfolk lot | 15 minutes, again each week | Medium to large |
+| 39 | Read and save the tile bill ONEYTPEG82101300 | the text "rail to Joliet" that the estimate for B uses | 10 minutes | Medium (protects B; without the text B goes toward 50 to 55%) |
 
 ### Step 26. Label of a 2026 kit box
 
@@ -458,7 +461,17 @@ Zauba (`zauba.com`) now has US sea bills, and its search in the goods text works
 3. **The Norfolk lot.** Search the goods text for: `EX5464`, `T32636`, `FSCU8311034`, `SSI 26-27`. Give back each row. When the lot shows, look for a second row with the same container and a different bill number (the house bill) and read each field of it.
 4. **The order number form.** Open result pages 2 and 3 of the search `SSI 26-27`, and the search `SSI 25-26`. Look in the goods text for an order number of the form "PO T" plus 5 digits (as in `PO T32636`). Give back each such row. Why: if an earlier lot with a "T" order number has a named buyer or a different port, the owner of this number form is known. That can name the buyer of the 681-carton lot.
 5. **Rugby balls of November.** When the data reach November 2026: search the goods text for `RUGBY BALL` with the port Norfolk, and for `SOLITAIRE`. Give back the rows of 2026-11.
-6. Do not make an account unless you decide to. If you make one, read the names on the rows of parts 2 to 4.
+6. Added after round 50: search the goods text for `KK-AM2499` (the FTC floor tiles of AndyMark, arrival 2026-11-05; this is also step 39), for `PO T3` and for `ASFN` together with `RUGBY`. If an order number "PO T" plus 5 digits has a named buyer that is not AndyMark, B goes down much (likelihood ratio approximately 0.2, GUESS).
+7. Do not make an account unless you decide to. If you make one, read the names on the rows of parts 2 to 4.
+
+### Step 39. Read and save the tile bill (added 2026-12-10, round 50)
+
+Why: the estimate for B uses the fact "AndyMark freight from Los Angeles goes by rail to Joliet (Chicago area)". This fact comes from one bill, and no copy of it is saved.
+
+1. Find the master bill `ONEYTPEG82101300` (arrival Los Angeles 2026-11-05, goods text "KK-AM2499 - First Ftc Soft Tiles", 500 cartons, 5,200 kg). Possible places: the public view of ImportInfo or ImportYeti, or the Zauba goods-text search for `KK-AM2499` when its data pass 2026-11-05.
+2. Write down or make a screenshot of: the place of delivery, each text about rail or a ramp (for example "Joliet"), the shipper, the consignee, the notify party.
+
+How to read the result: if the bill says "rail to Joliet", the estimates do not change. If the bill has no such text, B goes down from approximately 64% toward approximately 50 to 55% (GUESS).
 
 ## Steps that are done or closed
 

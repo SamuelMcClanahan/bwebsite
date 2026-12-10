@@ -209,3 +209,5 @@ All free records together before kickoff (Census, India October, second-lot poll
 
 - No network request was made. Only local files were read. Files were written only in `/tmp/claude-0/s/702405430426/scratchpad/round33/bayes-audit/`. No file in `/home/user/bwebsite` was changed. No commit. No personal data.
 - No rule was broken or nearly broken in this lane.
+
+Round 50 note (2026-12-10): no change. T = 3.5 with the band 1.3 to 10 (round 49); A = 0.76 (band 0.54 to 0.89); B = 0.64 (band 0.38 to 0.83). The rival lane test of round 50 (likelihood ratio approximately 0.6 against the Taiwan lane, GUESS) is not applied, because most of it is in the estimate already. Risk for T: the tile bill with the text "rail to Joliet" has no saved copy; if it is not confirmed, T moves toward approximately 2.
