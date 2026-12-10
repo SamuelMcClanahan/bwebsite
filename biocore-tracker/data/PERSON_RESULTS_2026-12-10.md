@@ -60,6 +60,20 @@ The live page has the same moves and times. It adds the terminal names that the 
 - Search by owner "ANDYMARK": 6 results. Live: AM ANDYMARK (registered, class 009), ANDYMARK (pending, class 009), ROBITS (pending, class 007, "educational robotics building components"). Dead: TOUGH BOX, TOUGHBOX, SUPERSHIFTER (gearboxes). No filing has goods text about balls or a game piece.
 - The 3 trademark searches are complete. Likelihood ratio 1.0.
 
+### D2. Filing dates of the 3 trademark searches (a person, second report, 2026-12-10)
+
+- Owner FIRST: no filing of 2026. The search was done with the long name and with shorter forms, because newer records spell the name "Science & Technology". The newest filing is STEM FOR EVERYONE (serial 99118812, filed 2025-04-03). The first search did not show this filing.
+- Mark BIOCORE (42 results): 4 filings of 2026. None is from FIRST or AndyMark. None has goods text about a ball or a game.
+  - 99655214, BIOCORE, Rowmark LLC, filed 2026-02-16, class 017 (plastic sheets for signs).
+  - 99833850, BIOCORE RENEW, Dark Water Environmental LLC, filed 2026-05-19, class 001 (enzyme preparations for waste water).
+  - 99877225, BIOCORE, Biotricity, filed 2026-06-10, classes 009 and 010 (health software and heart monitors).
+  - 50106696, BIOCORE A SCHOLARLY PUBLISHING CONSORTIUM, filed 2026-09-14, classes 041 and 035 (education and services about scholarly publishing).
+- Owner AndyMark (6 results): 2 filings of 2026, both of 2026-09-02.
+  - 50085749, ROBITS, class 007: modular parts and kits to build beginner robots for youth competitions.
+  - 50085746, ANDYMARK, class 009: robots for educational and personal use, and structural parts.
+- No filing of 2026 has the word "balls". Result: no information about the piece. Likelihood ratio 1.0. A and B do not change.
+- Note: FIRST files no trademark for a game name before kickoff (none since 2012). Thus "no BIOCORE filing by FIRST" was expected in each case.
+
 ## E. Onshape public document search (a person, 2026-12-10)
 
 - Search "BioCore" in Public: 15 documents. Titles: BioCore; Biocore Drivetrain; BioCore Hypothical; Biocore Earrings; biocore models; Biocore Tip; FRC Minibot Biocore; AVA BioCore mk1; DRIVETRAIN 2027 BIOCORE; drivetrain 2027 BIOCORE by haas; Biocore FRC Keychain; BioCore Pipette Tip Tower; FRC 5144 BioCore Robot; FRC 10332 -2027 BIOCORE; 2027 - BIOCORE Chassis (Off-season).
