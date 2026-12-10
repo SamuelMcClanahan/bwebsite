@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-10 18:52
+Made (UTC): 2026-12-10 22:25
 
-Records compared: 11683
+Records compared: 11693
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -19,6 +19,7 @@ A high score is a correlation. It is not a proof.
 | 57 | LIKELY | 100 | 33 | 2025-11-06 | MACRO GIANT ENTERPRISES | ANDYMARK INC | ROUNDBALL | Ning Bo, China > Boston, Massachu | COSU6429710210 | importkey |
 | 51 | POSSIBLE | 60 | 43 | 2025-11-12 | MACRO GIANT ENTERPRISES | FOR INSPIRATION AND RECO | ROUNDBALL | Kao Hsiung, China > New York, New Yo | ONEYTPEF75534700 | importkey |
 | 43 | POSSIBLE | 44 | 42 | 2026-11-22 | SOLITAIRE LOGISTIC PVT LTD | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (PP GRIPPER CUP WITH LI QUID SILICONE  | Jawaharlal Nehrul, > Savannah, Georgi | ONEYMUMGA7184400 | importkey |
+| 41 | POSSIBLE | 55 | 30 | 2026-11-19 | SOLITAIRE LOGISTIC PRIVATE | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (YARN) - "HSCD_DESCRIPT ION" (YARN NOT | Mundra, India > Norfolk, Virgini | ONEYJAIG09752300 | importkey |
 | 41 | POSSIBLE | 55 | 30 | 2026-12-03 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL LLC | 49 PKGS (FORTY-NINE PACKAGES ONLY) YARN CONTAINING 85 OR MOR | Mundra, India > Norfolk, Virgini | CMDUEID1008277 | importkey |
 | 39 | POSSIBLE | 51 | 30 | 2026-11-15 | SOLITAIRE LOGISTIC PVT LTD | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (COTTON, MADE IN INDIA WOVEN DUCK FABR | Jawaharlal Nehrul, > Norfolk, Virgini | ONEYMUMGA4816300 | importkey |
 | 39 | POSSIBLE | 31 | 50 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED NINGBO | ASF GLOBAL LLC | PLASTIC TABLEWARE SHOE RACK GARMENT RACK IBD MEMORY FOAM BAT | Ning Bo, China > Savannah, Georgi | CMDUNGP4362099 | importkey |
@@ -32,6 +33,7 @@ A high score is a correlation. It is not a proof.
 | 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 40 BOXES (FOURTY BOXES ONLY) CONTAINING PIPE STAND/JACK ACCE | Mundra, India > Charleston, Sout | CMDUCAD0910723 | importkey |
 | 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 45 BOXES (FOURTY FIVE ONLY) CONTAINING PIPE STAND/JACK ACCES | Mundra, India > Charleston, Sout | CMDUCAD0913189 | importkey |
 | 36 | POSSIBLE | 22 | 58 | 2026-06-11 | XIAMEN EFIT SPORTS CO LTD | No Record | PO#XXXXXXXX UPPERCUTS POP-UP BASEBALL PITCHER SET HTS:950300 | Yantian, China > Long Beach, Cali | MEDUTB754926 | importkey |
+| 36 | POSSIBLE | 22 | 60 | 2026-09-04 | TOYS OCEAN AMUSEMENT EQUIPMENT CO | IOR | XXXXXXXXX MATTRESSES & OTHR INFLATABLE ARTICLES,OTHERS | Yantian, China > Los Angeles, Cal | ONEYSZPGM6752600 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-11-17 | BUILD RAY ENTERPRISE CO LTD | No Record | XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . . | Kao Hsiung, China > Los Angeles, Cal | EGLV003601341738 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-12-01 | C H ROBINSON FREIGHT SERVICES TAIW | No Record | BICYCLE PARTS (ALLOY REAR KICKSTAND) | Kao Hsiung, China > Los Angeles, Cal | COSU6471870710 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-12-01 | C H ROBINSON FREIGHT SERVICES TAIW | No Record | BICYCLE PARTS (BRAKE) | Kao Hsiung, China > Los Angeles, Cal | COSU6471870710 | importkey |
@@ -169,6 +171,7 @@ A high score is a correlation. It is not a proof.
 | 24 | WEAK | 14 | 42 | 2026-09-13 | SUN WING MING DONGGUAN TOYS CO LTD | No Record | PO XXXXXXXX PLASTIC TOYS SKIBIDI TOILET MYST ERY SURPRISE TO | Yantian, China > Houston, Texas | MAEU272954283 | importkey |
 | 24 | WEAK | 7 | 85 | 2026-09-29 | SPORTING SYNDICATE INTERNATIONAL P | THE SOCCER WALL COMPANY | OTHERS SPORTS GOODS: TRAINING CONE // HS CODE : 95069190, 42 | Jawaharlal Nehrul, > New York/Newark  | HLCUBO1260823976 | importkey |
 | 24 | WEAK | 14 | 42 | 2026-12-02 | JUST PLAY HK LIMITED | No Record | PLASTIC TOYS TOYS (OTHER, OTHER, OTHER TOYS) VENDOR STYLE :  | Yantian, China > Houston, Texas | MEDUAKQ48896 | importkey |
+| 23 | WEAK | 22 | 25 | 2024-07-27 | SPORTING SYNDICATE INT PVT LTD | EVERLAST SPORTS MANUFACT | SPORTS GOODS HTS: 95066990 | Kao Hsiung, China > Los Angeles, Cal | EGLV100450127149 | importkey |
 | 23 | WEAK | 17 | 30 | 2026-08-07 | LUDHRA OVERSEAS | No Record | HS CODE42029100 10 POCKET TOP GRAIN LEATHER ELECTRICIAN TOOL | Jawaharlal Nehrul, > New York, New Yo | CMDUAMC2557183 | importkey |
 | 23 | WEAK | 17 | 30 | 2026-08-28 | LUDHRA OVERSEAS | No Record | HS CODE42029100 LEATHER TOOL POUCH 10 POCKET LEATHER ELECTRI | Jawaharlal Nehrul, > New York/Newark  | HLCUBO12606COCH4 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-09-03 | JINAN DEMEIJIA MACHINERY CO LTD | No Record | PU SPRAY MACHINE ISOCYANATE SPRAY GUN 9PKGS=2 PLT(8DRUMS)+1W | Ching Tao, China > Long Beach, Cali | CMDUQGD3309099 | importkey |
@@ -207,9 +210,6 @@ A high score is a correlation. It is not a proof.
 | 22 | WEAK | 16 | 30 | 2026-12-03 | SEAMASTER GLOBAL FORWARDING HK LI | No Record | PARTY DECORATION VACUUM CLEANER PARTS FILTER BAG THIS SHIPM | Ning Bo, China > Savannah, Georgi | COSU9510389520 | importkey |
 | 22 | WEAK | 16 | 30 | 2026-12-03 | SEAMASTER GLOBAL FORWARDING HK LI | No Record | DOG STAIR THIS SHIPMENT CONTAINS NO WOOD PAC KING MATERIALS | Ning Bo, China > Savannah, Georgi | COSU9510662440 | importkey |
 | 21 | WEAK | 22 | 20 | 2026-07-21 | DONGGUAN TAIMEI TOYS COMPANY LIMIT | No Record | SNF - BATH SQUIRTERS (3-PACK) (SPIDEY, GHOST- SHIPPER LOAD A | Yantian, China > Long Beach, Cali | HDMUHKGM14950200 | importkey |
-| 21 | WEAK | 11 | 42 | 2026-08-19 | GENIUS WIN VIETNAM RUBBER PLASTIC  | No Record | MOBY SPOUT COVER, ZOO PULL-GO SUBMARINE MONKEY, SLC PULL-PLA | Vung Tau, Vietnam > Savannah, Georgi | ONEYSGNGG3311800 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-09-09 | SHENZHEN KEAN SILICONE PRODUCT CO  | No Record | SILICONE WALL PANEL SILICONE NECKLACE HS CODE 950300 711791 | Yantian, China > New York/Newark  | ZIMUSHH32243760 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-09-15 | NINGBO HARDWORK ART CRAFT CO LTD | No Record | VIGNETTE CURIO COLLAGE PAPER | Ning Bo, China > Jacksonville, Fl | ZIMUNGB20991109 | importkey |
 
 ## Cause of each score (top 25 records)
 
@@ -306,6 +306,16 @@ A high score is a correlation. It is not a proof.
 - GP +10: arrival month is one in which game pieces arrived in past years
 - GP +12: description contains 'rubber'
 - Source: <https://importkey.com/i/solitaire-logistic-pvt-ltd>
+
+### 41 POSSIBLE: 2026-11-19 SOLITAIRE LOGISTIC PRIVATE / "SHIPPER_DESCRIPTION" (YARN) - "HSCD_DESCRIPT ION" (YARN NOT RETAIL SA
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +10: origin port mundra
+- AM +8: US port norfolk
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/solitaire-logistic-private>
 
 ### 41 POSSIBLE: 2026-12-03 SOLITAIRE LOGISTIC PRIVATE LIMITED / 49 PKGS (FORTY-NINE PACKAGES ONLY) YARN CONTAINING 85 OR MORE BY WEIGH
 - AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
@@ -432,6 +442,15 @@ A high score is a correlation. It is not a proof.
 - GP +18: description contains 'ball'
 - Source: <https://importkey.com/i/xiamen-efit-sports-co-ltd>
 
+### 36 POSSIBLE: 2026-09-04 TOYS OCEAN AMUSEMENT EQUIPMENT CO / XXXXXXXXX MATTRESSES & OTHR INFLATABLE ARTICLES,OTHERS
+- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
+- AM +4: origin port yantian
+- AM +8: US port los angeles
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- GP +30: description contains 'inflatable'
+- Source: <https://importkey.com/i/toys-ocean-amusement-equipment-co>
+
 ### 36 POSSIBLE: 2026-11-17 BUILD RAY ENTERPRISE CO LTD / XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . .
 - AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
 - AM +14: origin port kao hsiung
@@ -440,22 +459,4 @@ A high score is a correlation. It is not a proof.
 - GP +10: arrival month is one in which game pieces arrived in past years
 - GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
 - Source: <https://importkey.com/i/build-ray-enterprise-co-ltd>
-
-### 36 POSSIBLE: 2026-12-01 C H ROBINSON FREIGHT SERVICES TAIW / BICYCLE PARTS (ALLOY REAR KICKSTAND)
-- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
-- AM +14: origin port kao hsiung
-- AM +8: US port los angeles
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
-- Source: <https://importkey.com/i/c-h-robinson-freight-services-taiw>
-
-### 36 POSSIBLE: 2026-12-01 C H ROBINSON FREIGHT SERVICES TAIW / BICYCLE PARTS (BRAKE)
-- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
-- AM +14: origin port kao hsiung
-- AM +8: US port los angeles
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
-- Source: <https://importkey.com/i/c-h-robinson-freight-services-taiw>
 

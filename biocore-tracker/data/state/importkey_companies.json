@@ -826,6 +826,24 @@
     "f1e552e91bb7e2c9"
    ]
   },
+  "solitaire-logistic-private": {
+   "chart": {
+    "Dec 2025": "1",
+    "Mar 2026": "1",
+    "May 2026": "2",
+    "Nov 2025": "1",
+    "Nov 2026": "1"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "0153070a7c9aa5ec",
+    "20a1bccdefd57e05",
+    "7bb88ce1371f5bf6",
+    "87c4a0b0143c1faf",
+    "d1aa4d2e7e3f490f"
+   ]
+  },
   "solitaire-logistic-private-limited": {
    "chart": {
     "Apr 2026": "18",
@@ -900,6 +918,26 @@
     "9a66eee2d384d871",
     "d4d3776117030663",
     "ef398d60bb24709f"
+   ]
+  },
+  "sporting-syndicate-int-pvt-ltd": {
+   "chart": {
+    "Apr 2026": "1",
+    "Aug 2024": "5",
+    "Jul 2024": "11",
+    "Jun 2024": "5",
+    "Mar 2024": "1",
+    "May 2024": "1",
+    "Nov 2023": "1"
+   },
+   "init": true,
+   "last_month": "Apr 2026",
+   "seen": [
+    "5a2150dfd49f7bb3",
+    "82e521ee054fe4b4",
+    "85c4703da1725efa",
+    "a0a49dfd7bd00b54",
+    "c6c394e224546282"
    ]
   },
   "sporting-syndicate-international": {
@@ -1030,5 +1068,5 @@
    ]
   }
  },
- "last_ok": "2026-12-10T10:44:51Z"
+ "last_ok": "2026-12-10T22:17:24Z"
 }

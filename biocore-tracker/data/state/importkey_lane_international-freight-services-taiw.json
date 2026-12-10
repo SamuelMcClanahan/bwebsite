@@ -89,9 +89,86 @@
     }
    ],
    "ts": "2026-12-10T10:44:51Z"
+  },
+  {
+   "chart": {
+    "2025-12": 48,
+    "2026-01": 26,
+    "2026-02": 41,
+    "2026-03": 30,
+    "2026-04": 48,
+    "2026-05": 35,
+    "2026-06": 32,
+    "2026-07": 43,
+    "2026-08": 32,
+    "2026-09": 60,
+    "2026-10": 39,
+    "2026-11": 18
+   },
+   "ports": {
+    "BALTIMORE, MARYLAND": 1,
+    "KAO HSIUNG, CHINA": 452,
+    "LONG BEACH, CALIFORNIA": 422,
+    "NEW YORK/NEWARK AREA, NEWARK, NEW JERSEY": 19,
+    "SAVANNAH, GEORGIA": 10
+   },
+   "problems": [],
+   "rows": [
+    {
+     "arrival_date": "2026-11-24",
+     "bol": "OOLU2343183440",
+     "consignee": "PG US LLC",
+     "description": "530 CTNS = 30 PLTS OIL SEAL HS CODE: 401693 SCAC CODE: CXNC HB/L NO.: IFS2611020",
+     "hs_code": "HS CODE: 401693",
+     "origin_port": "Kao Hsiung, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES TAIW",
+     "us_port": "Long Beach, California"
+    },
+    {
+     "arrival_date": "2026-11-24",
+     "bol": "OOLU2343183440",
+     "consignee": "PG US LLC",
+     "description": "445 CTNS = 14 PLTS COMPONENTS FOR ELECTRICAL HOISTS. PO# XXXXX XXXXXXXXXXXXXXXXXX POWER FEED CASE HALF ONLY H.S. CODE: 8431.49.10.10",
+     "hs_code": "H.S. CODE: 8431.49",
+     "origin_port": "Kao Hsiung, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES TAIW",
+     "us_port": "Long Beach, California"
+    },
+    {
+     "arrival_date": "2026-11-24",
+     "bol": "OOLU2341851070",
+     "consignee": "WORLDWIDE EXPRESS INC",
+     "description": "1178 CTNS = 42 PLTS OIL SEALS HS CODE:8487.90 SCAC CODE:CXNC HB/L NO:IFS2611007",
+     "hs_code": "HS CODE:8487.90",
+     "origin_port": "Kao Hsiung, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES TAIW",
+     "us_port": "Long Beach, California"
+    },
+    {
+     "arrival_date": "2026-11-24",
+     "bol": "OOLU2343183440",
+     "consignee": "PG US LLC",
+     "description": "94 CTNS = 4 PLTS OIL SEALS HS CODE:8487.90 SCAC CODE: CXNC HB/L NO: IFS2611019",
+     "hs_code": "HS CODE:8487.90",
+     "origin_port": "Kao Hsiung, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES TAIW",
+     "us_port": "Long Beach, California"
+    },
+    {
+     "arrival_date": "2026-11-24",
+     "bol": "OOLU2343183440",
+     "consignee": "PG US LLC",
+     "description": "AUTOMOTIVE ACCESSORIES (BATTERY SWITCH) HS CODE:8547.90 SCAC CODE: SCNL AMS NO.: 5US2611005 CSNU7188142 003 SCAC CODE: SCNL AMS NO.: 5US2611006",
+     "hs_code": "H) HS CODE:8547.90",
+     "origin_port": "Kao Hsiung, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES TAIW",
+     "us_port": "Long Beach, California"
+    }
+   ],
+   "ts": "2026-12-10T22:17:24Z"
   }
  ],
- "last_ok": "2026-12-10T10:44:51Z",
+ "last_ok": "2026-12-10T22:17:24Z",
  "months": {
   "2026-11": {
    "bills": [

@@ -2278,6 +2278,12 @@
   "wcp-2825": "2026-10-16T12:56:04-07:00",
   "wcp-2826": "2026-10-27T15:43:27-07:00",
   "wcp-2845": "2026-11-20T12:59:30-08:00",
+  "wcp-2865": "2026-12-08T10:48:26-08:00",
+  "wcp-2866": "2026-12-08T10:48:27-08:00",
+  "wcp-2867": "2026-12-08T10:48:28-08:00",
+  "wcp-2869": "2026-12-08T10:48:29-08:00",
+  "wcp-2870": "2026-12-08T10:48:30-08:00",
+  "wcp-2871": "2026-12-08T10:48:30-08:00",
   "wcp-corgiverse-t-shirts": "2025-04-03T15:58:08-07:00",
   "wcp-ds-gearbox": "2020-09-11T01:01:38-07:00",
   "wcp-flipped-gearbox-dog-shifter-3-stages": "2020-09-11T00:58:14-07:00",
@@ -2303,7 +2309,7 @@
   "xtool-machines": "2026-10-16T12:38:21-07:00",
   "zipties": "2021-09-30T22:45:58-07:00"
  },
- "last_ok": "2026-12-10T10:44:51Z",
+ "last_ok": "2026-12-10T22:17:24Z",
  "watched": {
   "mecanum-wheels": {
    "body_html": "These vector intake wheels were designed from the ground up to give the smoothest ride possible. Our construction method allows for a constant contact patch with a narrow profile. Each roller is tailored for the individual wheel diameter, and provides the correct, constant radius. We don't share rollers between wheel types -- these wheels aren't \"almost round\" -- they're actually round! This smooth-ride provides higher efficiency and reduces wasted power. Access User Guide, Kit Contents & More!",
