@@ -165,7 +165,7 @@ Do these only if you have an account. The value is the house bill, the notify pa
 | ImportInfo | Open `https://www.importinfo.com/andymark-inc`. Look for rows after 2026-02-03. |
 | Panjiva (account) | Notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL. |
 | ImportDoor (paid plan) | Shipper SOLITAIRE LOGISTIC with consignee ASF GLOBAL. Shipper SPORTING SYNDICATE. The Norfolk bill comes there approximately 2027-01-11. |
-| PortExaminer search form | Search `SSI/26-27` or `ABDCS2600K` in the marks, and `ASF GLOBAL` as importer. First see if the site has bills of 2026. |
+| PortExaminer search form | **Closed 2026-12-10: the newest record on the site is of August 2015. Do not use it.** |
 | ImportYeti (paid account) | Bills from SOLITAIRE LOGISTIC to ASF GLOBAL, and from International Freight Services to ASF GLOBAL, from July 2026. |
 
 Write down for each hit: bill numbers (master and house), shipper, consignee, notify party, weight, goods text.
@@ -457,6 +457,7 @@ A customer can ask a normal question by the contact form or by telephone: "For a
 | Step 6, USPTO trademark search | Done 2026-12-10: 3 searches. No filing for a game piece. |
 | Step 7, India statistics | Closed 2026-12-10: the public page gives Punjab to all countries only (September 2026: Rs. 16.188 crore). It ignores the country USA when a state is selected. It has no district, no count, and no data after September 2026. It cannot show the lot. |
 | Step 8, container search in India | Done 2026-12-10: 12.25 t gross at the Mundra terminal. The box was filled on 2026-09-19. The vessel left approximately 8.5 days late. |
+| PortExaminer search form | Closed 2026-12-10: records from 2012 to 2015 only. No bill of 2026. The 2 mark searches gave nothing and mean nothing. |
 | ImportInfo page of AndyMark (no account) | Done 2026-12-10: no visible bill after 2026-02-03. Step 18 (with an account) is still open. |
 | ONE tracking of the Sporting King bill | Done 2026-12-09: Columbus, Ohio. This lot is not AndyMark's. |
 | ICEGATE search by shipping bill `6932765` | Done 2026-12-09: "No Record Available" at 5 locations. |

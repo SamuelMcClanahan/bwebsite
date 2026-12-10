@@ -148,6 +148,15 @@ Reading with the carrier's page (section A2):
 - The report gives the transport mode "TRUCK" and the type "40 Feet HIGH CUBE". It names no shipper and no buyer.
 - No effect on A or B.
 
+## J. PortExaminer search form (a person in a browser, 2026-12-10)
+
+- Importer "ASF GLOBAL": 99 result pages, all ASF Global LLC, oldest first. Page 1 is of September 2012, page 50 of February 2014, page 98 of August 2014. Page 99 gave a database error of the site.
+- Carton marks "ABDCS2600K": no result. Carton marks "SSI/26-27": no result.
+- Cargo "rugby ball" (a test of the dates): 6 results, December 2013 to August 2015.
+- The newest record that the person saw anywhere on the site is of August 2015. It is not known if 99 pages is the real total or a display limit.
+- Reading: the search of this site shows no bill of 2026. This agrees with round 25 (the 2026 control bill gave "not found"). The 2 empty mark searches have no power: they do not show that the marks are missing from US import records. Likelihood ratio 1.0. This source is closed.
+- One fact about the forwarder: ASF Global LLC had approximately 1,000 or more US import bills in 2 years (2012 to 2014) on this site. It was a large forwarder then too.
+
 ## I. ImportInfo page of AndyMark (a person, 2026-12-10; public page without login)
 
 - The page has 161 bills for AndyMark from 2012-12-05 to 2026-09-12. Records in the last 30 days: 0. In the last 90 days: 1. In the last year: 7.

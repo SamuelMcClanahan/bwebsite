@@ -1310,7 +1310,7 @@ The critic of this round gave lower estimates (52% and 45%). The judge did not a
 New steps for a person (all optional; the list in section 9 has them):
 
 1. **ImportDoor, free account (the user's decision; no payment for this step).** Search consignee ASF GLOBAL with shipper INTERNATIONAL FREIGHT SERVICES, August to October 2026. Read the house bill numbers, the name of the notify party and the goods text. Look for KOKOMO, ANDYMARK, AM-59 or a ball word. Then shipper SOLITAIRE LOGISTIC with consignee ASF GLOBAL, and shipper SPORTING SYNDICATE. The Norfolk bill itself comes there approximately 2027-01-11.
-2. **PortExaminer search form in a browser** (the form is disallowed only for scripts): first see if it shows a bill of 2026. If not, stop. If yes: search "SSI/26-27" or "ABDCS2600K" in the marks, and "ASF GLOBAL" as importer.
+2. **PortExaminer search form in a browser** (the form is disallowed only for scripts): first see if it shows a bill of 2026. If not, stop. If yes: search "SSI/26-27" or "ABDCS2600K" in the marks, and "ASF GLOBAL" as importer. **Done by a person on 2026-12-10: the newest record on the site is of August 2015. No bill of 2026. The source is closed (`data/PERSON_RESULTS_2026-12-10.md`, section J).**
 3. **USPTO trademark search in a browser**: owner "FOR INSPIRATION AND RECOGNITION OF SCIENCE AND TECHNOLOGY", mark BIOCORE. A goods text with "balls" is a small sign.
 
 ### 0.26 Round 26: more supplier names from China, Taiwan and the buyer side (2026-12-09)
