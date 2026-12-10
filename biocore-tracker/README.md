@@ -45,7 +45,10 @@ The scripts use only Python 3 and `curl`. No packages are necessary.
    in 2015 a listing became public one month early.
 2. **FIRST pages and feeds.** Blog feeds, the Kit of Parts page (the box size
    and weight are "tbd" now), the Season Materials page, the Playing Field page,
-   and the YouTube channels.
+   and the YouTube channels. The tracker also reads each new Team Blast email
+   (2 at most for each poll). It gives an ALERT for the words pump, needle,
+   inflate, deflate, bladder and for the item number of the piece. The results
+   are in section 8 of `data/REPORT.md`.
 3. **Chief Delphi.** Searches, the 2027 threads, new topics, and the Rumor Mill.
 4. **Import records.** ImportKey company pages of AndyMark, its known
    suppliers, its forwarder, and FIRST. Each new record gets a correlation score.

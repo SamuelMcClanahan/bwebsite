@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 52 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.56). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 52 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.57). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -3699,7 +3699,7 @@ This section is about the tools. It has no new fact about the piece. The estimat
 
 **Part 4. Known limits.**
 
-- 6 low defects stay open at this commit. The most important one: an item number directly after a decimal number of time form ("2.50 AM-5901") gives no hit. 0 of 11,691 stored rows have this form. A fix is in work (round 52).
+- 6 low defects were open at that commit. The most important one: an item number directly after a decimal number of time form ("2.50 AM-5901") gave no hit. 0 of 11,691 stored rows have this form. Round 52 fixed these defects (section 0.57).
 - One refusal or one timeout now loses all later sources of that host in the run (Chief Delphi 16 sources, FIRST 13, AndyMark 6, ImportKey 5). The next run tries again. Read the health table after each run.
 - An ImportKey page shows only the 5 newest rows. A row that comes and goes between 2 polls is not seen.
 - The first read of a page gives no alert. The first read was the poll of 2026-12-10 10:44 UTC: no row agreed with a rule.
@@ -3728,7 +3728,50 @@ This section is about the tools. It has no new fact about the piece. The estimat
 
 **Part 3. Corrections.** Section 0.21: the count guess (field 40, 1/5 field 8, kit 3, holding limit 2) is from one forum user, and a second user disputes it. The line is corrected.
 
-**Part 4. Next.** The tracker gets a reader for each new Team Blast email (in work). The next dated inputs: a Team Blast email (each Thursday), the box post (approximately 2027-01-06), the Census files (2027-01-07), kickoff (2027-01-09).
+**Part 4. Next.** The tracker has a reader for each new Team Blast email (section 0.57). The next dated inputs: a Team Blast email (each Thursday), the box post (approximately 2027-01-06), the Census files (2027-01-07), kickoff (2027-01-09).
+
+### 0.57 The tracker reads each new Team Blast email (2026-12-10)
+
+This section is about the tools. It has no new fact about the piece. The estimates do not change (76% and 64%).
+
+**Part 1. Why.** FIRST sends the Team Blast email each Thursday. It is the most probable place for an early word about the piece before kickoff (for example "bring a pump" or "inflate the game piece"). Before this change the tracker saw only that the archive page changed. It did not read the email.
+
+**Part 2. What the tracker does now.**
+
+- It takes the email links from the archive page that it reads in each poll (no added request for that).
+- At the first read it stores all links and reads only the newest email (1 request).
+- In later polls it reads each new email: 2 at most for each poll. The others wait for the next poll.
+- It prints an **ALERT** when the email text has one of these words: pump, needle, inflate (and inflated, inflation, inflatable, inflator), deflate, bladder, the item number of the piece (AM-59xx), or a strong word of the lane watch (for example rugby). The game name alone gives no alert.
+- It prints a **NOTE** with the sentences that have a kit word (for example "Kickoff Kit", "Season Specific", "game piece", "weight").
+- The results are in `data/REPORT.md`, section 8.
+- It follows the same access rules as the other FIRST sources: one try, 7 seconds between requests, no request after a refusal, no redirect, no built address.
+
+**Part 3. Other fixes in the same change.**
+
+1. A decimal number before the item number is not a time ("2.50 AM-5901" now gives a hit). Only a colon makes a time ("9:15 AM").
+2. The file-store watch (HEAD requests) obeys the stop rule for each host.
+3. One bill with rows on 2 pages gives one line also when the rows have no bill number.
+4. Text "1 row agrees" (was "1 rows agree").
+5. A long old product value is cut in the event text.
+6. The bot check test finds a title that has a line break, and it does not take a page for a bot check page only because the page has a reCAPTCHA script address.
+
+**Part 4. Checks.** 3 passes of a builder and an independent verifier. Final verdict: ready. 452 tests pass (401 + 51). Measured with simulated polls against the old code: +1 request at the first read, +2 at most in a poll with new emails, +0 in a poll with no new email, and no change for each other host. 1,260 fault cases: never above this, and no email address requested 2 times in one run. 10,000 random pages: no exception. The 18 saved emails of 2026 give 0 alert words (correct: no email names the piece) and 41 note sentences.
+
+**Part 5. Owner decisions on the open points of the verifier.**
+
+- An email page with no end mark gets one second read in the next poll. Accepted: it is 1 request, 1 time for each email.
+- A link stops after 4 failed runs, and a person must then read that email. Accepted.
+- Side effect of fix 1: a text such as "8.30 AM 5901 MAIN ST" now gives an alert. Accepted: a false alert is the safe direction, and 0 of 11,705 stored rows changed their level.
+
+**Part 6. Known limits (8 low defects, none makes a request to an address that is not on the archive page).**
+
+- A line break in the source of an email, in the middle of a phrase, hides a phrase of 2 words ("AM" + line break + "5901", "kickoff" + line break + "kit"). Single words (pump, needle) are not affected. 0 of the 18 saved emails have this form. **A fix is in work.**
+- If an internal fault occurs after a good answer, the tracker reads the same email again in each poll with no limit (1 request each poll). No real input gave such a fault. **A fix is in work.**
+- The title of an email goes into the report with no cleaning of control characters and link marks. **A fix is in work.**
+- Text after a block start that is only text in an attribute (for example `title="<style>"`) can be dropped. An open quote can give a false alert.
+- In 18 built page forms, the tracker takes an address for a link that a browser shows as text. The address is on the archive page and has the permitted form.
+- A bill with more than 20 rows on 2 pages still gives more than 1 line.
+- An alert word after the first 200,000 characters of an email is not found. The line says when the text was cut.
 
 ## 1. Facts about the piece
 
