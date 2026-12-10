@@ -122,6 +122,32 @@ The live page has the same moves and times. It adds the terminal names that the 
 - 2026-09-28 01:17: terminal in, Adani CMA Mundra Terminal. Planned departure of APL ANTWERP: 2026-10-06. Gate cut-off: 2026-10-13. Real departure: 2026-10-14 18:20. Thus the vessel left 8 days late.
 - Reading: the container was filled between 2026-09-15 and 2026-09-19. This agrees with the invoice date (2026-09-15) and the shipping bill date (2026-09-17). The inland depot at Chawapail is approximately 70 km from Jalandhar, the town of the maker. The page names no shipper and no buyer.
 
+### H2. The same data as a PDF report of the site (a person, 2026-12-10)
+
+The report has the same 15 events. Its times are 12 hours 30 minutes later than the times of the web page above. The report times agree with the carrier's page (vessel departure 2026-10-15 at approximately 07:00, India time) and with the terminal page (entry 2026-09-28 at approximately 13:40). Thus the report times are the correct India times. The web page showed converted times with the label "IST". **This corrects the times of section H.**
+
+| Event | Place | Correct India time |
+|---|---|---|
+| Vessel arrived (import trip, CMA CGM MUSCA) | Adani Mundra Container Terminal 2 | 2026-09-02 05:30 |
+| Port out, terminal out (import) | Mundra | 2026-09-05 10:44 and 12:45 |
+| Gate crossed | Pacific Golden Logistics Park, Ludhiana | 2026-09-15 22:23 |
+| ICD OUT | Pristine ICD Chawapail, Ludhiana | 2026-09-19 06:48 |
+| ICD IN | Pristine ICD Chawapail, Ludhiana | 2026-09-23 21:05 |
+| Terminal in (export) | Adani CMA Mundra Terminal | 2026-09-28 13:47 |
+| Port in (export) | APSEZ rail siding, Mundra | 2026-09-30 11:32 |
+| Planned departure (ETD) | Mundra | 2026-10-06 17:00 |
+| Gate cut-off | Mundra | 2026-10-14 05:00 |
+| Vessel departed | Adani CMA Mundra Terminal | 2026-10-15 06:50 |
+
+Reading with the carrier's page (section A2):
+
+- The empty box left the Ludhiana depot in the night of 2026-09-15 to 2026-09-16.
+- **The box left the inland depot at Chawapail on 2026-09-19 at 06:48 and came in full at the rail ramp there on 2026-09-19 at 18:00 (carrier's page). Thus the box was filled on 2026-09-19, most likely at the factory.** Jalandhar is approximately 70 km from Chawapail. 11 hours are sufficient for the road there, the loading of 681 cartons and the road back. (LIKELY)
+- The train left Chawapail on 2026-09-23 near 21:00 to 23:00.
+- The vessel left approximately 8.5 days after the plan (plan 2026-10-06 17:00, real 2026-10-15 06:50).
+- The report gives the transport mode "TRUCK" and the type "40 Feet HIGH CUBE". It names no shipper and no buyer.
+- No effect on A or B.
+
 ## I. ImportInfo page of AndyMark (a person, 2026-12-10; public page without login)
 
 - The page has 161 bills for AndyMark from 2012-12-05 to 2026-09-12. Records in the last 30 days: 0. In the last 90 days: 1. In the last year: 7.

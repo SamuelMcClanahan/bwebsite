@@ -354,7 +354,7 @@ Why: the container came on 2026-11-09 and left the rail ramp on 2026-11-16. If t
 | Step 5, Onshape public search | Done 2026-12-10: 27 team documents. None of FIRST or AndyMark. |
 | Step 6, USPTO trademark search | Done 2026-12-10: 3 searches. No filing for a game piece. |
 | Step 7, India statistics | Closed 2026-12-10: the public page gives Punjab to all countries only (September 2026: Rs. 16.188 crore). It ignores the country USA when a state is selected. It has no district, no count, and no data after September 2026. It cannot show the lot. |
-| Step 8, container search in India | Done 2026-12-10: 12.25 t gross at the Mundra terminal. The box was filled between 2026-09-15 and 2026-09-19. The vessel left 8 days late. |
+| Step 8, container search in India | Done 2026-12-10: 12.25 t gross at the Mundra terminal. The box was filled on 2026-09-19. The vessel left approximately 8.5 days late. |
 | ImportInfo page of AndyMark (no account) | Done 2026-12-10: no visible bill after 2026-02-03. Step 18 (with an account) is still open. |
 | ONE tracking of the Sporting King bill | Done 2026-12-09: Columbus, Ohio. This lot is not AndyMark's. |
 | ICEGATE search by shipping bill `6932765` | Done 2026-12-09: "No Record Available" at 5 locations. |
