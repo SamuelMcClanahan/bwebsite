@@ -3076,6 +3076,7 @@ BLAST_NOTE_MAX = 285            # characters of the health text of the blast wat
 BLAST_CAUSE_MAX = 60            # characters of the cause of one failed read in the health text (see blast_health())
 BLAST_CAUSE_MIN = 16            # characters of a cause if the health text has too little room
 BLAST_NAME_MAX = 24             # characters of the name of one email in the health text
+BLAST_NO_TITLE = "(no title)"   # the title text of an email with no title
 BLAST_PATH_RX = re.compile(r"/[a-z0-9-]{3,80}")
 BLAST_FORBIDDEN = ("_hcms", "/hs/", "hs_preview", "hscachebuster")       # robots.txt of the host. The comparison ignores case.
 BLAST_TITLE_DOC = 50000         # characters at the start of an email page that the title function reads
@@ -3388,7 +3389,7 @@ def blast_check(doc: str, prof: dict | None = None) -> dict:
     fault: the text function had a fault. Then the text is empty, and a person must read the email."""
     doc = str(doc or "")
     marked, was_cut, fault = blast_marked(doc)
-    return dict(blast_words(marked, prof), title=blast_title(doc) or "(no title)", text=blast_plain(marked),
+    return dict(blast_words(marked, prof), title=blast_title(doc) or BLAST_NO_TITLE, text=blast_plain(marked),
                 complete=page_complete(doc), cut=was_cut, fault=fault)
 
 
@@ -3699,7 +3700,8 @@ def blast_lines(cfg: dict) -> list[str]:
         e = links[u]
         status = BLAST_STATUS_TEXT[e["status"]] + (f" ({e['tries']} failed runs, last cause: {cell(e['last'], 100)})" if e["tries"] and e["status"] != "read"
                                                    else " (the page had no end mark: the text can be a part of the email)" if e["part"] and e["status"] == "read" else "")
-        L.append(f"| [{cell(e['title'], 80) or blast_name(u)}]({u}) | {cell(e['first_seen'], 20)} | {status} | "
+        title = BLAST_NO_TITLE if e["title"] == BLAST_NO_TITLE else cell(e["title"], 80) or blast_name(u)   # the fixed text keeps its parentheses
+        L.append(f"| [{title}]({u}) | {cell(e['first_seen'], 20)} | {status} | "
                  f"{cell(', '.join(e['words']), 160) or ('none' if e['status'] in ('read', 'part') else '-')} | {e['notes'] if e['status'] in ('read', 'part') else '-'} |")
     wait = [u for u in order if links[u]["status"] in ("not read", "part")]
     stopped = [u for u in order if links[u]["status"] in ("stopped", "gone")]
