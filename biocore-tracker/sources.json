@@ -191,11 +191,16 @@
   {
    "id": "first_kit_of_parts_page",
    "name": "FIRST Kit of Parts page (Season Specific box size and weight)",
-   "type": "page",
+   "type": "first_kop",
    "url": "https://www.firstinspires.org/resources/library/frc/kit-of-parts",
    "include_regex": "season specific|box|weight|size|dimension|scoring|biocore|kickoff|checklist|\\[link\\]|lb|inch|in\\.",
    "weight": 10,
-   "change_bonus": 35
+   "change_bonus": 35,
+   "note": "Round 42, poll A. The line check of a page source, and the box check: count of 'size and weight tbd', hash of the section, size and weight of the Season Specific box, box rule of FINDINGS.md section 0.40 Part 2. Baseline read 2026-12-10.",
+   "tbd_baseline": 8,
+   "section_start": "The Kickoff Kit consists",
+   "section_end": "Expand All",
+   "section_sha256": "44b0c2f785dd420e65693b63c2b63f7d14f71669ffe53e0076bbcba1ec5e41e6"
   },
   {
    "id": "first_season_materials_page",
@@ -739,11 +744,116 @@
   {
    "id": "first_kickoff_blog",
    "name": "FIRST blog, topic kickoff (the post 'Just a few days until Kickoff' gives the size and weight of the Season Specific box, expected near 2027-01-05)",
-   "type": "page",
+   "type": "first_topic",
    "url": "https://www.firstinspires.org/community-blog/topic/kickoff",
    "include_regex": "kickoff|season specific|box|weight|lb|inch|scoring element|biocore",
    "weight": 20,
-   "change_bonus": 60
+   "change_bonus": 60,
+   "note": "Round 42, poll B. The line check of a page source, and the list of (date, title) pairs of the FRC block. A new pair makes an event. The tracker reads the new post one time from the link of the topic page. It records file links and does not open them. Baseline read 2026-12-10.",
+   "block_sha256": "e82ae1bc0bd377842f632ac6a42facddb08a742dd5c9ceefe51c8dd96cf1b7a8",
+   "high_title_regex": "just a few days|counting down|kickoff is coming|kickoff kit|season specific|scoring element|encrypted",
+   "baseline_posts": [
+    "December 9, 2026|2027 KitBot Shopping List",
+    "December 2, 2026|Systemcore Shipping Details",
+    "November 17, 2026|Systemcore On-sale Date Update",
+    "November 12, 2026|2027 Kit of Parts Reminders",
+    "October 30, 2026|Volunteer Registration & Volunteer Trainings",
+    "October 22, 2026|2027 Event & Robot Rule Preview - Part 2"
+   ]
+  },
+  {
+   "id": "first_volunteer_roles",
+   "name": "FIRST volunteer role list (a new role for balls or inflation is a sign of the piece)",
+   "type": "first_watch",
+   "url": "https://www.firstinspires.org/community/volunteers/roles?filter=first_robotics_competition",
+   "note": "Round 42, poll C1. The set of role slugs in the links of the page. Baseline 2026-12-10: 75 slugs. The baseline hash is the hash of the sorted list with a line end after the last slug.",
+   "set_name": "role slugs",
+   "set_regex": "/community/volunteers/roles/([a-z0-9-]+)",
+   "set_baseline_count": 75,
+   "set_baseline_sha256": "5c482edee68ba4ea3b5fd4dc0898b17821591e07a44d120f214cbb83bea878f3",
+   "hot_regex": "\\bballs?\\b|inflat|game[ -]piece|scoring[ -]element|\\belements?\\b",
+   "title_regex": "Volunteer Roles",
+   "mark_regex": "K-8 Programs",
+   "weight": 5
+  },
+  {
+   "id": "first_role_official_scorer",
+   "name": "FIRST role page Official Scorer (not available in the 2027 season)",
+   "type": "first_watch",
+   "url": "https://www.firstinspires.org/community/volunteers/roles/official-scorer",
+   "note": "Round 42, poll C2. An event if the sentence changes or is gone, or if the count of the sentence changes.",
+   "value_regex": "This role is not available for\\s+FIRST\\s+Robotics Competition events in the (\\d{4}) season",
+   "value_baseline": [
+    "2027",
+    "2027"
+   ],
+   "title_regex": "Official Scorer",
+   "mark_regex": "K-8 Programs",
+   "weight": 5
+  },
+  {
+   "id": "first_role_field_resetter",
+   "name": "FIRST role page Field Resetter (watch words for 2027, balls and inflation)",
+   "type": "first_watch",
+   "url": "https://www.firstinspires.org/community/volunteers/roles/field-resetter",
+   "note": "Round 42, poll C3. Baseline 2026-12-10: none of the words is in the text after the menu.",
+   "words": [
+    "2027",
+    "not available",
+    "inflat",
+    "pump",
+    "ball",
+    "scoring element"
+   ],
+   "word_regex": {
+    "ball": "\\bballs?\\b",
+    "pump": "\\bpump"
+   },
+   "title_regex": "Field Resetter",
+   "mark_regex": "K-8 Programs",
+   "words_baseline": [],
+   "weight": 5
+  },
+  {
+   "id": "first_role_field_supervisor",
+   "name": "FIRST role page Field Supervisor (watch words for 2027, balls and inflation)",
+   "type": "first_watch",
+   "url": "https://www.firstinspires.org/community/volunteers/roles/field-supervisor",
+   "note": "Round 42, poll C4. Baseline 2026-12-10: none of the words is in the text after the menu.",
+   "words": [
+    "2027",
+    "not available",
+    "inflat",
+    "pump",
+    "ball",
+    "scoring element"
+   ],
+   "word_regex": {
+    "ball": "\\bballs?\\b",
+    "pump": "\\bpump"
+   },
+   "title_regex": "Field Supervisor",
+   "mark_regex": "K-8 Programs",
+   "words_baseline": [],
+   "weight": 5
+  },
+  {
+   "id": "first_emcee_training_page",
+   "name": "FIRST emcee and game announcer training page (a BIOCORE file before kickoff would name the piece)",
+   "type": "first_watch",
+   "url": "https://www.firstinspires.org/resources/library/frc/emcee-ga-training",
+   "note": "Round 42, poll D. The set of linked files. Baseline 2026-12-10: 20 files, all of 2026 or with no season. href_hot_regex reads each link address of the page (also a relative address or a different folder); baseline: no address with 2027 or biocore. The tracker records a new file address. It does not open the file.",
+   "set_name": "linked files",
+   "set_regex": "https://www\\.firstinspires\\.org/hubfs/web/volunteer/frc/[^\"?]+",
+   "set_baseline_count": 20,
+   "set_baseline_sha256": "02f2003abd35f845e564a7a0ab93cbb53486e37c30d4370724bada770785a6e4",
+   "hot_regex": "2027|biocore",
+   "text_hot_regex": "2027|biocore",
+   "href_hot_regex": "2027|biocore",
+   "href_hot_baseline": [],
+   "title_regex": "Emcee",
+   "mark_regex": "K-8 Programs",
+   "weight": 10
   },
   {
    "id": "andymark_new_for_2027",

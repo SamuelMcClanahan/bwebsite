@@ -1,6 +1,7 @@
 {
+ "block_sha256": "e82ae1bc0bd377842f632ac6a42facddb08a742dd5c9ceefe51c8dd96cf1b7a8",
  "fields": {},
- "last_ok": "2026-12-09T22:17:38Z",
+ "last_ok": "2026-12-10T02:53:53Z",
  "line_hashes": [
   "8d6867052750337c",
   "29689f07c4fa1266",
@@ -16,5 +17,15 @@
   "8ce4ace639f0ccb9",
   "c5990934ced5a971",
   "8ce4ace639f0ccb9"
+ ],
+ "pending": {},
+ "post_log": {},
+ "posts": [
+  "December 2, 2026|Systemcore Shipping Details",
+  "December 9, 2026|2027 KitBot Shopping List",
+  "November 12, 2026|2027 Kit of Parts Reminders",
+  "November 17, 2026|Systemcore On-sale Date Update",
+  "October 22, 2026|2027 Event & Robot Rule Preview - Part 2",
+  "October 30, 2026|Volunteer Registration & Volunteer Trainings"
  ]
 }

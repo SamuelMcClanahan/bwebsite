@@ -139,7 +139,19 @@ def append(rows: list[list]) -> None:
         csv.writer(f).writerows(rows)
 
 
+# Publication days of the US Census monthly files (FT-900 calendar). Before that day the file
+# does not exist, thus the script makes no request (www.census.gov gave HTTP 429 on 2026-12-10).
+RELEASE = {"202611": "2027-01-07", "202612": "2027-02-04"}
+
+
+def before_release(month: str) -> bool:
+    day = RELEASE.get(month)
+    return bool(day) and dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d") < day
+
+
 def ingest(month: str) -> str:
+    if before_release(month):
+        return "not published"
     url = URL.format(yy=month[2:4], mm=month[4:6])
     with tempfile.TemporaryDirectory() as tmp:
         z = Path(tmp) / "m.zip"

@@ -207,6 +207,14 @@
   "ts": "2026-12-09T22:17:38Z",
   "url": "https://www.firstinspires.org/community-blog/rss.xml"
  },
+ "first_emcee_training_page": {
+  "manual_steps": "",
+  "name": "FIRST emcee and game announcer training page (a BIOCORE file before kickoff would name the piece)",
+  "note": "20 linked files (baseline 20, equals the baseline); 0 link addresses with a watch word; 0 text lines with a watch word",
+  "status": "ok",
+  "ts": "2026-12-10T02:53:53Z",
+  "url": "https://www.firstinspires.org/resources/library/frc/emcee-ga-training"
+ },
  "first_frc_blog_rss": {
   "manual_steps": "",
   "name": "FIRST blog, FRC topic (RSS)",
@@ -226,17 +234,17 @@
  "first_kickoff_blog": {
   "manual_steps": "",
   "name": "FIRST blog, topic kickoff (the post 'Just a few days until Kickoff' gives the size and weight of the Season Specific box, expected near 2027-01-05)",
-  "note": "14 lines",
+  "note": "14 lines; FRC block: 6 posts, 0 new, block equals the baseline",
   "status": "ok",
-  "ts": "2026-12-09T22:17:38Z",
+  "ts": "2026-12-10T02:53:53Z",
   "url": "https://www.firstinspires.org/community-blog/topic/kickoff"
  },
  "first_kit_of_parts_page": {
   "manual_steps": "",
   "name": "FIRST Kit of Parts page (Season Specific box size and weight)",
-  "note": "50 lines",
+  "note": "50 lines; box check: 'size and weight tbd' 8 times (baseline 8), section equals the baseline",
   "status": "ok",
-  "ts": "2026-12-09T22:17:38Z",
+  "ts": "2026-12-10T02:53:53Z",
   "url": "https://www.firstinspires.org/resources/library/frc/kit-of-parts"
  },
  "first_playing_field_page": {
@@ -246,6 +254,30 @@
   "status": "ok",
   "ts": "2026-12-09T22:17:38Z",
   "url": "https://www.firstinspires.org/resources/library/frc/playing-field"
+ },
+ "first_role_field_resetter": {
+  "manual_steps": "",
+  "name": "FIRST role page Field Resetter (watch words for 2027, balls and inflation)",
+  "note": "watch words in the text: none",
+  "status": "ok",
+  "ts": "2026-12-10T02:53:53Z",
+  "url": "https://www.firstinspires.org/community/volunteers/roles/field-resetter"
+ },
+ "first_role_field_supervisor": {
+  "manual_steps": "",
+  "name": "FIRST role page Field Supervisor (watch words for 2027, balls and inflation)",
+  "note": "watch words in the text: none",
+  "status": "ok",
+  "ts": "2026-12-10T02:53:53Z",
+  "url": "https://www.firstinspires.org/community/volunteers/roles/field-supervisor"
+ },
+ "first_role_official_scorer": {
+  "manual_steps": "",
+  "name": "FIRST role page Official Scorer (not available in the 2027 season)",
+  "note": "sentence values ['2027', '2027'] (baseline ['2027', '2027'])",
+  "status": "ok",
+  "ts": "2026-12-10T02:53:53Z",
+  "url": "https://www.firstinspires.org/community/volunteers/roles/official-scorer"
  },
  "first_season_materials_page": {
   "manual_steps": "",
@@ -262,6 +294,14 @@
   "status": "ok",
   "ts": "2026-12-09T22:17:38Z",
   "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive"
+ },
+ "first_volunteer_roles": {
+  "manual_steps": "",
+  "name": "FIRST volunteer role list (a new role for balls or inflation is a sign of the piece)",
+  "note": "75 role slugs (baseline 75, equals the baseline)",
+  "status": "ok",
+  "ts": "2026-12-10T02:53:53Z",
+  "url": "https://www.firstinspires.org/community/volunteers/roles?filter=first_robotics_competition"
  },
  "giga_robotics_mx": {
   "manual_steps": "",

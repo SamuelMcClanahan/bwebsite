@@ -20,11 +20,19 @@ What this script does:
      states in data/census/state_india.csv.gz, from month 202609. It gives an alert
      for an India row of Indiana or New Hampshire by sea, and it writes the reading
      rule for the November 2026 file (the rule is in census_detail.py).
+  5. Round 42: it reads the monthly file "State Exports: HS6" (state of origin,
+     product code, country of destination). It keeps the New Hampshire and Indiana
+     rows of 3 codes (950662, 950669, 950300) in data/census/state_exp_nh_in.csv.gz.
+     It writes the section "Export test (state export file)" in data/CENSUS.md
+     (outcome E1, E2 or E3; the rule is in FINDINGS.md section 0.41).
 
 Usage:
     python3 census_watch.py                    # get new months, write the report
     python3 census_watch.py --report           # write the report only
     python3 census_watch.py --backfill-india   # read old months again for the all-states India store
+    python3 census_watch.py --backfill-exports # get the old months of the state export file (12 files of 22 MB)
+    python3 census_watch.py --report --backfill-exports --export-dir DIR
+                                               # read local copies STHS6M<yymm>.ZIP in DIR, no request
 
 The data is approximately 5 weeks behind. Example: the November 2026 file
 comes in the first half of January 2027.
@@ -85,6 +93,38 @@ KNOWN = {("IN", "5830", "950669"): "examined in round 20: a repeated product of 
 FIRST_NEW_MONTH = "202607"   # lines are "new" if they start in or after this month
 FUEL_KG_PER_CONTAINER = 4935
 
+# Round 42: the state export file. FIRST (New Hampshire) sends Kickoff Kits to kickoff sites in other countries.
+# AndyMark (Indiana) sends stock to AndyMark Sydney. The code of these exports shows the class of the piece.
+# Layout of a row (census.gov, page sths6.html, read 2026-12-10): columns 1-6 code, 7-10 country, 11-12 state of origin,
+# 13-18 year and month, then 14 numbers of 15 digits: total value, air value, air kg, vessel value, vessel kg,
+# container value, container kg, and the same 7 numbers for the year to date. One file has the rows of one month.
+EXPORT_URL = "https://www.census.gov/trade/downloads/20{yy}/state_exp/hs6_om_m/STHS6M{yy}{mm}.ZIP"
+EXPORT_STORE = OUT_DIR / "state_exp_nh_in.csv.gz"
+EXPORT_CODES = (b"950662", b"950669", b"950300")
+EXPORT_ROW_LEN = 228             # characters in one row (layout page sths6.html)
+EXPORT_FIELDS = ("hs6", "cty", "st", "month", "val", "air_val", "air_kg", "ves_val", "ves_kg", "cnt_val", "cnt_kg",
+                 "ytd_val", "ytd_air_kg", "ytd_ves_kg")
+EXPORT_BACKFILL = ["202511", "202512"] + [f"2026{m:02d}" for m in range(1, 11)]   # the months of --backfill-exports
+EXPORT_RULE_MONTH = "202611"     # the file STHS6M2611.ZIP comes on 2027-01-07
+EXPORT_DELAY_S = 6.0             # wait before a request for an export file
+# Countries with a kickoff site of the FIRST Robotics Competition (Census country codes).
+EXPORT_SITES = {"6021": "Australia", "5081": "Israel", "4890": "Turkey", "5800": "South Korea", "5830": "Taiwan",
+                "5700": "China", "3510": "Brazil"}
+EXPORT_COUNTRY = dict(EXPORT_SITES, **{"1220": "Canada", "2010": "Mexico"})   # other countries show as a code
+E1_KG = 150                      # E1: a new row of code 950662 with this weight or more
+E2_KG = 1000                     # E2: New Hampshire code 950300 to Australia with this weight or more
+# Outcome: (what the file shows, likelihood ratio for A, range). All values are GUESS (FINDINGS.md section 0.41, judge).
+EXPORT_RULE = {
+    "E1": ("a new New Hampshire or Indiana row of code 950662 (not 950669), 150 kg or more, to a country with a kickoff site "
+           "(Australia, Israel, Turkey, South Korea, Taiwan, China or Brazil)", 1.2, "1.2 (1.1 to 1.3)"),
+    "E2": ("New Hampshire code 950300 (toys) to Australia with 1,000 kg or more, and no E1 row", 0.7, "0.7"),
+    "E3": ("neither", 1.0, "1.0"),
+}
+# A = the piece is the rugby-shape ball of SSI. B = the Norfolk container is AndyMark's. All values are GUESS.
+TABLE_A, TABLE_B = 0.56, 0.32    # start values of the tables of FINDINGS.md sections 0.40 and 0.41
+MODEL_A, MODEL_B = 0.57, 0.35    # present estimates (first paragraph of FINDINGS.md, after round 43)
+_export_error = [""]             # the error text of the export request of this run, for the report
+
 
 def month_add(m: str, n: int = 1) -> str:
     y, mo = int(m[:4]), int(m[4:]) + n
@@ -132,6 +172,8 @@ def parse_line(raw: bytes):
 def ingest(month: str, only: str = "") -> str:
     """Download one monthly file. Return 'ok', 'not published' or an error text.
     only: "extra" or "india" = fill only that store (to read an old month again for a store that started later)."""
+    if detail.before_release(month):
+        return "not published"
     url = URL.format(yy=month[2:4], mm=month[4:6])
     with tempfile.TemporaryDirectory() as tmp:
         z = Path(tmp) / "m.zip"
@@ -178,6 +220,233 @@ def extra_months(store: Path = EXTRA_STORE) -> set:
                 if len(p) == 9:
                     out.add(p[3])
     return out
+
+
+# --------------------------------------------------------------------------
+# Round 42: state export file
+# --------------------------------------------------------------------------
+def export_row(raw: bytes):
+    """One fixed-width row of the state export file -> list of the EXPORT_FIELDS values, or None if the row is not valid.
+    The file is data only. The function reads digits at fixed columns and nothing else."""
+    s = raw.rstrip(b"\r\n")
+    if len(s) != EXPORT_ROW_LEN or not s[0:10].isdigit() or not s[10:12].isalpha() or not s[12:18].isdigit():
+        return None
+    try:
+        n = [int(s[18 + 15 * i:33 + 15 * i].strip() or 0) for i in range(14)]
+    except ValueError:
+        return None
+    return [s[0:6].decode(), s[6:10].decode(), s[10:12].decode(), s[12:18].decode()] + n[0:7] + [n[7], n[9], n[11]]
+
+
+def export_rows_from_zip(z: Path, month: str) -> tuple[list[str], int]:
+    """Read one export ZIP file. Return (csv lines of the New Hampshire and Indiana rows of the 3 codes, count of all rows of the month)."""
+    import zipfile
+    mb, out, n_all, n_bad = month.encode(), [], 0, 0
+    with zipfile.ZipFile(z) as zf:
+        members = [i for i in zf.infolist() if i.filename.upper().endswith(".TXT")]
+        if len(members) != 1 or members[0].file_size > 2_000_000_000:
+            raise ValueError("the ZIP file must have one text file")
+        with zf.open(members[0]) as f:
+            for raw in f:
+                if raw[12:18] != mb:
+                    continue
+                n_all += 1
+                if len(raw.rstrip(b"\r\n")) != EXPORT_ROW_LEN:
+                    n_bad += 1      # the layout of the file changed. Then no number of the file is safe.
+                elif raw[10:12] in (b"NH", b"IN") and raw[0:6] in EXPORT_CODES:
+                    r = export_row(raw)
+                    if r:
+                        out.append(",".join(str(v) for v in r) + "\n")
+                    else:
+                        n_bad += 1
+    if n_bad:
+        raise ValueError(f"{n_bad:,} of {n_all:,} rows of the month do not have the known layout ({EXPORT_ROW_LEN} characters, "
+                         "digits at fixed columns). The month was not stored. A person must read the layout page of census.gov")
+    return out, n_all
+
+
+def ingest_export(month: str, folder: Path | None = None) -> str:
+    """Read one monthly state export file into the export store. Return 'ok', 'not published' or an error text.
+    folder: read the local copy STHS6M<yymm>.ZIP in this folder and make no request. The function makes one request at most."""
+    name = f"STHS6M{month[2:4]}{month[4:6]}.ZIP"
+    if folder is None and detail.before_release(month):
+        return "not published"
+    with tempfile.TemporaryDirectory() as tmp:
+        if folder is not None:
+            z = Path(folder) / name
+            if not z.is_file():
+                return "no local copy"
+        else:
+            z = Path(tmp) / "e.zip"
+            url = EXPORT_URL.format(yy=month[2:4], mm=month[4:6])
+            try:
+                p = subprocess.run(["curl", "-sS", "-L", "-m", "900", "-A", UA, "-o", str(z), "-w", "%{http_code}", url],
+                                   capture_output=True, text=True, timeout=930)
+            except Exception as e:     # timeout, or curl is missing
+                return f"no answer ({type(e).__name__})"
+            code = p.stdout.strip()
+            if code == "404":
+                return "not published"
+            if code != "200" or not z.exists() or z.stat().st_size < 1_000_000:
+                return f"HTTP {code} {p.stderr.strip()[:100]}".strip()
+        try:
+            rows, n_all = export_rows_from_zip(z, month)
+        except Exception as e:
+            return f"the file is not readable ({type(e).__name__}: {str(e)[:260]})"
+    if not n_all:
+        return "no rows for this month in the file"
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    marker = "hs6,cty,st," + month + ",0" * 10 + "\n"   # the marker line says: this month was read
+    with gzip.open(EXPORT_STORE, "at") as f:             # a new gzip member for each month
+        f.writelines([marker] + rows)
+    return "ok"
+
+
+def load_exports(store: Path | None = None) -> tuple[dict, set]:
+    """The export store: {(state, country, hs6, yyyymm): {val, air_val, air_kg, ...}}, and the set of the months that were read."""
+    d, months = {}, set()
+    store = store or EXPORT_STORE
+    if store.exists():
+        with gzip.open(store, "rt") as f:
+            for line in f:
+                p = line.rstrip("\n").split(",")
+                if len(p) != len(EXPORT_FIELDS) or not p[3].isdigit():
+                    continue
+                months.add(p[3])
+                if p[0] == "hs6":
+                    continue
+                try:
+                    d[(p[2], p[1], p[0], p[3])] = {k: int(v) for k, v in zip(EXPORT_FIELDS[4:], p[4:])}
+                except ValueError:
+                    continue
+    return d, months
+
+
+def posterior(lr: float, a: float = TABLE_A, b: float = TABLE_B) -> tuple[float, float]:
+    """New A and new B after a likelihood ratio for A. B moves by the same factor as A (B implies A).
+    The default start values are the values of the tables of FINDINGS.md."""
+    odds = a / (1 - a) * lr
+    a2 = odds / (1 + odds)
+    return a2, round(a2, 2) * b / a     # B from A with 2 decimals, as the tables of FINDINGS.md do (E1: 0.60 x 0.32 / 0.56 = 0.34)
+
+
+def export_test(x: dict, months: set, month: str = EXPORT_RULE_MONTH) -> dict:
+    """The export test of FINDINGS.md section 0.41 (judge's version) for one month. All values are GUESS.
+    E1: a new New Hampshire or Indiana row of code 950662 only, 150 kg or more, to a country with a kickoff site.
+    E2: New Hampshire code 950300 to Australia with 1,000 kg or more, and no E1 row. E3: neither.
+    Code 950669 is information only. Weight = air kg plus vessel kg. A row is new if the earlier months of the
+    same year have no value and no weight in the year-to-date columns."""
+    res = {"month": month, "published": month in months, "outcome": "", "e1": [], "old": [], "info": [], "rows662": [], "e2_kg": 0}
+    if not res["published"]:
+        return res
+    for (st, cty, hs6, m), v in sorted(x.items()):
+        if m != month or st not in STATES:
+            continue
+        kg = v["air_kg"] + v["ves_kg"]
+        before_kg = v["ytd_air_kg"] + v["ytd_ves_kg"] - kg
+        before_val = v["ytd_val"] - v["val"]
+        row = dict(v, st=st, cty=cty, hs6=hs6, kg=kg, before_kg=before_kg, before_val=before_val)
+        if not (v["val"] or kg):
+            continue                    # the row has year-to-date numbers only
+        if hs6 == "950662":
+            res["rows662"].append(row)
+            if cty in EXPORT_SITES and kg >= E1_KG:
+                (res["e1"] if before_kg <= 0 and before_val <= 0 else res["old"]).append(row)
+        elif hs6 == "950669" and cty in EXPORT_SITES:
+            res["info"].append(row)
+        elif hs6 == "950300" and st == "NH" and cty == "6021":
+            res["e2_kg"] = kg
+    res["outcome"] = "E1" if res["e1"] else ("E2" if res["e2_kg"] >= E2_KG else "E3")
+    res["lr"] = EXPORT_RULE[res["outcome"]][1]
+    res["a"], res["b"] = posterior(res["lr"])
+    res["a_now"], res["b_now"] = posterior(res["lr"], MODEL_A, MODEL_B)
+    return res
+
+
+def export_top(res: dict) -> str:
+    """One line for the top of the section and for the screen."""
+    name = dt.date(int(res["month"][:4]), int(res["month"][4:]), 1).strftime("%B %Y")
+    if not res["published"]:
+        return f"{name} export file: not published yet"
+    text = {"E1": f"{len(res['e1'])} new row(s) of code 950662 with {E1_KG} kg or more to a country with a kickoff site",
+            "E2": f"New Hampshire code 950300 to Australia has {res['e2_kg']:,} kg ({E2_KG:,} kg or more), and no E1 row",
+            "E3": f"no E1 row, and New Hampshire code 950300 to Australia has {res['e2_kg']:,} kg (below {E2_KG:,} kg)"}[res["outcome"]]
+    return (f"{name} export file: outcome {res['outcome']}: {text}. Likelihood ratio for A: {EXPORT_RULE[res['outcome']][2]}. "
+            f"New A = {res['a_now']:.2f}, new B = {res['b_now']:.2f} from the present estimates (A {MODEL_A}, B {MODEL_B}). "
+            f"New A = {res['a']:.2f}, new B = {res['b']:.2f} from the table values of FINDINGS.md section 0.41 (A {TABLE_A}, B {TABLE_B}). GUESS")
+
+
+def export_lines(x: dict | None = None, months: set | None = None) -> list[str]:
+    """The section "Export test (state export file)" of data/CENSUS.md."""
+    if x is None or months is None:
+        x, months = load_exports()
+    res = export_test(x, months)
+    cname = lambda c: EXPORT_COUNTRY.get(c, f"country code {c}")
+    sname = lambda s: "New Hampshire" if s == "NH" else "Indiana"
+    L = ["## Export test (state export file)", "", f"**{export_top(res)}**", ""]
+    if _export_error[0]:
+        L += [f"**The request for the export file gave an error in this run: {_export_error[0][:300]}. "
+              "The script does not know if the file is there. The next run tries again. A person can look.**", ""]
+    L += [
+         "Source: US Census Bureau, State Exports by HS6 (state of origin, product code, country of destination), "
+         f"file `STHS6M{EXPORT_RULE_MONTH[2:]}.ZIP`. Publication: 2027-01-07. Before that date the answer HTTP 404 is the normal state.", "",
+         "The rule is from round 40 (judge), FINDINGS.md section 0.41. All values are GUESS. "
+         "A = the piece is the rugby-shape ball of Sporting Syndicate International. "
+         "B = the Norfolk container of 2026-11-09 is AndyMark's. "
+         f"The table of section 0.41 starts from A = {TABLE_A} and B = {TABLE_B}. "
+         f"The present estimates are A = {MODEL_A} and B = {MODEL_B} (first paragraph of FINDINGS.md, after round 43).", "",
+         f"| Outcome | What the file shows | Likelihood ratio for A | New A, new B from the present estimates ({MODEL_A}, {MODEL_B}) | "
+         f"New A, new B from the table values ({TABLE_A}, {TABLE_B}) |", "|---|---|---|---|---|"]
+    for o, (what, lr, lr_text) in EXPORT_RULE.items():
+        a, b = posterior(lr)
+        a_now, b_now = posterior(lr, MODEL_A, MODEL_B)
+        L.append(f"| {o} | {what} | {lr_text} | {a_now:.2f}, {b_now:.2f} | {a:.2f}, {b:.2f} |")
+    L += ["",
+          "- Apply this test after the box rule and the import rule. Do not multiply it with the import rule if the two show the same lot.",
+          "- If A or B changed before (for example by the box rule), use the likelihood ratio and not the new values of the table.",
+          "- The export evidence is about the type of the piece. Thus B moves by the same factor as A.",
+          "- Code 950669 is information only. It gives no alert. Indiana has 950669 rows to 5 of the 7 countries in 2026.",
+          "- A row is new if the earlier months of the same year have no value and no weight (year-to-date columns of the file).",
+          "- Weight = air kg plus vessel kg. Canada and Mexico are not in the rule: most of their rows go by land and have no weight.",
+          "- The test can miss. In the 2024 season (an inflatable ball) no such New Hampshire row came.", ""]
+    row_line = lambda r, note="": (f"| {sname(r['st'])} | {r['hs6']} | {cname(r['cty'])} | {r['air_kg']:,} | {r['ves_kg']:,} | {r['val']:,} | "
+                                  f"{r['before_kg']:,} | {note} |")
+    head = ["| State | Code | Country | kg by air | kg by vessel | USD | kg in the earlier months of the year | Note |", "|---|---|---|---|---|---|---|---|"]
+    if res["published"]:
+        L += [f"Rows of month {res['month']} (New Hampshire and Indiana):", ""] + head
+        L += [row_line(r, "E1 row") for r in res["e1"]]
+        L += [row_line(r, "not new: the line has numbers in earlier months. Not an E1 row. A person must read it") for r in res["old"]]
+        seen = {(r["st"], r["cty"]) for r in res["e1"] + res["old"]}
+        L += [row_line(r, "code 950662, not an E1 row (a different country, or below 150 kg)") for r in res["rows662"] if (r["st"], r["cty"]) not in seen]
+        L += [row_line(r, "information only (code 950669). No alert") for r in res["info"]]
+        if not (res["e1"] or res["old"] or res["rows662"] or res["info"]):
+            L.append("| none | | | | | | | no row of code 950662, and no row of code 950669 to a country with a kickoff site |")
+        L += ["", f"New Hampshire code 950300 to Australia in month {res['month']}: {res['e2_kg']:,} kg (limit for E2: {E2_KG:,} kg).", ""]
+    have = sorted(months)
+    missing = [m for m in EXPORT_BACKFILL if m not in months]
+    L += [f"Months in the export store: {', '.join(have) or 'none'}. "
+          + (f"Months that are not in the store: {', '.join(missing)}. " if missing else "")
+          + "The year-to-date columns of the newest file give the sum of the months that are not in the store.", ""]
+    if have:
+        L += ["Baseline from the stored months (information only):", "",
+              "| Month | New Hampshire 950300 to Australia, kg | The same line, kg in the year to date | Rows of code 950662 to a country with a kickoff site | Outcome if the rule is applied to this month |",
+              "|---|---|---|---|---|"]
+        for m in have:
+            v = x.get(("NH", "6021", "950300", m), {})
+            t = export_test(x, months, m)
+            r662 = [f"{sname(r['st'])} to {cname(r['cty'])} {r['kg']:,} kg" for r in t["rows662"] if r["cty"] in EXPORT_SITES]
+            L.append(f"| {m[:4]}-{m[4:]} | {v.get('air_kg', 0) + v.get('ves_kg', 0):,} | {v.get('ytd_air_kg', 0) + v.get('ytd_ves_kg', 0):,} | "
+                     f"{'; '.join(r662) or 'none'} | {t['outcome']} |")
+        L.append("")
+    return L
+
+
+def safe_export_lines() -> list[str]:
+    """The export section. An error in it must not stop the import report."""
+    try:
+        return export_lines()
+    except Exception as e:
+        return ["## Export test (state export file)", "", f"The section was not made: {type(e).__name__}: {str(e)[:200]}", ""]
 
 
 def find_new_lines(d: dict, months: list[str]) -> list[dict]:
@@ -257,7 +526,7 @@ def write_report(d: dict, state: tuple | None = None) -> list[dict]:
          f"Made (UTC): {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M}", "",
          f"Data: US Census Bureau, State Imports by HS6, months {months[0]} to {months[-1]}. "
          f"The next file ({month_add(months[-1])}) comes approximately 5 weeks after the end of that month.", "",
-         "Manifest confidentiality hides names on bills of lading. It does not hide these totals.", ""] + detail.rule_lines(res) + [
+         "Manifest confidentiality hides names on bills of lading. It does not hide these totals.", ""] + detail.rule_lines(res) + safe_export_lines() + [
          "## 1. Control lines: product code 950300 (toys) from Taiwan", "",
          "The 2026 FUEL ball used this code. A new weight of some thousand kg here is a new lot of a toy-class piece.", "",
          "| State | " + " | ".join(m[2:4] + "-" + m[4:] for m in last12) + " |", "|---|" + "---|" * len(last12)]
@@ -329,9 +598,24 @@ def main() -> int:
     ap.add_argument("--report", action="store_true", help="write the report only")
     ap.add_argument("--backfill-extra", action="store_true", help="read the old months again for the extra states (Ohio)")
     ap.add_argument("--backfill-india", action="store_true", help=f"read the months from {INDIA_FIRST_MONTH} again for the India rows of all states")
+    ap.add_argument("--backfill-exports", action="store_true",
+                    help=f"read the state export files of {EXPORT_BACKFILL[0]} to {EXPORT_BACKFILL[-1]} that are not in the export store")
+    ap.add_argument("--export-dir", help="with --backfill-exports: read local copies STHS6M<yymm>.ZIP in this folder, make no request")
     a = ap.parse_args()
     d = load()
-    got = []
+    got, got_x = [], []
+    if a.backfill_exports:
+        have = load_exports()[1]
+        folder = Path(a.export_dir) if a.export_dir else None
+        for m in [m for m in EXPORT_BACKFILL if m not in have]:
+            if folder is None:
+                time.sleep(EXPORT_DELAY_S)
+            r = ingest_export(m, folder)
+            print(f"census export {m}: {r}", flush=True)
+            if folder is None and r != "ok":
+                break   # stop at the first refusal
+        missing = [m for m in EXPORT_BACKFILL if m not in load_exports()[1]]
+        print(f"census export store: months that are not in the store: {', '.join(missing) or 'none'}", flush=True)
     if a.backfill_extra:
         have = extra_months()
         for m in sorted({k[3] for k in d if k[0] in STATES} - have):
@@ -349,8 +633,9 @@ def main() -> int:
         months = sorted({k[3] for k in d})
         nxt = month_add(months[-1]) if months else "202501"
         this_month = f"{dt.date.today():%Y%m}"
+        r_imp = "ok"
         while nxt < this_month:
-            r = ingest(nxt)
+            r = r_imp = ingest(nxt)
             print(f"census {nxt}: {r}")
             if r != "ok":
                 break
@@ -358,6 +643,24 @@ def main() -> int:
             nxt = month_add(nxt)
         if got:
             d = load()
+        # Round 42: one try for the next state export file. HTTP 404 is the normal state before the publication day.
+        try:
+            xm = load_exports()[1]
+            nxt_x = max(month_add(max(xm)) if xm else EXPORT_RULE_MONTH, EXPORT_RULE_MONTH)
+            if nxt_x < this_month and r_imp not in ("ok", "not published"):
+                # The import request got a refusal or an error (for example HTTP 429 or 403). No more requests to the host in this run.
+                print(f"census export {nxt_x}: no request, because the import request failed in this run ({r_imp[:80]})", flush=True)
+            elif nxt_x < this_month:
+                time.sleep(EXPORT_DELAY_S)
+                r = ingest_export(nxt_x)
+                note = {"ok": "ok", "not published": "not published yet (this is the normal state before the publication day)"}.get(r, r + " (no retry in this run)")
+                print(f"census export {nxt_x}: {note}", flush=True)
+                if r == "ok":
+                    got_x.append(nxt_x)
+                elif r != "not published":
+                    _export_error[0] = f"month {nxt_x}: {r}"
+        except Exception as e:
+            print(f"census export: error, the import report is made without it ({type(e).__name__}: {e})", flush=True)
     st, st_months, im = state = detail.state_rows()   # read the state stores one time, after the ingest
     new = write_report(d, state)
     res = detail.classify(detail.load(), st, st_months, im)
@@ -377,6 +680,15 @@ def main() -> int:
     print(("ALERT census: reading rule: " if detail.RULE_MONTH in got else "Reading rule: ") + res["top"])
     for e in res["evidence"]:
         print("  " + e)
+    try:
+        xres = export_test(*load_exports())
+        print(("ALERT census: export test: " if EXPORT_RULE_MONTH in got_x else "Export test: ") + export_top(xres))
+        for r in xres["e1"]:
+            print(f"  E1 row: {r['st']} code {r['hs6']} to {EXPORT_COUNTRY.get(r['cty'], r['cty'])}: {r['kg']:,} kg, {r['val']:,} USD")
+        for r in xres["info"]:
+            print(f"  information only (no alert): {r['st']} code 950669 to {EXPORT_COUNTRY.get(r['cty'], r['cty'])}: {r['kg']:,} kg, {r['val']:,} USD")
+    except Exception as e:
+        print(f"Export test: error ({type(e).__name__}: {e})")
     print(f"Report: {REPORT}")
     return 0
 

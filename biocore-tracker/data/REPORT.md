@@ -134,13 +134,18 @@ Run time (UTC): 2026-12-09T22:17:38Z
 | FIRST file store: Kit of Parts checklists (the line 'Game Piece' gives the name, part number and count; posted on kickoff day) | ok | not active (active 2027-01-05 to 2027-01-12) |
 | FIRST file store: encrypted game manual, Team Update 00, scoring element drawings (posted 2 to 7 days before kickoff in 2025 and 2026) | ok | not active (active 2026-12-28 to 2027-01-12) |
 | FIRST community blog (RSS) | ok | 5 items, 1 new |
+| FIRST emcee and game announcer training page (a BIOCORE file before kickoff would name the piece) | ok | 20 linked files (baseline 20, equals the baseline); 0 link addresses with a watch word; 0 text lines with a watch word |
 | FIRST blog, FRC topic (RSS) | ok | 5 items, 1 new |
 | FIRST Game and Season page | ok | 76 lines |
-| FIRST blog, topic kickoff (the post 'Just a few days until Kickoff' gives the size and weight of the Season Specific box, expected near 2027-01-05) | ok | 14 lines |
-| FIRST Kit of Parts page (Season Specific box size and weight) | ok | 50 lines |
+| FIRST blog, topic kickoff (the post 'Just a few days until Kickoff' gives the size and weight of the Season Specific box, expected near 2027-01-05) | ok | 14 lines; FRC block: 6 posts, 0 new, block equals the baseline |
+| FIRST Kit of Parts page (Season Specific box size and weight) | ok | 50 lines; box check: 'size and weight tbd' 8 times (baseline 8), section equals the baseline |
 | FIRST Playing Field page (field drawings) | ok | 111 lines |
+| FIRST role page Field Resetter (watch words for 2027, balls and inflation) | ok | watch words in the text: none |
+| FIRST role page Field Supervisor (watch words for 2027, balls and inflation) | ok | watch words in the text: none |
+| FIRST role page Official Scorer (not available in the 2027 season) | ok | sentence values ['2027', '2027'] (baseline ['2027', '2027']) |
 | FIRST Season Materials page (game manual and documents) | ok | 197 lines |
 | FIRST Team Blast archive (emails to teams) | ok | 108 lines |
+| FIRST volunteer role list (a new role for balls or inflation is a sign of the piece) | ok | 75 role slugs (baseline 75, equals the baseline) |
 | Giga Robotics (Mexico distributor) am-5901 listing | ok | 76 lines |
 | ImportKey: import records of AndyMark and its known suppliers | ok | 43 company pages, 0 new shipment records, 0 page errors |
 | India export records that name AndyMark (India customs data, names are not hidden) | ok | 4 lines |

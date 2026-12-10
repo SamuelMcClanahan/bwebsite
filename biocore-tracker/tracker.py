@@ -15,6 +15,11 @@ Rules the tracker obeys:
     a login wall, the tracker marks the source "blocked" and puts it in the
     manual checklist. It does not try to get around the block.
   * It waits between requests to the same host.
+  * For www.firstinspires.org (round 42): 7 seconds or more between two requests, one try
+    for each request, and the run stops for the host after HTTP 401, 403 or 429, a bot
+    check, a timeout, a reset or a cut answer. curl does not follow redirects for this
+    host: the tracker follows one redirect, and only to the same host. The checks of the
+    plan of round 40 (polls A to D) have a time limit of 90 seconds for one run.
 """
 from __future__ import annotations
 
@@ -23,6 +28,7 @@ import datetime as dt
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import subprocess
@@ -45,7 +51,13 @@ CONFIG = ROOT / "sources.json"
 # The tracker tells each site that it is a script. It does not pretend to be a browser.
 UA = "biocore-tracker/1.0 (automated hobby script; two polls per day)"
 HOST_DELAY_S = 1.5          # minimum wait between two requests to one host
-HOST_DELAYS = {"importkey.com": 3.0}    # a longer wait for the record site (many requests in a scan)
+MIN_REQUEST_S = 12.0        # a request with a time limit (see first_fetch) is not made if less time than this is left
+# A longer wait for the record site (many requests in a scan), and 7 seconds for the FIRST site (plan of round 40).
+HOST_DELAYS = {"importkey.com": 3.0, "www.firstinspires.org": 7.0, "firstinspires.org": 7.0,
+               "community.firstinspires.org": 7.0}
+# Hosts with strict rules: one try for each request. After HTTP 401, 403 or 429, a bot check, a timeout or a
+# reset, the tracker makes no more requests to the host in this run. The next scheduled run tries again.
+STRICT_HOSTS = {"www.firstinspires.org", "firstinspires.org", "community.firstinspires.org"}
 BLOCK_MARKERS = (
     "just a moment...", "verifying your connection", "cf-mitigated",
     "attention required! | cloudflare", "enable javascript and cookies to continue",
@@ -53,6 +65,8 @@ BLOCK_MARKERS = (
 )
 
 _last_hit: dict[str, float] = {}
+_new_used = [0.0]                       # seconds that the FIRST checks of round 42 used in this run (see first_fetch)
+_host_stopped: dict[str, str] = {}      # host -> cause. Only hosts of STRICT_HOSTS get in here.
 
 
 def now() -> str:
@@ -67,6 +81,7 @@ class Fetched:
         self.status = status
         self.body = body
         self.err = err
+        self.bot_check = False      # a small HTML page with a bot check and HTTP 200 (strict hosts only)
 
     @property
     def text(self) -> str:
@@ -74,6 +89,8 @@ class Fetched:
 
     @property
     def blocked(self) -> bool:
+        if self.bot_check:
+            return True
         if self.status in (401, 403, 429, 503):
             head = self.text[:6000].lower()
             if self.status in (401, 403, 429) or any(m in head for m in BLOCK_MARKERS):
@@ -85,33 +102,80 @@ class Fetched:
         return 200 <= self.status < 300 and bool(self.body)
 
 
-def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = None) -> Fetched:
-    """Ordinary GET with curl. curl obeys the proxy settings of the machine."""
+def _curl(url: str, timeout: int, headers: dict | None, follow: bool) -> tuple[Fetched, str]:
+    """One GET with curl. Returns the answer, and the redirect address that the server gave (only if follow is False)."""
+    cmd = ["curl", "-sS", "-L", "--compressed", "-m", str(timeout), "-A", UA,
+           "-H", "Accept-Language: en-US,en;q=0.9",
+           "-w", "\n%{http_code}", url]
+    if not follow:
+        cmd.remove("-L")
+        cmd[cmd.index("-w") + 1] = "\n%{redirect_url}\n%{http_code}"
+    for k, v in (headers or {}).items():
+        cmd[1:1] = ["-H", f"{k}: {v}"]
+    target = ""
+    try:
+        p = subprocess.run(cmd, capture_output=True, timeout=timeout + 15)
+        rc = getattr(p, "returncode", 0) or 0
+        if rc and urllib.parse.urlsplit(url).netloc in STRICT_HOSTS:
+            # curl stopped with an error (timeout, reset, cut answer). The body can be a part of the page. Do not use it.
+            return Fetched(0, b"", f"curl exit {rc}: " + p.stderr.decode(errors="replace").strip()[:260]), ""
+        out = p.stdout
+        idx = out.rfind(b"\n")
+        code = int(out[idx + 1:] or b"0") if idx >= 0 else 0
+        out = out[:idx] if idx >= 0 else b""
+        if not follow:
+            idx = out.rfind(b"\n")
+            target = out[idx + 1:].decode("utf-8", "replace").strip() if idx >= 0 else ""
+            out = out[:idx] if idx >= 0 else b""
+        return Fetched(code, out, p.stderr.decode(errors="replace").strip()[:300]), target
+    except Exception as e:  # timeout or curl missing
+        return Fetched(0, b"", f"{type(e).__name__}: {e}"[:300]), ""
+
+
+def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = None, same_host: bool = False,
+          deadline: float = 0) -> Fetched:
+    """Ordinary GET with curl. curl obeys the proxy settings of the machine.
+    same_host: curl does not follow redirects. The function follows one redirect, and only to the same host (https).
+    The hosts of STRICT_HOSTS always get same_host.
+    deadline: a time (time.time()). The answer must be there before it. A redirect is not followed if too little time is left."""
     host = urllib.parse.urlsplit(url).netloc
+    if host in _host_stopped:
+        return Fetched(0, b"", f"no request: the run stopped for {host} ({_host_stopped[host]})")
+    strict = host in STRICT_HOSTS
+    if strict:
+        tries, same_host = 1, True      # one try, and no curl -L: each redirect step is a request that must wait
     last = Fetched(0, b"", "not tried")
-    for attempt in range(tries):
+    attempt = hops = 0
+    while attempt < tries:
         wait = HOST_DELAYS.get(host, HOST_DELAY_S) - (time.time() - _last_hit.get(host, 0))
         if wait > 0:
             time.sleep(wait)
-        cmd = ["curl", "-sS", "-L", "--compressed", "-m", str(timeout), "-A", UA,
-               "-H", "Accept-Language: en-US,en;q=0.9",
-               "-w", "\n%{http_code}", url]
-        for k, v in (headers or {}).items():
-            cmd[1:1] = ["-H", f"{k}: {v}"]
-        try:
-            p = subprocess.run(cmd, capture_output=True, timeout=timeout + 15)
-            _last_hit[host] = time.time()
-            out = p.stdout
-            idx = out.rfind(b"\n")
-            code = int(out[idx + 1:] or b"0") if idx >= 0 else 0
-            last = Fetched(code, out[:idx] if idx >= 0 else b"",
-                           p.stderr.decode(errors="replace").strip()[:300])
-        except Exception as e:  # timeout or curl missing
-            _last_hit[host] = time.time()
-            last = Fetched(0, b"", f"{type(e).__name__}: {e}"[:300])
+        if deadline:
+            timeout = int(max(5, min(timeout, deadline - time.time())))
+        last, target = _curl(url, timeout, headers, follow=not same_host)
+        _last_hit[host] = time.time()
+        if same_host and last.status in (301, 302, 303, 307, 308):
+            t = urllib.parse.urlsplit(urllib.parse.urljoin(url, target)) if target else None
+            if t and not hops and t.scheme == "https" and t.netloc == host:
+                if deadline and deadline - time.time() - HOST_DELAYS.get(host, HOST_DELAY_S) < MIN_REQUEST_S:
+                    return Fetched(last.status, b"", "redirect not followed: the time limit of the run is used up")
+                hops, url = 1, t.geturl()
+                continue        # the second request waits for the host delay, as each request does
+            return Fetched(last.status, b"", "redirect not followed (rule: one redirect, same host only): "
+                           + (t.geturl()[:200] if t else "no address"))
+        if strict:
+            head = last.body[:20000].lower()
+            if last.status == 200 and len(last.body) < 20000 and b"<html" in head and \
+                    any(m.encode() in head for m in BLOCK_MARKERS):
+                last.bot_check = True
+            if last.blocked or last.status == 0:
+                _host_stopped[host] = f"HTTP {last.status}" + (" bot check" if last.bot_check else "") if last.status \
+                    else f"no answer, timeout or reset: {last.err[:80]}"
         if last.ok or last.blocked or last.status == 404:
             return last
-        time.sleep(3 * (attempt + 1))
+        attempt += 1
+        if attempt < tries or not strict:
+            time.sleep(3 * attempt)
     return last
 
 
@@ -223,6 +287,7 @@ class Run:
         self.ts = now()
         self.events: list[dict] = []
         self.health: dict[str, dict] = {}
+        _new_used[0] = 0.0      # the time limit of the FIRST checks of round 42 is for one run
 
     def emit(self, src: dict, kind: str, title: str, url: str = "", detail: str = "",
              baseline: bool = False, bonus: int = 0) -> None:
@@ -244,9 +309,10 @@ class Run:
 # --------------------------------------------------------------------------
 # Source handlers. Each one returns nothing and reports through `run`.
 # --------------------------------------------------------------------------
-def h_page(src: dict, run: Run) -> None:
-    """A web page. Reports the lines that are new since the last poll."""
-    r = fetch(src["url"])
+def h_page(src: dict, run: Run, r: Fetched | None = None) -> bool | None:
+    """A web page. Reports the lines that are new since the last poll.
+    r: an answer that the caller already has. Returns True if the page was read."""
+    r = r or fetch(src["url"])
     if r.blocked:
         return run.set_health(src, "blocked", f"HTTP {r.status} (bot check or login wall)")
     if not r.ok:
@@ -287,6 +353,7 @@ def h_page(src: dict, run: Run) -> None:
     st.update({"line_hashes": hashes, "fields": fields, "last_ok": run.ts})
     save_state(src["id"], st)
     run.set_health(src, "ok", f"{len(lines)} lines")
+    return True
 
 
 def h_discourse_search(src: dict, run: Run) -> None:
@@ -872,6 +939,573 @@ def h_vessels(src: dict, run: Run) -> None:
     run.set_health(src, "ok" if not n_err else "error", f"{len(table)} vessel pages read, {n_err} page errors")
 
 
+# --------------------------------------------------------------------------
+# Round 42: checks of FIRST pages before kickoff (plan of round 40, polls A to D).
+# The check functions get the page text and the old state. They make no request. The handlers make the requests.
+# The pages are data only. The tracker never opens a file that a page or a post links. It records the address.
+# --------------------------------------------------------------------------
+# A = the piece is the rugby-shape ball of SSI. B = the Norfolk container is AndyMark's. All values are GUESS.
+TABLE_A, TABLE_B = 0.56, 0.32   # start values of the tables of FINDINGS.md sections 0.40 and 0.41
+MODEL_A, MODEL_B = 0.57, 0.35   # present estimates (first paragraph of FINDINGS.md, after round 43)
+EVENT_BONUS = 15                # a change that is not a HIGH event
+MAX_POST_READS = 3              # blog posts that one run reads (7 seconds for each)
+MAX_POST_TRIES = 6              # runs that try to read one new post. Then a person must read it.
+BAD_PAGE_RUNS = 2               # runs with a page that is not the expected page, before a HIGH event
+NEW_BUDGET_S = 90.0             # time limit of one run for the requests of the checks of round 42
+EXCEPTION_SIDES = 2             # box exception: this many sides of 11.5 to 12.5 in, or more
+_NUM = r"(\d+(?:\.\d+)?)"
+_INCH = r"(?:in\b\.?|inch(?:es)?\b|\"|”|″)"
+_APPROX = r"(?:~|≈|approx(?:imately|\.)?|about)?\s*"
+_BY = r"\s*[x×]\s*" + _APPROX
+DIMS_RX = re.compile(_NUM + r"\s*" + _INCH + r"?" + _BY + _NUM + r"\s*" + _INCH + r"?" + _BY + _NUM + r"\s*" + _INCH, re.I)
+LB_RX = re.compile(_NUM + r"\s*(?:lbs?|pounds?)\b", re.I)
+LB_RANGE_RX = re.compile(_NUM + r"\s*(?:-|–|to)\s*" + _APPROX + _NUM + r"\s*(?:lbs?|pounds?)\b", re.I)
+# The text in brackets after the box name. One pair of brackets can be inside, for example "(36 x 25 x 20 cm)".
+BOX_RX = re.compile(r"Season[ -]Specifics?\s*[”\"'’]?\s*box\s*\(\s*((?:[^()]|\([^()]*\)){0,200})\)", re.I)
+BOX_LOOSE_RX = re.compile(r"Season[ -]Specifics?\s*[”\"'’]?\s*(?:box\b)?(.{0,160})", re.I)
+OTHER_BOX_RX = re.compile(r"\b(?:box(?:es)?|totes?|kits?|drive base|crates?|bags?|containers?)\b", re.I)
+# Words for an inflatable piece. "pumped" (a common word in a post) is not in the pattern.
+BOX_WORDS = {"pump": r"\bpump(?:s|ing)?\b", "inflat": r"inflat", "needle": r"\bneedles?\b", "deflat": r"deflat", "psi": r"\bpsi\b"}
+POST_WORDS = dict(BOX_WORDS, **{"Season Specific": r"season[ -]specific", "lbs": r"\d\s*lbs?\b|\blbs\b",
+                                "scoring element": r"scoring\s+element", "encrypted": r"encrypt", ".zip": r"\.zip\b"})
+SIZE_WORD = "a size (a x b x c in)"
+FILE_RX = re.compile(r"\.(pdf|zip|7z|step|stp|dwg|dxf|xlsx?|docx?|pptx?|csv|txt)([?#]|$)|blob\.core\.windows\.net", re.I)
+DATE_RX = re.compile(r"^(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}$")
+_NO_TEXT_RX = re.compile(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>")
+
+
+def plain_text(doc: str) -> str:
+    """Text of a page: no script or style blocks, a new line for each tag, no empty lines.
+    The baselines of round 40 (section hashes) use this form."""
+    t = html.unescape(re.sub(r"(?s)<[^>]+>", "\n", _NO_TEXT_RX.sub(" ", doc)))
+    lines = [re.sub(r"\s+", " ", l).strip() for l in t.split("\n")]
+    return "\n".join(l for l in lines if l)
+
+
+def one_line(s: str) -> str:
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def sha_full(s: str) -> str:
+    return hashlib.sha256(s.encode("utf-8", "replace")).hexdigest()
+
+
+def section(text: str, start: str, end: str) -> str:
+    """The text from `start` to the first `end` after it, on one line. Empty if a mark is missing."""
+    i = text.find(start)
+    j = text.find(end, i + len(start)) if i >= 0 else -1
+    return one_line(text[i:j]) if j > 0 else ""
+
+
+def high_bonus(run: Run) -> int:
+    """A bonus that puts an event in the alert list of the report, also if the alert score changes."""
+    return max(60, int(run.cfg.get("alert_score", 40)) + 20)
+
+
+def first_fetch(url: str) -> Fetched:
+    """One request of the checks of round 42. All these requests of one run together get NEW_BUDGET_S seconds.
+    When the time is used up, the function makes no request. The next scheduled run tries again."""
+    host = urllib.parse.urlsplit(url).netloc
+    left = NEW_BUDGET_S - _new_used[0]
+    wait = max(0.0, HOST_DELAYS.get(host, HOST_DELAY_S) - (time.time() - _last_hit.get(host, 0)))
+    if host not in _host_stopped and left - wait < MIN_REQUEST_S:
+        return Fetched(0, b"", f"no request: the time limit of {NEW_BUDGET_S:g} s for the FIRST checks of one run is used up. "
+                               "The next run tries again")
+    t0 = time.time()
+    r = fetch(url, timeout=25, same_host=True, deadline=t0 + left)
+    _new_used[0] += time.time() - t0
+    return r
+
+
+def page_title(doc: str) -> str:
+    m = re.search(r"(?is)<title[^>]*>(.*?)</title>", doc)
+    return one_line(html.unescape(m.group(1))) if m else ""
+
+
+def page_complete(doc: str) -> bool:
+    """True if the HTML text has its end. A page that arrives cut does not have it."""
+    return "</html>" in doc[-60000:].lower()
+
+
+def page_problem(src: dict, doc: str) -> str:
+    """"" if the answer is the expected page. If not: the cause. A maintenance page or an error page with HTTP 200
+    does not have the title (title_regex) or the mark (mark_regex) of the page. A cut page does not have its end."""
+    if not page_complete(doc):
+        return "the page is not complete (no </html> at the end)"
+    rx = src.get("title_regex")
+    if rx and not re.search(rx, page_title(doc), re.I):
+        return f"the page title is '{page_title(doc)[:80]}', and the expected title has '{rx}'"
+    rx = src.get("mark_regex")
+    if rx and not re.search(rx, plain_text(doc)):
+        return f"the page does not have the mark '{rx}'"
+    return ""
+
+
+def bad_page(src: dict, run: Run, cause: str) -> None:
+    """The answer has HTTP 200, but it is not the expected page. The stored state stays. No HIGH event in the first run:
+    a server error page must not look like a change. After BAD_PAGE_RUNS runs one HIGH event tells a person to read the page."""
+    st = load_state(src["id"])
+    n = int(st.get("bad_pages", 0)) + 1
+    st["bad_pages"] = n
+    save_state(src["id"], st)
+    name = src.get("name", src["id"])
+    if n == BAD_PAGE_RUNS:
+        run.emit(src, "page_unexpected", f"{name}: the answer was not the expected page in {n} runs. A person must read the page",
+                 src["url"], f"Cause: {cause}.\nThe tracker kept the old state and made no comparison. "
+                             "If FIRST changed the page, correct title_regex, mark_regex or the section marks in sources.json.",
+                 bonus=high_bonus(run))
+    run.set_health(src, "error", f"not the expected page ({cause}). The stored state was kept. Run {n} with this result.")
+
+
+def posterior(lr: float, a: float = TABLE_A, b: float = TABLE_B) -> tuple[float, float]:
+    """New A and new B after a likelihood ratio for A. B implies A, thus B moves by the same factor as A.
+    The default start values are the values of the tables of FINDINGS.md."""
+    odds = a / (1 - a) * lr
+    a2 = odds / (1 + odds)
+    return a2, round(a2, 2) * b / a     # B from A with 2 decimals, as the tables of FINDINGS.md do (E1: 0.60 x 0.32 / 0.56 = 0.34)
+
+
+def box_texts(text: str) -> list[str]:
+    """Texts that give the size or the weight of the Season Specific box. Only texts with a number."""
+    t = one_line(text)
+    out = [x for x in (one_line(m.group(1)) for m in BOX_RX.finditer(t)) if re.search(r"\d", x)]
+    if not out:     # no number in brackets: read the words after "Season Specific box", to the name of the next box, tote or kit
+        for m in BOX_LOOSE_RX.finditer(t):
+            part = OTHER_BOX_RX.split(m.group(1))[0]
+            if DIMS_RX.search(part) or LB_RX.search(part):
+                out.append(one_line(part))
+    return list(dict.fromkeys(out))
+
+
+def box_in_brackets(text: str) -> bool:
+    """True if a box text with a number is in brackets after the box name (the form of the earlier seasons)."""
+    return any(re.search(r"\d", m.group(1)) for m in BOX_RX.finditer(one_line(text)))
+
+
+def parse_box(s: str) -> dict:
+    """"~18.25 in. x 12 in. x 11 in., ~8lbs" -> sides in inches, volume in cubic feet, weight in pounds.
+    "8-10 lbs" and "8 to 10 lbs" give the middle value, and lb_range has the two values."""
+    m, w, rg = DIMS_RX.search(s), LB_RX.search(s), LB_RANGE_RX.search(s)
+    dims = [float(x) for x in m.groups()] if m else None
+    lb_range = [float(rg.group(1)), float(rg.group(2))] if rg and float(rg.group(1)) < float(rg.group(2)) else None
+    return {"text": one_line(s), "dims": dims,
+            "cubic_feet": dims[0] * dims[1] * dims[2] / 1728 if dims else None,
+            "lb": sum(lb_range) / 2 if lb_range else float(w.group(1)) if w else None, "lb_range": lb_range}
+
+
+def box_rule(box: dict, words: list[str] | tuple = ()) -> dict:
+    """The box rule of FINDINGS.md section 0.40, Part 2, with the corrections of section 0.42. All values are GUESS.
+    The rule uses the strongest reading only (volume or shape, weight, words). It does not multiply the readings."""
+    cf, dims, lb, rg = box.get("cubic_feet"), box.get("dims"), box.get("lb"), box.get("lb_range")
+    readings = []       # (name, likelihood ratio for A, text)
+    if cf is not None:
+        if cf <= 0.9:
+            readings.append(("volume", 1.85, f"Volume {cf:.2f} cubic feet (0.9 or less): LR 1.85. A small box agrees with a piece that ships without air."))
+        elif cf < 1.3:
+            readings.append(("volume", 0.57, f"Volume {cf:.2f} cubic feet (0.9 to 1.3): LR 0.57."))
+        elif sum(1 for d in dims if 11.5 <= d <= 12.5) >= EXCEPTION_SIDES and min(dims) >= 7.5:
+            readings.append(("shape", 1.25, f"Volume {cf:.2f} cubic feet (1.3 or more), but the exception applies: {EXCEPTION_SIDES} sides or more "
+                                            "of 11.5 to 12.5 in, and the smallest side is 7.5 in or more. The box can hold rugby balls with air. "
+                                            "LR 1 to 1.5 (1.25 is used) in place of 0.52."))
+        else:
+            readings.append(("volume", 0.52, f"Volume {cf:.2f} cubic feet (1.3 or more): LR 0.52."))
+    if lb is not None:
+        wt = f"Weight {rg[0]:g} to {rg[1]:g} lb (the middle value {lb:g} lb is used)" if rg else f"Weight {lb:g} lb"
+        if lb >= 11:
+            readings.append(("weight", 0.36, f"{wt} (11 lb or more): LR 0.36."))
+        elif lb >= 10:
+            readings.append(("weight", 0.6, f"{wt} (10 lb): LR approximately 0.6."))
+        elif lb >= 5:
+            readings.append(("weight", 1.0, f"{wt} (5 to 9 lb): LR 0.8 to 1.2. No clear change."))
+        else:
+            readings.append(("weight", 1.0, f"{wt}: the rule has no value below 5 lb."))
+    if words:
+        readings.append(("words", 2.2, f"Words for a pump, a needle, inflation or pressure ({', '.join(words)}): LR approximately 2.2. "
+                                       "A person must read the text. The word can have a different meaning"
+                                       + (" (the rules for pneumatic parts also use psi)." if "psi" in words else ".")))
+    used = max(readings, key=lambda r: abs(math.log(r[1])), default=None)
+    lr = used[1] if used else 1.0
+    a, b = posterior(lr)
+    a_now, b_now = posterior(lr, MODEL_A, MODEL_B)
+    conflict = any(r[1] > 1.05 for r in readings) and any(r[1] < 0.95 for r in readings)
+    L = []
+    if dims:
+        L.append(f"Box: {dims[0]:g} x {dims[1]:g} x {dims[2]:g} in = {cf:.2f} cubic feet" + (f", {lb:g} lb." if lb is not None else ". No weight."))
+    elif lb is not None:
+        L.append(f"Box: no size was read. Weight {lb:g} lb.")
+    elif box.get("text"):
+        L.append("The script read no size and no weight in this text. A person must read it.")
+    L.append(f"Box rule: LR for A = {lr:g}" + (f" (reading used: {used[0]})" if used else " (no reading)") + ". "
+             f"New A = {a_now:.2f}, new B = {b_now:.2f} from the present estimates (A {MODEL_A}, B {MODEL_B}). "
+             f"New A = {a:.2f}, new B = {b:.2f} from the table values of FINDINGS.md section 0.40 (A {TABLE_A}, B {TABLE_B}). "
+             "All values are GUESS.")
+    L += ["- " + r[2] for r in readings]
+    if conflict:
+        L.append("The readings do not agree. A person must decide.")
+    L.append("Only the strongest reading is used. The readings are not multiplied. Rule: FINDINGS.md section 0.40, Part 2. "
+             "If A or B changed before, use the LR and not the new values. "
+             "Apply the box rule first. Then apply the Census rules from the new values.")
+    return {"lr": lr, "used": used[0] if used else "", "a": a, "b": b, "a_now": a_now, "b_now": b_now, "conflict": conflict,
+            "readings": [(r[0], r[1]) for r in readings], "text": "\n".join(L)}
+
+
+def found_words(text: str, words: dict) -> list[str]:
+    low = text.lower()
+    return [w for w, rx in words.items() if re.search(rx, low)]
+
+
+LOOSE_NOTE = ("This text is not in brackets after the box name. A person must check that the numbers are for the Season Specific box.")
+
+
+def kop_check(src: dict, doc: str, old: dict | None) -> tuple[dict, list[dict], str]:
+    """Poll A: the Kit of Parts page. Returns (new state, events, note for the health table).
+    Baseline of 2026-12-10: "size and weight tbd" 8 times, and the section hash in sources.json."""
+    text = plain_text(doc)
+    base_n = int(src.get("tbd_baseline", 8))
+    sec = section(text, src.get("section_start", "The Kickoff Kit consists"), src.get("section_end", "Expand All"))
+    cur = {"count": text.lower().count("size and weight tbd"), "section_sha256": sha_full(sec) if sec else "",
+           "box_texts": box_texts(text), "words": found_words(sec, BOX_WORDS)}
+    old = old or {"count": base_n, "section_sha256": src.get("section_sha256", ""), "box_texts": [], "words": []}
+    same_sec = cur["section_sha256"] == old.get("section_sha256")
+    note = (f"box check: 'size and weight tbd' {cur['count']} times (baseline {base_n}), section "
+            + ("not found" if not sec else "equals the baseline" if cur["section_sha256"] == src.get("section_sha256") else "differs from the baseline")
+            + (", BOX TEXT HAS NUMBERS" if cur["box_texts"] else ""))
+    if all(cur[k] == old.get(k) for k in cur):
+        return cur, [], note
+    L = [f"'size and weight tbd': {cur['count']} times now, {old.get('count')} times before (baseline {base_n})."]
+    if not sec:
+        L.append("The section 'The Kickoff Kit consists ...' was not found. A person must read the page.")
+    elif not same_sec:
+        L.append("The text of the section 'The Kickoff Kit consists ...' changed.")
+    for t in cur["box_texts"][:2]:
+        L.append(f"Season Specific box text: {t[:200]}")
+    if cur["box_texts"] and not box_in_brackets(text):
+        L.append(LOOSE_NOTE)
+    if cur["box_texts"] or cur["words"]:
+        L.append(box_rule(parse_box(cur["box_texts"][0]) if cur["box_texts"] else {}, cur["words"])["text"])
+    high = bool(cur["count"] < base_n or cur["box_texts"] or cur["words"] or not same_sec)
+    title = ("Kit of Parts page: the Season Specific box text has numbers: " + cur["box_texts"][0][:120]) if cur["box_texts"] else \
+        f"Kit of Parts page: the box text changed ('size and weight tbd' {cur['count']} times, before {old.get('count')})"
+    return cur, [{"kind": "box_changed", "title": title, "detail": "\n".join(L), "high": high}], note
+
+
+def h_first_kop(src: dict, run: Run) -> None:
+    """Poll A: the Kit of Parts page of FIRST. The line check of h_page, and then the box check."""
+    r = first_fetch(src["url"])
+    if r.ok and not r.blocked:
+        cause = page_problem(src, r.text)
+        if not cause and not section(plain_text(r.text), src.get("section_start", "The Kickoff Kit consists"), src.get("section_end", "Expand All")):
+            cause = "the section 'The Kickoff Kit consists ...' was not found"
+        if cause:
+            return bad_page(src, run, cause)
+    if not h_page(src, run, r):
+        return
+    st = load_state(src["id"])
+    st.pop("bad_pages", None)
+    box, events, note = kop_check(src, r.text, st.get("box"))
+    for e in events:
+        run.emit(src, e["kind"], e["title"], src["url"], e["detail"], bonus=high_bonus(run) if e["high"] else EVENT_BONUS)
+    st["box"] = box
+    save_state(src["id"], st)
+    run.set_health(src, "ok", run.health[src["id"]]["note"] + "; " + note)
+
+
+def topic_posts(doc: str, start: str = "Robotics Competition Blog", end: str = "Stay updated") -> tuple[list[dict], str]:
+    """Poll B: the posts of the FRC block of a blog topic page: [{date, title, href}], and the hash of the block text."""
+    text = plain_text(doc)
+    block_text = section(text, start, end)
+    clean = _NO_TEXT_RX.sub(" ", doc)
+    i = clean.find(start)
+    j = clean.find(end, i + len(start)) if i >= 0 else -1
+    posts = []
+    if j > 0:
+        for m in re.finditer(r'(?is)<a\b[^>]*?href="([^"]*)"[^>]*>(.*?)</a>', clean[i:j]):
+            lines = plain_text(m.group(2)).split("\n")
+            for k, l in enumerate(lines[:-1]):
+                if DATE_RX.match(l):
+                    posts.append({"date": l, "title": lines[k + 1], "href": html.unescape(m.group(1))})
+                    break
+    if not posts and block_text:        # the cards are not links: read the date lines of the text
+        i = text.find(start)
+        lines = text[i:text.find(end, i + len(start))].split("\n")
+        posts = [{"date": l, "title": lines[k + 1], "href": ""} for k, l in enumerate(lines[:-1]) if DATE_RX.match(l)]
+    return posts, sha_full(block_text) if block_text else ""
+
+
+def post_url(href: str, base: str) -> str:
+    """The address of a blog post, or "" if the link is not a post of the same host. The query is dropped."""
+    u = urllib.parse.urlsplit(urllib.parse.urljoin(base, href or ""))
+    m = re.fullmatch(r"/community-blog/([A-Za-z0-9][A-Za-z0-9_.-]*)/?", u.path)
+    if u.scheme != "https" or u.netloc != urllib.parse.urlsplit(base).netloc or not m or m.group(1) in ("topic", "rss.xml", "author", "tag"):
+        return ""
+    return f"https://{u.netloc}{u.path}"
+
+
+def post_date(s: str) -> dt.date | None:
+    """"January 6, 2027" -> date. None if the text is not a date."""
+    try:
+        return dt.datetime.strptime(s.strip(), "%B %d, %Y").date()
+    except ValueError:
+        return None
+
+
+def post_check(doc: str, title: str = "") -> dict:
+    """Poll B: the text of one post. Finds the watch words, the box text and the file links. Opens nothing."""
+    lines = plain_text(doc).split("\n")
+    ends = [i for i, l in enumerate(lines) if l in ("Related Posts", "Stay updated")]
+    end = ends[0] if ends else len(lines)
+    starts = [i for i, l in enumerate(lines[:end]) if title and l == title]
+    body = "\n".join(lines[starts[-1] if starts else 0:end])
+    boxes = box_texts(body)
+    words = found_words(body, POST_WORDS)
+    if DIMS_RX.search(body):
+        words.append(SIZE_WORD)
+    pump = [w for w in words if w in BOX_WORDS]
+    files = sorted({html.unescape(h) for h in re.findall(r'(?is)<a\b[^>]*?href="([^"]+)"', _NO_TEXT_RX.sub(" ", doc)) if FILE_RX.search(h)})
+    rule = box_rule(parse_box(boxes[0]) if boxes else {}, pump) if boxes or pump else None
+    return {"words": words, "boxes": boxes, "pump": pump, "files": files, "rule": rule, "chars": len(body),
+            "loose": bool(boxes) and not box_in_brackets(body)}
+
+
+def post_event(src: dict, p: dict, chk: dict | None, why_not_read: str = "", late: bool = False) -> dict:
+    """Poll B: the event for one new post. chk: what post_check() gives, or None if the post was not read.
+    late: the post was new in an earlier run, and the tracker read it in this run."""
+    high_title = bool(re.search(src.get("high_title_regex", r"just a few days|counting down|kickoff is coming|kickoff kit|season specific|scoring element|encrypted"),
+                                p["title"], re.I))
+    L = [f"New post in the FRC block of the topic page. Date: {p['date']}."]
+    if late:
+        L.append("The post was new in an earlier run. The read failed in that run.")
+    if high_title:
+        L.append("The title has words of the HIGH list.")
+    box_named = False
+    if chk is None:
+        L.append(f"The post was not read: {why_not_read}." + ("" if "tries again" in why_not_read else " A person must read it."))
+    else:
+        L.append(f"The post was read one time ({chk['chars']:,} characters). Words found: {', '.join(chk['words']) or 'none'}.")
+        for t in chk["boxes"][:2]:
+            L.append(f"Season Specific box text: {t[:200]}")
+        if chk.get("loose"):
+            L.append(LOOSE_NOTE)
+        if chk["rule"]:
+            L.append(chk["rule"]["text"])
+        # the post names the box and has a size or a weight, but the script did not read a box text
+        box_named = "Season Specific" in chk["words"] and (SIZE_WORD in chk["words"] or "lbs" in chk["words"])
+        if box_named and not chk["boxes"]:
+            L.append("The post has the words 'Season Specific' and a size or a weight. The script did not read a box text. A person must read the post.")
+        if chk["files"]:
+            L.append("File links on the post page (recorded, not opened; a person decides):")
+            L += ["  " + f[:300] for f in chk["files"][:15]]
+    high = high_title or bool(chk and (chk["boxes"] or chk["pump"] or box_named))
+    return {"kind": "blog_post", "title": ("FRC post, read now" if late else "New FRC post") + f" ({p['date']}): {p['title']}"
+            + (" [BOX SIZE: " + chk["boxes"][0][:80] + "]" if chk and chk["boxes"] else "")
+            + (" [NOT READ]" if chk is None else ""),
+            "detail": "\n".join(L), "high": high}
+
+
+def h_first_topic(src: dict, run: Run) -> None:
+    """Poll B: a blog topic page of FIRST. The line check of h_page, then the list of (date, title) pairs of the FRC block.
+    A new pair makes an event. The tracker reads the new post from the link that the topic page gives.
+    A post is read one time. If the read fails, the next runs try again (MAX_POST_TRIES runs at most)."""
+    r = first_fetch(src["url"])
+    posts, block_sha = [], ""
+    if r.ok and not r.blocked:
+        posts, block_sha = topic_posts(r.text)
+        cause = page_problem(src, r.text) or ("" if posts else "the FRC block was not found on the topic page")
+        if cause:
+            return bad_page(src, run, cause)
+    if not h_page(src, run, r):
+        return
+    st = load_state(src["id"])
+    st.pop("bad_pages", None)
+    seen = set(st["posts"] if "posts" in st else src.get("baseline_posts", []))
+    log = st.setdefault("post_log", {})
+    pending = st.setdefault("pending", {})      # posts that the tracker saw and did not read: key -> {date, title, href, tries}
+    dates = [d for d in (post_date(k.split("|")[0]) for k in seen) if d]
+    oldest = min(dates) if dates else None
+    cards = {f"{p['date']}|{p['title']}": p for p in posts}
+    # A post that waits for a read keeps the link that the topic page gave, also if it is not in the block now.
+    todo = list(cards.items()) + [(k, v) for k, v in pending.items() if k not in cards]
+    n_new = n_back = reads = 0
+    for key, p in todo:
+        if key in seen:
+            continue
+        first = key not in pending
+        d = post_date(p["date"])
+        if first and oldest and d and d < oldest:
+            seen.add(key)       # an old post came back into the block (a newer post was removed). No event, no request.
+            n_back += 1
+            continue
+        n_new += first
+        href, chk, why, again = post_url(p["href"], src["url"]), None, "", False
+        if not href:
+            why = "the link is not a blog post address of the same host"
+        elif reads >= MAX_POST_READS:
+            why, again = f"the limit is {MAX_POST_READS} posts in one run", True
+        else:
+            reads += 1
+            rr = first_fetch(href)
+            if rr.ok and not rr.blocked and page_complete(rr.text):
+                chk = post_check(rr.text, p["title"])
+            elif rr.ok and not rr.blocked:
+                why, again = "the post page is not complete (no </html> at the end)", True
+            else:
+                why, again = f"HTTP {rr.status} {rr.err}".strip(), True
+        tries = int(pending.get(key, {}).get("tries", 0)) + 1
+        give_up = again and tries >= MAX_POST_TRIES
+        if chk is not None or first or not again:
+            e = post_event(src, p, chk, why + (". The tracker tries again at the next run. A person can read the post now" if again and not give_up else ""),
+                           late=not first)
+            run.emit(src, e["kind"], e["title"], href or src["url"], e["detail"], bonus=high_bonus(run) if e["high"] else EVENT_BONUS)
+        if give_up:
+            run.emit(src, "post_not_read", f"FRC post ({p['date']}): {p['title']}: the tracker did not read this post in {tries} runs. A person must read it",
+                     href or src["url"], f"Last cause: {why}.", bonus=high_bonus(run))
+        if again and not give_up:
+            pending[key] = {"date": p["date"], "title": p["title"], "href": p["href"], "tries": tries, "last": why[:200]}
+        else:
+            pending.pop(key, None)
+            seen.add(key)
+        log[key] = {"href": p["href"], "read": chk is not None, "ts": run.ts, "files": chk["files"] if chk else [],
+                    "words": chk["words"] if chk else [], "boxes": chk["boxes"] if chk else []}
+        st.update({"posts": sorted(seen), "post_log": log, "pending": pending})
+        save_state(src["id"], st)       # a post is read one time only, also if a later step fails
+    st.update({"posts": sorted(seen), "block_sha256": block_sha, "pending": pending})
+    save_state(src["id"], st)
+    same = block_sha == src.get("block_sha256", "")
+    run.set_health(src, "ok", run.health[src["id"]]["note"] + f"; FRC block: {len(posts)} posts, {n_new} new, "
+                   + (f"{len(pending)} wait for a read, " if pending else "") + (f"{n_back} old posts came back, " if n_back else "")
+                   + ("block equals the baseline" if same else "block differs from the baseline of 2026-12-10"))
+
+
+def body_text(text: str, src: dict) -> str:
+    """The text after the last menu line, without the menu lines and the copyright line (they name a year)."""
+    lines = text.split("\n")
+    mark = src.get("text_after_regex", r"K-8 Programs")
+    idx = [i for i, l in enumerate(lines) if re.search(mark, l)]
+    if idx:
+        lines = lines[idx[-1] + 1:]
+    ign = src.get("ignore_line_regex", r"^©|K-8 Programs")
+    return "\n".join(l for l in lines if not re.search(ign, l))
+
+
+def item_title(doc: str, item: str) -> str:
+    """The link text of an item (a role name, a file name), or ""."""
+    m = re.search(r'(?is)<a\b[^>]*?href="(?:[^"]*/)?' + re.escape(item) + r'(?:[?#][^"]*)?"[^>]*>(.*?)</a>', doc)
+    return one_line(plain_text(m.group(1)))[:120] if m else ""
+
+
+def watch_check(src: dict, doc: str, st: dict) -> tuple[dict, list[dict], str]:
+    """Polls C and D: checks of one page. Returns (new state, events, note for the health table).
+    set_regex: a set of items in the page source (role slugs, file links). hot_regex: a new item with this text is HIGH.
+    value_regex: values of a sentence. words: words that are not in the text now (word_regex: a pattern for one word).
+    text_hot_regex: text that is HIGH. href_hot_regex: a link address that is HIGH, also if it is not in the set."""
+    text = plain_text(doc)
+    name = src.get("name", src["id"])
+    new, events, notes = dict(st), [], []
+    cur: list[str] = []
+    if src.get("set_regex"):
+        what = src.get("set_name", "items")
+        cur = sorted({m.group(1) if m.groups() else m.group(0) for m in re.finditer(src["set_regex"], doc)})
+        joined = "\n".join(cur)
+        base_n, base_sha = src.get("set_baseline_count"), src.get("set_baseline_sha256", "")
+        at_base = len(cur) == base_n and base_sha in (sha_full(joined), sha_full(joined + "\n"))
+        hot_rx = src.get("hot_regex")
+        hot = lambda items: [i for i in items if hot_rx and re.search(hot_rx, i + " " + item_title(doc, i), re.I)]
+        show = lambda items: "\n".join(f"  {i}" + (f" ({item_title(doc, i)})" if item_title(doc, i) else "") for i in items[:25])
+        old = st.get("items")
+        if old is None and not at_base:
+            h = hot(cur)
+            events.append({"kind": "set_changed", "high": bool(h),
+                           "title": f"{name}: the first read differs from the baseline ({len(cur)} {what}, baseline {base_n})",
+                           "detail": f"The baseline of 2026-12-10 has {base_n} {what}. The hash of the list is different.\n"
+                                     + (f"Items with a watch word:\n{show(h)}" if h else "No item has a watch word.")})
+        elif old is not None and set(old) != set(cur):
+            added, gone = sorted(set(cur) - set(old)), sorted(set(old) - set(cur))
+            h = hot(added)
+            events.append({"kind": "set_changed", "high": bool(h),
+                           "title": f"{name}: {len(added)} new {what}, {len(gone)} removed" + (" (WATCH WORD in a new item)" if h else ""),
+                           "detail": (f"New:\n{show(added)}\n" if added else "") + (f"Removed:\n{show(gone)}\n" if gone else "")
+                                     + (f"New items with a watch word ({hot_rx}):\n{show(h)}\n" if h else "")
+                                     + "The tracker did not open these addresses. A person decides."})
+        new["items"] = cur
+        notes.append(f"{len(cur)} {what} (baseline {base_n}, " + ("equals the baseline" if at_base else "differs from the baseline") + ")")
+    if src.get("href_hot_regex"):
+        # Each link address of the page, also a relative address or an address in a different folder or host.
+        rx = src["href_hot_regex"]
+        hrefs = sorted({html.unescape(h).strip() for h in re.findall(r'(?is)\bhref\s*=\s*["\']([^"\']+)["\']', _NO_TEXT_RX.sub(" ", doc))
+                        if re.search(rx, h, re.I)})
+        old_h = st.get("hot_hrefs", src.get("href_hot_baseline", []))
+        fresh = [h for h in hrefs if h not in old_h and re.split(r"[?#]", h)[0] not in cur]     # the set check reports the items of the set
+        if fresh:
+            label = lambda h: item_title(doc, re.split(r"[?#]", h)[0].rstrip("/").rsplit("/", 1)[-1])
+            events.append({"kind": "link_hot", "high": True,
+                           "title": f"{name}: {len(fresh)} new link address(es) with a watch word ({rx})",
+                           "detail": "\n".join(f"  {h[:300]}" + (f" ({label(h)})" if label(h) else "") for h in fresh[:15])
+                                     + "\nThe tracker did not open these addresses. A person decides."})
+        new["hot_hrefs"] = hrefs
+        notes.append(f"{len(hrefs)} link addresses with a watch word")
+    if src.get("value_regex"):
+        vals = re.findall(src["value_regex"], text)
+        old_vals = st.get("values", src.get("value_baseline"))
+        if old_vals is not None and sorted(vals) != sorted(old_vals):     # a different value, or a different count of the sentence
+            events.append({"kind": "value_changed", "high": True,
+                           "title": f"{name}: the sentence changed or is gone (before {old_vals}, now {vals or 'no match'})",
+                           "detail": f"Pattern: {src['value_regex']}\nBefore: {old_vals}\nNow: {vals or 'no match'}\nA person must read the page."})
+        new["values"] = vals
+        notes.append(f"sentence values {vals or 'no match'} (baseline {src.get('value_baseline')})")
+    body = body_text(text, src)
+    if src.get("words"):
+        low = body.lower()
+        # A word is found as a part of a word ("inflat" in "inflation"), if word_regex has no pattern for it ("ball": whole word).
+        wrx = {w: (src.get("word_regex") or {}).get(w) or re.escape(w.lower()) for w in src["words"]}
+        present = [w for w in src["words"] if re.search(wrx[w], low)]
+        old_w = st.get("words", src.get("words_baseline", []))
+        added, gone = [w for w in present if w not in old_w], [w for w in old_w if w not in present]
+        if added or gone:
+            ctx = [l[:200] for l in body.split("\n") if any(re.search(wrx[w], l.lower()) for w in added)][:6]
+            events.append({"kind": "words_changed", "high": bool(added),
+                           "title": f"{name}: watch words in the text changed (new: {', '.join(added) or 'none'}; gone: {', '.join(gone) or 'none'})",
+                           "detail": "Lines with the new words:\n" + "\n".join("  " + c for c in ctx) if ctx else "No new word."})
+        new["words"] = present
+        notes.append(f"watch words in the text: {', '.join(present) or 'none'}")
+    if src.get("text_hot_regex"):
+        hot_lines = sorted({l[:200] for l in body.split("\n") if re.search(src["text_hot_regex"], l, re.I)})
+        fresh = [l for l in hot_lines if l not in st.get("hot_lines", [])]
+        if fresh:
+            events.append({"kind": "text_hot", "high": True,
+                           "title": f"{name}: new text with a watch word ({src['text_hot_regex']})",
+                           "detail": "\n".join("  " + l for l in fresh[:10])})
+        new["hot_lines"] = hot_lines
+        notes.append(f"{len(hot_lines)} text lines with a watch word")
+    return new, events, "; ".join(notes)
+
+
+def h_first_watch(src: dict, run: Run) -> None:
+    """Polls C and D: one FIRST page with a set of links, a sentence or watch words (volunteer roles, emcee files).
+    One request. The tracker records new file addresses. It does not open them."""
+    r = first_fetch(src["url"])
+    if r.blocked:
+        return run.set_health(src, "blocked", f"HTTP {r.status} (bot check or login wall). No more requests to this host in this run.")
+    if not r.ok:
+        return run.set_health(src, "error", f"HTTP {r.status} {r.err}")
+    st = load_state(src["id"])
+    cause = page_problem(src, r.text)
+    if not cause and src.get("set_regex") and st.get("items") and not re.search(src["set_regex"], r.text):
+        cause = f"the page has no item of the set ({src.get('set_name', 'items')}), and the stored state has {len(st['items'])}"
+    if cause:
+        return bad_page(src, run, cause)
+    st.pop("bad_pages", None)
+    new, events, note = watch_check(src, r.text, st)
+    if events or "last_ok" not in st:
+        d = SNAP_DIR / src["id"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / (run.ts.replace(":", "") + ".txt")).write_text(plain_text(r.text))
+    for e in events:
+        run.emit(src, e["kind"], e["title"], src["url"], e["detail"], bonus=high_bonus(run) if e["high"] else EVENT_BONUS)
+    new["last_ok"] = run.ts
+    save_state(src["id"], new)
+    run.set_health(src, "ok", note)
+
+
 def h_manual(src: dict, run: Run) -> None:
     """A source that a script may not read. It goes in the manual checklist."""
     run.set_health(src, "manual", src.get("why", "needs a person with a browser"))
@@ -882,6 +1516,7 @@ HANDLERS = {
     "feed": h_feed, "sitemap": h_sitemap, "json": h_json, "manual": h_manual,
     "shopify_catalog": h_shopify_catalog, "file": h_file, "importkey": h_importkey, "discourse_latest": h_discourse_latest,
     "vessels": h_vessels, "onshape": h_onshape, "head": h_head,
+    "first_kop": h_first_kop, "first_topic": h_first_topic, "first_watch": h_first_watch,
 }
 
 

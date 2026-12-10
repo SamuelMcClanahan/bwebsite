@@ -1,6 +1,6 @@
 # Census watch: hidden imports in US trade statistics
 
-Made (UTC): 2026-12-10 01:22
+Made (UTC): 2026-12-10 03:03
 
 Data: US Census Bureau, State Imports by HS6, months 202501 to 202610. The next file (202611) comes approximately 5 weeks after the end of that month.
 
@@ -29,6 +29,38 @@ The rule is from round 39 (judge). All values are GUESS. A = the piece is the ru
 - The price for each piece and the number of entries are information only. They are never a pass or fail condition (FUEL was 2.00 USD for each piece; the Savi container had 15 entries).
 - Toy lines (code 9503) and toy rows are information only: regular toy imports hide a lot of this size. If the lot has a toy code, the outcome is most likely O3.
 - The chance that the lot is in the November file, if B is true: 0.85 (0.75 to 0.95).
+
+## Export test (state export file)
+
+**November 2026 export file: not published yet**
+
+Source: US Census Bureau, State Exports by HS6 (state of origin, product code, country of destination), file `STHS6M2611.ZIP`. Publication: 2027-01-07. Before that date the answer HTTP 404 is the normal state.
+
+The rule is from round 40 (judge), FINDINGS.md section 0.41. All values are GUESS. A = the piece is the rugby-shape ball of Sporting Syndicate International. B = the Norfolk container of 2026-11-09 is AndyMark's. The table of section 0.41 starts from A = 0.56 and B = 0.32. The present estimates are A = 0.57 and B = 0.35 (first paragraph of FINDINGS.md, after round 43).
+
+| Outcome | What the file shows | Likelihood ratio for A | New A, new B from the present estimates (0.57, 0.35) | New A, new B from the table values (0.56, 0.32) |
+|---|---|---|---|---|
+| E1 | a new New Hampshire or Indiana row of code 950662 (not 950669), 150 kg or more, to a country with a kickoff site (Australia, Israel, Turkey, South Korea, Taiwan, China or Brazil) | 1.2 (1.1 to 1.3) | 0.61, 0.37 | 0.60, 0.34 |
+| E2 | New Hampshire code 950300 (toys) to Australia with 1,000 kg or more, and no E1 row | 0.7 | 0.48, 0.29 | 0.47, 0.27 |
+| E3 | neither | 1.0 | 0.57, 0.35 | 0.56, 0.32 |
+
+- Apply this test after the box rule and the import rule. Do not multiply it with the import rule if the two show the same lot.
+- If A or B changed before (for example by the box rule), use the likelihood ratio and not the new values of the table.
+- The export evidence is about the type of the piece. Thus B moves by the same factor as A.
+- Code 950669 is information only. It gives no alert. Indiana has 950669 rows to 5 of the 7 countries in 2026.
+- A row is new if the earlier months of the same year have no value and no weight (year-to-date columns of the file).
+- Weight = air kg plus vessel kg. Canada and Mexico are not in the rule: most of their rows go by land and have no weight.
+- The test can miss. In the 2024 season (an inflatable ball) no such New Hampshire row came.
+
+Months in the export store: 202511, 202512, 202610. Months that are not in the store: 202601, 202602, 202603, 202604, 202605, 202606, 202607, 202608, 202609. The year-to-date columns of the newest file give the sum of the months that are not in the store.
+
+Baseline from the stored months (information only):
+
+| Month | New Hampshire 950300 to Australia, kg | The same line, kg in the year to date | Rows of code 950662 to a country with a kickoff site | Outcome if the rule is applied to this month |
+|---|---|---|---|---|
+| 2025-11 | 535 | 935 | none | E3 |
+| 2025-12 | 369 | 1,304 | none | E3 |
+| 2026-10 | 272 | 2,527 | none | E3 |
 
 ## 1. Control lines: product code 950300 (toys) from Taiwan
 
