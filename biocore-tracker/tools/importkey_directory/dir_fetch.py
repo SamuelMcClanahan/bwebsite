@@ -2,7 +2,7 @@
 """Read the company directory pages of importkey.com that its own site map lists (robots.txt names the site map).
 Only addresses from the site map. The access rules are in rk.py (lock, stop file, poll window, one try, gap, limits).
 The pages are untrusted data: this script only saves them and tests that the table is there.
-Start: python3 -I -B dir_fetch.py <countries, comma separated, in the order of reading> <deadline YYYY-MM-DDTHH:MMZ> <max requests>
+Start: python3 -I -B dir_fetch.py <countries, comma separated, in the order of reading> <deadline YYYY-MM-DDTHH:MMZ> <max requests> [<letter groups, comma separated>]
 The snapshot folder is pages/ (first read: 2026-12-10)."""
 import gzip, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -22,12 +22,13 @@ def listed():
 def main():
     countries = sys.argv[1].split(",")
     rd = rk.Reader(sys.argv[2], sys.argv[3])
+    letters = set(sys.argv[4].split(",")) if len(sys.argv) > 4 else set()      # optional: only these letter groups
     locs = listed()
     todo = []
     for ctry in countries:
         for u in locs:
             m = PAT.fullmatch(u)
-            if m and m.group(1) == ctry:
+            if m and m.group(1) == ctry and (not letters or m.group(2) in letters):
                 todo.append((u, "%s__%s__%s__%s.html" % m.groups()))
     done = skipped = 0; why = ""
     os.makedirs(os.path.join(rk.BASE, "pages"), exist_ok=True)

@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 54 search rounds and 1 full audit of the stored records and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.59 and 2.1.1). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 54 search rounds, 1 full audit of the stored records, 1 read of the company directory of ImportKey (round 56, in progress) and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.60 and 2.1.1). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -3842,6 +3842,53 @@ Offline audit: 3 auditors (goods and mass, Taiwan and China lane, AndyMark patte
 **Steps.** A person (step 51 of `HUMAN_STEPS.md`): read the place of delivery on 3 carrier tracking pages (EGLV003601341738, CMDUCHN4142742, ONEYSZPGY9048300); Chicago or Indiana raises a record. A person: step 38 of `HUMAN_STEPS.md` (goods-text search for the carton marks). Script: "ior" is now in the hidden markers of the watch profile (done); use the Census file of 2027-01-07 for air and land entry. No script can get back the rows that the 5-row view cut.
 
 Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los Angeles 7, Long Beach 9, Boston 1).
+
+### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
+
+**State: 2026-12-10, 21:30 UTC. The read continues. This section gets the final counts when the job is complete.**
+
+**Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
+
+**Part 1. What is new.** The `robots.txt` of importkey.com names site maps. One site map lists directory pages (`/companies/<country>/<letter>/<n>/page/<p>`). Each page is a table of 100 firms: name, exact address of the company page, total shipments, "Last Updated" date. Before round 56 the scan formed each page address from the firm name. The directory gives addresses that the site publishes. (CONFIRMED)
+
+| Country group | Listed pages | Read | Firms | Firms with a date from 2026-07-01 |
+|---|---|---|---|---|
+| Taiwan | 57 | 57 | 4,443 | 2,882 |
+| India | 272 | 272 | 25,925 | 16,116 |
+| Pakistan | 43 | 43 | 2,863 | 1,786 |
+| Hong Kong | 105 | 37 | 3,421 | 2,001 |
+| China | 2,421 | 4 | 400 | 334 |
+
+**Part 2. What the directory is (measured by a critic agent, CONFIRMED by script unless a line says GUESS).**
+
+- It is a part list. A firm with fewer than 4 shipments is not listed. It lists 65 of the 442 Taiwan pages that the supplier scan found (15%), 56 of 167 India pages (34%) and 80 of 285 Pakistan pages (28%).
+- Estimate (GUESS): approximately 30,000 Taiwan pages exist on the site and approximately 14,000 have a record in the season. The supplier scan and the directory together can cover approximately 22% of them. **A complete cover of Taiwan suppliers is not possible from this source.**
+- Not listed: the main page of Macro Giant, International Freight Services, Build Ray, Kanatex, Harson, 2 of the 3 Solitaire pages of the poll.
+- Names and addresses are cut at 35 characters. One firm has many rows (one for each name form).
+- "Last Updated" is the date of the newest page row in most cases, not in all (Sporting King: page 2026-12-01, directory 2026-10-16). Firms with the directory date 2026-12-06 show an older newest row on the page: the directory is ahead of the page there.
+- The directory gives no address for the list names with no page (Taiwan 0 of 216, India 0 of 593 with a strict name key). Those names have no page, or fewer than 4 shipments, or a different name.
+- The other site maps of `robots.txt` list pages of other country databases (`/countries/<country>/<name>`), not US import pages.
+
+**Part 3. Results.**
+
+1. **A fourth page of the origin agent.** `solitaire-logistic-private` (7 shipments). Its 5 rows: Solitaire to ASF GLOBAL LLC, Mundra to Norfolk on 2026-11-19 (yarn, bill ONEYJAIG09752300) and on 2026-05-23 (yarn); Mundra to Savannah (wooden furniture, aluminium handicrafts). No sports goods. Meaning: the pair Solitaire and ASF Global carries general goods of more than one buyer on the Norfolk lane. This was the assumption behind B already. No change. (CONFIRMED for the rows)
+2. **A fourth page of the maker.** `sporting-syndicate-int-pvt-ltd`: newest row 2026-04-04 ("SPORTS GOODS", buyer Amber Worldwide LLC, Houston). The 4 maker pages in the directory have the newest date 2026-09-30. Thus the maker has no lot in its own name from October to 2026-12-06 in this data. This agrees with the lead: the Norfolk lot is in the name of the forwarder. (CONFIRMED)
+3. The poll reads these 2 pages now (52 ImportKey pages; before: 50).
+4. **Other name forms of list names (85 pages read, 84 with records):** 253 season rows, 25 with a hidden buyer. No row fits the piece. Examples: KD Sports (India), footballs of size 5 for hidden buyers in New York and Los Angeles (small lots of a retail brand); Tempo Sports (Pakistan), wall balls for Torque Fitness through Norfolk; Continental Chemical (Taiwan), basketballs for Wilson.
+5. **Taiwan, all listed firms with a date from 2026-07-01 that the scan did not read before (2,775 selected): 575 pages read until now, 565 with records.** 2,309 season rows, 140 with a hidden buyer. Ports of the rows with a hidden buyer (all 589 Taiwan pages of points 4 and 5): Los Angeles 66, Tacoma 29, Long Beach 14, New York 12, Norfolk 1. No row has ball, inflatable or foam goods with a hidden buyer. The marked rows are hardware, hand tools, rubber hoses, sheet protectors, diving boots. (CONFIRMED for the rows read)
+6. On 63% of the Taiwan pages read, the 5 visible rows do not go back to 2026-07-01. The 5-row limit stays the main limit.
+
+**Part 4. Mistakes of this job (mine).**
+
+- The first reader went on to the next country directly after an HTTP 525 answer. One gap was approximately 2 s (rule: 3 s or more). One time.
+- I started the page reader before the review of its code was complete. The review then found 6 high defects (no stop that stays between runs, redirects not forbidden, no check of odd answers, no poll window test, no lock, a possible second request after a stop). I stopped the reader after 45 pages. No refusal occurred in those 45 requests.
+- Fixes: all readers now use one rules file (`tools/importkey_directory/rk.py`): lock, stop file, poll windows, journal of tried addresses (one try for each address, also in a later run), 4 s gap, limits, no redirect. A verifier agent tested the new readers offline with a fake `curl` (962 calls, 0 real requests), found 4 medium defects, and gave replacement files that pass all its tests. The readers in use are these files.
+
+**Part 5. Host state.** 11 of approximately 1,090 requests got HTTP 525 or 520 (a fault between the content network and the server of the site; not a refusal). No address got a second request. At 21:29 UTC the reader got 2 such answers in 20 requests and stopped itself (stop file). The read starts again only after a scheduled poll shows that the host answers.
+
+**Part 6. Plan.** Taiwan (2,245 pages left), then Pakistan (46 with a sports word, 635 small firms with a date from 2026-09-01), India (128 with a sports, ball, toy, rubber or foam word; then 2,439 small firms with a date from 2026-10-01), the rest of Hong Kong, the United States letter A pages (to find other name forms of AndyMark), China (directory 2,417 pages, then firms by name words). Then an audit of all new rows by agents.
+
+Scripts: `tools/importkey_directory/`. Data: `data/directory/`.
 
 ## 1. Facts about the piece
 
