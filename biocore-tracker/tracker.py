@@ -946,7 +946,7 @@ def h_vessels(src: dict, run: Run) -> None:
 # --------------------------------------------------------------------------
 # A = the piece is the rugby-shape ball of SSI. B = the Norfolk container is AndyMark's. All values are GUESS.
 TABLE_A, TABLE_B = 0.56, 0.32   # start values of the tables of FINDINGS.md sections 0.40 and 0.41
-MODEL_A, MODEL_B = 0.57, 0.35   # present estimates (first paragraph of FINDINGS.md, after round 43)
+MODEL_A, MODEL_B = 0.76, 0.64   # present estimates (first paragraph of FINDINGS.md, after round 47)
 EVENT_BONUS = 15                # a change that is not a HIGH event
 MAX_POST_READS = 3              # blog posts that one run reads (7 seconds for each)
 MAX_POST_TRIES = 6              # runs that try to read one new post. Then a person must read it.

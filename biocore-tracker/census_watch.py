@@ -19,7 +19,9 @@ What this script does:
   4. Round 39: it keeps the India rows of 3 codes (950662, 950669, 950300) for all
      states in data/census/state_india.csv.gz, from month 202609. It gives an alert
      for an India row of Indiana or New Hampshire by sea, and it writes the reading
-     rule for the November 2026 file (the rule is in census_detail.py).
+     rule for the November 2026 file (the rule is in census_detail.py; round 47: the
+     rule looks for the weight of the lot). Round 47: it gives a flag for an Illinois
+     or Wisconsin India ball row that is 6,000 to 8,600 kg above the regular level.
   5. Round 42: it reads the monthly file "State Exports: HS6" (state of origin,
      product code, country of destination). It keeps the New Hampshire and Indiana
      rows of 3 codes (950662, 950669, 950300) in data/census/state_exp_nh_in.csv.gz.
@@ -44,6 +46,7 @@ import collections
 import datetime as dt
 import gzip
 import os
+import statistics
 import subprocess
 import sys
 import tempfile
@@ -123,7 +126,10 @@ EXPORT_RULE = {
 }
 # A = the piece is the rugby-shape ball of SSI. B = the Norfolk container is AndyMark's. All values are GUESS.
 TABLE_A, TABLE_B = 0.56, 0.32    # start values of the tables of FINDINGS.md sections 0.40 and 0.41
-MODEL_A, MODEL_B = 0.57, 0.35    # present estimates (first paragraph of FINDINGS.md, after round 43)
+MODEL_A, MODEL_B = 0.76, 0.64    # present estimates (first paragraph of FINDINGS.md, after round 47)
+# Round 47: the container went to Chicago by rail. A buyer near Chicago that is not AndyMark declares Illinois or Wisconsin.
+CHICAGO_STATES = {"IL": "Illinois", "WI": "Wisconsin"}
+CHICAGO_STEP_KG = (6000, 8600)   # an India ball row that is this weight above the regular level is the main negative signal
 _export_error = [""]             # the error text of the export request of this run, for the report
 
 
@@ -401,7 +407,7 @@ def export_lines(x: dict | None = None, months: set | None = None) -> list[str]:
          "A = the piece is the rugby-shape ball of Sporting Syndicate International. "
          "B = the Norfolk container of 2026-11-09 is AndyMark's. "
          f"The table of section 0.41 starts from A = {TABLE_A} and B = {TABLE_B}. "
-         f"The present estimates are A = {MODEL_A} and B = {MODEL_B} (first paragraph of FINDINGS.md, after round 43).", "",
+         f"The present estimates are A = {MODEL_A} and B = {MODEL_B} (first paragraph of FINDINGS.md, after round 47).", "",
          f"| Outcome | What the file shows | Likelihood ratio for A | New A, new B from the present estimates ({MODEL_A}, {MODEL_B}) | "
          f"New A, new B from the table values ({TABLE_A}, {TABLE_B}) |", "|---|---|---|---|---|"]
     for o, (what, lr, lr_text) in EXPORT_RULE.items():
@@ -520,6 +526,34 @@ def india_alerts(st: list[dict], months: set, month: str) -> list[str]:
     return out
 
 
+def chicago_flags(st: list[dict], all_months: set, lines: list[dict], month: str) -> list[str]:
+    """Round 47: an Illinois or Wisconsin India ball row by sea that is 6,000 to 8,600 kg above the regular level, for the months 202611 and 202612.
+    st, all_months: the state rows and the months of the all-states store (detail.state_rows()). lines: the 10-digit lines (detail.load()).
+    Regular level of the Illinois row with code 950662: the sea kg of the Champro-type 10-digit lines of the month (code 9506624080,
+    entry Chicago, below 4 USD for each piece) when the 10-digit store has the month. In each other case: the median sea kg of the
+    same state and code in the earlier months of the all-states store. If the store does not have the month, the function gives nothing."""
+    if month not in all_months or month not in (detail.RULE_MONTH, detail.LATE_MONTH):
+        return []
+    have_lines = any(r["ym"] == month for r in lines)
+    champ = sum(r["ves_kg"] for r in lines if r["ym"] == month and r["cty"] == "5330" and r["de"] == "39" and detail.champro(r))
+    out = []
+    for s in sorted(st, key=lambda s: (s["state"], s["hs6"])):
+        if s["ym"] != month or s["state"] not in CHICAGO_STATES or s["hs6"] not in detail.BALL6:
+            continue
+        if s["state"] == "IL" and s["hs6"] == detail.CHAMPRO_CODE[:6] and have_lines:
+            level, how = champ, "the Champro-type 10-digit lines of the month"
+        else:
+            old = {x["ym"]: x["ves_kg"] for x in st if x["state"] == s["state"] and x["hs6"] == s["hs6"]}
+            level, how = statistics.median([old.get(m, 0) for m in all_months if m < month] or [0]), "the median of the earlier stored months"
+        up = s["ves_kg"] - level
+        if CHICAGO_STEP_KG[0] <= up <= CHICAGO_STEP_KG[1]:
+            name = CHICAGO_STATES[s["state"]]
+            out.append(f"{name}, India {s['hs6']}, month {month}: {s['ves_kg']:,} kg by sea, {s['ves_val']:,} USD by sea. "
+                       f"{name} row above the regular level by approximately {up:,.0f} kg (regular level: {level:,.0f} kg, from {how}): "
+                       "this is the main negative signal (a buyer near Chicago that is not AndyMark). See the reading rule (N2)")
+    return out
+
+
 def write_report(d: dict, state: tuple | None = None) -> list[dict]:
     """state: what detail.state_rows() gives (India rows of the state stores, months, months of the all-states store)."""
     months = sorted({k[3] for k in d})
@@ -528,7 +562,8 @@ def write_report(d: dict, state: tuple | None = None) -> list[dict]:
         return []
     last12 = months[-14:]
     st, st_months, im = state or detail.state_rows()
-    res = detail.classify(detail.load(), st, st_months, im)
+    lines = detail.load()
+    res = detail.classify(lines, st, st_months, im)
     L = ["# Census watch: hidden imports in US trade statistics", "",
          f"Made (UTC): {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M}", "",
          f"Data: US Census Bureau, State Imports by HS6, months {months[0]} to {months[-1]}. "
@@ -574,6 +609,12 @@ def write_report(d: dict, state: tuple | None = None) -> list[dict]:
           "Alert rule from November 2026: an India row of Indiana or New Hampshire with code 950662 or 950669 and 2,000 kg or more by sea. "
           "For code 950300 (toys): the median of the earlier months plus 4,000 kg, or more. The rule has no factor of an old maximum.", ""]
     L += ["- ALERT: " + a for a in alerts] or ["No alert (no month from November 2026 is in the store, or no row is above the limit)."]
+    # Round 47: the container went to Chicago by rail. The regular importer (Champro type) declares Illinois.
+    near_chicago = [a for m in (detail.RULE_MONTH, detail.LATE_MONTH) for a in chicago_flags(st, im, lines, m)]
+    L += ["", f"Flag from November 2026 (round 47): an Illinois or Wisconsin India ball row by sea that is {CHICAGO_STEP_KG[0]:,} to {CHICAGO_STEP_KG[1]:,} kg above the regular level. "
+          "The regular level of Illinois is the weight of the Champro-type 10-digit lines of the month (code 9506624080, entry Chicago). "
+          "If the 10-digit file is not in the store, and for Wisconsin, it is the median of the earlier stored months.", ""]
+    L += ["- FLAG: " + a for a in near_chicago] or ["No flag (the all-states store does not have a month from November 2026, or no row is in this range)."]
     L += ["", f"India rows of all states with a ball code and 1,000 kg or more by sea. Months in this store: {min(im) if im else 'none'} to {max(im) if im else 'none'}. "
           "With these rows the reading rule can name the state of a lot that is not Indiana's or New Hampshire's.", "",
           "| Month | State | Code | kg by sea | USD by sea | USD all modes |", "|---|---|---|---|---|---|"]
@@ -686,6 +727,8 @@ def main() -> int:
     for m in got:
         for text in india_alerts(st, st_months, m):
             print(f"ALERT census: {text}. Read the reading rule in data/CENSUS.md.")
+        for text in chicago_flags(st, im, detail.load(), m):
+            print(f"ALERT census: {text}. Read data/CENSUS.md section 1d.")
         for cty, h in (("5330", "950662"), ("5330", "950669"), ("5830", "560811"), ("5830", "560819"), ("5830", "950699")):
             x = d.get(("OH", cty, h, m), {})
             old_kg = max([v["ves_kg"] for k, v in d.items() if k[:3] == ("OH", cty, h) and k[3] < m] or [0])
@@ -699,6 +742,11 @@ def main() -> int:
     print(("ALERT census: reading rule: " if detail.RULE_MONTH in got else "Reading rule: ") + res["top"])
     for e in res["evidence"]:
         print("  " + e)
+    if res.get("december"):   # the lot can be in the December file if the entry date was late
+        print(("ALERT census: reading rule, " if detail.LATE_MONTH in got else "Reading rule, ") + res["december"]["top"]
+              + " (the lot can be in the December file if the entry date was late)")
+        for e in res["december"]["evidence"]:
+            print("  " + e)
     try:
         xres = export_test(*load_exports())
         print(("ALERT census: export test: " if EXPORT_RULE_MONTH in got_x else "Export test: ") + export_top(xres))

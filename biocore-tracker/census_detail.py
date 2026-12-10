@@ -15,9 +15,11 @@ Norfolk on 2026-11-09 (681 cartons). It must show as a line from India,
 code 9506.62 or 9506.69, unlading district Norfolk (14).
 The line gives the number of balls and the value for each ball.
 
-Round 39: classify() applies the reading rule for the November 2026 file
-(outcomes O1, O1b, O2, O3, O0). It uses the 10-digit lines of this script and
+Round 47: classify() applies the reading rule for the November 2026 file
+(outcomes N1, N1f, N2, N3, N4a, N4b, N0). The rule looks for the weight of the lot
+(7,831.5 kg gross, 681 cartons). It uses the 10-digit lines of this script and
 the state rows of census_watch.py. The two reports show the result at the top.
+The rule of round 39 (outcomes O1, O1b, O2, O3, O0) is kept as classify_old(), for information only.
 
 Access: public bulk files only. No key. No login.
   https://www.census.gov/trade/downloads/20YY/Merch/im_m/IMDBYYMM.ZIP
@@ -66,9 +68,34 @@ PAIRS = {("39", "27"), ("41", "27"), ("39", "14"), ("41", "14"), ("14", "14"), (
 FIELDS = ["hs", "cty", "de", "du", "ym", "cards", "qty", "val", "air_val", "air_kg", "ves_val", "ves_kg", "con_qty", "con_val", "rp"]
 FIRST_MONTH = "202506"
 
-# ---- Round 39: reading rule for the November 2026 file (all values are GUESS, round 39 judge) ----
+# ---- Round 47: reading rule for the November 2026 file (N-table). The rule looks for the weight of the lot. All values are GUESS. ----
 RULE_MONTH = "202611"
+LATE_MONTH = "202612"            # the lot can be in the December file if the entry date was late
 KICKOFF = dt.date(2027, 1, 9)
+LOT_KG, LOT_CTN = 7831.5, 681    # the Norfolk lot of 2026-11-09 (container FSCU8311034): gross weight and cartons of the bill
+KEY_KG = (6890, 8223)            # strong window: gross minus 12% for a broker who declares net weight, gross plus 5%
+WEAK_KG = (6657, 8600)           # weak window: minus 15%, plus approximately 10%
+KEY_USD = 4.0                    # a key line has 4 USD or more for each piece, or a code other than 9506624080
+CHAMPRO_CODE = "9506624080"      # the code of the regular importer (Champro type): entry Chicago, approximately 2.75 USD for each piece, Illinois
+CHAMPRO_KG, CHAMPRO_USD = (3700, 5300), (2.34, 3.16)   # the regular Champro-type lot that is subtracted from a merged line
+MERGED_KG = (KEY_KG[0] + CHAMPRO_KG[0], KEY_KG[1] + CHAMPRO_KG[1])   # a line with the lot and a regular lot: 10,590 to 13,523 kg
+CTN_BALLS = (21, 28)             # expected balls for each carton: pieces / 681
+STATE_TOY_STEP_N4A = 6500        # N4a: an Indiana toy row is a signal from the median of the earlier months plus this weight
+NOW_A, NOW_B = 0.760, 0.638      # FINDINGS.md section 0.47 (the first paragraph gives 0.76 and 0.64)
+# The chance of each outcome in the 3 states (B; A and not B; not A). All values are GUESS
+# (round 47 judge, not-B columns corrected for the buyer mix after the Chicago fact). Each column sums to 1.
+RULE_N = {"N1": (0.565, 0.078, 0.080), "N1f": (0.003, 0.029, 0.001), "N2": (0.090, 0.495, 0.510),
+          "N3": (0.029, 0.087, 0.090), "N4a": (0.155, 0.049, 0.050), "N4b": (0.158, 0.262, 0.269)}
+RULE_TEXT = {  # outcome: what the file shows
+    "N1": "a key line (India ball line, unlading Norfolk, the weight of the lot) and an Indiana India ball row by sea that agrees with it",
+    "N1f": "a key line and a New Hampshire India ball row by sea that agrees with it (no Indiana row)",
+    "N2": "a key line, and a row of a different state (for example Illinois) agrees with it",
+    "N3": "a key line, and no single state row agrees with it",
+    "N4a": "no key line, but an Indiana India ball row of 2,000 kg or more by sea, or an Indiana toy row that is 6,500 kg or more above its median",
+    "N4b": "no key line and no Indiana jump",
+    "N0": "the file is not published before kickoff, or the control fails",
+}
+# ---- Round 39: values of the old rule and of the score in flags() (all values are GUESS, round 39 judge) ----
 BALL6, TOY6 = ("950662", "950669"), "950300"
 HOME = ("IN", "NH")              # Indiana = AndyMark, New Hampshire = FIRST
 LOT_PIECES = 8000                # a container lot has 8,000 pieces or more
@@ -76,14 +103,15 @@ JUMP_PIECES = 5000               # a second lot in a regular line shows as a jum
 TOY_JUMP_MAX = 40000             # a lot (8,000 to 32,000 pieces) cannot be seen in a larger jump of a toy line
 BALL_KG = (0.25, 0.8)            # shipping weight for each piece of a ball candidate, kg
 STATE_BALL_KG = 2000             # G1: an India ball row of Indiana or New Hampshire by sea is a signal from this weight
-STATE_TOY_STEP_KG = 4000         # G1: a toy row is a signal from the median of the earlier months plus this weight
+STATE_TOY_STEP_KG = 4000         # G1: a toy row is a signal from the median of the earlier months plus this weight (alert of census_watch.py)
 CONTROL_PIECES = 10000           # the Savi lot of 2026-11-19 at Savannah has 14,510 pieces on the bill
 CONTROL_CODE = "9506624040"      # the 4 stored months with 10,000 pieces or more at Savannah have this code there (11,130 to 18,782 pieces)
 # Regular importers (round 39 lane report, sections 3.3 and 4.1): (code, entry, unlading) -> (name, usual pieces, usual USD for each piece).
 REGULAR = {("9506624080", "39", "14"): ("Champro type", 12000, 2.75), ("9506624080", "39", "10"): ("Champro type", 12000, 2.75),
            ("9506624080", "14", "14"): ("Net World Sports type", 1000, 9.15),
            ("9503000071", "41", "14"): ("regular India toy line (1.15 kg for each piece)", 13500, 3.00)}
-RULE = {  # outcome: (what the file shows, likelihood ratio for B, new B, new A)
+# Round 39, replaced in round 47. The report shows this table as information only.
+OLD_RULE = {  # outcome: (what the file shows, likelihood ratio for B, new B, new A), start values A 0.56 and B 0.32
     "O1": ("an India ball lot line with unlading Norfolk, and an Indiana or New Hampshire India row by sea that agrees with it", "10.4 (7.4 to 11.6)", "0.83", "0.94"),
     "O1b": ("an Indiana or New Hampshire India ball row by sea, and no Norfolk lot line", "1.1 (0.7 to 1.4)", "0.34", "0.94"),
     "O2": ("a Norfolk lot line, and no Indiana or New Hampshire row (a strong minus, not a refutation)", "0.25 (0.15 to 0.49)", "0.10", "0.35"),
@@ -478,8 +506,9 @@ def state_match(rows: list[dict], st: list[dict] | None = None) -> list[str]:
     return L
 
 
-def classify(rows: list[dict], st: list[dict], months: set, all_months: set, month: str = RULE_MONTH, today: dt.date | None = None) -> dict:
-    """Round 39 reading rule. rows: 10-digit lines. st, months, all_months: as state_rows() gives them.
+def classify_old(rows: list[dict], st: list[dict], months: set, all_months: set, month: str = RULE_MONTH, today: dt.date | None = None) -> dict:
+    """Round 39 reading rule, replaced in round 47 by classify(). The report shows its pattern as information only.
+    The values in its top line are the start values of round 39. rows: 10-digit lines. st, months, all_months: as state_rows() gives them.
     Return dict(outcome = "O1", "O1b", "O2", "O3", "O0" or None (no outcome yet), top = one line, evidence = lines).
     With an outcome from the file there are also: pattern (the outcome without the control), control, mixed (a lot line
     and a state row that do not agree), agree (the Norfolk lines that agree with an Indiana or New Hampshire row)."""
@@ -603,11 +632,11 @@ def classify(rows: list[dict], st: list[dict], months: set, all_months: set, mon
         ev.append("Mixed case: a Norfolk lot line is there, but it does not agree with the state row. The rule has no value for this case. "
                   "Read it by hand: B is between the O2 value and the O1b value, A is as in O1b.")
     out = pattern if control else "O0"
-    what, lr, b, a_new = RULE[out]
+    what, lr, b, a_new = OLD_RULE[out]
     top = f"{name}: outcome {out} ({what}). Likelihood ratio for B: {lr}. B goes to {b}, A goes to {a_new}."
     if mixed:   # the O1b text says "no Norfolk lot line": that is false here
         top = (f"{name}: outcome O1b, mixed case (an Indiana or New Hampshire India ball row by sea, and a Norfolk lot line that does not agree with it). "
-               f"The rule has no value for this case. Read the evidence by hand: B is between {RULE['O2'][2]} (O2) and {RULE['O1b'][2]} (O1b), A goes to {RULE['O1b'][3]} (as O1b).")
+               f"The rule has no value for this case. Read the evidence by hand: B is between {OLD_RULE['O2'][2]} (O2) and {OLD_RULE['O1b'][2]} (O1b), A goes to {OLD_RULE['O1b'][3]} (as O1b).")
     if not control:
         top = (f"{name}: outcome O0, because the control is missing (the Savi lot at Savannah). No change: B stays 0.32, A stays 0.56. "
                f"Without the control the lines show pattern {pattern}{' (mixed case)' if mixed else ''}: read the evidence by hand.")
@@ -615,20 +644,247 @@ def classify(rows: list[dict], st: list[dict], months: set, all_months: set, mon
                 agree=agree_lines)
 
 
-# Round 39 inputs of the rule: the chance of each outcome in the 3 states (B; A and not B; not A).
-# O1b is the rest (1 minus the sum of the 3 other outcomes). All values are GUESS.
-RULE_P = {"O1": (0.518, 0.092, 0.027), "O1b": (0.107, 0.251, 0.014), "O2": (0.153, 0.474, 0.691), "O3": (0.222, 0.183, 0.268)}
-NOW_A, NOW_B = 0.571, 0.349     # FINDINGS.md section 0.43 (the first paragraph gives 0.57 and 0.35)
+# Round 39 inputs of the old rule: the chance of each outcome in the 3 states (B; A and not B; not A).
+# O1b is the rest (1 minus the sum of the 3 other outcomes). All values are GUESS. Round 39, replaced in round 47.
+OLD_RULE_P = {"O1": (0.518, 0.092, 0.027), "O1b": (0.107, 0.251, 0.014), "O2": (0.153, 0.474, 0.691), "O3": (0.222, 0.183, 0.268)}
+
+
+# --------------------------------------------------------------------------
+# Round 47: the reading rule that looks for the weight of the lot (N-table)
+# --------------------------------------------------------------------------
+def sea_each(r: dict) -> float:
+    """Sea kg for each piece of a line."""
+    return r["ves_kg"] / r["qty"] if r["qty"] else 0.0
+
+
+def champro(r: dict) -> bool:
+    """A line of the regular importer (Champro type): code 9506624080 and below 4 USD for each piece."""
+    return r["hs"] == CHAMPRO_CODE and r["qty"] > 0 and unit(r) < KEY_USD
+
+
+def dist_text(code: str) -> str:
+    return f"{code} ({DIST[code]})" if code in DIST else code
+
+
+def key_line_text(r: dict) -> str:
+    return (f"code {r['hs']}, entry district {dist_text(r['de'])}, {r['qty']:,} pieces, {r['ves_kg']:,} kg by sea, {sea_each(r):.3f} kg for each piece, "
+            f"{unit(r):.2f} USD for each piece, {r['cards']} {'entry' if r['cards'] == 1 else 'entries'}")
+
+
+def find_keys(lines: list[dict]) -> tuple[list[dict], list[str]]:
+    """The key lines among the India ball lines of one month with unlading Norfolk (any entry district).
+    Return (keys, evidence lines). A key is dict(kind, lines, kg, pieces, per_ctn). kind: "strong", "weak single", "weak split" or "weak merged".
+    The price is unit(): the general value for each piece (for a line that is all by sea it equals the sea value for each piece)."""
+    keys, parts, ev = [], [], []
+    make = lambda kind, c: dict(kind=kind, lines=list(c), kg=sum(r["ves_kg"] for r in c), pieces=sum(r["qty"] for r in c),
+                                per_ctn=sum(r["qty"] for r in c) / LOT_CTN)
+    inside = lambda kg, win: win[0] <= kg <= win[1]
+    for r in sorted(lines, key=lambda r: -r["ves_kg"]):
+        kg, regular = r["ves_kg"], champro(r)
+        if not r["qty"] or not kg:
+            ev.append("Norfolk ball line with no pieces or no sea weight. It is not a key: " + line_text(r) + ".")
+        elif regular and inside(kg, WEAK_KG):
+            ev.append("Regular importer (Champro type) with a full container. It is not the key line. Chance of this in a month: approximately 0.12 (GUESS): " + line_text(r) + ".")
+        elif not BALL_KG[0] <= sea_each(r) <= BALL_KG[1]:
+            ev.append(f"Norfolk ball line, not a key: the weight for each piece ({sea_each(r):.3f} kg) is not a ball weight ({BALL_KG[0]} to {BALL_KG[1]} kg): " + line_text(r) + ".")
+        elif not regular and inside(kg, KEY_KG):
+            keys.append(make("strong", [r]))
+        elif not regular and inside(kg, WEAK_KG):
+            keys.append(make("weak single", [r]))
+        elif r["hs"] == CHAMPRO_CODE and inside(kg, MERGED_KG):
+            keys.append(make("weak merged", [r]))
+        elif regular:
+            ev.append("Regular importer (Champro type). It is not a key line: " + line_text(r) + ".")
+        else:
+            parts.append(r)
+    used = []
+    for n in (2, 3):   # one lot split over codes or entry districts
+        hit = [c for c in itertools.combinations(parts, n) if inside(sum(r["ves_kg"] for r in c), KEY_KG)]
+        if hit:
+            keys += [make("weak split", c) for c in hit]
+            used = [r for c in hit for r in c]
+            break
+    ev += [f"Norfolk ball line, not a key ({r['ves_kg']:,} kg by sea is not in the window of {WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg): " + line_text(r) + "."
+           for r in parts if r not in used]
+    return keys, ev
+
+
+def key_text(k: dict) -> str:
+    """One evidence line for a key: code, entry district, pieces, kg, kg and USD for each piece, balls for each carton, kind."""
+    c = k["lines"]
+    if len(c) == 1:
+        text = f"Key line ({k['kind']}): {key_line_text(c[0])}."
+    else:
+        text = (f"Key line ({k['kind']}): {len(c)} lines have {k['pieces']:,} pieces and {k['kg']:,} kg by sea together ({k['kg'] / k['pieces']:.3f} kg and "
+                f"{sum(r['val'] for r in c) / k['pieces']:.2f} USD for each piece). Read them as one lot (2 or 3 codes, or 2 or 3 entry districts): "
+                + "; ".join(key_line_text(r) for r in c) + ".")
+    if k["kind"] == "weak merged":
+        r = c[0]
+        text += (f" The line minus a regular lot of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg is in the window "
+                 f"({max(k['kg'] - CHAMPRO_KG[1], KEY_KG[0]):,} to {min(k['kg'] - CHAMPRO_KG[0], KEY_KG[1]):,} kg). Only a state row can confirm this key."
+                 + ("" if champro(r) else f" The price is {KEY_USD:.2f} USD or more for each piece: a regular lot at approximately 2.75 USD and a lot at a higher price in one line give such a price.")
+                 + f" Pieces / {LOT_CTN} = {k['per_ctn']:.1f} (expected {CTN_BALLS[0]} to {CTN_BALLS[1]} for the lot alone; this line has a regular lot too).")
+    else:
+        ok = CTN_BALLS[0] <= k["per_ctn"] <= CTN_BALLS[1]
+        text += (f" Pieces / {LOT_CTN} = {k['per_ctn']:.1f} balls for each carton (expected {CTN_BALLS[0]} to {CTN_BALLS[1]})"
+                 + ("." if ok else ": the value is not in the expected range."))
+    de = {r["de"] for r in c}
+    if "41" in de:
+        text += " Entry 41 points to Indiana (an Indiana India ball lot of 2025-12 had entry 41). This is information only: the state row decides."
+    if "39" in de:
+        text += " Entry 39 (Chicago) is neutral: the regular importer uses it too."
+    return text
+
+
+def key_agree(k: dict, s: dict, exact: list[dict], champ_kg: int) -> list[dict]:
+    """The lines of key k that the state row s agrees with.
+    exact: the lines that equal the row (match_lines). If the row equals lines, only these lines count: there is no weight test.
+    champ_kg: sea kg of the Champro-type lines of the month with entry Chicago. The Illinois row normally holds them."""
+    if exact:
+        return [r for r in k["lines"] if r in exact]
+    same = [r for r in k["lines"] if r["hs"][:6] == s["hs6"]]
+    kg, row = sum(r["ves_kg"] for r in same), s["ves_kg"]
+    if not same or not kg or not row:
+        return []
+    if k["kind"] == "weak merged":   # the part above a regular lot, and this part is in the strong window
+        lo, hi = max(kg - CHAMPRO_KG[1], KEY_KG[0]), min(kg - CHAMPRO_KG[0], KEY_KG[1])
+        # Illinois has the regular lot too: its row must have the weight of the full line
+        ok = abs(row - kg) <= 0.2 * hi if s["state"] == "IL" else 0.8 * lo <= row <= 1.2 * hi
+    else:
+        ok = abs(row - (champ_kg if s["state"] == "IL" else 0) - kg) <= 0.2 * kg or row == kg
+    return same if ok else []
+
+
+def classify_month(rows: list[dict], st: list[dict], months: set, all_months: set, month: str, today: dt.date | None = None) -> dict:
+    """Round 47 reading rule for one month. See classify()."""
+    name = dt.date(int(month[:4]), int(month[4:]), 1).strftime("%B %Y") + " file"
+    india = [r for r in rows if r["cty"] == "5330" and r["ym"] == month]
+    have_lines, have_state = any(r["ym"] == month for r in rows), month in months
+    if not have_lines and not have_state:
+        if (today or dt.date.today()) >= KICKOFF:
+            return dict(outcome="N0", top=f"{name}: not published before kickoff. Outcome N0: no change (A {NOW_A:.2f}, B {NOW_B:.2f}).", evidence=[])
+        return dict(outcome=None, top=f"{name}: not published yet", evidence=[])
+    if not (have_lines and have_state):
+        return dict(outcome=None, evidence=[], top=f"{name}: only the {'10-digit' if have_lines else 'state'} file is in the store. No outcome yet. "
+                                                    f"Run `python3 census_watch.py` and `python3 census_detail.py` again.")
+    ev = []
+    # Control: the Savi lot (arrival Savannah 2026-11-19, 14,510 pieces) must be in the file.
+    # Only the football code counts: the earlier Savi lots have this code. Other codes at Savannah have other importers (volleyballs, February 2026).
+    sav = sorted((r for r in india if r["hs"][:6] == "950662" and r["du"] == "17"), key=lambda r: -r["qty"])
+    foot = [r for r in sav if r["hs"] == CONTROL_CODE]
+    control = sum(r["qty"] for r in foot) >= CONTROL_PIECES
+    rest = sum(r["qty"] for r in sav) - sum(r["qty"] for r in foot)
+    ev.append(f"Control {'OK' if control else 'MISSING'}: India lines with the football code {CONTROL_CODE} and unlading Savannah have {sum(r['qty'] for r in foot):,} pieces "
+              f"(the rule needs {CONTROL_PIECES:,} or more)." + (" Largest line: " + line_text(foot[0]) + "." if foot else "")
+              + (f" The other 9506.62 codes at Savannah have {rest:,} pieces. The control does not count them: read them by hand." if rest and not control else ""))
+    # The key lines: India ball lines with unlading Norfolk and the weight of the lot. Toy lines are never a key.
+    norfolk = [r for r in india if r["du"] == "14"]
+    keys, notes = find_keys([r for r in norfolk if r["hs"][:6] in BALL6])
+    champ_kg = sum(r["ves_kg"] for r in india if r["de"] == "39" and champro(r))   # the regular lots that the Illinois row holds
+    ball_rows = [s for s in st if s["ym"] == month and s["hs6"] in BALL6 and s["ves_kg"]]
+    exact = {(s["state"], s["hs6"]): [r for c in match_lines(s, rows) for r in c] for s in ball_rows}   # the lines that equal each row
+    state_name = {"IN": "Indiana", "NH": "New Hampshire", "IL": "Illinois", "WI": "Wisconsin", "OH": "Ohio"}
+    row_text = lambda s: f"{state_name.get(s['state'], s['state'])} row India {s['hs6']} ({s['ves_kg']:,} kg by sea, {s['ves_val']:,} USD by sea)"
+    agree_lines, hit_rows, kinds = [], set(), {"IN": [], "NH": [], "other": []}
+    for k in keys:
+        text, got = key_text(k), {}
+        for s in ball_rows:
+            ex = exact[(s["state"], s["hs6"])]
+            lines = key_agree(k, s, ex, champ_kg)
+            if lines:
+                got.setdefault(s["state"], []).append((s, lines, bool(ex)))
+        for state, hits in sorted(got.items(), key=lambda kv: (kv[0] not in HOME, kv[0])):
+            covered = {id(r): r for _s, lines, _e in hits for r in lines}.values()
+            # a split key: the lines that agree with the rows of one state must have 80% or more of the weight of the key
+            if sum(r["ves_kg"] for r in covered) < 0.8 * k["kg"]:
+                text += f" A {state_name.get(state, state)} row agrees with a part of this key only. This does not count."
+                continue
+            kinds[state if state in HOME else "other"].append(k)
+            hit_rows |= {(s["state"], s["hs6"]) for s, _l, _e in hits}
+            agree_lines += [r for r in covered if r not in agree_lines] if state in HOME else []
+            text += " It agrees with the " + "; ".join(
+                row_text(s) + (": the row equals the line, or a sum of lines with this line" if e else
+                               ": the sea kg agree within 20%" + (" (the part above a regular lot)" if k["kind"] == "weak merged" and state != "IL" else "")
+                               + (f" (the Illinois row minus the {champ_kg:,} kg of the Champro-type lines of the month)" if state == "IL" and champ_kg and k["kind"] != "weak merged" else ""))
+                for s, _l, e in hits) + "."
+        if not any(k in v for v in kinds.values()):
+            text += " No state row agrees with this key."
+        ev.append(text)
+    ev += notes
+    if not keys:
+        ev.append(f"No key line: no India ball line with unlading Norfolk has the weight of the lot ({WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg by sea, a ball weight, "
+                  f"and {KEY_USD:.2f} USD or more for each piece or a code other than {CHAMPRO_CODE}).")
+    for r in sorted(norfolk, key=lambda r: -r["ves_kg"]):
+        if r["hs"][:6] == TOY6 and WEAK_KG[0] <= r["ves_kg"] <= WEAK_KG[1]:
+            ev.append("Information (toy code): a toy line has the weight of the lot. A toy line is never a key: " + line_text(r) + ".")
+    # Indiana jump (N4a), and information rows
+    jump = []
+    for s in state_signals(st, months, month):
+        text = f"{state_name[s['state']]} row India {s['hs6']}: {s['ves_kg']:,} kg by sea, {s['ves_val']:,} USD by sea"
+        if not s["ball"]:
+            up = s["ves_kg"] - s["base"]
+            if s["state"] == "IN" and up >= STATE_TOY_STEP_N4A:
+                jump.append(s)
+                ev.append(f"Indiana jump (toy row): {text}. It is {up:,.0f} kg above the median of the earlier months ({s['base']:,.0f} kg). The limit is {STATE_TOY_STEP_N4A:,} kg.")
+            else:
+                ev.append(f"Information (toy row, below the limit of the rule or not Indiana): {text}; the median of the earlier months is {s['base']:,.0f} kg.")
+            continue
+        if s["state"] == "IN":
+            jump.append(s)
+        if (s["state"], s["hs6"]) not in hit_rows:
+            ex = exact[(s["state"], s["hs6"])]
+            ev.append(("Indiana jump (ball row of 2,000 kg or more): " if s["state"] == "IN" else "Information (a New Hampshire row alone does not give N4a): ") + text
+                      + ". It agrees with no key line" + (". It equals a line that is not a key: " + "; ".join(line_text(r) for r in ex) if ex else "") + ".")
+    if not jump:
+        ev.append(f"No Indiana jump: no Indiana India ball row of {STATE_BALL_KG:,} kg or more by sea, and no Indiana toy row that is {STATE_TOY_STEP_N4A:,} kg or more above its median.")
+    for s in ball_rows:
+        if s["state"] == "OH" and (s["state"], s["hs6"]) not in hit_rows:
+            ev.append(f"Ohio row India {s['hs6']}: {s['ves_kg']:,} kg by sea. It agrees with no key line. Net World Sports (Ohio) had a lot at Norfolk on 2026-11-07: a regular importer, not the lot.")
+    solid = [k for k in keys if k["kind"] != "weak merged"]
+    pattern = ("N1" if kinds["IN"] else "N1f" if kinds["NH"] else "N2" if kinds["other"] else "N3" if solid else "N4a" if jump else "N4b")
+    mixed = pattern == "N3" and bool(jump)
+    if mixed:
+        ev.append("Mixed case: a key line and an Indiana jump are there, but the Indiana row does not agree with the key line. The rule gives N3. Read the evidence by hand.")
+    if keys and not solid and pattern in ("N4a", "N4b"):
+        ev.append("The merged key has no state row that confirms it. It does not give N3: it is information only.")
+    note = ""
+    if month not in all_months and (pattern == "N3" or (keys and pattern in ("N4a", "N4b"))):
+        note = "the all-states store does not have this month: the outcome can be N2. Run `python3 census_watch.py` again"
+        ev.append("Note: " + note + ".")
+    old = classify_old(rows, st, months, all_months, month, today)
+    if control:
+        _p, b_new, a_new, lr = rule_now()[pattern]
+        top = f"{name}: outcome {pattern} ({RULE_TEXT[pattern]}). Likelihood ratio for B: {lr:.2f}. B goes to {b_new:.2f}, A goes to {a_new:.2f}. GUESS"
+    else:
+        top = (f"{name}: outcome N0, because the control is missing (the Savi lot at Savannah). No change: B stays {NOW_B:.2f}, A stays {NOW_A:.2f}. "
+               f"Without the control the lines show pattern {pattern}: read the evidence by hand")
+    top += f". Note: {note}." if note else "."
+    return dict(outcome=pattern if control else "N0", pattern=pattern, control=control, mixed=mixed, top=top, evidence=ev, keys=keys,
+                agree=agree_lines, note=note, old_pattern=old.get("pattern"))
+
+
+def classify(rows: list[dict], st: list[dict], months: set, all_months: set, month: str = RULE_MONTH, today: dt.date | None = None) -> dict:
+    """Round 47 reading rule. rows: 10-digit lines. st, months, all_months: as state_rows() gives them.
+    Return dict(outcome = "N1", "N1f", "N2", "N3", "N4a", "N4b", "N0" or None (no outcome yet), top = one line, evidence = lines).
+    With an outcome from the file there are also: pattern (the outcome without the control), control, keys (the key lines:
+    kind, lines, kg, pieces, per_ctn), agree (the lines of the keys that agree with an Indiana or New Hampshire row),
+    mixed (N3 with an Indiana jump that does not agree), note, old_pattern (the pattern of the old rule of round 39).
+    For the month of the rule (202611) the result has the key "december" (the result for the December file) when that file is in the store."""
+    res = classify_month(rows, st, months, all_months, month, today)
+    if month == RULE_MONTH and (LATE_MONTH in months or any(r["ym"] == LATE_MONTH for r in rows)):
+        res["december"] = classify_month(rows, st, months, all_months, LATE_MONTH, today)
+    return res
 
 
 def rule_now(a: float = NOW_A, b: float = NOW_B) -> dict:
-    """The reading rule from given start values. Return for each outcome: (chance of the outcome, new B, new A)."""
+    """The reading rule from given start values. Return for each outcome: (chance of the outcome, new B, new A, likelihood ratio for B).
+    Likelihood ratio for B = P(outcome | B) / P(outcome | not B). Not-B mixes the 2 other states by their weights."""
     states = (b, a - b, 1 - a)
     out = {}
-    for k, like in RULE_P.items():
+    for k, like in RULE_N.items():
         parts = [x * y for x, y in zip(states, like)]
         tot = sum(parts)
-        out[k] = (tot, parts[0] / tot, (parts[0] + parts[1]) / tot)
+        out[k] = (tot, parts[0] / tot, (parts[0] + parts[1]) / tot, like[0] * (1 - b) / (parts[1] + parts[2]))
     return out
 
 
@@ -636,31 +892,58 @@ def rule_lines(res: dict) -> list[str]:
     """The report section for the reading rule (the same text in CENSUS.md and CENSUS_DETAIL.md)."""
     L = ["## Reading rule for the November 2026 file", "", f"**{res['top']}**", ""]
     L += ["- " + e for e in res["evidence"]] + ([""] if res["evidence"] else [])
-    L += ["The rule is from round 39 (judge). All values are GUESS. A = the piece is the rugby-shape ball of Sporting Syndicate International (start 0.56). "
-          "B = the Norfolk container of 2026-11-09 is AndyMark's (start 0.32). Apply the rule one time. "
-          "If A or B changed before (for example after the box post), use the likelihood ratio and not the new values.", "",
-          "| Outcome | What the file shows | Likelihood ratio for B | New B | New A |", "|---|---|---|---|---|"]
-    L += [f"| {k} | {v[0]} | {v[1]} | {v[2]} | {v[3]} |" for k, v in RULE.items()]
-    L += ["", f"The table above starts from the values of round 39. The present estimates are A = {NOW_A:.2f} and B = {NOW_B:.2f} (FINDINGS.md, first paragraph, after round 43). "
-          "From the present estimates the same rule gives:", "", "| Outcome | Chance of this outcome | New B | New A |", "|---|---|---|---|"]
-    L += [f"| {k} | {p_o:.2f} | {b_:.2f} | {a_:.2f} |" for k, (p_o, b_, a_) in rule_now().items()]
-    L += [f"| O0 | | {NOW_B:.2f} (no change) | {NOW_A:.2f} (no change) |"]
+    dec = res.get("december")
+    if dec:
+        L += ["The December 2026 file is in the store. The lot can be in the December file if the entry date was late. Result for the December file:", "",
+              f"**{dec['top']}**", ""] + ["- " + e for e in dec["evidence"]] + ([""] if dec["evidence"] else [])
+        L += ["The rule has no value for the two files together. Apply the rule one time: a person must read the two results. "
+              "The control lot (Savannah, 2026-11-19) is most likely in the November file only. If it is not in the December file, "
+              "the December result is N0 and the top line gives the pattern of the lines.", ""]
+    L += [f"The rule is from round 47 (judge and critic). All values are GUESS. A = the piece is the rugby-shape ball of Sporting Syndicate International (present value {NOW_A:.2f}). "
+          f"B = the Norfolk container of 2026-11-09 is AndyMark's (present value {NOW_B:.2f}). The present values are from FINDINGS.md, first paragraph, after round 47. "
+          "Apply the rule one time. If A or B changed before, use the likelihood ratio and not the new values.", "",
+          "| Outcome | What the file shows | Chance of this outcome | Likelihood ratio for B | New B | New A |", "|---|---|---|---|---|---|"]
+    L += [f"| {k} | {RULE_TEXT[k]} | {p_o:.2f} | {lr:.2f} | {b_:.2f} | {a_:.2f} |" for k, (p_o, b_, a_, lr) in rule_now().items()]
+    L += [f"| N0 | {RULE_TEXT['N0']} | | 1 | {NOW_B:.2f} (no change) | {NOW_A:.2f} (no change) |"]
     L += ["",
-          "- Lot line: an India ball line (code 9506.62 or 9506.69) with unlading Norfolk and 8,000 pieces or more, or a jump of 5,000 pieces or more in a regular line at a different price. "
-          "Small Norfolk lines that have 8,000 pieces or more together are one lot line (a lot split over codes or entry districts). "
-          "A regular importer at its usual price is not a lot line (Champro type: 9506624080, entry Chicago, approximately 2.75 USD each; Net World Sports type: 9506624080, entry and unlading Norfolk, 400 to 2,000 pieces). "
-          "Exception: a line of 8,000 pieces or more that equals an Indiana or New Hampshire row is a lot line at any price, because the state row decides.",
-          "- State row: an India ball row of Indiana or New Hampshire with 2,000 kg or more by sea. It agrees with a Norfolk line if the row equals the line, or a sum of 2 to 4 lines with this line. "
-          "If the row equals no line and no sum, it agrees if the sea kg are within 20% of the line (for a regular line with a jump: of the part above a regular lot). "
-          "A row that equals a line at a different port does not agree. A Norfolk line of fewer than 8,000 pieces does not give O1.",
-          "- Mixed case: a Norfolk lot line and an Indiana or New Hampshire row that does not agree with it. The report shows O1b with the words \"mixed case\". B is then between the O2 value and the O1b value.",
-          "- Only the state row separates B from not-B. The entry district alone does not.",
-          "- Control: the Savi lot that arrived at Savannah on 2026-11-19 (14,510 pieces) must show as an India 9506.62 line at Savannah. If it is missing, read the file as O0. "
+          f"- Key line: an India ball line (code 9506.62 or 9506.69) with unlading Norfolk and the weight of the lot by sea. The entry district can be any district. "
+          f"The lot has {LOT_CTN} cartons and a gross weight of {LOT_KG:,} kg (container FSCU8311034). "
+          f"Strong key: one line with {KEY_KG[0]:,} to {KEY_KG[1]:,} kg (the gross weight minus 12% for a broker who declares the net weight, to the gross weight plus 5%). "
+          f"Weak key: one line with {WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg that is not in the strong window.",
+          f"- Split key (weak): 2 or 3 Norfolk ball lines that are not a key alone and have {KEY_KG[0]:,} to {KEY_KG[1]:,} kg together (one lot in 2 or 3 codes or entry districts).",
+          f"- Merged key (weak): a line with code {CHAMPRO_CODE} and {MERGED_KG[0]:,} to {MERGED_KG[1]:,} kg. The lot can be inside the line of the regular importer: "
+          f"the line minus a regular lot of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg is in the window. Only a state row can confirm this key. Without a state row it does not give N3.",
+          f"- Ball weight: each line of a key has {BALL_KG[0]} to {BALL_KG[1]} kg for each piece. A line with no pieces or no sea weight is not a key.",
+          f"- Price filter: a line with code {CHAMPRO_CODE} is a key only if it has {KEY_USD:.2f} USD or more for each piece. A line with a different code is a key at any price. "
+          f"Why: a regular importer (Champro type: code {CHAMPRO_CODE}, entry Chicago, {CHAMPRO_USD[0]:.2f} to {CHAMPRO_USD[1]:.2f} USD for each piece, Illinois) uses the same path "
+          f"(unlading Norfolk, entry Chicago) with lines of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg. It had full containers of 7,797 kg, 8,071 kg and 8,404 kg before. "
+          "The balls of the lot have approximately 5.5 USD for each piece. The price separates the two. "
+          "A Champro-type line with the weight of the lot is not a key (the chance of such a line in a month is approximately 0.12, GUESS).",
+          f"- Pieces divided by {LOT_CTN} cartons gives the balls for each carton. Expected: {CTN_BALLS[0]} to {CTN_BALLS[1]}. Value divided by pieces gives the price for each ball.",
+          "- The state row decides. An Indiana row gives N1, a New Hampshire row gives N1f, a row of a different state gives N2. "
+          "A state row (India, code 9506.62 or 9506.69, by sea) agrees with a key if the row equals the line, or a sum of 2 to 4 lines with this line. "
+          "If the row equals no line and no sum, it agrees if the sea kg are within 20% of the key (for a merged key: of the part above a regular lot). "
+          "A row that equals a different line does not agree. For a split key, the lines that agree with the rows of one state must have 80% or more of the weight of the key.",
+          "- Illinois: the Illinois row normally holds the regular lot. The script subtracts the Champro-type lines of the month (entry Chicago) from the Illinois row before the 20% test.",
+          "- The entry district alone does not decide. Entry 39 (Chicago) is neutral: the regular importer uses it too. "
+          "Entry 41 (Cleveland, with Indianapolis) points to Indiana (an Indiana India ball lot of 2025-12 had entry 41). This is information only.",
+          f"- N4a: no key line, but an Indiana India ball row of {STATE_BALL_KG:,} kg or more by sea, or an Indiana toy row (code 9503.00) by sea that is {STATE_TOY_STEP_N4A:,} kg or more above the median of the earlier months. "
+          "Then the lot can have a different code, a different port of unlading in the data, or a different weight. A New Hampshire row alone does not give N4a.",
+          "- If the all-states store does not have the month, the script cannot see a row of a different state. Then a key line with no Indiana and no New Hampshire row shows as N3, and the outcome can be N2.",
+          "- Control: the Savi lot that arrived at Savannah on 2026-11-19 (14,510 pieces) must show as an India 9506.62 line at Savannah. If it is missing, read the file as N0. "
           f"The script counts the football code {CONTROL_CODE} only: {CONTROL_PIECES:,} pieces or more. The earlier Savi lots have this code (11,130 to 18,782 pieces in 4 stored months).",
           "- Net World Sports (Ohio) had a lot at Norfolk on 2026-11-07. A small Norfolk line or an Ohio row from it is a regular importer. It is not the lot.",
-          "- The price for each piece and the number of entries are information only. They are never a pass or fail condition (FUEL was 2.00 USD for each piece; the Savi container had 15 entries).",
-          "- Toy lines (code 9503) and toy rows are information only: regular toy imports hide a lot of this size. If the lot has a toy code, the outcome is most likely O3.",
-          "- The chance that the lot is in the November file, if B is true: 0.85 (0.75 to 0.95).", ""]
+          "- Toy lines (code 9503) are never a key. They are information only.",
+          "- The Census weight equals the gross weight of the bill for the FUEL lot (1 case). A broker can declare net weight: then the line is near 7,100 to 7,200 kg.",
+          "- The chance that the lot is in the November file, if B is true: 0.85 (0.75 to 0.95).",
+          "- The lot can be in the December file if the entry date was late. When the December file is in the store, this section shows the result for it too.", ""]
+    old = res.get("old_pattern")
+    L += ["### Old rule (round 39, replaced in round 47)", "",
+          "Information only. Do not use these values. The old rule looked for a lot line of 8,000 pieces or more. The table has the start values of round 39 (A 0.56, B 0.32). "
+          + (f"The old rule gives pattern {old} for the November 2026 file." if old else "The old rule gives no pattern: the November 2026 file is not in the store.")
+          + (f" For the December 2026 file it gives pattern {dec['old_pattern']}." if dec and dec.get("old_pattern") else ""), "",
+          "| Outcome | What the file shows | Likelihood ratio for B | New B | New A |", "|---|---|---|---|---|"]
+    L += [f"| {k} | {v[0]} | {v[1]} | {v[2]} | {v[3]} |" for k, v in OLD_RULE.items()] + [""]
     return L
 
 
@@ -704,6 +987,11 @@ def main() -> int:
     print(("ALERT census detail: reading rule: " if RULE_MONTH in got else "Reading rule: ") + res["top"])
     for e in res["evidence"]:
         print("  " + e)
+    if res.get("december"):   # the lot can be in the December file if the entry date was late
+        print(("ALERT census detail: reading rule, " if LATE_MONTH in got else "Reading rule, ") + res["december"]["top"]
+              + " (the lot can be in the December file if the entry date was late)")
+        for e in res["december"]["evidence"]:
+            print("  " + e)
     if got:   # the reading rule in data/CENSUS.md uses the 10-digit lines too: write that report again
         subprocess.run([sys.executable, str(ROOT / "census_watch.py"), "--report"], stdout=subprocess.DEVNULL)
     print(f"Report: {REPORT}")
