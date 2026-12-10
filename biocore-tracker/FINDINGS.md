@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 40 search rounds and 1 analysis panel (round 41), each with skeptic checks: approximately 53% that this is the BIOCORE piece (band 35 to 68%), and approximately 29% that the container of 2026-11-09 is for AndyMark (band 15 to 45%; sections 0.6 to 0.42). Before round 41 the pair was 56% and 32%; the change is smaller than the precision of the estimates. **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 41 search rounds and 1 analysis panel, each with skeptic checks: approximately 57% that this is the BIOCORE piece (band 38 to 70%), and approximately 35% that the container of 2026-11-09 is for AndyMark (band 18 to 50%; sections 0.6 to 0.43). The pair moved 3 times on 2026-12-10 (56% and 32%, then 53% and 29% after round 41, then 57% and 35% after round 43). These moves are smaller than the precision of the estimates. The largest open term is the meaning of the empty container at Omaha (section 0.43). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -152,7 +152,7 @@ Question of round 6: is the Norfolk container (681 cartons, arrival 2026-11-09) 
 | Regular importers | The rugby ball lots at Savannah are World Rugby Shop (Alabama): maker Savi International, approximately 730 cartons and 14,500 to 16,900 balls for each lot, own name on the bills. The soccer ball lot at Norfolk with entry at Chicago (September 2026, $2.75 each) is most likely Champro Sports (Illinois): maker Soccer International, own name on the bill. | CONFIRMED (bills), LIKELY (match with Census) | These 2 are not the owner. But 681 cartons is a usual size for a commercial rugby lot: approximately 20 balls in each carton, thus approximately 13,600 balls. My range of 17,000 to 34,000 balls was too high. |
 | Route | Solitaire Logistic is the general agent of ASF Global in India (179 of 195 visible rows go to ASF). (Added in round 17: 6 of the 15 different saved Solitaire bills go to Uber Freight International. Solitaire is a general consolidator with more than one US partner.) 30 Solitaire rows go to Norfolk (yarn, cotton fabric). ASF Global LLC had 13,653 shipments in 12 months. | CONFIRMED | Minus: the route and the port do not point to AndyMark. Earlier rounds gave them too much weight. |
 | House bill test | The data site shows no house bill for the sports lot. But it shows no house bill for the other lots of this route. No control lot is available. | CONFIRMED | Neutral. |
-| Empty container at Omaha | A delivery to Indiana returns the empty container at Indianapolis or Chicago. Carriers move empty containers from Chicago to Omaha for farm exports in the autumn. A buyer near Omaha is also possible. No buyer near Omaha with a link to ASF was found. (Corrected in round 41: the saved data has 1 row of 2024 from shipper "SPORTING SYNDICATE" to Weisser Distributing in South Dakota, to Long Beach; the link is weak. See section 0.42 Part 6.) | LIKELY | Small minus (approximately 5 points). |
+| Empty container at Omaha | A delivery to Indiana returns the empty container at Indianapolis or Chicago. Carriers move empty containers from Chicago to Omaha for farm exports in the autumn. (Corrected in round 43: no public source gives this flow; level GUESS.) A buyer near Omaha is also possible. No buyer near Omaha with a link to ASF was found. (Corrected in round 41: the saved data has 1 row of 2024 from shipper "SPORTING SYNDICATE" to Weisser Distributing in South Dakota, to Long Beach; the link is weak. See section 0.42 Part 6.) | LIKELY | Small minus (approximately 5 points). |
 | Other buyers | No public record gives a different buyer. Candidates and estimates: unknown ASF client with hidden name 30%; unknown buyer near Omaha, Kansas City or Minneapolis 7%; US Rugby Foundation (a buyer of this maker, school kits, ships through Los Angeles) 4%; FIRST itself 2%; Champro 2%; World Rugby Shop 1%; other rugby importers 1%. | GUESS | AndyMark stays the best single candidate (53%). |
 | Other data sites | Trademo, Flexport Atlas, 52wmb, TradeAtlas and the CMA CGM schedule refuse scripts. No second lot of the maker is on the allowed pages (newest rows 2026-11-22 to 2026-12-04). | CONFIRMED | Neutral. |
 | Time pattern | The first AndyMark sea lot of the 2026 piece arrived 2025-11-24. The Norfolk lot arrived 2026-11-09. The two dates are 6 to 9 weeks before the kickoff of each season. | CONFIRMED | Small plus. |
@@ -494,7 +494,7 @@ New facts of round 13:
 - FIRST posted nothing about the piece from 2026-11-25 to 2026-12-09. (CONFIRMED)
 - The AndyMark listing am-5901 shows a new change time: 2026-12-08 22:23 (US east). The text, the prices and the placeholder weight did not change. The cause is not known. (CONFIRMED values)
 - ASF's web site lists "Sporting Goods" and "Toys & Games" as retail goods that it ships. Its US offices are in Charleston, Savannah and Mobile. It has no office in the Midwest. (CONFIRMED)
-- Census, September 2026: a buyer in the Minneapolis district (this district includes Omaha) entered India inflatable balls through Norfolk: 1,011 pieces, $15.89 each. A buyer near Omaha that uses Norfolk for India balls is thus real. That lot is small. (CONFIRMED)
+- Census, September 2026: a buyer in the Minneapolis district (this district includes Omaha) entered India inflatable balls through Norfolk: 1,011 pieces, $15.89 each. A buyer near Omaha that uses Norfolk for India balls is thus real. (Corrected in round 43: this importer declares Minnesota as the state. It is not a buyer near Omaha.) That lot is small. (CONFIRMED)
 - Net World Sports most likely enters its India rugby balls under the soccer ball code 9506.62.40.80. Thus the football code is not a safe filter. `census_detail.py` now reads the other codes too and looks for a jump in a regular line. (LIKELY)
 
 Corrections (my statements that were wrong or too strong):
@@ -2516,7 +2516,7 @@ Question: does the choice of an inflatable rugby-shape ball agree with FRC game 
 
 A = the piece is the rugby-shape ball of Sporting Syndicate International (SSI). B = the Norfolk container is AndyMark's.
 
-**Result: no lens gave direct evidence about the piece. Three lenses (mechanics, operations, theme) give no change. The rival lens gives a small minus. New estimates: A = 53% (band 35 to 68%), B = approximately 29% (band 15 to 45%). All numbers are GUESS.**
+**Result: no lens gave direct evidence about the piece. Three lenses (mechanics, operations, theme) give no change. The rival lens gives a small minus. New estimates: A = 53% (band 35 to 68%), B = approximately 29% (band 15 to 45%). All numbers are GUESS.** (Round 43 replaced the Omaha term F4, the buyer table of Part 6 and these two estimates: see section 0.43. Now A = 57%, B = approximately 35%.)
 
 The change is smaller than the precision of the estimates. The value of the round is in three results:
 
@@ -2790,6 +2790,198 @@ Signs that the panel removed: "the KitBot has no hopper" and "a goal opening of 
 - The judge made no web search.
 
 **Rules:** searches (snippets only): mechanics 10, operations 12, theme 12, rival 12; skeptics 9, 10, 6 and 3; judge 0. No lens opened a web page. No lens changed a file in the repository. The Write tool refused the report file of each analyst; the lenses did not go around this block and gave the full text in their result.
+
+### 0.43 Round 43: the meaning of the empty container at BNSF Omaha (term F4) (2026-12-10)
+
+Question: one term only. F4 is the likelihood ratio for B of this fact: on 2026-12-04 container FSCU8311034 had "Gate out empty by Truck" and then "Gate out full by Inland transport" at BNSF Omaha, booked from Los Angeles to General Santos. That is 25 days after the Norfolk arrival. Round 41 set F4 = 0.80 (0.45 to 1.20) and said that the sign is not sure. 3 lanes (empties, buyers, base rate), 3 skeptics, 1 judge. Full result: scratchpad folder `round43` (not in the repository). This section uses only the claims that the skeptics did not refute, with their corrections.
+
+A = the piece is the rugby-shape ball of Sporting Syndicate International (SSI). B = the Norfolk container is AndyMark's.
+
+**Result: F4 goes from 0.80 to 1.05 (band 0.50 to 1.80). The sign is still not sure. New estimates: A = 57% (band 38 to 70%), B = approximately 35% (band 18 to 50%). All numbers are GUESS.**
+
+The reason for the change is one new fact: the Census state import data show no India inflatable ball importer in Nebraska, Iowa or South Dakota in 33 months. Thus the share of Omaha-area buyers among the other possible buyers is lower than round 41 used. All other inputs of F4 stay GUESS. No public source gives a measured value for them.
+
+**Part 1: facts that hold after the skeptics.**
+
+| Fact | Level | Source |
+|---|---|---|
+| Railroads told Nebraska that through traffic is much larger than traffic that starts or ends in the state. This "results in a shortage of the containers needed to ship outbound goods". The shortage was "more pronounced in central states like Nebraska". The text is about the 2021 crisis. It is a sign of structure, not a 2026 measurement. | CONFIRMED | Nebraska State Freight Plan 2023, printed pages 93 and 98 (PDF pages 103 and 108) |
+| The BNSF Omaha Intermodal Facility handles international and domestic containers. It has a facility on the site that packs farm products into international containers for export. A second ramp is UP/IAIS at Council Bluffs. | CONFIRMED | same plan, printed page 52 |
+| The plan's example of rail imports into Omaha comes from the Port of Long Beach. It is one example in a list. | CONFIRMED | same plan, printed page 50 |
+| BNSF RELOAD (2026-06-07) puts westbound domestic loads into import boxes. It "builds on" Matchback. Matchback pairs empty import boxes with grain and farm exports. RELOAD itself does not move empty boxes to farm places. | CONFIRMED | container-news.com, stored copy |
+| Rail Modal Group, the largest Matchback partner, runs an inland port at Fremont, Nebraska (also Amarillo and Minot). | LIKELY | railwayage and progressiverailroading snippets |
+| CMA CGM has a domestic program (DRM) that loads its empty boxes at inland depots with domestic freight to West Coast ports. This is an exit for Chicago empties to the west. It does not clearly raise the chance of an empty move from Chicago to Omaha. | LIKELY | ajot.com snippet |
+| The USDA container availability report (OSCAR) had 18 places. Omaha was not one of them. | CONFIRMED | USDA AMS report of 2017-12-20 |
+| The Port of Virginia names on-dock double-stack service to Detroit, Chicago, Kansas City and Columbus. Omaha is not named. Kansas City is near Omaha. | CONFIRMED | portofvirginia.com/gateway/rail |
+| No public source gives a CMA CGM service from Norfolk to Omaha, a BNSF transit time from Chicago to Omaha, a count of empty boxes from Chicago to Omaha, or the CMA CGM inland free time. | CONFIRMED (no result in 21 searches) | empties lane and its skeptic |
+| "Gate out empty by Truck" at a ramp is the release of an empty box to a truck for export loading. It does not show where the import was emptied. | LIKELY | carrier glossary snippets |
+| The dates and the slack of the two paths are correct: Indiana path 1 to 11 days, Omaha-area path 3 to 15 days. The step times are GUESS. | CONFIRMED (arithmetic) | empties lane |
+| Nebraska, Iowa and South Dakota had 0 USD and 0 kg of India HS 950662 and 950669, in each mode, from 2024-01 to 2026-10 (2025-12 not covered). | CONFIRMED | saved Census state import extracts; 29 of 29 rows equal `data/census/state_india.csv.gz` |
+| India 950662 and 950669 by sea, 2024-01 to 2026-10 without 2025-12: 1,162,168 kg. Shares: TX 24.1%, GA 9.7%, PA 9.2%, CA 7.9%, IL 5.1%, MN 4.7%, IN 1.6%, Omaha area 0%. | CONFIRMED | same extracts |
+| 26 state-months had 4,000 kg or more by sea: TX 7, IL 4, CA 3, MN 3, GA 2, and 1 each for PA, WA, NC, AL, SC, NJ and FL. Omaha area 0. Indiana 0. | CONFIRMED | same extracts |
+| The Minneapolis-district India ball importer declares Minnesota. The MN state rows of 2026-09 and 2026-10 equal the sums of the Minneapolis-entry lines. Example: $218 + 239 + 1{,}681 + 1{,}543 = 3{,}681$ kg. The 1,011-piece Norfolk line of September 2026 is one of these lines. No Minneapolis or St. Louis line reached 4,000 kg in 17 months. The largest was 2,477 kg. | CONFIRMED | state rows and `data/census/imdb_watch.csv.gz` |
+| Nebraska imports India toys (950300) by sea: 152,906 kg in the span, with 17,879 kg in 2025-11 and 13,246 kg in 2026-01. An Omaha-area importer of India goods in container lots exists. Its name is not known. | CONFIRMED (numbers); GUESS (Oriental Trading) | saved extracts |
+| Bill rows show buyers in Kansas (Challenger Sports, Combat Brands) and South Dakota (Weisser) that do not show in the 950662 and 950669 state rows. Thus the code and state filter misses some buyers. | CONFIRMED | `data/shipments.jsonl`, state rows |
+| Page /i/sporting-syndicate has 2 shipments to Weisser Distributing (921 E Amidon St, Sioux Falls, SD). The visible one is 2024-03-13, Nhava Sheva to Long Beach, "SPORTS GOODS". The same shipper name sent to American Soccer Co (Mundra to Los Angeles, 2024-05-09). | CONFIRMED | importkey.com, saved page |
+| Weisser has 49 US shipments in the last 12 months. 11 are from RMX Industries (Jalandhar). Ports: Long Beach 22, Mundra 10, New York 10. One CMA CGM bill came UK to Norfolk on 2026-10-09 (foam tape). Many bills read "C O FBA". A 2019 report says that the Sioux Falls warehouse handles mostly domestic goods. No ball text is visible. | CONFIRMED (pages); LIKELY (2019 report) | importkey.com; search snippets |
+| Oriental Trading: one India lot of 2025-03-22 came Nhava Sheva to Norfolk through Century Distribution Systems, Hapag-Lloyd bill. Its India rows to Omaha were 28 to 78 a month until June 2025, then 11, 4 and 1 a month (November 2025 to January 2026). Its US company page has no row after March 2025. The MindWare page (an Oriental Trading brand) has a US row on 2026-03-04. | CONFIRMED | importkey.com, saved pages |
+| Menards Shelby DC (Shelby, Iowa) receives goods through Norfolk: Malaysia on 2026-09-09, and India wood goods through Colombo in 2016. No balls. | CONFIRMED | importkey.com, saved pages |
+| No page of an area firm shows SSI, Solitaire Logistic or ASF Global in 2025 to 2026. Each page shows 5 rows only, and the India-side data end on 2026-02-28. This is a weak negative. | CONFIRMED (pages); LIKELY (weak) | importkey.com |
+| www.census.gov answered robots.txt with HTTP 429 (error 1015) on 2026-12-10. | CONFIRMED | `round43/baserate/requests.log` |
+
+**Part 2: the three chances (all GUESS).**
+
+Let $P_i$ be the chance that a box emptied by a buyer of class $i$ shows empty at BNSF Omaha within 25 days.
+
+| Class | Symbol | Low / mid / high | Reason |
+|---|---|---|---|
+| Buyer in Indiana (AndyMark) or other Midwest via Chicago or Indianapolis | $P_1$ | 0.5% / 2% / 8% | Chicago has a large pool of empty boxes. Omaha is a small ramp that is short of boxes. No count of moves is public. DRM gives Chicago empties a second exit to the west. |
+| Buyer in the Omaha truck area (NE, IA, SD) | $P_2$ | 35% / 55% / 75% | The box goes back to an Omaha ramp and is used again fast. Minus: a return at UP Council Bluffs, a street turn, or a longer wait. |
+| Buyer in Minnesota, Kansas or Missouri | $P_m$ | 2% / 6% / 12% | Closer to Omaha than Chicago. Kansas City has a Norfolk rail service. |
+| Buyer near a coast or in the South | $P_3$ | 0.1% / 0.5% / 2% | An empty move of approximately 1,200 miles over 2 railroads is rare. |
+
+Round 41 used 60 to 70% for $P_2$ and 0.3 to 2% for $P_3$. The new mid values are near these.
+
+**Part 3: share of the other buyers (GUESS, among the buyers that are not AndyMark).**
+
+| Class | Share $w_i$ (mid) | Range | Base |
+|---|---|---|---|
+| Omaha area (NE, IA, SD) | 1.5% | 0.5 to 5% | 0 rows in 33 months; 0 of 26 lot-months. The skeptic widened the lane value (1%, 0.2 to 3.5%): lots are clustered by importer, a custom buyer can be new, a buyer can file under 950300 or under a coastal importer of record. NE+IA+SD have approximately 1.8% of the US population. |
+| MN, KS, MO | 3.5% | 1 to 12% | MN 4.7% of kg in small lots; KS and MO near 0 |
+| Other Midwest, Indiana without AndyMark included | 16% | 12 to 20% | IL 5.1%, IN 1.6%; Norfolk serves the Midwest by rail, so this class is a little larger for a Norfolk lot |
+| Coasts, South, West | 79% | 70 to 85% | 88% of kg |
+
+Round 41 used an Omaha-area share of 3 to 4.5%. The new state data do not support it.
+
+**Part 4: arithmetic of F4.**
+
+$$F4 = \frac{P(\text{Omaha} \mid B)}{P(\text{Omaha} \mid \neg B)} = \frac{P_1}{w_O P_2 + w_m P_m + w_{mw} P_1 + w_c P_3}$$
+
+Mid values:
+
+$$F4 = \frac{0.02}{0.015 \times 0.55 + 0.035 \times 0.06 + 0.16 \times 0.02 + 0.79 \times 0.005} = \frac{0.02}{0.00825 + 0.0021 + 0.0032 + 0.00395} = \frac{0.02}{0.0175} = 1.14$$
+
+Sensitivity (one input changes, the others at mid):
+
+| Input | Values | F4 |
+|---|---|---|
+| $w_O$ | 0.5% / 1% / 1.5% / 2% / 3% / 5% | 1.66 / 1.35 / 1.14 / 0.99 / 0.78 / 0.55 |
+| $P_1$ | 0.5% / 1% / 4% / 8% | 0.33 / 0.63 / 1.93 / 2.95 |
+| $P_3$ | 0.1% / 1% / 2% | 1.40 / 0.93 / 0.68 |
+| $P_2$ | 35% / 75% | 1.38 / 0.98 |
+
+A Monte Carlo over all ranges (log-uniform for the small chances) gives a median of 1.06. The 25% and 75% points are 0.57 and 1.82 (script `round43/judge/f4.py`).
+
+Decision of the judge: **F4 = 1.05 (band 0.50 to 1.80)**.
+
+- The mid is between the lane value (1.2) and the skeptic value of the base-rate lane (approximately 1.0 at $w_O = 2\%$).
+- The empties skeptic said that the lane formula is biased upward, because it gave all other-Midwest buyers the Chicago value. Part 4 has a separate MN, KS, MO class with $P_m = 6\%$. This correction is included.
+- The largest unknown is now $P_1$, not $w_O$. $P_1$ has no source. The sign of F4 is still not sure.
+- The buyers lane gives weak minus and weak plus for the Omaha class. Its net effect is 0. It is already inside the range of $w_O$. The value of each ball (approximately Rs 561) is already in F7 = 1.4. It is not counted again.
+
+**Part 5: new b, A and B (structure of section 0.42 Part 2).**
+
+$c = 0.345$ (odds 0.528) and $P(B \mid \neg A) = 0.01$ do not change. No lane changed them.
+
+| Step | Term | Value | Level |
+|---|---|---|---|
+| 1 | Odds of $b$ without F4 | $1.159 / 0.80 = 1.449$ | arithmetic |
+| 2 | New odds of $b$ | $1.449 \times 1.05 = 1.521$, thus $b = 0.603$ | GUESS |
+| 3 | Odds of A | $0.528 / (1 - 0.603) = 1.331$ | arithmetic |
+
+$$P(A) = \frac{1.331}{2.331} = 0.571,\qquad P(B) = 0.571 \times 0.603 + 0.429 \times 0.01 = 0.349$$
+
+Check of consistency: $c = \frac{0.571 - 0.349}{1 - 0.349} = 0.341$. Net LR of the round for A: $1.331 / 1.139 = 1.17$.
+
+| F4 | b | A | B |
+|---|---|---|---|
+| 0.50 (low) | 0.420 | 0.48 | 0.21 |
+| 0.80 (round 41) | 0.537 | 0.53 | 0.29 |
+| 1.00 | 0.592 | 0.56 | 0.34 |
+| **1.05 (judge)** | **0.603** | **0.57** | **0.35** |
+| 1.20 | 0.635 | 0.59 | 0.38 |
+| 1.80 (high) | 0.723 | 0.66 | 0.48 |
+
+**Part 6: buyer of the Norfolk container after round 43 (GUESS).**
+
+The classes that are not AndyMark take $1 - 0.35 = 0.65$. Their split follows the terms of the F4 denominator: $0.00825 / 0.0175 = 47\%$ Omaha area, 12% MN/KS/MO, 18% other Midwest, 23% coasts.
+
+| Buyer | Estimate |
+|---|---|
+| AndyMark (or FIRST) | 35% |
+| A buyer in the Omaha truck area (NE, IA, SD) | 30% (15 to 45%) |
+| A buyer in Minnesota, Kansas or Missouri | 8% |
+| A different buyer in the Midwest (Indiana without AndyMark included) | 12% |
+| A buyer near a coast or in the South; the carrier moved the empty box | 15% |
+
+Notes:
+
+- The Omaha-area class goes up from 25% to 30% although its prior share went down. The reason: after the Omaha fact, the Omaha area is the most natural place for a buyer that is not AndyMark. Round 41 gave the coast class 26%. That does not agree with its own $P_3$ of 0.3 to 2%.
+- The buyers lane gave the class 18%; its skeptic gave 20 to 25%. These were direct guesses, not tied to F4. The judge uses the model value so that the table agrees with F4.
+- Best named area candidates (GUESS): Weisser Distributing 2 to 4%, Oriental Trading 2 to 3%, Menards Shelby DC approximately 1.5%, Dollar General Blair approximately 0.5%. The rest of the class is a buyer whose name is hidden under a house bill.
+
+**Part 7: probability split of the piece after round 43 (all GUESS).**
+
+| Piece | Before | After |
+|---|---|---|
+| Rugby-shape inflatable ball from SSI | 53% | 57% |
+| Round inflatable ball from a different maker | 13% | 12% |
+| Foam oval or seed | 11% | 10% |
+| Rigid plastic | 8% | 7% |
+| Fabric | 4% | 4% |
+| Other | 11% | 10% |
+
+"Other" (10%): rugby-shape inflatable ball from a different maker 2%; foam sphere of the FUEL type 4%; all other shapes 4%.
+
+**Part 8: corrections of earlier text.**
+
+| Place | Present text | Correction | Level |
+|---|---|---|---|
+| Section 0.42 Part 6, bullet 2 | "Carriers move empty boxes from Chicago to Omaha for farm exports (LIKELY)." | No public source gives this flow. Matchback serves Fremont, Amarillo and Minot (snippets). RELOAD and CMA CGM DRM send boxes west. Level: GUESS. | CONFIRMED (no source) |
+| Section 0.4 row "Empty container at Omaha" | same sentence about Chicago to Omaha "in the autumn" | Same correction. | CONFIRMED (no source) |
+| Section 0.42 Part 6, buyer table | Omaha area 25%, other Midwest 20%, coast 26%, AndyMark 29% | Replaced by Part 6 of this section. | GUESS |
+| Section 0.42 Part 6, row "A buyer in the Minneapolis Census district" | listed under "Buyers in the Omaha rail area" | This importer declares Minnesota. It is not an Omaha-area buyer. | CONFIRMED |
+| Section 0.10 (line "this district includes Omaha ... a buyer near Omaha that uses Norfolk for India balls is thus real") and section 0.4 row "Code 9506.62.40.40, entry Minneapolis" | Minneapolis entry means a buyer near Omaha | The regular Minneapolis-entry India ball importer is in Minnesota. A Minneapolis-entry line is not by itself a sign of an Omaha buyer. | CONFIRMED |
+| Section 0.42 Part 6, Weisser row | "(Tea, South Dakota)"; "1 saved row"; "The short name is possibly a sister company." | Address 921 E Amidon St, Sioux Falls, SD. The page gives 2 shipments to Weisser. The same short name shipped to American Soccer Co, so it is probably the ball maker itself (LIKELY). | CONFIRMED (page) |
+| Section 0.42 Part 9, second table, row "a lot-size row ... Nebraska, Iowa, South Dakota or Minnesota" | LR 0.05 to 0.1 | Remove Minnesota. A MN row of 1 to 5 t is the regular Minneapolis importer. A NE, IA or SD row of 950662 or 950669 would be the first in 34 months. No such row does not exclude an Omaha buyer (950300 or a coastal importer of record). Also read NE 950300 India rows. | CONFIRMED (MN importer); GUESS (LR) |
+| Section 0.42 Part 2 and Part 8 row F4; `data/PROBABILITY_MODEL.md` F4 and E19 | F4 = 0.45 / 0.80 / 1.20; E19 supports "a buyer near Omaha" | F4 = 0.50 / 1.05 / 1.80. E19 is a Minnesota importer; it does not support an Omaha buyer. | GUESS (F4); CONFIRMED (E19) |
+| Section 0.42 Part 2 table "Judge" | A = 0.53, B = 0.29 | A = 0.57, B = 0.35. | GUESS |
+| Section 0.41, "Next steps for scripts", item 1 | `census_watch.py` reads the November files on 2027-01-07 | www.census.gov gave HTTP 429 (error 1015) on 2026-12-10. The script must log one try and stop, then a person downloads the file. | CONFIRMED |
+
+**Part 9: rule breaches and grey areas of the lanes.**
+
+| Lane | What occurred | Class |
+|---|---|---|
+| Empties | The report cited page 117 for the Nebraska quote. It is on printed page 93. | Report error |
+| Empties | The summary merged RELOAD and Matchback, and said that DRM raises $P_1$. The sources do not say this. | Report error |
+| Empties | 2 freightwaves.com pages were opened (allowed by robots.txt), but the report called the facts "snippets". | Report error |
+| Empties | railwayage.com and bnsf.com: only robots.txt was read, and the lane stopped. sovereignmagazine.com: HTTP 404, the lane stopped. | No breach |
+| Buyers | 30 ImportKey requests, only /i/ and /countries/ paths, 5 s or more apart, robots.txt first, user agent of the rules. One HTTP 525 was not retried. | No breach |
+| Buyers | "Only Weisser and Oriental Trading occur" was wrong (Spreetail, Menards Shelby DC and Scheels also occur). Several ranges were wrong (Oriental Trading 91 to 776, not 180 to 776; RMX 25% to Norfolk, not "mostly"; 1,371 cartons is a sample). Pages that showed "Loading..." were read as "no rows". | Report errors |
+| Buyers | The class total included 2 firms outside the area (Family Dollar Maquoketa, US Toy Grandview MO) and left out Dollar General Blair. | Report error |
+| Base rate | www.census.gov gave HTTP 429 on the first request. The lane stopped and used saved extracts. | No breach |
+| Base rate | The upper bound 3.5% treated 86 lot-months as independent. The candidate list mixed the bases 0 of 26 and 4 of 23. | Report errors |
+
+No lane opened chiefdelphi.com, andymark.com, a CMA CGM host, api.importkey.com, a do-not-try site or a forbidden ImportKey path. No lane logged in, solved a captcha, guessed a number or changed a file in the repository. New site on the do-not-try list for this session: www.census.gov (HTTP 429, error 1015, 2026-12-10). Try it again only in the planned poll on 2027-01-07, one time.
+
+**Part 10: next steps for scripts.**
+
+1. `census_watch.py` on 2027-01-07: read the November 2026 state import file. Report (a) any NE, IA or SD India row of 950662 or 950669 (first in 34 months), (b) NE India 950300 rows, (c) MN rows as information only. If www.census.gov gives 429 again, log one try and stop.
+2. Same day: read the district-level lines (India 9506.62, unlading Norfolk, district Minneapolis or Chicago). A Chicago or Cleveland district line of lot size is a plus for B.
+3. Add 2 ImportKey pages to the poll, one time each day, 3 s or more apart: `/i/weisser-distributing-inc` and `/i/mindware`. Look for SSI, Solitaire Logistic or ASF Global.
+4. Do not repeat the empties search. No public source gives the missing numbers.
+
+**Part 11: steps for a person.**
+
+1. CMA CGM tracking in a browser (bill `CEI0349988`, container `FSCU8311034`): read the place of delivery and the place of the empty return. This decides F4. Use the LR of section 0.42 Part 9.
+2. If the census script gives 429 on 2027-01-07: download the November 2026 state import file and the port-district file by hand.
+3. India customs lookup of shipping bill 6932765 (it has a captcha): read the buyer name and the place of delivery if the page shows them.
+
+**Limits of this round:**
+
+- $P_1$, $P_2$, $P_m$ and $P_3$ have no measured base. F4 rests on them.
+- The state of destination in Census data is the state that the entry filer declares. A forwarder or a coastal importer of record can hide an Omaha buyer.
+- The judge made no web request.
 
 ## 1. Facts about the piece
 
