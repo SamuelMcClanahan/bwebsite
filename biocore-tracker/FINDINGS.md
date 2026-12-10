@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 43 search rounds and 1 analysis panel, each with skeptic checks: approximately 57% that this is the BIOCORE piece (band 38 to 70%), and approximately 35% that the container of 2026-11-09 is for AndyMark (band 18 to 50%; sections 0.6 to 0.46). The pair moved 3 times on 2026-12-10 (56% and 32%, then 53% and 29% after round 41, then 57% and 35% after round 43). These moves are smaller than the precision of the estimates. The largest open term is the meaning of the empty container at Omaha (section 0.43). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 48 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 87%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 80%; sections 0.6 to 0.48). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -702,6 +702,8 @@ $$\frac{(2.60 - 0.33 - 0.47) \times 10^{7}}{32{,}046} \approx 561 \text{ Rs.} \a
 | A | All of the rest: approximately 32,000 balls, 47 in each carton, approximately $185,000 | 17 to 22 kg | 35% |
 | B | Approximately 13,600 balls (20 in each carton) at approximately Rs. 560. Then approximately 18,000 more high-value balls are in lots that are hidden or not yet published. | 9 to 11 kg | 45% |
 | C | A low-price commercial lot. Then the hidden balls must cost approximately Rs. 730 each. | 9 to 11 kg | 20% |
+
+**Note of round 47: the India manifest gives 7,831.5 kg for 681 cartons, which is 11.50 kg for each carton. Scenario A is excluded. The weight fits scenario B and scenario C, with a higher count: approximately 17,000 balls, 21 to 28 for each carton (section 0.47 Part 8). The weight does not separate B from C.**
 
 **Estimates after round 16 (GUESS)**
 
@@ -2266,7 +2268,7 @@ Question: the critic of round 38 found 3 tests that no round did. One supplier l
 
 A = the piece is the rugby-shape ball of Sporting Syndicate International. B = the Norfolk container is AndyMark's.
 
-**Part 1: rule for the US Census file of November 2026 (publication 2027-01-07). This rule replaces the reading rule of section 0.4.**
+**Part 1: rule for the US Census file of November 2026 (publication 2027-01-07). This rule replaces the reading rule of section 0.4.** **Replaced in round 47 for the Norfolk lot: the weight of the lot is now known (7,831.5 kg). Use the N-table of section 0.47 Part 9. The table below is history.**
 
 Calibration with the 2026 piece (FUEL), from the stored Census data:
 
@@ -2643,7 +2645,7 @@ What does not hold: "the logo ratio fits a rugby ball better than an American fo
 
 Piece name (GUESS): SEED approximately 36%. If only the name leaks, read it with the table in Part 9.
 
-**Part 6: the rival case. The Omaha fact, other buyers, and the count in one container.**
+**Part 6: the rival case. The Omaha fact, other buyers, and the count in one container.** **Note of round 47 (section 0.47): the Omaha fact has no meaning for the buyer (F4 = 1.0). The count in the container is approximately 17,000 balls (681 cartons, 7,831.5 kg). Dense packing is excluded.**
 
 The rival lens gave A = 40% and B = 20%. The skeptic corrected this to A = 52% and B = 28%. The arithmetic of the lens was correct. 4 of its 6 changes had no new fact or were double counts.
 
@@ -2784,6 +2786,8 @@ Apply the rules of section 0.40 first. Do not multiply 2 signs that show the sam
 | Same: a place near the east coast | any time | approximately 0.05 | |
 | A new row from SSI or Solitaire on the record page of Weisser Distributing or Oriental Trading | to kickoff | approximately 0.1 | The 2 pages are not in the poll at this time. |
 
+**Note of round 47: the tracking page was read on 2026-12-10. The place of delivery is Chicago (section 0.47). The tracking rows of this table are closed. The row for Nebraska, Iowa or South Dakota now has a low value. The main negative sign is now an Illinois or Wisconsin row of 6 to 8 t above the level of the regular importer (section 0.47 Part 9).**
+
 Signs that the panel removed: "the KitBot has no hopper" and "a goal opening of 300 to 364 mm". They fit each piece with a low holding limit.
 
 **Limits of this round:**
@@ -2800,7 +2804,7 @@ Question: one term only. F4 is the likelihood ratio for B of this fact: on 2026-
 
 A = the piece is the rugby-shape ball of Sporting Syndicate International (SSI). B = the Norfolk container is AndyMark's.
 
-**Result: F4 goes from 0.80 to 1.05 (band 0.50 to 1.80). The sign is still not sure. New estimates: A = 57% (band 38 to 70%), B = approximately 35% (band 18 to 50%). All numbers are GUESS.**
+**Result: F4 goes from 0.80 to 1.05 (band 0.50 to 1.80). The sign is still not sure. New estimates: A = 57% (band 38 to 70%), B = approximately 35% (band 18 to 50%). All numbers are GUESS.** **Replaced in round 47 (section 0.47): a person read the tracking page. The box was emptied in Chicago on 2026-11-16, thus F4 = 1.0 exactly. A = 76%, B = 64%.**
 
 The reason for the change is one new fact: the Census state import data show no India inflatable ball importer in Nebraska, Iowa or South Dakota in 33 months. Thus the share of Omaha-area buyers among the other possible buyers is lower than round 41 used. All other inputs of F4 stay GUESS. No public source gives a measured value for them.
 
@@ -2882,7 +2886,7 @@ Decision of the judge: **F4 = 1.05 (band 0.50 to 1.80)**.
 - The largest unknown is now $P_1$, not $w_O$. $P_1$ has no source. The sign of F4 is still not sure.
 - The buyers lane gives weak minus and weak plus for the Omaha class. Its net effect is 0. It is already inside the range of $w_O$. The value of each ball (approximately Rs 561) is already in F7 = 1.4. It is not counted again.
 
-**Part 5: new b, A and B (structure of section 0.42 Part 2).**
+**Part 5: new b, A and B (structure of section 0.42 Part 2).** **Replaced in round 47 (section 0.47): F4 = 1.0; the new term T = 3.5 gives b = 0.835, A = 0.76, B = 0.64. The factor 0.99 for $1 - P(B \mid \neg A)$ was missing in step 3.**
 
 $c = 0.345$ (odds 0.528) and $P(B \mid \neg A) = 0.01$ do not change. No lane changed them.
 
@@ -2905,7 +2909,7 @@ Check of consistency: $c = \frac{0.571 - 0.349}{1 - 0.349} = 0.341$. Net LR of t
 | 1.20 | 0.635 | 0.59 | 0.38 |
 | 1.80 (high) | 0.723 | 0.66 | 0.48 |
 
-**Part 6: buyer of the Norfolk container after round 43 (GUESS).**
+**Part 6: buyer of the Norfolk container after round 43 (GUESS).** **Replaced in round 47 (section 0.47): the Omaha class is less than 1%. See the new table in section 0.47 Part 6.**
 
 The classes that are not AndyMark take $1 - 0.35 = 0.65$. Their split follows the terms of the F4 denominator: $0.00825 / 0.0175 = 47\%$ Omaha area, 12% MN/KS/MO, 18% other Midwest, 23% coasts.
 
@@ -2923,7 +2927,7 @@ Notes:
 - The buyers lane gave the class 18%; its skeptic gave 20 to 25%. These were direct guesses, not tied to F4. The judge uses the model value so that the table agrees with F4.
 - Best named area candidates (GUESS): Weisser Distributing 2 to 4%, Oriental Trading 2 to 3%, Menards Shelby DC approximately 1.5%, Dollar General Blair approximately 0.5%. The rest of the class is a buyer whose name is hidden under a house bill.
 
-**Part 7: probability split of the piece after round 43 (all GUESS).**
+**Part 7: probability split of the piece after round 43 (all GUESS).** **Replaced in round 47 (section 0.47): see section 0.47 Part 7.**
 
 | Piece | Before | After |
 |---|---|---|
@@ -2970,15 +2974,15 @@ No lane opened chiefdelphi.com, andymark.com, a CMA CGM host, api.importkey.com,
 **Part 10: next steps for scripts.**
 
 1. `census_watch.py` on 2027-01-07: read the November 2026 state import file. Report (a) any NE, IA or SD India row of 950662 or 950669 (first in 34 months), (b) NE India 950300 rows, (c) MN rows as information only. If www.census.gov gives 429 again, log one try and stop.
-2. Same day: read the district-level lines (India 9506.62, unlading Norfolk, district Minneapolis or Chicago). A Chicago or Cleveland district line of lot size is a plus for B.
+2. Same day: read the district-level lines (India 9506.62, unlading Norfolk, district Minneapolis or Chicago). A Chicago or Cleveland district line of lot size is a plus for B. **Corrected in round 47: a Chicago line of lot size alone is not a plus, because a regular importer (Champro type) uses the same path. Use the rule of section 0.47 Part 9.**
 3. Add 2 ImportKey pages to the poll, one time each day, 3 s or more apart: `/i/weisser-distributing-inc` and `/i/mindware`. Look for SSI, Solitaire Logistic or ASF Global.
 4. Do not repeat the empties search. No public source gives the missing numbers.
 
 **Part 11: steps for a person.**
 
-1. CMA CGM tracking in a browser (bill `CEI0349988`, container `FSCU8311034`): read the place of delivery and the place of the empty return. This decides F4. Use the LR of section 0.42 Part 9.
+1. CMA CGM tracking in a browser (bill `CEI0349988`, container `FSCU8311034`): read the place of delivery and the place of the empty return. This decides F4. Use the LR of section 0.42 Part 9. **Done on 2026-12-10: delivery Chicago, empty return Chicago on the same day (section 0.47).**
 2. If the census script gives 429 on 2027-01-07: download the November 2026 state import file and the port-district file by hand.
-3. India customs lookup of shipping bill 6932765 (it has a captcha): read the buyer name and the place of delivery if the page shows them.
+3. India customs lookup of shipping bill 6932765 (it has a captcha): read the buyer name and the place of delivery if the page shows them. **Done in part on 2026-12-09: the manifest page gives 681 cartons, 7,831.5 kg and destination Chicago. It does not give the buyer (section 0.47).**
 
 **Limits of this round:**
 
@@ -3045,7 +3049,7 @@ This section is about the scripts. It gives no new fact about the piece. The est
 | Fact | Level |
 |---|---|
 | 31 more issues are read: 46/2025 to 52/2025, 01/2026 to 21/2026, and 28, 29, 35/2026. They have 25,405 design entries. 484 entries are in class 21 (games, toys, sports goods). | CONFIRMED |
-| With round 40, all issues from 46/2025 (2025-11-14) to 49/2026 (2026-12-04) are read. Issues before 46/2025 are not read. | CONFIRMED |
+| With round 40, all issues from 46/2025 (2025-11-14) to 49/2026 (2026-12-04) are read. Issues before 46/2025 are not read. **Out of date: round 46 read issues 01/2025 to 45/2025 too (section 0.47 Part 11).** | CONFIRMED |
 | No entry has Sporting Syndicate, Indesco, AndyMark or FIRST as owner. No entry has the word rugby. The only SSI designs in this period are the 2 round soccer balls of issue 41/2026 (section 0.41). | CONFIRMED |
 | All sports-ball designs of class 21 in these issues are round: Freewill Sports (2 footballs), GDM Sports of Belgium (3 balls with ring marks), Soccer International (a panel set). | CONFIRMED (4 pictures seen, 2 from the text) |
 | One entry with the title "BALL" is not round: design 464131-001 (issue 12/2026, owner a private person in Pune). It is a white egg shape with a relief of petals. It is probably decorative. It has no link to SSI or FIRST. | CONFIRMED (text), LIKELY (shape) |
@@ -3162,6 +3166,311 @@ opensupplyhub.org (HTTP 403; thus the Disney factory list is closed), ethicalsup
 - The Taiwan lane made 2 requests outside its log tool. Both are in the request log. (CONFIRMED)
 - The judge advises: stop more rounds of supplier names. Each round adds approximately 1 to 2% of the relevant Taiwan names, and no round gave a link to a buyer.
 
+### 0.47 Rounds 46 and 47: a person read the container tracking. The container went to Chicago. New term T, new estimates (2026-12-10)
+
+Question: a person read 9 public pages that a script cannot read (list in `data/PERSON_RESULTS_2026-12-10.md`). The most important one is the tracking page of the carrier. What do the new facts mean for A and B?
+
+A = the piece is the rugby-shape ball of Sporting Syndicate International (SSI). B = the Norfolk container of 2026-11-09 is AndyMark's.
+
+**Result: the container did not go to Omaha. It went by train from Norfolk to Chicago. A truck took it from the Chicago rail ramp on Monday 2026-11-16 at 06:59 and brought it back empty at 16:33 the same day. Chicago is the rail ramp that AndyMark's freight uses (section 3). New estimates: A = approximately 76% (band 54 to 87%), B = approximately 64% (band 38 to 80%). All numbers are GUESS.**
+
+The old term F4 (the meaning of the empty container at Omaha, sections 0.41 to 0.43) is now exactly 1.0: the box was empty in Chicago 18 days before the Omaha sighting, thus the Omaha sighting says nothing about the buyer. A new term T replaces F4. T is the likelihood ratio for B of the Chicago delivery with a truck turn of 9 hours 34 minutes.
+
+The buyer is still not named. No page shows the consignee, and the house bill is still hidden. The main rival is now a buyer near Chicago that is not AndyMark.
+
+Round 47: 4 lanes (route, rivals, content, census), each with a skeptic, 1 judge and 1 critic. The judge and the critic made no web request.
+
+**Part 1: the new facts (saved copies of the pages; full list in `data/PERSON_RESULTS_2026-12-10.md`).**
+
+| Fact | Level | Source |
+|---|---|---|
+| Container FSCU8311034 (40 ft high cube), booking CEI0349988. Receipt: Chawa (Ludhiana), India. Port of loading: Mundra. Port of discharge: Norfolk. **Place of delivery: Chicago, Illinois.** | CONFIRMED | CMA CGM tracking page, exported 2026-12-10 |
+| India: empty box out of the Ludhiana depot 2026-09-16; full box in at the Chawa rail ramp 2026-09-19; at Mundra 2026-09-28; on board APL ANTWERP 2026-10-14; departure 2026-10-15. | CONFIRMED | same page |
+| USA: arrival Norfolk 2026-11-09 05:00; discharged 19:18; on a train 2026-11-10 17:09; train arrival Chicago 2026-11-14 15:49; at the Chicago ramp 2026-11-15 01:20. | CONFIRMED | same page |
+| **"Gate out to consignee", Chicago, Monday 2026-11-16 06:59. "Gate in empty at depot", Chicago, 2026-11-16 16:33.** The time between the two is 9 hours 34 minutes. | CONFIRMED | same page |
+| **The rail ramp is "NS - LANDERS" (Norfolk Southern, Landers yard, south side of Chicago). The empty box went back to "LOGISTIC PARK CHICAGO".** This is most likely the BNSF Logistics Park Chicago area at Elwood, near Joliet (approximately 45 road miles from Landers; distance not measured). The first export of the page did not have these names. | CONFIRMED (names); LIKELY (place of the depot) | live tracking page, saved 2026-12-10 05:32 |
+| The page names no consignee. | CONFIRMED | same page |
+| The India ramp is Pristine Mega Logistics Park, Chawa (Ludhiana). | CONFIRMED | same page |
+| India customs manifest (Mundra, line 118): bill CEI0349988 of 2026-10-15, house bill "N.A.", next port USORF (Norfolk), **destination port USCHI (Chicago)**, cargo movement TC, **gross weight 7,831.5 kg, 681 cartons**, 1 full container (FCL). | CONFIRMED | ICEGATE "Manifest Details" page, read 2026-12-09 |
+| $7{,}831.5 / 681 = 11.50$ kg for each carton (gross). The division is exact. Thus the weight is a nominal value from the packing list, and all 681 cartons are most likely the same: one product, one carton type. | CONFIRMED (arithmetic); LIKELY (meaning) | note of a person, 2026-12-10 |
+| Mundra terminal (CT04): the container had 12.25 t gross (box and cargo). It came in by train on 2026-09-28 and went out on the vessel on 2026-10-14. The contents are then approximately 8.35 to 8.55 t. The declared weight is 7,831.5 kg. The difference can be pallets. | CONFIRMED (page); GUESS (pallets) | Adani Mundra container page |
+| India inland record: the empty box came into India on CMA CGM MUSCA (2026-09-01). It passed the gate of a logistics park in Ludhiana on 2026-09-15. The full box left the inland depot (Chawa Payal) on 2026-09-23 and was in the Mundra terminal on 2026-09-28. The vessel left 8 days late (plan 2026-10-06, real 2026-10-14). | CONFIRMED | Logistics Data Bank page |
+| The box was emptied on 2026-11-16 within one truck day of a Chicago ramp. It went back to a Chicago depot. The carrier used it again from BNSF Omaha on 2026-12-04, 18 days later. | CONFIRMED (dates); LIKELY (meaning) | tracking page; section 0.41 |
+| The receipt place and the dates agree with the invoice of 2026-09-15 and the shipping bill of 2026-09-17. This is the same lot. | CONFIRMED | sections 0.1 and 0.41 |
+| "TC" in the manifest means transhipment cargo with a through destination. "USCHI" and the tracking delivery place are the same fact. Do not count them 2 times. | LIKELY | content lane, from customs notice snippets |
+
+**Part 2: the other results of a person. None changes A or B (LR 1.0 each).**
+
+| Page | Result | Level |
+|---|---|---|
+| USPTO trademark search, owner FIRST (21 results), mark BIOCORE (42 results), owner AndyMark (6 results) | No filing names or shows a game piece. FIRST has no filing for BIOCORE or CANOPY; it has filed no game name since 2012. The 42 BIOCORE marks belong to other firms (none for a game or a ball). | CONFIRMED |
+| Onshape public search (2 searches, 27 documents) | Team documents only. No document of FIRST or AndyMark for 2027. Titles only were used. | CONFIRMED |
+| DGCIS export data of Punjab, rugby ball code 95066940, January 2025 to September 2026 | Values for each month to "World" only. No buyer, no country, no weight. The file cannot show the lot. | CONFIRMED |
+| ImportInfo page of AndyMark | 161 bills from 2012 to 2026-09, none in the last 30 days. The 4 visible bills are FUEL lots. The "sample bill" of 2026-08-04 belongs to a different consignee ("ANDY PARK", marine seats): the site merged 2 names. This explains the old snippet "ROUNDBALL 2026-08-04" (section 6). No record names AndyMark after 2026-09-14. That agrees with the manifest confidentiality of AndyMark (section 4), thus "no new bill" is expected in each case. Open detail: 3 records of August and September 2026 (from Yantian, Nansha and Shanghai) that the page counts but does not show. | CONFIRMED (page); LIKELY (meaning) |
+
+**Part 3: facts from the 4 lanes of round 47, after the skeptics.**
+
+| Fact | Level |
+|---|---|
+| The Port of Virginia has rail service from Norfolk to Chicago, Detroit, Kansas City and Columbus. An article of 2026-08-05 reports a CSX service from Norfolk to Indianapolis (5 days). No source shows that CMA CGM sells this service. | CONFIRMED (pages); the last sentence is a limit |
+| Kokomo is approximately 135 to 165 road miles from the Chicago ramps (2 h 45 min to 3 h 30 min each way). A truck can go there, wait for the unload, and come back in 9 h 34 min. The largest radius for this turn is approximately 150 to 240 road miles (the skeptics differ). | LIKELY |
+| The 15 saved AndyMark bills arrived at Los Angeles (7), Long Beach (7) and Boston (1). None came through Norfolk or from India. Thus "AndyMark freight goes by rail to Chicago" rests on the Los Angeles lane: one master bill says "rail to Joliet", and the FUEL lots had entry district Chicago. | CONFIRMED (counts); LIKELY (pattern) |
+| India ball weight unladen at Norfolk, 2025-06 to 2026-10: entry Norfolk 25,548 kg, entry Chicago 9,980 kg, entry Minneapolis 2,044 kg. 8,925 kg of the Chicago weight is one type of line: soccer balls, code 9506624080, approximately 2.75 USD each. | CONFIRMED (Census store) |
+| That type is Champro Sports (Bannockburn, Illinois). Its bill of 2026-09-25 (maker Soccer International, Mundra to Norfolk, 412 packages, own name) fits the Census line of 2026-09 (13,200 pieces, 5,209 kg, entry Chicago) and the Illinois state row (36,300 USD). | CONFIRMED (bill and lines); LIKELY (match) |
+| Champro-type lines had full containers before: 7,797 kg (2026-07), 8,071 kg (2026-03) and 8,404 kg (2025-10), all with entry Chicago. Since 2026-08 this importer uses unlading Norfolk. It is now on the same path as the SSI box. | CONFIRMED |
+| Other importers of India sports goods near Chicago: Palos Sports / School Health (Alsip, Illinois), Adolph Kiefer (Bloomington, Illinois), School Specialty (Greenville, Wisconsin). None shows SSI, Solitaire or ASF Global on its saved pages. | CONFIRMED (pages) |
+| One consignee row of SSI is an Amazon fulfillment center (2026-03-13, Charleston). | CONFIRMED |
+| The Census weight equals the gross weight of the bill for the FUEL lot (9,870 kg in both, 1 case). For Savi rugby lots, Census kg is 1.09 times the net weight of the bill. | CONFIRMED |
+| Commercial size 5 football and rugby lines weigh 0.42 to 0.45 kg for each piece in the Census data. | CONFIRMED |
+| The one Indiana lot of India balls in the 10-digit store (2025-12, 1,954 kg, volleyballs) had entry district 41 (Cleveland). | CONFIRMED |
+
+**Part 4: the new term T.**
+
+T = P(delivery Chicago with a truck turn of 9 h 34 min | B) / P(the same | not B). T takes the place of F4. Do not multiply T with the old F4 values.
+
+| Who | Low | Mid | High | Note |
+|---|---|---|---|---|
+| Rule set before the fact (section 0.42 Part 9) | | approximately 3 | | "delivery near Indianapolis or Chicago" |
+| Lane route | | 8.6 | | adds guessed chances for the turn time |
+| Skeptic of lane route | 3.1 | 5.8 | 10.6 | the place alone gives 3.5 |
+| Lane rivals | | 2.3 | | counted Champro 2 times |
+| Skeptic of lane rivals | 1.0 | 3.5 | 8 | |
+| Judge | 1.5 | 4 | 8 | |
+| Critic | 1.3 | 3.2 | 7 | a larger share of buyers near Chicago (20 to 25%) |
+| **Value in use** | **1.3** | **3.5** | **8** | between the judge and the critic |
+
+Why T is not larger:
+
+- A buyer in the Chicago area fits the fact as well as AndyMark does. A same-day drop and pick or a queue at a depot also gives a turn of 8 to 10 hours.
+- A lot that is unloaded at a warehouse near Chicago (a transload, an Amazon or other fulfillment inbound) fits too. Cartons of 11.5 kg fit such a lot.
+- The chance that AndyMark's Norfolk freight goes to the Chicago ramp is not measured. It rests on the Los Angeles lane. A direct rail service to Indianapolis exists since August 2026.
+
+Why T is above 1:
+
+- Before the fact, a buyer that is not AndyMark could be anywhere in the USA. Most India ball weight at Norfolk stays near the coast (entry Norfolk). Without the Champro type, only approximately 3% of it goes to Chicago.
+- Kokomo is inside one truck day of the Chicago ramps, and the turn time fits a live unload there.
+
+No other new fact changes a term (judge, confirmed by the critic): the weight for each carton (LR 1.0 for A and B: 11.5 kg is also what a commercial rugby ball carton weighs), "house bill N.A." (1.0), the dates (1.0), the manifest codes (1.0), the terminal weight (1.0).
+
+**Part 5: arithmetic (structure of section 0.42 Part 2).**
+
+$c = P(A \mid \neg B) = 0.345$ (odds 0.528) and $q = P(B \mid \neg A) = 0.01$ do not change.
+
+| Step | Term | Value | Level |
+|---|---|---|---|
+| 1 | Odds of $b = P(B \mid A)$ without F4 | 1.449 | section 0.43 Part 5 |
+| 2 | New odds of $b$ | $1.449 \times 3.5 = 5.07$, thus $b = 0.835$ | GUESS |
+| 3 | Odds of A | $0.528 \times 0.99 / (1 - 0.835) = 3.17$ | arithmetic |
+
+$$P(A) = \frac{3.17}{4.17} = 0.760,\qquad P(B) = 0.760 \times 0.835 + 0.240 \times 0.01 = 0.638$$
+
+Correction of the formula (critic): the factor $(1 - q) = 0.99$ was missing in section 0.43 Part 5. The effect is less than 0.005.
+
+| T | b | A | B |
+|---|---|---|---|
+| 1.0 (no information) | 0.592 | 0.56 | 0.34 |
+| 1.3 (low) | 0.653 | 0.60 | 0.40 |
+| 2 | 0.743 | 0.67 | 0.50 |
+| 3 | 0.813 | 0.74 | 0.60 |
+| 3.2 (critic) | 0.823 | 0.75 | 0.62 |
+| **3.5 (in use)** | **0.835** | **0.76** | **0.64** |
+| 4 (judge) | 0.853 | 0.78 | 0.67 |
+| 5.8 | 0.894 | 0.83 | 0.74 |
+| 8 (high) | 0.921 | 0.87 | 0.80 |
+
+The bands (A 54 to 87%, B 38 to 80%) are wider than the table at the low end. The reason: $q$ can be 0.05 to 0.10 and $c$ is a guess too (critic). The three states are now: B approximately 0.64; A and not B approximately 0.12; not A approximately 0.24.
+
+Meaning of "A and not B" (12%): the piece is the SSI ball, but this container is a different buyer's lot and AndyMark's lot is not visible. Meaning of "not A" (24%): the air sample of 2025-12 did not become the piece.
+
+**Part 6: buyer of the Norfolk container after round 47 (GUESS).**
+
+| Buyer | Estimate |
+|---|---|
+| AndyMark (or FIRST) | 64% |
+| An unknown client of ASF Global in the Chicago area (name hidden under the house bill) | 20% (round 48: 17%) |
+| A warehouse near Chicago that sends the cartons on: Amazon or other fulfillment inbound, or a transload for a buyer in any place | 6% (round 48: 9%) |
+| A different buyer in the Midwest inside one truck day (approximately 170 miles), without AndyMark | 4.5% |
+| Champro Sports | 2% |
+| Palos Sports, Adolph Kiefer, School Specialty or a different named importer near Chicago | 1.5% |
+| A buyer near a coast or in the South | 1.2% |
+| A buyer in Minnesota, Kansas or Missouri | 0.5% |
+| A buyer in the Omaha truck area | 0.3% |
+
+The Omaha class goes from 30% to less than 1%. Weisser Distributing, Oriental Trading and the other names of section 0.43 Part 6 are no longer candidates of note.
+
+**Part 7: probability split of the piece after round 47 (all GUESS).**
+
+| Piece | Before | After |
+|---|---|---|
+| Rugby-shape inflatable ball from SSI | 57% | 76% |
+| Round inflatable ball from a different maker | 12% | 7% |
+| Foam oval or seed | 10% | 5% |
+| Rigid plastic | 7% | 4% |
+| Fabric | 4% | 2% |
+| Other | 10% | 6% |
+
+**Part 8: what is in the container.**
+
+| Item | Value | Level |
+|---|---|---|
+| Gross weight | 7,831.5 kg in 681 cartons, 11.50 kg for each carton | CONFIRMED |
+| Shipping weight of one size 5 ball without air, with its share of the carton | 0.42 to 0.54 kg | LIKELY (Census lines of Savi and of India soccer balls) |
+| Balls in the container | approximately 17,000 (14,500 to 19,500). With equal cartons the count is 681 times a whole number: 23 balls give 15,663; 24 give 16,344; 25 give 17,025; 26 give 17,706. | GUESS |
+| Balls for each carton | 21 to 28 **(round 48: this is case 1 only. Case 2 is a light custom ball, 44 to 50 for each carton, approximately 30,000 to 34,000 balls. See section 0.48.)** | GUESS |
+| Dense packing (47 balls for each carton, 32,000 balls; scenario A of section 0.15) | excluded: it needs 17 to 22 kg for each carton | CONFIRMED (arithmetic) |
+| Mini balls | excluded by the September total | LIKELY |
+| Foam balls | not likely: the bill has the code of inflatable rugby balls | LIKELY |
+
+Kit arithmetic (GUESS): approximately 17,000 balls are sufficient for the kits of all teams when each kit has 3 or 4 balls. At 5 balls for each kit the count is at the limit. One container is too small for a full season (fields, events, sales); that was already counted in section 0.42 Part 6. If B is true, more lots must come or have come under hidden names. The count separates neither size 5 from size 4, nor a custom ball from a commercial ball.
+
+**Part 9: new reading rule for the Census file of November 2026 (publication 2027-01-07). It replaces the O-table of section 0.40 Part 1 for the Norfolk lot.**
+
+The weight of the lot is now known. The old rule looked for 8,000 pieces or more. The new rule looks for the weight, and it uses the price to remove the regular Chicago importer.
+
+Key line: a line from India, month 2026-11 (or 2026-12 if the entry was late), unlading Norfolk (district 14), code 9506.62 or 9506.69, with all of these:
+
+- sea weight 6,890 to 8,223 kg (gross minus 12% for a broker that declares net weight, gross plus 5%). Weak key: 6,657 to 8,600 kg, or a sum of 2 or 3 lines in the window, or a regular Champro-type line that is in the window after a regular lot of 3,700 to 5,300 kg is subtracted;
+- 0.25 to 0.8 kg for each piece **(round 48: use 0.20 to 0.8 kg, so that a light custom ball is not rejected; section 0.48)**;
+- 4 USD or more for each piece, or a code other than 9506624080. (SSI rugby balls are approximately 5.5 USD. The Champro type is approximately 2.75 USD.)
+
+Read also: pieces / 681. The expected value is 21 to 28 balls for each carton **(round 48: 21 to 50; 44 to 50 means a light ball)**. Entry district 39 (Chicago) is neutral, because the regular importer uses it too. Entry district 41 (Cleveland) points to Indiana. Toy lines are never a key.
+
+The state row decides. Chances of each outcome in the 3 states (judge; the 2 columns for not-B corrected by me for the buyer table of Part 6, as the critic asked; all GUESS):
+
+| Outcome | What the file shows | P(outcome given B) | P(given A and not B) | P(given not A) |
+|---|---|---|---|---|
+| N1 | a key line, and an Indiana India ball row by sea that agrees with it | 0.565 | 0.078 | 0.080 |
+| N1f | a key line, and a New Hampshire row that agrees with it | 0.003 | 0.029 | 0.001 |
+| N2 | a key line, and a row of a different state (most likely Illinois) agrees with it | 0.090 | 0.495 | 0.510 |
+| N3 | a key line, and no single state row agrees with it | 0.029 | 0.087 | 0.090 |
+| N4a | no key line, but an Indiana India ball row of 2,000 kg or more by sea, or an Indiana toy row 6,500 kg or more above its median | 0.155 | 0.049 | 0.050 |
+| N4b | no key line and no Indiana jump | 0.158 | 0.262 | 0.269 |
+
+From the present estimates (B 0.638, A and not B 0.122, not A 0.240):
+
+| Outcome | Chance of this outcome | Likelihood ratio for B | New B | New A |
+|---|---|---|---|---|
+| N1 | 0.39 | 7.1 | 0.93 | 0.95 |
+| N1f | 0.01 | 0.28 | 0.34 | 0.96 |
+| N2 | 0.24 | 0.18 | 0.24 | 0.49 |
+| N3 | 0.05 | 0.33 | 0.37 | 0.57 |
+| N4a | 0.12 | 3.1 | 0.85 | 0.90 |
+| N4b | 0.20 | 0.59 | 0.51 | 0.67 |
+| N0 | the file is not published before kickoff, or the control (the Savi lot at Savannah) is missing | 1 | no change | no change |
+
+Meaning in plain words: if the file shows the lot and Indiana has a row of the same weight (N1), B goes above 90%. If the lot shows and Illinois has the row (N2), B falls to approximately 24%: the buyer is then near Chicago and is not AndyMark. The chance of N1 is approximately 39%. The chance of N2 is approximately 24%.
+
+Limits of the rule: the state is the state that the filer declares. The 10-digit store has 17 months and the all-states store has 2 months, thus the base rates are thin. A full container of the regular Chicago importer in November would look like the lot by weight (chance approximately 0.12 for each month); the price filter removes it. The code change is in progress (a workflow with reviewers); it must be in the scripts before 2027-01-07.
+
+**Part 10: corrections of earlier text (this section replaces them).**
+
+- First paragraph and section 0.43 result: F4 = 1.0 exactly. A = 0.76 and B = 0.64 replace 0.57 and 0.35.
+- Section 0.43 Parts 1, 2 and 4 (the three chances of the Omaha fact): history only.
+- Section 0.43 Part 6 (buyer table): replaced by Part 6 above. Section 0.43 Part 7: replaced by Part 7 above.
+- Section 0.43 Part 10 item 2: wrong now. A Chicago or Norfolk line of lot size alone is not a plus for B, because the Champro type uses the same path. Use Part 9 above.
+- Section 0.43 Part 11 steps 1 and 3 and section 9 steps 0, 3, 8 and 9: done.
+- Section 0.42 Part 9, rows for the tracking page: observed, closed. The row for Nebraska, Iowa or South Dakota now has a low value. An Illinois or Wisconsin row of 6 to 8 t above the Champro level is the main negative sign.
+- Section 0.42 Part 6 (count in one container) and section 0.15 (scenarios): the count is approximately 17,000. Scenario A (dense packing) is excluded. Scenario B (approximately 13,600 balls, 20 for each carton) was near; the weight gives a higher count.
+- Section 0.40 Part 1 (O-table): replaced by the N-table of Part 9 for the Norfolk lot. The sentence "only the state row separates B from not-B" stays true. An entry-41 line is a small plus.
+- Section 3, line "rail to Chicago (Joliet) > truck to Kokomo": this is LIKELY, from one master bill of the Los Angeles lane and from the entry district of the FUEL lots.
+- Section 0.45 Part 1, "Issues before 46/2025 are not read": out of date. See Part 11.
+- Section 6, the ImportInfo "ROUNDBALL 2026-08-04" snippet: explained in Part 2. It is not an AndyMark bill.
+- `data/PROBABILITY_MODEL.md`: F4 = 1.0; T = 3.5 (1.3 to 8).
+
+**Part 11: round 46. The rest of the India design journal.**
+
+| Fact | Level |
+|---|---|
+| Round 46 read issues 02/2025 to 45/2025 of the India design journal (public PDF files): 23,824 design entries, 486 in class 21 (games, toys, sports goods). | CONFIRMED |
+| No design of SSI, AndyMark or FIRST. No design of an oval ball. 5 ball panel designs of Soccer International (Jalandhar) and 1 small round ball of a different firm. | CONFIRMED |
+| Lane error, found by its skeptic: the lane said that issue 01/2025 is not on the public list. It is. I read it with one permitted request: 514 entries; no SSI, AndyMark, rugby or inflatable text; 1 ball entry (Freewill Sports, "panel of the football", class 21-02). | CONFIRMED |
+| The journal is now read from issue 01/2025 to issue 49/2026. A custom ball that a maker makes to the order of a buyer has no registered design in most cases. LR 1.0. A and B do not change. | CONFIRMED (coverage); LIKELY (meaning) |
+
+**Part 12: rule notes of round 47.**
+
+No hard breach: no forbidden host, no login, no form, no guessed number, no ImportKey path outside `/i/` and the country pages. Logging gaps: the route lane log has no time stamps and its pages were not saved (the skeptic read the 2 pages again and confirmed them); the rivals lane did not log its 6 searches; the content lane log has dates only. The census lane proposed one try of the public Census API. Nothing was requested: www.census.gov stays closed until the planned poll of 2027-01-07.
+
+Errors of the judge that the critic found, all corrected above: 2 numbers of a "direct check" came from a different calculation; the factor 0.99 was missing; the bands were too narrow at the low end; the share of buyers near Chicago was low (15%; the critic uses 20 to 25%); the not-B columns of the N-table used the buyer mix before T; the transload class was too small.
+
+**Part 13: what is still missing (critic), and the next steps for scripts.**
+
+1. ASF Global's Chicago office, its warehouses near Chicago, and the other lots of Solitaire Logistic with destination Chicago: answered in section 0.48 (no own site near Chicago; the records show only the port of unlading).
+2. The packing of SSI rugby balls (balls for each carton in catalogs): answered in section 0.48 (no source gives SSI's packing; the Jalandhar standard is 50 balls for each carton).
+3. The Census code change of Part 9: in progress.
+4. Between 2027-01-02 and 2027-01-06: read the ImportKey page of Champro Sports one time for a November 2026 bill at Norfolk. If Champro had a full container in November, the price filter of Part 9 is necessary to read the file.
+5. The dated tests do not change: India export statistics of October and November 2026 (`india_stats.py`), the FIRST post about the box (approximately 2027-01-04 to 01-08), the Census files (2027-01-07), kickoff (2027-01-09).
+
+**Part 14: steps for a person (all optional; details in `HUMAN_STEPS.md`).**
+
+1. CMA CGM web page of inland points: does CMA CGM sell rail from Norfolk to Indianapolis? If yes, T goes down a little (AndyMark could have used it). If no, T goes up a little.
+2. AndyMark and FIRST pages: is there a rugby ball or a rugby-shape ball that is not a game piece (a product for sale, a practice item, a gift)? This tests $q$, the chance that the container is AndyMark's but the ball is not the piece.
+3. Census rule: does the statistical month follow the date of entry or the date of release? This decides whether the lot is in the November file or the December file.
+4. The CBP request D (`FOIA_REQUEST_DRAFTS.md`) now names the vessel, the weight, the cartons and the rail move. Only the buyer name on the house bill is missing.
+5. A free account at a trade-data site can show the 2 hidden records of the master bill. The user decides; a script does not log in.
+
+**Limits of this round:**
+
+- T is a guess. No measured data exist for truck turn times, for the share of hidden ASF clients near Chicago, or for the ramp that AndyMark's Norfolk freight would use.
+- The lanes of round 47 did not know the names of the ramp and of the depot. The live page gives them (Part 1): ramp NS Landers, empty return at Logistic Park Chicago. A truck route Landers, then Kokomo, then Elwood is approximately 300 road miles (GUESS from memory). With an unload of 2 to 3 hours, that is approximately 9 hours. The observed time is 9 h 34 min. Round 49 checks the distances, the gate hours and what this means for T. Until then T does not change.
+- All class shares of Part 6 are guesses that agree with B = 0.64. They are not measured.
+
+### 0.48 Round 48: the forwarder's sites near Chicago, and the packing of the balls (2026-12-10)
+
+Question: two items that the critic of round 47 listed as missing. (1) Does ASF Global have an office, a warehouse or a transload site near Chicago? (2) How many balls are in one carton?
+
+**Result: T, A and B do not change (T = 3.5, A = 76%, B = 64%). The count of balls now has 2 cases. All numbers are GUESS.**
+
+2 lanes, each with a skeptic, and 1 judge. The judge made no web request. No rule breach was found.
+
+**Part 1. ASF Global near Chicago**
+
+| Fact | Level |
+|---|---|
+| ASF's own web site lists US offices at 3 places only: Charleston, South Carolina (head office in Mount Pleasant), Savannah, Georgia, and Mobile, Alabama. No page and no search result names an ASF office, warehouse or container freight station in Chicago, Illinois or Indiana. | CONFIRMED (pages); LIKELY (absent in fact) |
+| ASF sells truck, transload, warehouse and rail service through "100+ unique providers" to "every US state". Thus a transload near Chicago by a third party is available to each ASF client. | CONFIRMED (text) |
+| A sister firm, ASF Intermodal (container trucks), opened a terminal at Rockdale, Illinois, next to Joliet, in 2013. The truck group merged into ContainerPort Group on 2018-01-01. That ASF Global stayed out of the merger rests on a search snippet only. | CONFIRMED (2 articles); LIKELY (the last sentence) |
+| ASF Global is the forwarder on AndyMark's Los Angeles lane, which goes by rail to Joliet and by truck to Kokomo (section 3). Thus ASF already buys truck moves from Chicago ramps for AndyMark. | LIKELY |
+| Solitaire Logistic (ImportKey page, read 2026-12-10): 195 shipments in 12 months, to ASF GLOBAL LLC (141), ASF GLOBAL (38) and Uber Freight (16). Ports of unlading: Savannah approximately 52%, Los Angeles 19%, Norfolk 15%. The newest row is of 2026-12-03 (Mundra to Norfolk, yarn). No row shows a place of delivery. | CONFIRMED |
+| No second SSI lot and no second rugby ball lot is visible on the 2 pages. The pages show only the 5 newest rows, thus this null result has low power. | CONFIRMED (pages); the meaning is a limit |
+| `data/shipments.jsonl` has 9 different Solitaire to ASF bills: Charleston 5, Norfolk 3, Savannah 1. No row names Chicago or an inland place. The fields hold only the port of unlading. | CONFIRMED |
+
+Meaning (judge): the lane and its skeptic gave a likelihood ratio for the Chicago delivery (1.5 / 3.5 / 8 and 1.3 / 2.5 to 3 / 6). This is the same fact that T already holds. It is not applied a second time. The new part, "ASF has no own site near Chicago", has LR approximately 1.05 for B: a truck turn of 9 h 34 min fits a live unload at a third-party warehouse as well as at the buyer. One change inside "not B": 3 points go from "unknown ASF client in the Chicago area" (20% to 17%) to "a warehouse near Chicago that sends the cartons on" (6% to 9%).
+
+**Part 2. The packing: 2 cases for the count**
+
+| Fact | Level |
+|---|---|
+| Jalandhar makers pack rugby balls without air, each in a plastic bag, 50 in one export carton. One maker gives the carton size: 24 x 20 x 13 inches (approximately 0.102 cubic metres). No source gives the packing of SSI. | CONFIRMED (3 maker pages) |
+| SSI's own audit reports say that its balls are deflated, put in plastic bags and then in master cartons (section 0.1). | CONFIRMED |
+| 681 cartons of that size are 69.7 cubic metres. That is 92% of a 40 ft high cube container. 681 is approximately the largest count of this carton that goes into the container without pallets. | GUESS (stow arithmetic; the carton size of SSI is not known) |
+| AndyMark's 2026 FUEL cartons had 10.5 kg (42 foam balls). Retail rugby ball cartons of SSI and Savi have approximately 9 to 10.6 kg. The Norfolk cartons have 11.5 kg. Thus the carton weight does not separate a game piece from a retail ball. | CONFIRMED (arithmetic) |
+| The price of approximately Rs. 561 for each ball (section 0.15) is a guess for a pool of balls. It is not the price of the Norfolk lot. It cannot exclude a small or light ball. | correction |
+
+Model: gross weight of a carton = count x (ball + 12 g bag) + 0.9 to 1.4 kg for the empty carton.
+
+| Case | Ball | Balls for each carton | Balls in the container | Weight (GUESS) |
+|---|---|---|---|---|
+| 1 | normal size 5 mass (0.41 to 0.46 kg) or size 4 | 21 to 28 (size 5: 21 to 26) | approximately 16,500 (14,000 to 19,500) | 70% |
+| 2 | a light custom ball of 0.2 to 0.3 kg | 44 to 50 | approximately 30,000 to 34,000 | 30% |
+| excluded | size 5 in dense packing (47 for each carton) | | 32,000 | needs 17 to 22 kg for each carton |
+
+Notes:
+
+- Case 2 comes from the stow fact: the count 681 fits the standard 50-ball carton. This can be a coincidence.
+- My note: the air record of 2025-12 says "SIZE: 5" (section 0, row 1). A size 5 ball of normal construction has 0.41 to 0.46 kg. That supports case 1, unless the custom ball has the size 5 shape with a lighter wall. A game piece that robots throw can be lighter than a match ball.
+- Kits (GUESS): case 1 covers the kits at 3 balls for each kit with the fields, or at 4 balls without the fields. It does not cover 5 balls for each kit. If B is true and case 1 is true, a second lot or air freight must exist. Case 2 covers kits, fields and some stock in one container.
+- The likelihood ratio of the weight for A is approximately 1.0 (0.85 / 1.05 / 1.3).
+
+**Part 3. Changes that follow**
+
+1. Census key line (section 0.47 Part 9): the weight for each piece is 0.20 to 0.8 kg (not 0.25 to 0.8). Pieces / 681 is expected at 21 to 50. A line of approximately 16,000 pieces at 0.45 to 0.5 kg means case 1. A line of 30,000 or more pieces at approximately 0.25 kg means a light custom ball; that is a small plus for B (LR approximately 1.3, GUESS), because game pieces are light and kits need many balls.
+2. The tracker reads the 2 ImportKey pages (ASF Global, Solitaire Logistic) 2 times each day, as before. A second SSI lot with code 95066940 is a plus for B. No second lot before kickoff is a small minus only (approximately 0.9), because the pages show 5 rows.
+3. The piece split of section 0.47 Part 7 does not change. A light ball is still an inflatable rugby-shape ball from SSI.
+
+**Part 4. Steps for a person (added to `HUMAN_STEPS.md`)**
+
+The value or the count of the lot decides between case 1 and case 2. The India shipping bill page (step 20 of `HUMAN_STEPS.md`) can show the invoice value. A trade-data site with an account (step 12) can show the count.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -3212,7 +3521,7 @@ This is the pattern that the tracker looks for.
 | Goods text | "( MM) ROUNDBALL" |
 | Carton marks | "ANDYMARK ITEM: AM-5801 G.W: 10.5KG MEAS: 61.5CM X 46.5CM X 53CM ... MADE IN TAIWAN" |
 | One bill | 940 cartons, 9,870 kg, 2 containers of 40 ft |
-| Route | Kaohsiung > Los Angeles > rail to Chicago (Joliet) > truck to Kokomo, Indiana |
+| Route | Kaohsiung > Los Angeles > rail to Chicago (Joliet) > truck to Kokomo, Indiana (LIKELY: from one master bill that says "rail to Joliet" and from the entry district Chicago of the FUEL lots; round 47) |
 | Ships | Yang Ming U-class: YM UPSURGENCE, YM UNIFORM, YM UTILITY, YM UNIFORMITY, YM UPWARD |
 | Carrier bills (master) | ONEYTPEF... (Ocean Network Express, Taipei office) |
 | Forwarder bills (house) | ASFNIFS... (ASF Global LLC; origin agent International Freight Services, Taipei) |
@@ -3242,7 +3551,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 - International Freight Services (ImportKey): 63 US shipments in 12 months. 34 went to ASF GLOBAL LLC. Shipments each month, December 2025 to December 2026: 12, 13, 7, 2, 4, 2, 3, 4, 2, 1, 7, 4, 2. The peak of 12 and 13 is the FUEL season. October 2026 has a peak of 7. The buyer split of that peak is not visible.
 - 6 master bills International Freight Services > ASF Global of 2026 are not read yet: 4 in the third quarter (40.2 t), 2 in the fourth quarter (approximately 20.8 t, approximately 4 container units). These are the best open lead. A person with a browser can read them (section 9).
 - Conflict: ImportGenius partner totals show only 1 more container between 2026-09-11 and 2026-12-01 (the tile bill). ImportYeti shows 3 bills in the fourth quarter. One of the two sites is behind.
-- Not verified: a search snippet says that ImportInfo lists an AndyMark "ROUNDBALL" row with an estimated arrival of 2026-08-04. A second agent could not confirm it.
+- Not verified: a search snippet says that ImportInfo lists an AndyMark "ROUNDBALL" row with an estimated arrival of 2026-08-04. A second agent could not confirm it. **Explained on 2026-12-10: a person read the page. The date 2026-08-04 belongs to a bill of a different consignee that the site merged with AndyMark by error. There is no such AndyMark row (section 0.47 Part 2).**
 
 ## 6. Mass scan of suppliers
 
@@ -3296,13 +3605,13 @@ The 3 steps in section 0 come first. Then:
 
 1. **ImportYeti**: open `https://www.importyeti.com/supplier/international-freight-services`, open the customer ASF Global, and read each bill from July 2026 to today. The user read ImportYeti on 2026-12-08 and found nothing there. The public pages only: the full bill pages need a paid account (report of the user, 2026-12-09).
 2. **ImportGenius** (free account): search the marks for `AM-5901`, `AM5901`, `"ANDYMARK ITEM"`, `BIOCORE`, `KK-AM59`, from 2026-06-01.
-3. **ImportInfo**: open `https://www.importinfo.com/andymark-inc` and look for rows after 2026-02-03.
+3. **ImportInfo**: open `https://www.importinfo.com/andymark-inc` and look for rows after 2026-02-03. **Done on 2026-12-10: no visible row after 2026-02-03; 3 records of August and September 2026 are counted but not shown (section 0.47 Part 2).**
 4. **Panjiva** (account): notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee ASF GLOBAL.
-0. **India customs public page (ICEGATE)**: the steps are in section 0.9. Free, no login, approximately 5 minutes.
-8. **Carrier tracking of the Norfolk bill (added in round 33)**: open the tracking page of CMA CGM (cma-cgm.com) in a browser, bill `CEI0349988` (then container `FSCU8311034`). Read the place of delivery and each rail or truck move in the USA before 2026-12-04. A delivery near Indianapolis or Chicago is a plus for AndyMark.
+0. **India customs public page (ICEGATE)**: the steps are in section 0.9. Free, no login, approximately 5 minutes. **Done on 2026-12-09: 681 cartons, 7,831.5 kg, destination Chicago; no buyer name (section 0.47).**
+8. **Carrier tracking of the Norfolk bill (added in round 33)**: open the tracking page of CMA CGM (cma-cgm.com) in a browser, bill `CEI0349988` (then container `FSCU8311034`). Read the place of delivery and each rail or truck move in the USA before 2026-12-04. A delivery near Indianapolis or Chicago is a plus for AndyMark. **Done on 2026-12-10: delivery Chicago; the box came back empty on the same day, 2026-11-16 (section 0.47).**
 6. **Carrier tracking of the Sporting King bill**: open the Cargo Tracking page of Ocean Network Express (one-line.com) in a browser, bill `ONEYTPEG87645700`. Read the final place of delivery and the weight (section 0.24). **Done by the user on 2026-12-09: Columbus, Ohio; 20,667.89 kg in 2 containers (section 0.33).**
 7. **ImportDoor (the user tried it on 2026-12-09: the bill details are in a paid plan, and the data stops at October 2026; section 0.33), PortExaminer search form, USPTO trademark search**: 3 optional steps of round 25. The details are at the end of section 0.25.
-9. **Container search in India (added in round 40)**: the Adani Mundra container tracking (adaniports.com, port Mundra CT4, container `FSCU8311034`) and the Logistics Data Bank container search (ldb.co.in). Read the gate-in date and the stuffing place of September 2026. Each page has a captcha, thus a person must do this. The result does not name the buyer; the value is small.
+9. **Container search in India (added in round 40)**: the Adani Mundra container tracking (adaniports.com, port Mundra CT4, container `FSCU8311034`) and the Logistics Data Bank container search (ldb.co.in). Read the gate-in date and the stuffing place of September 2026. Each page has a captcha, thus a person must do this. The result does not name the buyer; the value is small. **Done on 2026-12-10: 12.25 t gross at the terminal; the box was filled between 2026-09-15 and 2026-09-19 (section 0.47 Part 1).**
 10. **Census files by hand (added in round 42; only if the script is refused on 2027-01-07)**: open `https://www.census.gov/foreign-trade/data/` in a browser and download the November 2026 files: State Imports by HS6 (`ISTHSM2611.ZIP`), State Exports by HS6 (`STHS6M2611.ZIP`) and the port-level import file (`IMDB2611.ZIP`, "Merchandise Trade Imports"). Put the 3 files in one folder. Then run `CENSUS_LOCAL_DIR=<folder> python3 census_watch.py` and `CENSUS_LOCAL_DIR=<folder> python3 census_detail.py`. With this variable the scripts read the local files and make no request. Reason: www.census.gov gave HTTP 429 to the script 2 times on 2026-12-10 (section 0.44).
 5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. Request D (the Norfolk bill) is the most useful one. The chance of an answer before kickoff is less than 10%.
 

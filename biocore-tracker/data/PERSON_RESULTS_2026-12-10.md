@@ -23,6 +23,22 @@ Level: CONFIRMED (saved copies of the pages that a person read in a browser and 
   - **2026-11-16 16:33 GATE IN EMPTY AT DEPOT, Chicago, IL** (9 hours 34 minutes later, same day)
 - The page names no consignee and no ramp or depot name.
 
+### A2. The same tracking, live web page, saved 2026-12-10 05:32 (second upload)
+
+The live page has the same moves and times. It adds the terminal names that the first export did not have:
+
+- India ramp: Chawa, Pb (Ludhiana), **PRISTINE MEGA LOGISTICS PARK PVT** (gate in 2026-09-19 18:00; "gate out from ramp" by rail 2026-09-23 23:00).
+- Norfolk: NORFOLK INTERNATIONAL TERMINAL. "Load on train" 2026-11-10 17:09; "gate out from ramp" 2026-11-12 03:43.
+- **Chicago rail ramp: "CHICAGO, IL NS - LANDERS"** (train arrival 2026-11-14 15:49; discharged from rail 2026-11-15 01:18; gate in at ramp 01:20; **gate out to consignee 2026-11-16 06:59**). This is the Landers yard of Norfolk Southern, on the south side of Chicago.
+- **Empty return: "CHICAGO, IL LOGISTIC PARK CHICAGO"** (gate in empty at depot 2026-11-16 16:33). LIKELY: this is the BNSF Logistics Park Chicago area at Elwood, Illinois, near Joliet, approximately 45 road miles from the Landers yard (the distance is a GUESS from memory, not measured). It agrees with the later sighting of the empty box on the BNSF network at Omaha.
+- The page still names no consignee.
+- The page says that a container shows no more data when it is back at the depot for more than 15 days. The data were still there on 2026-12-10.
+
+### A3. Note of a person on the manifest weight (2026-12-10)
+
+- $681 \times 11.5 = 7{,}831.5$ exactly. Thus the gross weight is a nominal value from the packing list: each carton is declared with 11.5 kg. LIKELY: all 681 cartons are the same (one product, one carton type).
+- The table "How to read the result" in step 3 of `HUMAN_STEPS.md` had no row for 10 to 15 kg. It is corrected.
+
 ## B. India customs (ICEGATE) "Manifest Details", site INMUN1 (Mundra), bill CEI0349988, read 2026-12-09
 
 - Rotation number 1214217, rotation date 2026-09-28. Vessel code 9HA4736, voyage IDM080W19, IMO 9532795. Terminal operator INMUN1MSE1.

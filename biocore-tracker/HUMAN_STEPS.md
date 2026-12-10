@@ -8,8 +8,10 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 
 **The two questions**
 
-- A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 57%.
-- B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 35%.
+- A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
+- B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
+
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 12 to 25. The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -34,14 +36,14 @@ Do the steps in this sequence. Step 1 has the largest effect.
 
 | Step | Task | Time | Cost | Effect |
 |---|---|---|---|---|
-| 1 | CMA CGM container tracking | 5 minutes | free | Very large for B |
+| 1 | CMA CGM container tracking | 5 minutes | free | **Done 2026-12-10** |
 | 2 | CBP records request (FOIA) | 15 minutes | 0 to 100 USD | Can give the proof. The answer is slow. |
-| 3 | India customs manifest search | 10 minutes | free | Medium (the weight of one carton) |
+| 3 | India customs manifest search | 10 minutes | free | **Done 2026-12-09** |
 | 4 | Taiwan customs statistics | 20 minutes | free | Medium (shows a competing lot from Taiwan) |
-| 5 | Onshape public search | 5 minutes | free | Small chance, but a hit shows the piece |
-| 6 | USPTO trademark search | 10 minutes | free | Small |
-| 7 | India trade statistics by district | 10 minutes | free | Small |
-| 8 | Container search in India | 10 minutes | free | Small |
+| 5 | Onshape public search | 5 minutes | free | **Done 2026-12-10** (do it again in the last week before kickoff) |
+| 6 | USPTO trademark search | 10 minutes | free | **Done 2026-12-10** |
+| 7 | India trade statistics by district | 10 minutes | free | **Done in part 2026-12-10** (the file has no buyer and no weight) |
+| 8 | Container search in India | 10 minutes | free | **Done 2026-12-10** |
 | 9 | Trade-data sites with an account | 30 minutes | free to paid | Medium, if the site shows the bill |
 | 10 | Census files by hand | 10 minutes | free | Only on 2027-01-07, and only if the script is refused |
 | 11 | CBP manifest data by telephone | not known | not known | Not verified |
@@ -103,6 +105,7 @@ How to read the result (gross weight divided by 681 cartons):
 | Weight of one carton | Meaning |
 |---|---|
 | approximately 10 kg | approximately 20 full-size balls in a carton (approximately 13,600 balls) |
+| **11.5 kg (the result of 2026-12-09)** | **approximately 21 to 28 full-size balls in a carton, most likely 24 or 25 (approximately 16,300 to 17,000 balls). Arithmetic: the empty carton is approximately 1 to 1.3 kg; a size 5 ball without air is approximately 0.41 to 0.46 kg.** |
 | approximately 15 kg | approximately 68 small balls in a carton |
 | 17 to 30 kg | 50 to 68 full-size balls in a carton (dense packing) |
 
@@ -200,6 +203,9 @@ Present state: the container went to Chicago by train. A truck took it on 2026-1
 | 20 | India shipping bill status at the correct depot | 10 minutes | Medium (invoice value, thus the count of balls) |
 | 21 | Screenshots of the teaser video and of the product page | 10 minutes | Small to medium |
 | 22 | China customs statistics | 20 minutes | Small |
+| 23 | CMA CGM list of inland points: rail from Norfolk to Indianapolis | 5 minutes | Small (changes the weight of the Chicago fact a little) |
+| 24 | A rugby ball on AndyMark or FIRST pages that is not a game piece | 10 minutes | Medium (a hit is a minus for A) |
+| 25 | Census rule for the month of an import record | 10 minutes | Small (tells which file has the lot) |
 
 ### Step 12. India export data sites
 
@@ -313,10 +319,41 @@ How to read the result: this step only tests the rival idea "a maker in China". 
 
 ---
 
+### Step 23. CMA CGM inland points
+
+1. Open `cma-cgm.com` in a browser. Look for the page that lists inland services or rail ramps for the port of Norfolk (words: "intermodal", "inland", "rail ramps", "Norfolk").
+2. Read whether Indianapolis is in the list for Norfolk.
+3. Give back: yes or no, and a screenshot.
+
+Why: a rail service from Norfolk to Indianapolis exists since August 2026. If CMA CGM sells it, AndyMark could have used it in place of Chicago, and the Chicago fact is a little weaker. If CMA CGM does not sell it, Chicago is the normal ramp for Kokomo.
+
+### Step 24. A rugby ball that is not a game piece
+
+1. Open `andymark.com` and `firstinspires.org` in a browser. Search for the words `rugby`, `football`, `oval ball`, `inflatable`.
+2. Look for a product, a gift, a practice item or an outreach item that is a rugby-shape ball and is not the 2027 game piece.
+3. Give back: the page address and a screenshot, or "nothing found".
+
+Why: the estimate assumes that AndyMark has no reason to buy 17,000 rugby balls other than the game. A hit shows a different reason.
+
+### Step 25. Census rule for the month
+
+1. Open `https://www.census.gov/foreign-trade/` in a browser. Look for the guide to the trade statistics (words: "statistical month", "date of importation", "date of entry", "carry-over").
+2. Read which date sets the month of an import record: the date of arrival, the date of entry, or the date of release.
+3. Give back: the sentence and the page address.
+
+Why: the container came on 2026-11-09 and left the rail ramp on 2026-11-16. If the month follows the entry or release date, the lot is in the November file (2027-01-07). If the entry was late, it is in the December file (after kickoff).
+
 ## Steps that are done or closed
 
 | Step | Result |
 |---|---|
+| Step 1, CMA CGM tracking | Done 2026-12-10: Norfolk, then train to Chicago. A truck took the box on 2026-11-16 at 06:59 and brought it back empty at 16:33. No consignee name. B went from 35% to 64%. |
+| Step 3, India manifest search | Done 2026-12-09: 681 cartons, 7,831.5 kg (11.50 kg for each carton), destination Chicago. No buyer name. Approximately 16,500 balls of normal mass, or approximately 32,000 light balls. Step 20 (invoice value) or step 12 (count) decides between the two. |
+| Step 5, Onshape public search | Done 2026-12-10: 27 team documents. None of FIRST or AndyMark. |
+| Step 6, USPTO trademark search | Done 2026-12-10: 3 searches. No filing for a game piece. |
+| Step 7, India statistics | Done in part 2026-12-10: the state file gives values for each month only. It cannot show the lot. |
+| Step 8, container search in India | Done 2026-12-10: 12.25 t gross at the Mundra terminal. The box was filled between 2026-09-15 and 2026-09-19. The vessel left 8 days late. |
+| ImportInfo page of AndyMark (no account) | Done 2026-12-10: no visible bill after 2026-02-03. Step 18 (with an account) is still open. |
 | ONE tracking of the Sporting King bill | Done 2026-12-09: Columbus, Ohio. This lot is not AndyMark's. |
 | ICEGATE search by shipping bill `6932765` | Done 2026-12-09: "No Record Available" at 5 locations. |
 | ImportYeti public pages | Done 2026-12-08: nothing. The bill pages need a paid account. |
