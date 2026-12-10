@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 to 41 are of rounds 50 to 52; steps 42 to 50 are new, see the third list). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 to 41 are of rounds 50 to 52; steps 42 to 51 are new, see the third list). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -753,6 +753,20 @@ Why: the checkout prices of item am-5901 give exact billed weights: 5 lb for the
 4. Remove the item from the cart.
 
 How to read the result: I calculate the billed weight from the 2 overnight prices. 7 or 8 lb means that the store uses typed weights. Then 5 lb and 11 lb are near the true weights of the 2027 packs, and a size 5 ball agrees with a kit of 3 or 4 balls. 17 or 18 lb means that the store uses box sizes. Then the 2027 kit box is 11.4 liters or smaller and the 1/5 field box is 25.1 liters or smaller. A large foam ball does not fit such boxes, and a ball without air does.
+
+### Step 51. Place of delivery of 3 lots with goods text that cannot be read (added 2026-12-10, round 55)
+
+Value: small (each lot has a chance below 0.5%, but a place near Chicago or in Indiana changes that much). Time: 10 minutes. Cost: free. Needs: nothing (no account).
+
+Why: an audit of all 217 stored records with a hidden buyer found 3 lots whose goods cannot be read. The carrier tracking page shows where each lot went.
+
+1. Evergreen (`shipmentlink.com`, "Cargo Tracking", by bill of lading): enter `003601341738` (full number `EGLV003601341738`; maker Build Ray, Taiwan; Kaohsiung to Los Angeles, 2026-11-17).
+2. Ocean Network Express (`one-line.com`, "Cargo Tracking"): enter `SZPGY9048300` (full number `ONEYSZPGY9048300`; Welfull Group, China; Yantian to Long Beach, 2026-12-01).
+3. CMA CGM (`cma-cgm.com`, "Tracking"): enter `CHN4142742` (Shanghai to Norfolk, 2026-12-02). This bill is also in step 45.
+4. Write down for each: the place of delivery, each rail move, the weight and the count of containers if the page shows them.
+5. Use only these 3 numbers. Do not try other numbers.
+
+How to read the result: a place of delivery at Chicago, Indianapolis or Kokomo makes the lot a real candidate (give it to the session). A different place closes the lot.
 
 ## Steps that are done or closed
 

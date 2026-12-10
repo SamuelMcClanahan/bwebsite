@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 54 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.58 and 2.1.1). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 54 search rounds and 1 full audit of the stored records and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.59 and 2.1.1). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -3215,7 +3215,7 @@ Round 47: 4 lanes (route, rivals, content, census), each with a skeptic, 1 judge
 |---|---|
 | The Port of Virginia has rail service from Norfolk to Chicago, Detroit, Kansas City and Columbus. An article of 2026-08-05 reports a CSX service from Norfolk to Indianapolis (5 days). No source shows that CMA CGM sells this service. | CONFIRMED (pages); the last sentence is a limit |
 | Kokomo is approximately 135 to 165 road miles from the Chicago ramps (2 h 45 min to 3 h 30 min each way). A truck can go there, wait for the unload, and come back in 9 h 34 min. The largest radius for this turn is approximately 150 to 240 road miles (the skeptics differ). | LIKELY |
-| The 15 saved AndyMark bills arrived at Los Angeles (7), Long Beach (7) and Boston (1). None came through Norfolk or from India. Thus "AndyMark freight goes by rail to Chicago" rests on the Los Angeles lane: one master bill says "rail to Joliet", and the FUEL lots had entry district Chicago. | CONFIRMED (counts); LIKELY (pattern) |
+| The 15 saved AndyMark bills arrived at Los Angeles (7), Long Beach (7) and Boston (1) (corrected in round 55: the store has 17 bills: Los Angeles 7, Long Beach 9, Boston 1). None came through Norfolk or from India. Thus "AndyMark freight goes by rail to Chicago" rests on the Los Angeles lane: one master bill says "rail to Joliet", and the FUEL lots had entry district Chicago. | CONFIRMED (counts); LIKELY (pattern) |
 | India ball weight unladen at Norfolk, 2025-06 to 2026-10: entry Norfolk 25,548 kg, entry Chicago 9,980 kg, entry Minneapolis 2,044 kg. 8,925 kg of the Chicago weight is one type of line: soccer balls, code 9506624080, approximately 2.75 USD each. | CONFIRMED (Census store) |
 | That type is Champro Sports (Bannockburn, Illinois). Its bill of 2026-09-25 (maker Soccer International, Mundra to Norfolk, 412 packages, own name) fits the Census line of 2026-09 (13,200 pieces, 5,209 kg, entry Chicago) and the Illinois state row (36,300 USD). | CONFIRMED (bill and lines); LIKELY (match) |
 | Champro-type lines had full containers before: 7,797 kg (2026-07), 8,071 kg (2026-03) and 8,404 kg (2025-10), all with entry Chicago. Since 2026-08 this importer uses unlading Norfolk. It is now on the same path as the SSI box. | CONFIRMED |
@@ -3806,6 +3806,42 @@ This section is about the tools. It has no new fact about the piece. The estimat
 - **Test for the Census file of 2027-01-07:** the count of pieces divided by 681. Approximately 21 to 25 means size 5. Approximately 45 to 53 means midi. Approximately 73 to 84 means mini.
 
 **Part 4. Decisions.** No more news searches in Hindi or Punjabi with this search engine (the power is too low). No more Kokomo media search before kickoff. No more supply and demand model (it cannot separate the cases).
+
+### 0.59 Round 55: audit of the 217 stored records with a hidden buyer or a watched forwarder (2026-12-10)
+
+Offline audit: 3 auditors (goods and mass, Taiwan and China lane, AndyMark pattern), 1 skeptic, 1 judge. No network request. Data: `data/shipments.jsonl` (11,787 rows) and `data/supplier_scan.json` (6,935 names, 3,184 pages).
+
+**Result: no rival lot. The lead container is the only strong record. Likelihood ratio 1.0: A = 76% and B = 64% do not change (GUESS).**
+
+| Record | Result | Chance (GUESS) |
+|---|---|---|
+| CMDUCEI0349988, Mundra to Norfolk, 2026-11-09, 681 cartons | The only record with a watched forwarder and sports goods together (CONFIRMED). The skeptic found no named regular buyer on this lane. | 64% (reference) |
+| EGLV003601341738, Build Ray (Taiwan), Kaohsiung to Los Angeles, 2026-11-17, masked text "... SET" | Open. Both lots of the maker have a hidden buyer; the first was ballet bars (LIKELY one other buyer). | 0.4% |
+| MEDUAIG11204, Taizhou Linfeng, "PLASTIC TOYS", 610 cartons | LIKELY Ross (same text form as a named Ross row). | 0.15% |
+| ONEYSZPGY9048300, Welfull, masked, 1,505 cartons, 2026-12-01 | General trader; too late for a first lot. | 0.1% |
+| ONEYTPEG87645700, Sporting King | Closed (section 0.33: Columbus, Ohio; $20667.89/1331 = 15.5$ kg for each carton). | 0.1% |
+| ZIMUBKK80469408, M P World Polymer, "RUBBER FOAM TOYS" | Closed: 225 cartons (scan header); same text for 3 named buyers. | 0.1% |
+| CMDUCHN4142742, ASF Asia Shanghai to ASF Global, 45 X, 2026-12-02 | No goods text (the 45 X are LIKELY a reference line); late. | 0.2% |
+
+- All other records of the 217 together: approximately 0.5%. The first lot is not in the 217: approximately 34%. (GUESS)
+- No text of the 217 has AM-59xx, AndyMark, Kokomo, BIOCORE, ROUNDBALL, "inflatable" or "rugby". This is not evidence: 0 of the 11,787 stored rows show a carton mark, also not the FUEL rows. (CONFIRMED)
+- Macro Giant: no US lot after 2026-02-03. International Freight Services: 6 visible bills, no ball, foam or toy goods. (CONFIRMED)
+- The X mask is made by the site. It keeps the text length and hides goods words of named buyers also. It is no sign of AndyMark. (CONFIRMED)
+- New use of the scan header: `latest_cartons` gives the carton count of the newest lot of a page. It closed Ya Chiang (30 cartons) and Toys Ocean (41 cartons, consignee "IOR"). (CONFIRMED)
+
+**What the stored data cannot show (counts CONFIRMED by script):**
+
+- 5-row view: 801 of 1,438 pages with a lot from July to December 2026 are cut. Watched forwarder pages, October and November: 21 of 2,242 rows stored; ASF Global LLC 0 of 1,977. A lot in the FUEL form (International Freight Services to ASF Global) cannot show.
+- The lead lot is on none of the 7 pages of its maker. A maker page cannot show a lot that a forwarder ships.
+- 3,751 of 6,935 list names have no page (China 2,295; India 593; Pakistan 502; Taiwan 230).
+- 8 of the 217 goods texts cannot be read (7 full masks and Build Ray).
+- No air lots, no entry through Canada or Mexico (0 rows), no row after 2026-12-04.
+- No control case: no page of a known AndyMark supplier shows a row after 2026-02.
+- If a rival lot exists, the 217 show it with a chance of approximately 10% (GUESS). "No rival in the 217" is weak, and earlier rounds already counted it.
+
+**Steps.** A person (step 51 of `HUMAN_STEPS.md`): read the place of delivery on 3 carrier tracking pages (EGLV003601341738, CMDUCHN4142742, ONEYSZPGY9048300); Chicago or Indiana raises a record. A person: step 38 of `HUMAN_STEPS.md` (goods-text search for the carton marks). Script: "ior" is now in the hidden markers of the watch profile (done); use the Census file of 2027-01-07 for air and land entry. No script can get back the rows that the 5-row view cut.
+
+Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los Angeles 7, Long Beach 9, Boston 1).
 
 ## 1. Facts about the piece
 
