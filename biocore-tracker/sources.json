@@ -384,6 +384,11 @@
      "note": "Third spelling of the Indian origin agent (round 17)."
     },
     {
+     "slug": "solitaire-logistic-private",
+     "role": "forwarder",
+     "note": "Fourth spelling of the Indian origin agent (round 56, from the company directory of the site). Its lots go to ASF GLOBAL LLC: Mundra to Norfolk and Savannah (yarn, furniture, handicrafts)."
+    },
+    {
      "slug": "sporting-syndicate-international",
      "role": "supplier",
      "note": "Sporting Syndicate International, Jalandhar, India. Sent a rugby ball marked ANDYMARK/FIRST to AndyMark by air on 2025-12-09."
@@ -402,6 +407,11 @@
      "slug": "sporting-syndicate-intl-pvt-ltd",
      "role": "supplier",
      "note": "Sporting Syndicate International (maker of the rugby ball lead), third spelling."
+    },
+    {
+     "slug": "sporting-syndicate-int-pvt-ltd",
+     "role": "supplier",
+     "note": "Sporting Syndicate International, fourth spelling (round 56, from the company directory of the site). Newest row 2026-04-04."
     },
     {
      "slug": "bhalla-international",
