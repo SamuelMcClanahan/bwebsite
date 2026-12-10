@@ -49,3 +49,18 @@ Level: CONFIRMED (saved copies of the pages that a person read in a browser and 
 - Search "BioCore" in Public: 15 documents. Titles: BioCore; Biocore Drivetrain; BioCore Hypothical; Biocore Earrings; biocore models; Biocore Tip; FRC Minibot Biocore; AVA BioCore mk1; DRIVETRAIN 2027 BIOCORE; drivetrain 2027 BIOCORE by haas; Biocore FRC Keychain; BioCore Pipette Tip Tower; FRC 5144 BioCore Robot; FRC 10332 -2027 BIOCORE; 2027 - BIOCORE Chassis (Off-season).
 - Search "FRC 2027" in Public: 12 documents. Titles: FRC 2027; FRC 2027 Base; 2027 Robot FRC; FRC 2027 - Meteoriite; Systemcore FRC 2027; FRC Swerve Drive ( 2027 !!!!!!); Frc 2027 preseason challenge; FRC 10332 - 2027 BIOCORE; FRC 9768 - 2027 Design; Frc round thing grabber 2027; FRC 2026- 2027 REBUILT (288); FRC 2789 - 2027 Bot (MAIN DOC).
 - All are documents of teams or private persons. No document of FIRST or AndyMark. No title names a game piece. Only the titles were read, not the contents.
+
+## F. India trade statistics by state (DGCI&S file, a person, 2026-12-10)
+
+- The file has the exports of the state Punjab to all countries together ("World"), for each 8-digit code, for each month from January 2025 to September 2026. It has values only (Rs. crore and USD million). It has no count of pieces, no country split and no district split. October and November 2026 are not in the file.
+- Code 95066940 (rugby ball), Punjab to the world, Rs. crore for each month:
+
+| Year | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2025 | 14.36 | 10.77 | 12.88 | 11.41 | 14.62 | 13.05 | 12.59 | 12.26 | 11.90 | 10.88 | 12.41 | 13.17 |
+| 2026 | 12.76 | 11.91 | 16.44 | 12.05 | 16.49 | 12.92 | 17.05 | 14.57 | 16.19 | | | |
+
+- Other ball codes of Punjab show no step in 2026: 95066210 (football) 5.5 to 11.7; 95066290 (other inflatable balls) 2.3 to 4.0; 95066990 (other balls) 0.3 to 1.3.
+- Reading: the Norfolk lot has a value of approximately Rs. 0.8 crore (GUESS: approximately 14,000 balls at approximately Rs. 561). That is approximately 5% of one month of Punjab rugby ball exports. The month-to-month change is approximately Rs. 2 crore. Thus this file cannot show the lot. September 2026 is Rs. 4.3 crore above September 2025, but March, May and July 2026 are high too. Likelihood ratio 1.0.
+- The file confirms one known fact: India sends approximately Rs. 2.6 crore of rugby balls to the USA in September 2026 (`data/INDIA_STATS.md`), which is approximately 16% of the Punjab total of that month. Most Punjab rugby balls go to other countries.
+- A selection with more value (if the site has it): country USA, code 95066940, district Jalandhar, months July to November 2026, with the count of pieces.
