@@ -80,10 +80,14 @@ BLOCK_MARKERS = (
 # check box) or "access denied" (a sentence) in its text: these 2 words count only in the title or in a heading of level 1.
 # The hosts of STRICT_HOSTS and ONE_TRY_HOSTS get the wide test (the test of round 42): each text of BLOCK_MARKERS counts
 # in each part of a small HTML page. For these hosts a wrong stop is better than one more request.
+# Round 52: each white space sequence counts as one space ("Access" + line break + "Denied" is "access denied"). In the wide
+# test the word "captcha" does not count in the value of a src or href attribute: the address of a reCAPTCHA or hCaptcha
+# script alone is not a bot check. The word in the visible text, in the title, in a class or in an id counts.
 BOT_PAGE_MAX = 20000            # bytes. A larger answer is not a bot check page.
 BOT_PAGE_TEXTS = tuple(m.encode() for m in BLOCK_MARKERS if m not in ("captcha", "access denied"))
 BOT_TITLE_WORDS = (b"captcha", b"access denied")
 BOT_TITLE_RX = re.compile(rb"<(title|h1)\b[^>]*>(.{0,300}?)</\1\s*>", re.S)
+BOT_ADDRESS_RX = re.compile(rb"""\b(?:src|href)\s?=\s?(?:"[^"]*"|'[^']*'|[^\s>]*)""")
 
 _last_hit: dict[str, float] = {}
 _new_used = [0.0]                       # seconds that the FIRST checks of round 42 used in this run (see first_fetch)
@@ -139,12 +143,16 @@ def bot_check_page(body: bytes, wide: bool = False) -> bool:
     also if a text in it has these words. A text of a challenge page (BOT_PAGE_TEXTS) counts in each part of the page.
     The words "captcha" and "access denied" count only in the title or in a heading of level 1 (h1).
     wide: the test for the hosts of STRICT_HOSTS and ONE_TRY_HOSTS. The answer must have an <html> tag, and each text of
-    BLOCK_MARKERS counts in each part of the answer (also "captcha" and "access denied" in a paragraph or in an attribute)."""
+    BLOCK_MARKERS counts in each part of the answer (also "captcha" and "access denied" in a paragraph or in an attribute).
+    The word "captcha" does not count in the value of a src or href attribute (the address of a script, an image or a link).
+    Each white space sequence of the answer counts as one space (the 2 tests)."""
     if not body or len(body) >= BOT_PAGE_MAX:
         return False
-    doc = body.lower()
+    doc = re.sub(rb"\s+", b" ", body.lower())
     if wide:
-        return b"<html" in doc and any(m.encode() in doc for m in BLOCK_MARKERS)
+        if b"<html" not in doc:
+            return False
+        return any(m.encode() in doc for m in BLOCK_MARKERS if m != "captcha") or b"captcha" in BOT_ADDRESS_RX.sub(b" ", doc)
     if doc.startswith(b"\xef\xbb\xbf"):
         doc = doc[3:]
     doc = doc.lstrip()
@@ -796,12 +804,12 @@ def to_number(v):
 
 def grams_text(g) -> str:
     """A weight value as text for a line: "none", "4990 g". An integer that to_number() does not read (more than MAX_DIGITS
-    digits) gets a short text, not all its digits."""
+    digits) gets a short text, not all its digits. A value that is a long text is cut (60 characters)."""
     if g is None:
         return "none"
     if isinstance(g, int) and not isinstance(g, bool) and to_number(g) is None:
         return f"a number of more than {MAX_DIGITS} digits"
-    return f"{g} g"
+    return f"{cut(g, 60)} g"
 
 
 def is_placeholder(grams) -> bool:
@@ -935,7 +943,7 @@ def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list
         if g != og:
             was = grams_text(og) + (" (placeholder)" if is_placeholder(og) else "")
             now_ = (grams_text(g) if g is None or num or (isinstance(g, int) and not isinstance(g, bool))
-                    else "'" + as_text(g)[:60] + ("..." if len(as_text(g)) > 60 else "") + "'")
+                    else "'" + cut(g, 60) + "'")
             if is_placeholder(g) and is_placeholder(og):
                 add("NOTE", "product_weight", f"the weight of {label} is a placeholder value: old value {was}, new value {now_} (placeholder).")
             elif is_placeholder(g):
@@ -1317,7 +1325,10 @@ def _spaced(word: str) -> str:
 # The watch words of round 50 (strong words: an ALERT for each buyer).
 # AM-5901, AM5901, AM 5901, AM-59, AM-59XX, AM#5901, AM.5901, AM - 5901. Not AM59050977-P (an item number of a different
 # buyer) and not "8 AM 5900 MAIN ST".
-AM59_RX = re.compile(_NB + r"AM(?:(?: ?[-#.] ?){1,2}|(?<!\d AM) ?)59(?:\d\d[A-Za-z]?|\dX|XX)?" + _NA, re.I)
+# A digit and a space before AM, and no sign after AM: AM is a time of day ("8 AM 5900 MAIN ST"). A decimal number with a
+# full stop is not a time of day (round 52): "CBM 1.25 AM 5901" and "G.W. 3.20 AM5901" keep the hit.
+_AM_GAP = r"(?:(?<!\d AM)|(?<=\d\.\d AM)|(?<=\d\.\d\d AM)|(?<=\d\.\d\d\d AM)) ?"
+AM59_RX = re.compile(_NB + r"AM(?:(?: ?[-#.] ?){1,2}|" + _AM_GAP + r")59(?:\d\d[A-Za-z]?|\dX|XX)?" + _NA, re.I)
 # AM-59 in an uncertain form (round 51). The site or the shipper changed the text near the number:
 #   more letters after the number, or a letter and a digit: AM-5901KOP, AM-5901PARTIAL, AM5901BALL, AM-5901X2
 #   a digit before AM: PO12345AM-5901, 12345AM5901        a reference word before AM: ITEMAM-5901, ITEMAM5901
@@ -1330,6 +1341,8 @@ AM59_RX = re.compile(_NB + r"AM(?:(?: ?[-#.] ?){1,2}|(?<!\d AM) ?)59(?:\d\d[A-Za
 # No sign and more digits (AM59050977-P) is a different number: nothing.
 # A time with minutes or a radio band before AM is not a part number (see am_not_a_part): "9:15 AM:5901 PCS",
 # "FM/AM 5901 RADIO". An hour and the end of a sentence is not a part number: "10 AM. 5901 CTNS".
+# A decimal number with a full stop before AM is not a time of day (round 52): "2.50 AM-5901", "NW 12.50 AM-5901 BALL" and
+# "CBM 1.25 AM 5901" give the level that the same form gives with no number before it.
 # An hour of 1 to 12 with no minutes before an uncertain form can be a time or a quantity: the hit is weak, a NOTE
 # ("QTY 10AM-5901", "5AM-5901", "2 AM_5901", "11AM-5901 CTNS"). A number above 12 is not an hour ("13AM-5901", "20 AM-5901KOP").
 # AM-59 in a weak form (round 51, pass 3) gives a NOTE for each buyer (see AM59_WEAK_RX):
@@ -1346,18 +1359,19 @@ _AM_WORD = r"(?:(?<=ITEM)|(?<=PART)|(?<=SKU)|(?<=MODEL)|(?<=STYLE)|(?<=CODE)|(?<
 _AM_START = r"(?:(?<![A-Za-z])|" + _AM_WORD + ")A ?M"
 _TEXT_END = r"[\s.,;)]*$"
 AM59_LOOSE_RX = re.compile(_AM_START + _AM_SIGN + r"(?:59\d\d|5 9\d\d|59\d \d)(?!\d)"
-                           "|" + _NB + r"AM(?<!\d AM) ?59\d\d(?=[A-Za-z])"
-                           "|" + _NB + r"AM(?<!\d AM) ?(?:5 9\d\d|59\d \d)(?=[A-Za-z]|" + _TEXT_END + ")"
+                           "|" + _NB + "AM" + _AM_GAP + r"59\d\d(?=[A-Za-z])"
+                           "|" + _NB + "AM" + _AM_GAP + r"(?:5 9\d\d|59\d \d)(?=[A-Za-z]|" + _TEXT_END + ")"
                            r"|(?<=\d)AM59\d\d" + _NA + "|" + _AM_WORD + r"AM59\d\d(?!\d)", re.I)
-AM59_LONG_RX = re.compile(_AM_START + _AM_SIGN + r"59\d{3}(?!\d)|" + _NB + r"AM(?<!\d AM) ?59\d{3}" + _NA, re.I)
+AM59_LONG_RX = re.compile(_AM_START + _AM_SIGN + r"59\d{3}(?!\d)|" + _NB + "AM" + _AM_GAP + r"59\d{3}" + _NA, re.I)
 AM59_WEAK_RX = re.compile(_AM_START + r"(?: ?[-#._/:;(" + _DASHES + r"] ?){1,3}5 ?9 ?\d ?\d(?!\d)\)?"
-                          "|" + _NB + r"AM(?<!\d AM) ?(?:NO|NR|NBR)(?![A-Za-z])[.:#]? ?59\d\d(?!\d)"
+                          "|" + _NB + "AM" + _AM_GAP + r"(?:NO|NR|NBR)(?![A-Za-z])[.:#]? ?59\d\d(?!\d)"
                           "|" + _NB + r"(?:NO|PN|P/N|NR|NBR)AM(?: ?[-#._/:])? ?59\d\d(?!\d)"
-                          "|" + _NB + r"AM(?<!\d AM) ?(?:5 9\d\d|59\d \d)(?!\d)", re.I)
+                          "|" + _NB + "AM" + _AM_GAP + r"(?:5 9\d\d|59\d \d)(?!\d)", re.I)
 # The text before AM: an hour of 1 to 12 with no minutes ("11", "10 "), a time with minutes ("9:15 "), a radio band ("FM/").
-# A number above 12 is not an hour, and a number such as "13.50 " or "9.75 " is not a time.
-AM_HOUR_RX = re.compile(r"(?<![\dA-Za-z])(?:0?[1-9]|1[0-2]) ?$")
-AM_CLOCK_RX = re.compile(r"(?<![\dA-Za-z])(?:0?\d|1[0-2])[:.][0-5]\d ?$")
+# A number above 12 is not an hour. Only a colon makes a time with minutes (round 52). A decimal number with a full stop
+# ("2.50 ", "9.15 ", "12.50 ") is not a time of day, and its decimal part is not an hour ("1.10 ").
+AM_HOUR_RX = re.compile(r"(?<![\dA-Za-z])(?<!\d\.)(?:0?[1-9]|1[0-2]) ?$")
+AM_CLOCK_RX = re.compile(r"(?<![\dA-Za-z])(?:0?\d|1[0-2]):[0-5]\d ?$")
 AM_BAND_RX = re.compile(r"(?<![A-Za-z])FM ?[/&-] ?$", re.I)
 KKAM59_RX = re.compile(_NB + _spaced("KKAM59"), re.I)
 BIOCORE_RX = re.compile("BIOCORE|" + _NB + _spaced("BIOCORE"), re.I)
@@ -1525,6 +1539,7 @@ def am_not_a_part(text: str, m, exact: bool) -> bool:
     or a radio band. exact: the match is of AM59_RX (the exact form). The result is the same for each form.
     Each form: a time with minutes ("9:15 AM-5901", "9:15 AM:5901"), a radio band ("FM/AM 5901"), and an hour with the
     end of a sentence ("10 AM. 5901 CTNS": a full stop and a space after AM).
+    Only a colon makes a time with minutes. A decimal number with a full stop is not a time ("9.15 AM-5901" is a watch word).
     The exact form after an hour stays a watch word ("8 AM-5901"). For an uncertain form after an hour the function
     gives False: the caller makes the hit weak (see am_after_hour)."""
     before = text[max(0, m.start() - 12):m.start()]
@@ -2007,7 +2022,7 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
     if first and rows:
         match = [(r, c) for r, c in checks if c["level"]]
         text = (f"lane watch {slug}: first read. The tracker stored {len(rows)} visible rows. "
-                + (f"{len(match)} rows agree with lane rule 1 or lane rule 2 (no alert on the first read): "
+                + (f"{len(match)} {'row agrees' if len(match) == 1 else 'rows agree'} with lane rule 1 or lane rule 2 (no alert on the first read): "
                    + " // ".join(lane_row_text(r) + " (" + "; ".join(c["why"]) + ")" for r, c in match[:5]) if match
                    else "No row agrees with lane rule 1 or lane rule 2."))
         flags.append({"level": "NOTE", "kind": "lane_first_read", "title": text, "detail": text, "baseline": True})
