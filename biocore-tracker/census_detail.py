@@ -672,14 +672,14 @@ def key_line_text(r: dict) -> str:
 
 
 def find_keys(lines: list[dict]) -> tuple[list[dict], list[str]]:
-    """The key lines among the India ball lines of one month with unlading Norfolk (any entry district).
-    Return (keys, evidence lines). A key is dict(kind, lines, kg, pieces, per_ctn). kind: "strong", "weak single", "weak split" or "weak merged".
+    """The key lines among the India lines of one month. Only a ball line (code 9506.62 or 9506.69) with unlading Norfolk can be a key,
+    at any entry district. A toy line is never a key. Return (keys, evidence lines). A key is dict(kind, lines, kg, pieces, per_ctn). kind: "strong", "weak single", "weak split" or "weak merged".
     The price is unit(): the general value for each piece (for a line that is all by sea it equals the sea value for each piece)."""
     keys, parts, ev = [], [], []
     make = lambda kind, c: dict(kind=kind, lines=list(c), kg=sum(r["ves_kg"] for r in c), pieces=sum(r["qty"] for r in c),
                                 per_ctn=sum(r["qty"] for r in c) / LOT_CTN)
     inside = lambda kg, win: win[0] <= kg <= win[1]
-    for r in sorted(lines, key=lambda r: -r["ves_kg"]):
+    for r in sorted((r for r in lines if r["du"] == "14" and r["hs"][:6] in BALL6), key=lambda r: -r["ves_kg"]):
         kg, regular = r["ves_kg"], champro(r)
         if not r["qty"] or not kg:
             ev.append("Norfolk ball line with no pieces or no sea weight. It is not a key: " + line_text(r) + ".")
@@ -779,7 +779,7 @@ def classify_month(rows: list[dict], st: list[dict], months: set, all_months: se
               + (f" The other 9506.62 codes at Savannah have {rest:,} pieces. The control does not count them: read them by hand." if rest and not control else ""))
     # The key lines: India ball lines with unlading Norfolk and the weight of the lot. Toy lines are never a key.
     norfolk = [r for r in india if r["du"] == "14"]
-    keys, notes = find_keys([r for r in norfolk if r["hs"][:6] in BALL6])
+    keys, notes = find_keys(india)
     champ_kg = sum(r["ves_kg"] for r in india if r["de"] == "39" and champro(r))   # the regular lots that the Illinois row holds
     ball_rows = [s for s in st if s["ym"] == month and s["hs6"] in BALL6 and s["ves_kg"]]
     exact = {(s["state"], s["hs6"]): [r for c in match_lines(s, rows) for r in c] for s in ball_rows}   # the lines that equal each row
