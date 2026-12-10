@@ -550,7 +550,8 @@ def chicago_flags(st: list[dict], all_months: set, lines: list[dict], month: str
             name = CHICAGO_STATES[s["state"]]
             out.append(f"{name}, India {s['hs6']}, month {month}: {s['ves_kg']:,} kg by sea, {s['ves_val']:,} USD by sea. "
                        f"{name} row above the regular level by approximately {up:,.0f} kg (regular level: {level:,.0f} kg, from {how}): "
-                       "this is the main negative signal (a buyer near Chicago that is not AndyMark). See the reading rule (N2)")
+                       "this is the main negative signal (a buyer near Chicago that is not AndyMark). See the reading rule: it gives N2 only if a key line agrees with this row. "
+                       f"If the rule shows no key line, read the India ball lines of the month by hand (for example a light line of code {detail.CHAMPRO_CODE} that is not a key)")
     return out
 
 

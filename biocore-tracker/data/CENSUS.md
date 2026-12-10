@@ -1,6 +1,6 @@
 # Census watch: hidden imports in US trade statistics
 
-Made (UTC): 2026-12-10 03:40
+Made (UTC): 2026-12-10 07:54
 
 Data: US Census Bureau, State Imports by HS6, months 202501 to 202610. The next file (202611) comes approximately 5 weeks after the end of that month.
 
@@ -10,7 +10,40 @@ Manifest confidentiality hides names on bills of lading. It does not hide these 
 
 **November 2026 file: not published yet**
 
-The rule is from round 39 (judge). All values are GUESS. A = the piece is the rugby-shape ball of Sporting Syndicate International (start 0.56). B = the Norfolk container of 2026-11-09 is AndyMark's (start 0.32). Apply the rule one time. If A or B changed before (for example after the box post), use the likelihood ratio and not the new values.
+The rule is from round 47 (judge and critic). All values are GUESS. A = the piece is the rugby-shape ball of Sporting Syndicate International (present value 0.76). B = the Norfolk container of 2026-11-09 is AndyMark's (present value 0.64). The present values are from FINDINGS.md, first paragraph, after round 47. Apply the rule one time. If A or B changed before, use the likelihood ratio and not the new values.
+
+| Outcome | What the file shows | Chance of this outcome | Likelihood ratio for B | New B | New A |
+|---|---|---|---|---|---|
+| N1 | a key line (India ball line, unlading Norfolk, the weight of the lot) and an Indiana India ball row by sea that agrees with it | 0.39 | 7.12 | 0.93 | 0.95 |
+| N1f | a key line and a New Hampshire India ball row by sea that agrees with it (no Indiana row) | 0.01 | 0.29 | 0.34 | 0.96 |
+| N2 | a key line, and a row of a different state (for example Illinois) agrees with it | 0.24 | 0.18 | 0.24 | 0.49 |
+| N3 | a key line, and no single state row agrees with it | 0.05 | 0.33 | 0.36 | 0.57 |
+| N4a | no key line, but an Indiana India ball row of 2,000 kg or more by sea, or an Indiana toy row that is 6,500 kg or more above its median | 0.12 | 3.12 | 0.85 | 0.90 |
+| N4b | no key line and no Indiana jump | 0.20 | 0.59 | 0.51 | 0.67 |
+| N0 | the file is not published before kickoff, or the control fails | | 1 | 0.64 (no change) | 0.76 (no change) |
+
+- Key line: an India ball line (code 9506.62 or 9506.69) with unlading Norfolk and the weight of the lot by sea. The entry district can be any district. The lot has 681 cartons and a gross weight of 7,831.5 kg (container FSCU8311034). Strong key: one line with 6,890 to 8,223 kg (the gross weight minus 12% for a broker who declares the net weight, to the gross weight plus 5%). Weak key: one line with 6,657 to 8,600 kg that is not in the strong window.
+- Split key (weak): 2 or 3 Norfolk ball lines that are not a key alone and have 6,890 to 8,223 kg together (one lot in 2 or 3 codes or entry districts).
+- Merged key (weak): a line with code 9506624080 and 10,590 to 13,523 kg by sea. It is a key in 2 cases: its price is above the regular price (2.34 to 3.16 USD for each piece), or it has less than 0.33 kg by sea for each piece. The lot can be inside the line of the regular importer: the line minus a regular lot of 3,700 to 5,300 kg is in the window. By the price: a line that holds a lot of normal mass (approximately 5.5 USD for each piece, GUESS) and a regular lot has approximately 4.0 to 4.7 USD for each piece. Thus a line with a lot of normal mass inside has a price above 3.16 USD for each piece. A line with a price above 3.16 USD and below 4.00 USD can be 2 or 3 regular lots at a higher price: read such a line by hand. By the weight for each piece: the regular importer has 0.35 to 0.46 kg for each piece, also with 2 or 3 lots in one line. A light lot of approximately 30,000 to 34,000 pieces and a regular lot in one line give approximately 0.26 to 0.32 kg for each piece. The price does not show such a line: the line can have the regular price or less. Thus the script takes a line of this weight with less than 0.33 kg for each piece as a merged key at any price. Read such a line by hand. Limit: a light lot of fewer than approximately 28,300 pieces has less than 41.5 balls for each carton. With a heavy regular lot in the same line, the line can have 0.33 kg or more for each piece. Then the line is not a key, and only an Indiana state row shows the lot (outcome N4a). In each other case a line of this weight is not a key. A price of 3.16 USD or less with 0.33 kg or more for each piece most likely means 2 or 3 regular lots. Only a state row can confirm a merged key. Without a state row it does not give N3.
+- Ball weight: each line of a key has 0.20 to 0.8 kg for each piece (sea weight). A light custom ball with 44 to 50 balls for each carton has approximately 0.23 to 0.26 kg gross for each piece. With 38 to 50 balls for each carton it has 0.23 to 0.30 kg. The limit of 0.20 kg is a tolerance. A line with the gross weight of the lot and less than 0.23 kg for each piece has more than 50 balls for each carton. A light ball with a net weight declaration can have 0.19 to 0.20 kg for each piece. Such a line is not a key: the evidence line tells a person to read it. A line with no pieces or no sea weight is not a key.
+- Price filter: a line with code 9506624080 is a strong key, a weak single key or a part of a split key only if it has 4.00 USD or more for each piece. Exception 1, the light line: a line with this code below 4.00 USD and with less than 0.30 kg by sea for each piece. It is not the regular importer. With 6,657 to 8,600 kg it is a weak single key, also in the strong window (a light ball at a low price). Below 6,657 kg it can be a part of a split key. Exception 2, the merged key: its price can be below 4.00 USD (see the bullet for the merged key). A line with a different code is a key at any price. Why: a regular importer (Champro type) uses the same path (unlading Norfolk, entry Chicago). It has code 9506624080, 2.34 to 3.16 USD and 0.35 to 0.46 kg for each piece. Its state row is Illinois. Its lines have 3,700 to 5,300 kg. It had full containers of 7,797 kg, 8,071 kg and 8,404 kg before (entry Chicago, unlading New York). A ball of normal mass of the lot has approximately 5.5 USD for each piece (GUESS): the price separates the two. A light custom ball can have a low price: then the weight for each piece separates the two. The limit of the script is 0.30 kg for each piece. A Champro-type line with the weight of the lot is not a key (the chance of such a line in a month is approximately 0.12, GUESS).
+- Pieces divided by 681 cartons gives the balls for each carton. Expected: 21 to 50. 21 to 28 means a ball of normal mass (approximately 16,500 balls). 38 to 50 means a light custom ball (approximately 26,000 to 34,000 balls). Value divided by pieces gives the price for each ball. FINDINGS.md section 0.48 gives 44 to 50 for the light ball (approximately 30,000 to 34,000 balls). The script starts at 38, because 38 balls for each carton give 0.30 kg gross for each piece. A value between 28 and 38 is between the 2 cases: read the weight for each piece. A line of code 9506624080 below 4.00 USD with 38 to 42 balls for each carton can have 0.30 kg or more for each piece. Then the script reads it as the regular importer. Read such a line by hand if an Indiana row equals it.
+- The state row decides. An Indiana row gives N1, a New Hampshire row gives N1f, a row of a different state gives N2. A state row (India, code 9506.62 or 9506.69, by sea) agrees with a key if the row equals the line, or a sum of 2 to 4 lines with this line. If the row equals no line and no sum, it agrees if the sea kg are within 20% of the key (for a merged key: of the part above a regular lot). A row that equals a different line does not agree. For a split key, the lines that agree with the rows of one state must have 80% or more of the weight of the key.
+- A row that equals a line of the key by value decides: then a row of a different state that agrees by weight only (within 20%) does not count. One lot goes to one state. If a line of a split key equals a row of one state by value, and a row of a different state agrees with the key or equals a different line of it, the lines are not one lot and the key does not count (Indiana with New Hampshire is the exception). A regular importer at its usual price (for example the small Norfolk line of Net World Sports) is not a part of a split key. A row with no known state (XX) does not count as a row of a different state.
+- Illinois: the Illinois row of code 9506.62 normally holds the regular lot. The script subtracts the Champro-type lines of the month (code 9506624080, entry Chicago) from this row before the 20% test. It does not subtract them from the Illinois row of code 9506.69.
+- The entry district alone does not decide. Entry 39 (Chicago) is neutral: the regular importer uses it too. Entry 41 (Cleveland, with Indianapolis) points to Indiana (an Indiana India ball lot of 2025-12 had entry 41). This is information only.
+- N4a: no key line, but an Indiana India ball row of 2,000 kg or more by sea, or an Indiana toy row (code 9503.00) by sea that is 6,500 kg or more above the median of the earlier months. Then the lot can have a different code, a different port of unlading in the data, or a different weight. A New Hampshire row alone does not give N4a.
+- If the all-states store does not have the month, the script cannot see a row of a different state. Then a key line with no Indiana and no New Hampshire row shows as N3, and the outcome can be N2.
+- Control: the Savi lot that arrived at Savannah on 2026-11-19 (14,510 pieces) must show as an India 9506.62 line at Savannah. If it is missing, read the file as N0. The script counts the football code 9506624040 only: 10,000 pieces or more. The earlier Savi lots have this code (11,130 to 18,782 pieces in 4 stored months).
+- Net World Sports (Ohio) had a lot at Norfolk on 2026-11-07. A small Norfolk line or an Ohio row from it is a regular importer. It is not the lot.
+- Toy lines (code 9503) are never a key. They are information only.
+- The Census weight equals the gross weight of the bill for the FUEL lot (1 case). A broker can declare net weight: then the line is near 7,100 to 7,200 kg.
+- The chance that the lot is in the November file, if B is true: 0.85 (0.75 to 0.95).
+- The lot can be in the December file if the entry date was late. When the December file is in the store, this section shows the result for it too.
+
+### Old rule (round 39, replaced in round 47)
+
+Information only. Do not use these values. The old rule looked for a lot line of 8,000 pieces or more. The table has the start values of round 39 (A 0.56, B 0.32). The old rule gives no pattern: there is no result for the November 2026 file.
 
 | Outcome | What the file shows | Likelihood ratio for B | New B | New A |
 |---|---|---|---|---|
@@ -20,39 +53,19 @@ The rule is from round 39 (judge). All values are GUESS. A = the piece is the ru
 | O3 | no lot line, or only lines at the level of the regular importers | 0.93 (0.74 to 1.07) | 0.31 | 0.49 |
 | O0 | the file is not published before kickoff, or the control fails | 1 | 0.32 (no change) | 0.56 (no change) |
 
-The table above starts from the values of round 39. The present estimates are A = 0.57 and B = 0.35 (FINDINGS.md, first paragraph, after round 43). From the present estimates the same rule gives:
-
-| Outcome | Chance of this outcome | New B | New A |
-|---|---|---|---|
-| O1 | 0.21 | 0.85 | 0.95 |
-| O1b | 0.10 | 0.38 | 0.94 |
-| O2 | 0.46 | 0.12 | 0.35 |
-| O3 | 0.23 | 0.33 | 0.51 |
-| O0 | | 0.35 (no change) | 0.57 (no change) |
-
-- Lot line: an India ball line (code 9506.62 or 9506.69) with unlading Norfolk and 8,000 pieces or more, or a jump of 5,000 pieces or more in a regular line at a different price. Small Norfolk lines that have 8,000 pieces or more together are one lot line (a lot split over codes or entry districts). A regular importer at its usual price is not a lot line (Champro type: 9506624080, entry Chicago, approximately 2.75 USD each; Net World Sports type: 9506624080, entry and unlading Norfolk, 400 to 2,000 pieces). Exception: a line of 8,000 pieces or more that equals an Indiana or New Hampshire row is a lot line at any price, because the state row decides.
-- State row: an India ball row of Indiana or New Hampshire with 2,000 kg or more by sea. It agrees with a Norfolk line if the row equals the line, or a sum of 2 to 4 lines with this line. If the row equals no line and no sum, it agrees if the sea kg are within 20% of the line (for a regular line with a jump: of the part above a regular lot). A row that equals a line at a different port does not agree. A Norfolk line of fewer than 8,000 pieces does not give O1.
-- Mixed case: a Norfolk lot line and an Indiana or New Hampshire row that does not agree with it. The report shows O1b with the words "mixed case". B is then between the O2 value and the O1b value.
-- Only the state row separates B from not-B. The entry district alone does not.
-- Control: the Savi lot that arrived at Savannah on 2026-11-19 (14,510 pieces) must show as an India 9506.62 line at Savannah. If it is missing, read the file as O0. The script counts the football code 9506624040 only: 10,000 pieces or more. The earlier Savi lots have this code (11,130 to 18,782 pieces in 4 stored months).
-- Net World Sports (Ohio) had a lot at Norfolk on 2026-11-07. A small Norfolk line or an Ohio row from it is a regular importer. It is not the lot.
-- The price for each piece and the number of entries are information only. They are never a pass or fail condition (FUEL was 2.00 USD for each piece; the Savi container had 15 entries).
-- Toy lines (code 9503) and toy rows are information only: regular toy imports hide a lot of this size. If the lot has a toy code, the outcome is most likely O3.
-- The chance that the lot is in the November file, if B is true: 0.85 (0.75 to 0.95).
-
 ## Export test (state export file)
 
 **November 2026 export file: not published yet**
 
 Source: US Census Bureau, State Exports by HS6 (state of origin, product code, country of destination), file `STHS6M2611.ZIP`. Publication: 2027-01-07. Before that date the answer HTTP 404 is the normal state.
 
-The rule is from round 40 (judge), FINDINGS.md section 0.41. All values are GUESS. A = the piece is the rugby-shape ball of Sporting Syndicate International. B = the Norfolk container of 2026-11-09 is AndyMark's. The table of section 0.41 starts from A = 0.56 and B = 0.32. The present estimates are A = 0.57 and B = 0.35 (first paragraph of FINDINGS.md, after round 43).
+The rule is from round 40 (judge), FINDINGS.md section 0.41. All values are GUESS. A = the piece is the rugby-shape ball of Sporting Syndicate International. B = the Norfolk container of 2026-11-09 is AndyMark's. The table of section 0.41 starts from A = 0.56 and B = 0.32. The present estimates are A = 0.76 and B = 0.64 (first paragraph of FINDINGS.md, after round 47).
 
-| Outcome | What the file shows | Likelihood ratio for A | New A, new B from the present estimates (0.57, 0.35) | New A, new B from the table values (0.56, 0.32) |
+| Outcome | What the file shows | Likelihood ratio for A | New A, new B from the present estimates (0.76, 0.64) | New A, new B from the table values (0.56, 0.32) |
 |---|---|---|---|---|
-| E1 | a new New Hampshire or Indiana row of code 950662 (not 950669), 150 kg or more, to a country with a kickoff site (Australia, Israel, Turkey, South Korea, Taiwan, China or Brazil) | 1.2 (1.1 to 1.3) | 0.61, 0.37 | 0.60, 0.34 |
-| E2 | New Hampshire code 950300 (toys) to Australia with 1,000 kg or more, and no E1 row | 0.7 | 0.48, 0.29 | 0.47, 0.27 |
-| E3 | neither | 1.0 | 0.57, 0.35 | 0.56, 0.32 |
+| E1 | a new New Hampshire or Indiana row of code 950662 (not 950669), 150 kg or more, to a country with a kickoff site (Australia, Israel, Turkey, South Korea, Taiwan, China or Brazil) | 1.2 (1.1 to 1.3) | 0.79, 0.67 | 0.60, 0.34 |
+| E2 | New Hampshire code 950300 (toys) to Australia with 1,000 kg or more, and no E1 row | 0.7 | 0.69, 0.58 | 0.47, 0.27 |
+| E3 | neither | 1.0 | 0.76, 0.64 | 0.56, 0.32 |
 
 - Apply this test after the box rule and the import rule. Do not multiply it with the import rule if the two show the same lot.
 - If A or B changed before (for example by the box rule), use the likelihood ratio and not the new values of the table.
@@ -124,6 +137,10 @@ Net World Sports (London, Ohio) brings rugby balls from India (maker Wintex) thr
 Alert rule from November 2026: an India row of Indiana or New Hampshire with code 950662 or 950669 and 2,000 kg or more by sea. For code 950300 (toys): the median of the earlier months plus 4,000 kg, or more. The rule has no factor of an old maximum.
 
 No alert (no month from November 2026 is in the store, or no row is above the limit).
+
+Flag from November 2026 (round 47): an Illinois or Wisconsin India ball row by sea that is 6,000 to 8,600 kg above the regular level. The regular level of the Illinois row of code 950662 is the weight of the Champro-type 10-digit lines of the month (code 9506624080, entry Chicago). If the 10-digit file is not in the store, and for the Illinois row of code 950669 and for Wisconsin, it is the median of the same state and code in the earlier stored months.
+
+No flag (the all-states store does not have a month from November 2026, or no row is in this range).
 
 India rows of all states with a ball code and 1,000 kg or more by sea. Months in this store: 202609 to 202610. With these rows the reading rule can name the state of a lot that is not Indiana's or New Hampshire's.
 

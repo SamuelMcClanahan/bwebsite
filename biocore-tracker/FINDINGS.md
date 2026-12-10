@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 49 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.51). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 49 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.52). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -3361,7 +3361,7 @@ From the present estimates (B 0.638, A and not B 0.122, not A 0.240):
 
 Meaning in plain words: if the file shows the lot and Indiana has a row of the same weight (N1), B goes above 90%. If the lot shows and Illinois has the row (N2), B falls to approximately 24%: the buyer is then near Chicago and is not AndyMark. The chance of N1 is approximately 39%. The chance of N2 is approximately 24%.
 
-Limits of the rule: the state is the state that the filer declares. The 10-digit store has 17 months and the all-states store has 2 months, thus the base rates are thin. A full container of the regular Chicago importer in November would look like the lot by weight (chance approximately 0.12 for each month); the price filter removes it. The code change is in progress (a workflow with reviewers); it must be in the scripts before 2027-01-07.
+Limits of the rule: the state is the state that the filer declares. The 10-digit store has 17 months and the all-states store has 2 months, thus the base rates are thin. A full container of the regular Chicago importer in November would look like the lot by weight (chance approximately 0.12 for each month); the price filter removes it. The code change is complete (2026-12-10; see section 0.52).
 
 **Part 10: corrections of earlier text (this section replaces them).**
 
@@ -3397,7 +3397,7 @@ Errors of the judge that the critic found, all corrected above: 2 numbers of a "
 
 1. ASF Global's Chicago office, its warehouses near Chicago, and the other lots of Solitaire Logistic with destination Chicago: answered in section 0.48 (no own site near Chicago; the records show only the port of unlading).
 2. The packing of SSI rugby balls (balls for each carton in catalogs): answered in section 0.48 (no source gives SSI's packing; the Jalandhar standard is 50 balls for each carton).
-3. The Census code change of Part 9: in progress.
+3. The Census code change of Part 9: done on 2026-12-10 (section 0.52).
 4. Between 2027-01-02 and 2027-01-06: read the ImportKey page of Champro Sports one time for a November 2026 bill at Norfolk. If Champro had a full container in November, the price filter of Part 9 is necessary to read the file.
 5. The dated tests do not change: India export statistics of October and November 2026 (`india_stats.py`), the FIRST post about the box (approximately 2027-01-04 to 01-08), the Census files (2027-01-07), kickoff (2027-01-09).
 
@@ -3569,6 +3569,32 @@ Meaning: the statistics of China by code and month cannot find one order of the 
 Correction: step 22 said that a step up in late 2026 is a small minus for A. That was too coarse. A step up of all toy codes together says nothing about one order.
 
 Independent check: a second analyst, with no knowledge of this reading, got the same result (likelihood ratio approximately 1.0, with a wider band of 0.7 to 1.3). An order must have approximately 190 to 200 tonnes in one month to show in a ball code. Limit: the 3 codes do not include code 9506.69 (foam and solid balls), thus the table says nothing about a foam piece from China.
+
+### 0.52 The Census scripts have the new reading rule (2026-12-10)
+
+The scripts `census_detail.py` and `census_watch.py` now use the N-table of section 0.47 Part 9. This section adds no new fact about the piece. A, B and the N-table values do not change.
+
+How the change was checked: 2 workflows with independent reviewers (19 findings in the first, 28 in the second; all are fixed or closed with a reason). All 7 test files pass (51, 51, 18, 7, 11, 9 and 85 tests). 2 random-input runs of 30,000 months give no error. On the 17 stored months (June 2025 to October 2026) the rule finds 0 key lines, which is correct, because no lot was in those months. The 3 full containers of the regular Chicago importer (7,797 kg, 8,071 kg, 8,404 kg) are not keys.
+
+What a key line is now (all for India ball lines with unlading Norfolk):
+
+| Kind | Condition |
+|---|---|
+| Strong key | One line with 6,890 to 8,223 kg by sea and 0.20 to 0.8 kg for each piece. For code 9506624080 the price must be 4.00 USD or more for each piece. |
+| Weak single key | One line with 6,657 to 8,600 kg that is not a strong key. Also: a line of code 9506624080 below 4.00 USD with less than 0.30 kg for each piece (a light ball at a low price; the regular importer has 0.35 to 0.46 kg for each piece). |
+| Split key | 2 or 3 lines that have 6,890 to 8,223 kg together. |
+| Merged key | A line of code 9506624080 with 10,590 to 13,523 kg (the lot and a regular lot in one line). It is a key if the price is above 3.16 USD for each piece, or if the weight for each piece is below 0.33 kg (a light lot inside). |
+
+Two values come from round 48 (section 0.48): the lowest ball weight of a key is 0.20 kg for each piece (before: 0.25), and the expected count is 21 to 50 balls for each carton (before: 21 to 28). The report text names the case: 21 to 28 means a ball of normal mass (approximately 16,500 balls); 38 to 50 means a light custom ball (approximately 26,000 to 34,000 balls).
+
+Known limits (the report shows a "read this line by hand" text in each case):
+
+- A light lot of fewer than approximately 28,300 pieces in one line with a heavy regular lot has 0.33 kg or more for each piece. The script does not find it as a key. An Indiana state row still shows it (outcome N4a). An Illinois buyer is not found in this case.
+- A line of code 9506624080 with 10,590 to 13,523 kg and 3.17 to 3.99 USD for each piece shows as a merged key. It can also be 2 or 3 regular lots at a higher price.
+- A light ball with a net weight declaration can have less than 0.20 kg for each piece. Then the line is not a key.
+- The old score table (section 1 of `data/CENSUS_DETAIL.md`) can name a light key line a regular importer. The reading rule decides; the table has a note for such a line.
+
+The 2 stored reports (`data/CENSUS.md`, `data/CENSUS_DETAIL.md`) were written again with no network request. They show the N-table with the present values 0.76 and 0.64. The next request to the Census site is the planned poll on 2027-01-07.
 
 ## 1. Facts about the piece
 
