@@ -40,6 +40,9 @@ Level: CONFIRMED (saved copies of the pages that a person read in a browser and 
 
 - Search by owner "FOR INSPIRATION AND RECOGNITION OF SCIENCE AND TECHNOLOGY": 21 results, 9 live, 12 dead. Live: FIRST (2), FLL, FRC, FTC, GRACIOUS PROFESSIONALISM, FIRSTINSPIRES, COOPERTITION, one drawing with no text. Dead: DATA DETERMINATION (serial 98551243, abandoned), LUNACY, BREAKAWAY, LOGO MOTION, BOWLED OVER, ROBOVATION, SUPER SENIORS, SENIOR SOLUTIONS, SNACK ATTACK, JR.FLL, FOOD FACTOR, BODY FORWARD.
 - No filing for BIOCORE, CANOPY, BIOBUZZ, BIOGLOW or a piece name. FIRST has filed no game name since 2012 (LIKELY from the list). Result: no information about the piece.
+- Search by mark "BIOCORE": 42 results. No owner is FIRST or AndyMark. The owners are firms for enzymes and food supplements, dental materials, bone grafts, plastic sheets, sound panels, water filters, software, gloves (Roeckl, Germany, classes 018, 025, 028) and others. No filing is for a game, a robot contest or a ball.
+- Search by owner "ANDYMARK": 6 results. Live: AM ANDYMARK (registered, class 009), ANDYMARK (pending, class 009), ROBITS (pending, class 007, "educational robotics building components"). Dead: TOUGH BOX, TOUGHBOX, SUPERSHIFTER (gearboxes). No filing has goods text about balls or a game piece.
+- The 3 trademark searches are complete. Likelihood ratio 1.0.
 
 ## E. Onshape public document search (a person, 2026-12-10)
 
