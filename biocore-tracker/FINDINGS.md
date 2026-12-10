@@ -3564,9 +3564,11 @@ A person read the public query form of China Customs (step 22 of `HUMAN_STEPS.md
 | October 2026, code 95066290: 3.32 million pieces more than September 2026, with only 110.6 tonnes and 1.13 million RMB more. Each extra piece has approximately 0.033 kg and 0.34 RMB. These are very small, very cheap items. They are not a game piece. | CONFIRMED (arithmetic) |
 | November 2026 is not published. | CONFIRMED (a person) |
 
-Meaning: the statistics of China by code and month cannot find one order of the size of a game piece. They do not separate "a maker in China" from "a maker in India". Likelihood ratio 1.0 (GUESS; band 0.95 to 1.05). **A stays at approximately 76% and B stays at approximately 64%.** The month November 2026 has the same limit.
+Meaning: the statistics of China by code and month cannot find one order of the size of a game piece. They do not separate "a maker in China" from "a maker in India". Likelihood ratio 1.0 (GUESS; band 0.7 to 1.3). **A stays at approximately 76% and B stays at approximately 64%.** The month November 2026 has the same limit.
 
 Correction: step 22 said that a step up in late 2026 is a small minus for A. That was too coarse. A step up of all toy codes together says nothing about one order.
+
+Independent check: a second analyst, with no knowledge of this reading, got the same result (likelihood ratio approximately 1.0, with a wider band of 0.7 to 1.3). An order must have approximately 190 to 200 tonnes in one month to show in a ball code. Limit: the 3 codes do not include code 9506.69 (foam and solid balls), thus the table says nothing about a foam piece from China.
 
 ## 1. Facts about the piece
 

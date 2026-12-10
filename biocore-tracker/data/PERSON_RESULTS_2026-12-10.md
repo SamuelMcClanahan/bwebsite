@@ -260,3 +260,9 @@ Reading:
 4. The weight for each piece in code 95066290 went down through 2025 and 2026 (0.43 kg to 0.15 kg): the mix of the code moved to light items. This is not specific to one buyer.
 
 Result: this table does not separate "a maker in China" from "a maker in India". Likelihood ratio 1.0 for A and for B (GUESS; band 0.95 to 1.05). A and B do not change. The text of step 22 said: "A step up in late 2026 is a small minus for A." That text was too coarse. A step up of all toy codes together says nothing about one order. The month November 2026 has the same limit: it cannot change the estimate.
+
+Independent check (a second analyst with no knowledge of the reading above, 2026-12-10): the same result. Likelihood ratio approximately 1.0; the analyst gives a wider band of 0.7 to 1.3 because the base has only 7 months. Additions of the analyst:
+
+- Pooled standard deviation of one month (August to October, 2 years): code 95066210 approximately 93 tonnes and 309,000 pieces; code 95066290 approximately 100 tonnes and 1.39 million pieces. An order must have approximately 190 to 200 tonnes in one month to show (2 standard deviations). The order has 3 to 60 tonnes.
+- Value is the only measure with a small signal: the value of code 95066290 was very flat in August to October 2026 (36.1, 35.4, 36.5 million RMB). Thus a very large and expensive order from China (approximately 4 million RMB or more in one month) under this code in these months is not probable. An order of usual size stays hidden.
+- Limit of the selection: code 9506.62 has inflatable balls only. A foam ball or a solid ball has code 9506.69, which is not in the 3 codes. Thus the table says nothing about a foam piece from China.
