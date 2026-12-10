@@ -1,4 +1,4 @@
-# Results of the person steps, 2026-12-10 (carrier tracking, India manifest, USPTO, Onshape)
+# Results of the person steps, 2026-12-10 (carrier tracking, India manifest, USPTO, Onshape, India statistics, Mundra terminal, Logistics Data Bank)
 
 Level: CONFIRMED (saved copies of the pages that a person read in a browser and gave to the tracker session). The estimates that follow from these facts are in `FINDINGS.md` section 0.47.
 
@@ -64,3 +64,19 @@ Level: CONFIRMED (saved copies of the pages that a person read in a browser and 
 - Reading: the Norfolk lot has a value of approximately Rs. 0.8 crore (GUESS: approximately 14,000 balls at approximately Rs. 561). That is approximately 5% of one month of Punjab rugby ball exports. The month-to-month change is approximately Rs. 2 crore. Thus this file cannot show the lot. September 2026 is Rs. 4.3 crore above September 2025, but March, May and July 2026 are high too. Likelihood ratio 1.0.
 - The file confirms one known fact: India sends approximately Rs. 2.6 crore of rugby balls to the USA in September 2026 (`data/INDIA_STATS.md`), which is approximately 16% of the Punjab total of that month. Most Punjab rugby balls go to other countries.
 - A selection with more value (if the site has it): country USA, code 95066940, district Jalandhar, months July to November 2026, with the count of pieces.
+
+## G. Adani Mundra terminal container page (a person, 2026-12-10)
+
+- Terminal CT04. Container FSCU8311034. Status EXPORT, FULL, general cargo. Line CMA. ISO code 4510. POD USORF.
+- **Weight: 12.25** (tonnes; this is the gross weight of the full container at the terminal).
+- Entry mode T (train), entry time 2026-09-28 13:36:38. Exit mode V (vessel), exit time 2026-10-14 21:04:29. Vessel APL ANTWERP.
+- Arithmetic: a 40 ft high cube container has a tare weight of approximately 3.7 to 3.9 t (LIKELY, standard value). $12.25 - 3.8 = 8.45$ t of contents (range 8.35 to 8.55 t). The manifest gives 7,831.5 kg for the 681 cartons. The difference is approximately 0.5 to 0.7 t. Possible reasons (GUESS): pallets (approximately 20 pallets of 25 kg), a rounded or estimated terminal weight, or a low declared weight.
+
+## H. India Logistics Data Bank container page (a person, 2026-12-10)
+
+- Container FSCU8311034, 40 ft high cube.
+- Before this trip the container came into India full: vessel CMA CGM MUSCA, arrival Mundra 2026-09-01; out of the port 2026-09-05.
+- 2026-09-15 09:53: "gate crossed" at Pacific Golden Logistics Park, Ludhiana.
+- 2026-09-18 18:18 "ICD OUT" and 2026-09-23 08:35 "ICD IN" at Pristine ICD Chawapail, Ludhiana (the page lists the two events in this sequence; the meaning of the sequence is not clear).
+- 2026-09-28 01:17: terminal in, Adani CMA Mundra Terminal. Planned departure of APL ANTWERP: 2026-10-06. Gate cut-off: 2026-10-13. Real departure: 2026-10-14 18:20. Thus the vessel left 8 days late.
+- Reading: the container was filled between 2026-09-15 and 2026-09-19. This agrees with the invoice date (2026-09-15) and the shipping bill date (2026-09-17). The inland depot at Chawapail is approximately 70 km from Jalandhar, the town of the maker. The page names no shipper and no buyer.
