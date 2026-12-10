@@ -211,3 +211,5 @@ All free records together before kickoff (Census, India October, second-lot poll
 - No rule was broken or nearly broken in this lane.
 
 Round 50 note (2026-12-10): no change. T = 3.5 with the band 1.3 to 10 (round 49); A = 0.76 (band 0.54 to 0.89); B = 0.64 (band 0.38 to 0.83). The rival lane test of round 50 (likelihood ratio approximately 0.6 against the Taiwan lane, GUESS) is not applied, because most of it is in the estimate already. Risk for T: the tile bill with the text "rail to Joliet" has no saved copy; if it is not confirmed, T moves toward approximately 2.
+
+Round 51 note (2026-12-10): no change. An independent analyst gave T = 3 (band 1.5 to 6) before reading the model; the judge calculated 2.8 to 3.6 from the analyst's numbers; T stays 3.5. Two corrections of arithmetic: (1) with $q = P(B \mid \neg A)$ scaled by T ($q \approx 0.034$), A = 0.756 and B = 0.639 (rounded values stay 0.76 and 0.64); (2) the sensitivity text of section 0.49 was wrong: a share of 0.5 for clients in the Chicago area gives T = 2.3 (not 3.5), thus $b \approx 0.77$, A is approximately 0.69 and B is approximately 0.54. These are inside the bands in use.

@@ -1,6 +1,6 @@
 # Source inventory (round 33, 2026-12-09)
 
-Rows: 120. Status counts (2026-12-10, after round 50): READ 59, READ BY A PERSON 5, BLOCKED 33, NOT PUBLISHED YET 13, NEEDS A PERSON 7, NOT TRIED 3 (2 of them skipped on purpose)
+Rows: 121. Status counts (2026-12-10, after round 51): READ 61, READ BY A PERSON 5, BLOCKED 33, NOT PUBLISHED YET 13, NEEDS A PERSON 7, NOT TRIED 2 (the 2 are skipped on purpose)
 
 | # | Group | Class | Example | Link it can give | Status | Result | FINDINGS section | Round 33 |
 |---|---|---|---|---|---|---|---|---|
@@ -123,11 +123,12 @@ Rows: 120. Status counts (2026-12-10, after round 50): READ 59, READ BY A PERSON
 | 117 | i accidental sources | Onshape public document search (words BIOCORE, am-5901) through the connected Onshape account | `cad.onshape.com/api/documents` | a public CAD model of the piece or of a field part | BLOCKED | 2026-12-10: 1 request, answer HTTP 402 "API limit exceeded"; stopped, no second request | 0.44 |  |
 | 118 | f official statistics | Brazil import statistics (Comex Stat open-data interface), NCM 95066200 and 95066900 by country, state and month | `api-comexstat.mdic.gov.br/general` | a lot of balls from India or the USA to Brazil | READ | round 44: data to 2026-11; India row to São Paulo is a regular importer; LR 1.0; the December months were not in the query | 0.45 |  |
 | 119 | a trade records | Zauba free search in the goods text of US sea bills | `zauba.com` | carton marks (AM-5901), invoice and order numbers, the Norfolk lot | READ BY A PERSON | refuses scripts; a person read it on 2026-12-10: data to 2026-10-30; names are locked; second lot of the maker Mundra to Norfolk (other buyer); step 38 of HUMAN_STEPS.md has the next searches | 0.50 |  |
-| 120 | f official statistics | Import statistics of other kit countries (Canada and others), ball codes by origin India and month | `-` | a small lot of the piece to a partner shop | NOT TRIED | no source was read; small value (a lot of 100 to 2,000 balls in a national total) | 0.53 |  |
+| 120 | f official statistics | Import statistics of other kit countries (Canada and others), ball codes by origin India and month | `-` | a small lot of the piece to a partner shop | READ (Canada, Brazil); not read: Australia, Mexico, Turkey, Israel | round 51: Canada open data files (to 2026-10) and Brazil Comex Stat (to 2026-11) show no new India ball row in a province or state with no India history; Australia gave 403, Mexico and Turkey gave no answer, Israel has a page with no data file; a lot of 100 to 5,000 balls does not show in Ontario, Quebec or Sao Paulo; read again in January 2027 (Brazil 2026-12, Canada 2026-11) | 0.54 |  |
+| 121 | f FIRST side | FIRST Team Blast emails (one page for each weekly email) | `info.firstinspires.org` | a word about the piece, a pump, a needle, the kit box | READ | round 51: all 18 emails from 2026-06-25 to 2026-12-03 read; nothing about the piece; the tracker read only the archive list before; read the newest email each day through kickoff week | 0.54 |  |
 
 ## Answer to the question "have we read every free source type?"
 
-- 120 classes (2026-12-10). READ 59, READ BY A PERSON 5, BLOCKED 33, NOT PUBLISHED YET 13, NEEDS A PERSON 7, NOT TRIED 3 (row 120, and 2 skipped on purpose: USTR 301 portal, no value for India goods; FIRST blob container listing, a grey area).
+- 121 classes (2026-12-10, after round 51). READ 61, READ BY A PERSON 5, BLOCKED 33, NOT PUBLISHED YET 13, NEEDS A PERSON 7, NOT TRIED 2 (the 2 are skipped on purpose: USTR 301 portal, no value for India goods; FIRST blob container listing, a grey area). Each class that is permitted was tried one time or more.
 - Round 33 tried 20 classes that FINDINGS.md did not record. None gave a fact about the piece, the maker or the buyer. (CONFIRMED for the pages read.)
 - The free sources that hold the missing link (weight, count or buyer of the Norfolk lot) are all in 3 groups: NEEDS A PERSON (ICEGATE, CMA CGM tracking, FOIA), NOT PUBLISHED YET (Census November file 2027-01-07, ImportDoor about 2027-01-11, kickoff 2027-01-09), or paid (ImportYeti, Volza, Panjiva). (LIKELY)
 - More volume of free data does not close the gap. The free data is read to saturation; the missing fields (buyer of a forwarder bill, weight) are not in any free class today. (LIKELY)

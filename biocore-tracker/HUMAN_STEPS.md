@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 39 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; step 39 is new). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 and 40 are new). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -326,7 +326,10 @@ How to read the result: this step only tests the rival idea "a maker in China". 
 
 1. Open `cma-cgm.com` in a browser. Look for the page that lists inland services or rail ramps for the port of Norfolk (words: "intermodal", "inland", "rail ramps", "Norfolk").
 2. Read whether Indianapolis is in the list for Norfolk.
-3. Give back: yes or no, and a screenshot.
+3. If the page names the railroad for each inland point (Norfolk Southern or CSX), write it down for Chicago and for Indianapolis.
+4. Give back: yes or no, the railroad names, and a screenshot.
+
+Added in round 51: the Indianapolis rail service from Norfolk is a CSX service (since August 2026). The container of the lot went on Norfolk Southern. If CMA CGM uses only Norfolk Southern from Norfolk, Indianapolis was not possible for this container, and Chicago is the normal ramp for Kokomo. Then B goes to approximately 70% (GUESS).
 
 Effect (round 49): if CMA CGM does not sell it, B goes from approximately 64% to approximately 70%. If CMA CGM sells it, B stays near 64%. This is now the largest open term that a person can read.
 
@@ -368,6 +371,7 @@ Present state: A = approximately 76%, B = approximately 64%. Three things are mi
 | 37 | Maker's site and catalog | a new rugby ball product that is light, or the words "custom" or "robot" | 10 minutes | Small to medium |
 | 38 | Zauba: free search in the goods text | carton marks, order numbers, the Norfolk lot | 15 minutes, again each week | Medium to large |
 | 39 | Read and save the tile bill ONEYTPEG82101300 | the text "rail to Joliet" that the estimate for B uses | 10 minutes | Medium (protects B; without the text B goes toward 50 to 55%) |
+| 40 | Size and weight of the Systemcore package | a correct reading of the kit box post of approximately 2027-01-06 | 10 minutes | Small to medium |
 
 ### Step 26. Label of a 2026 kit box
 
@@ -472,6 +476,16 @@ Why: the estimate for B uses the fact "AndyMark freight from Los Angeles goes by
 2. Write down or make a screenshot of: the place of delivery, each text about rail or a ramp (for example "Joliet"), the shipper, the consignee, the notify party.
 
 How to read the result: if the bill says "rail to Joliet", the estimates do not change. If the bill has no such text, B goes down from approximately 64% toward approximately 50 to 55% (GUESS).
+
+### Step 40. Size and weight of the Systemcore package (added 2026-12-10, round 51)
+
+Why: FIRST gives the size and weight of the "Season Specific" kit box 2 to 3 days before kickoff. The rule that reads this box uses the boxes of 2025 and 2026. The 2027 box also holds the new Systemcore robot controller. Without the size and weight of the Systemcore package, a larger or heavier box can be read wrongly as "more pieces".
+
+1. Open the public pages about Systemcore (the FIRST page about the controller, the maker's product page, a shop page).
+2. Look for: the size of the package or of the controller (inches or mm) and the weight (lb or g).
+3. Give back: the values, the page address and a screenshot. If no page gives them: "not found".
+
+How I use the result: I subtract the Systemcore package from the box of 2027 before I compare it with the boxes of 2025 and 2026.
 
 ## Steps that are done or closed
 

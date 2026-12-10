@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 50 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.53). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 51 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.54). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -2310,7 +2310,7 @@ The scripts `census_watch.py` and `census_detail.py` had gaps against this rule 
 
 **Part 2: rule for the size of the Season Specific box (FIRST post, approximately 2027-01-06).**
 
-Earlier boxes (from FIRST posts): 2026: 18.25 x 12 x 11 in = 1.39 cubic feet, 8 lb, with 10 FUEL balls (approximately 60% of the weight). 2025: 23 x 11 x 8 in = 1.17 cubic feet, 8 lb. 2023: 9 x 14 x 9 in, 5 lb (LIKELY, snippets). FIRST gives whole pounds only and says that the numbers are "deliberately vague". A FIRST post of 2026-11-12 says that the 2027 box contains the BIOCORE scoring elements and the new Systemcore controller (LIKELY, snippet).
+Earlier boxes (from FIRST posts): 2026: 18.25 x 12 x 11 in = 1.39 cubic feet, 8 lb, with 10 FUEL balls (approximately 60% of the weight). 2025: 23 x 11 x 8 in = 1.17 cubic feet, 8 lb. 2023: 9 x 14 x 9 in, 5 lb (LIKELY, snippets). FIRST gives whole pounds only and says that the numbers are "deliberately vague". A FIRST post of 2026-11-12 says that the 2027 box contains the BIOCORE scoring elements and the new Systemcore controller (LIKELY, snippet). **Round 51: the post was read in full. CONFIRMED. Exact words: the Season Specific box holds "BIOCORE Scoring Element(s), a few robot related items, some fun items from Suppliers and for this season, a brand new Systemcore robot controller." "Element(s)" does not give the count.**
 
 Box evidence is about the type of the piece. B implies A, thus B moves by the same factor as A. Posterior odds = prior odds × likelihood ratio; prior odds of A = $0.56 / 0.44 = 1.27$. (Update of round 44: the present start values are A 0.57 and B 0.35. The tracker script gives the new A and B from the two start pairs; section 0.44 Part 2. If A or B changed before, use the likelihood ratio and not the values of the table.)
 
@@ -2330,7 +2330,7 @@ Limits of this rule (all values are GUESS):
 - The volume does not separate a rugby-shape ball from a round inflatable ball. It separates inflatable pieces (small box, shipped without air) from foam and rigid pieces (large box).
 - Exception: a large box with sides of 11.5 to 12.5 in and a smallest side of 7.5 in or more can hold rugby balls with air. Then use 1 to 1.5 in place of 0.52.
 - Use only the strongest of the volume and shape readings, not their product. The shipping quotes of section 2.1 already used a part of this evidence; the values above are reduced for that.
-- Assumptions: 4 balls in a kit (3 to 5) for the rugby ball, 10 (6 to 12) for foam; other contents approximately 3.8 lb.
+- Assumptions: 4 balls in a kit (3 to 5) for the rugby ball, 10 (6 to 12) for foam; other contents approximately 3.8 lb. **Limit found in round 51: the value 3.8 lb and the volume limits of this rule come from the boxes of 2025 and 2026. Those boxes had no Systemcore controller. The size and weight of the Systemcore package are not public (not found). Until a public value is found, read the result of this rule as "Systemcore not corrected": a heavier or larger 2027 box does not by itself point to more or larger pieces.**
 - Sequence: apply the box rule first, then the Census rule from the new values.
 
 **Part 3: documents of the 2027 season that search engines show. No document names, shows or measures the piece** (62 queries; 7 pages of FIRST read; CONFIRMED for the pages, LIKELY for the snippets).
@@ -3194,7 +3194,7 @@ Round 47: 4 lanes (route, rivals, content, census), each with a skeptic, 1 judge
 | The India ramp is Pristine Mega Logistics Park, Chawa (Ludhiana). | CONFIRMED | same page |
 | India customs manifest (Mundra, line 118): bill CEI0349988 of 2026-10-15, house bill "N.A.", next port USORF (Norfolk), **destination port USCHI (Chicago)**, cargo movement TC, **gross weight 7,831.5 kg, 681 cartons**, 1 full container (FCL). | CONFIRMED | ICEGATE "Manifest Details" page, read 2026-12-09 |
 | $7{,}831.5 / 681 = 11.50$ kg for each carton (gross). The division is exact. Thus the weight is a nominal value from the packing list, and all 681 cartons are most likely the same: one product, one carton type. | CONFIRMED (arithmetic); LIKELY (meaning) | note of a person, 2026-12-10 |
-| Mundra terminal (CT04): the container had 12.25 t gross (box and cargo). It came in by train on 2026-09-28 and went out on the vessel on 2026-10-14. The contents are then approximately 8.35 to 8.55 t. The declared weight is 7,831.5 kg. The difference can be pallets. | CONFIRMED (page); GUESS (pallets) | Adani Mundra container page |
+| Mundra terminal (CT04): the container had 12.25 t gross (box and cargo). It came in by train on 2026-09-28 and went out on the vessel on 2026-10-14. The contents are then approximately 8.35 to 8.55 t. The declared weight is 7,831.5 kg. The difference can be pallets. **Note of round 51: this does not agree with section 0.48, which counts 681 cartons as a full load with no pallets. The 2 statements are GUESS. The difference of 0.5 to 0.7 t can also be dunnage, or a tare value that is not exact. The stow argument for case 2 of section 0.48 is thus weaker.** | CONFIRMED (page); GUESS (pallets) | Adani Mundra container page |
 | India inland record: the empty box came into India on CMA CGM MUSCA (2026-09-01). It passed the gate of a logistics park in Ludhiana on 2026-09-15 at 22:23. It left the inland depot at Chawapail on 2026-09-19 at 06:48 and came in full at the rail ramp there at 18:00 the same day. **Thus the box was filled on 2026-09-19 (LIKELY at the factory; Jalandhar is approximately 70 km away).** The train left on 2026-09-23. The box was in the Mundra terminal on 2026-09-28. The vessel left approximately 8.5 days late (plan 2026-10-06, real 2026-10-15). The times are from the PDF report of the site; the web page showed times 12 h 30 min earlier. | CONFIRMED | Logistics Data Bank page |
 | The box was emptied on 2026-11-16 within one truck day of a Chicago ramp. It went back to a Chicago depot. The carrier used it again from BNSF Omaha on 2026-12-04, 18 days later. | CONFIRMED (dates); LIKELY (meaning) | tracking page; section 0.41 |
 | The receipt place and the dates agree with the invoice of 2026-09-15 and the shipping bill of 2026-09-17. This is the same lot. | CONFIRMED | sections 0.1 and 0.41 |
@@ -3265,7 +3265,7 @@ $c = P(A \mid \neg B) = 0.345$ (odds 0.528) and $q = P(B \mid \neg A) = 0.01$ do
 
 $$P(A) = \frac{3.17}{4.17} = 0.760,\qquad P(B) = 0.760 \times 0.835 + 0.240 \times 0.01 = 0.638$$
 
-Correction of the formula (critic): the factor $(1 - q) = 0.99$ was missing in section 0.43 Part 5. The effect is less than 0.005.
+Correction of the formula (critic): the factor $(1 - q) = 0.99$ was missing in section 0.43 Part 5. The effect is less than 0.005. **Second correction (round 51): the fact "rail to Chicago" also bears on $q = P(B \mid \neg A)$, and the arithmetic holds $q$ at 0.01. With $q$ scaled by T ($q \approx 0.034$): A = 0.756 and B = 0.639. The rounded values 0.76 and 0.64 stay.**
 
 | T | b | A | B |
 |---|---|---|---|
@@ -3316,8 +3316,8 @@ The Omaha class goes from 30% to less than 1%. Weisser Distributing, Oriental Tr
 |---|---|---|
 | Gross weight | 7,831.5 kg in 681 cartons, 11.50 kg for each carton | CONFIRMED |
 | Shipping weight of one size 5 ball without air, with its share of the carton | 0.42 to 0.54 kg | LIKELY (Census lines of Savi and of India soccer balls) |
-| Balls in the container | approximately 17,000 (14,500 to 19,500). With equal cartons the count is 681 times a whole number: 23 balls give 15,663; 24 give 16,344; 25 give 17,025; 26 give 17,706. | GUESS |
-| Balls for each carton | 21 to 28 **(round 48: this is case 1 only. Case 2 is a light custom ball, 44 to 50 for each carton, approximately 30,000 to 34,000 balls. See section 0.48.)** | GUESS |
+| Balls in the container | approximately 17,000 (14,500 to 19,500; **corrected in round 51: the inputs 0.42 to 0.54 kg give 14,503 to 18,646, and 21 to 28 balls for each carton give 14,301 to 19,068**). With equal cartons the count is 681 times a whole number: 23 balls give 15,663; 24 give 16,344; 25 give 17,025; 26 give 17,706. | GUESS |
+| Balls for each carton | 21 to 28 **(round 48: this is case 1 only. Case 2 is a light custom ball, 44 to 50 for each carton, approximately 30,000 to 34,000 balls. See section 0.48. Round 51: for a ball of 0.19 to 0.30 kg, case 2 is 32 to 50 for each carton.)** | GUESS |
 | Dense packing (47 balls for each carton, 32,000 balls; scenario A of section 0.15) | excluded: it needs 17 to 22 kg for each carton | CONFIRMED (arithmetic) |
 | Mini balls | excluded by the September total | LIKELY |
 | Foam balls | not likely: the bill has the code of inflatable rugby balls | LIKELY |
@@ -3451,8 +3451,8 @@ Model: gross weight of a carton = count x (ball + 12 g bag) + 0.9 to 1.4 kg for 
 
 | Case | Ball | Balls for each carton | Balls in the container | Weight (GUESS) |
 |---|---|---|---|---|
-| 1 | normal size 5 mass (0.41 to 0.46 kg) or size 4 | 21 to 28 (size 5: 21 to 26) | approximately 16,500 (14,000 to 19,500) | 70% |
-| 2 | a light custom ball of 0.2 to 0.3 kg | 44 to 50 | approximately 30,000 to 34,000 | 30% |
+| 1 | normal size 5 mass (0.41 to 0.46 kg) or size 4 | 21 to 28 (size 5: 21 to 26) | approximately 16,500 (14,000 to 19,500; **corrected in round 51: 21 to 28 balls for each carton give 14,301 to 19,068**) | 70% |
+| 2 | a light custom ball of 0.2 to 0.3 kg **(corrected in round 51: the 3 values of this row did not agree. 44 to 50 balls need a ball of 0.19 to 0.23 kg. A ball of 0.25 kg gives 38 to 40, and 0.30 kg gives 32 to 34. For 0.19 to 0.30 kg the row is: 32 to 50 balls for each carton, approximately 21,800 to 34,000 balls)** | 44 to 50 | approximately 30,000 to 34,000 | 30% |
 | excluded | size 5 in dense packing (47 for each carton) | | 32,000 | needs 17 to 22 kg for each carton |
 
 Notes:
@@ -3495,7 +3495,7 @@ Question: the live tracking page names the ramp (NS Landers) and the place of th
 | A warehouse in the Chicago area with a live unload has a normal turn of 3.5 to 7.5 h. The observed time then needs a slow unload, a wait, or a truck that keeps the empty box to the end of the shift. | GUESS |
 | The real rail run was approximately 2.5 days: out of the Norfolk ramp on 2026-11-12 at 03:43, train arrival in Chicago on 2026-11-14 at 15:49. | CONFIRMED |
 | A CSX rail service from Norfolk to Indianapolis exists since 2026-08-05 (5 days). No source shows that CMA CGM sells it. No source shows a Norfolk Southern ramp at Indianapolis. From Kokomo, the Norfolk Southern ramp at Cincinnati is as far as Landers (approximately 120 miles in a straight line). The CSX ramp at Indianapolis is approximately 52 miles. | CONFIRMED (article); LIKELY (the rest) |
-| Census store, India lines with unlading Norfolk, by entry district: Norfolk 67.6%, Chicago 14.1%, Cleveland district (Ohio, Indiana, Kentucky) 13.9%. India balls: Chicago 11%, Cleveland district 7%. An entry district is not a rail ramp. | CONFIRMED |
+| Census store, India lines with unlading Norfolk, by entry district: Norfolk 67.6%, Chicago 14.1%, Cleveland district (Ohio, Indiana, Kentucky) 13.9%. India balls: Chicago 11%, Cleveland district 7%. **Note of round 51: these 2 values are NOT CHECKED. Section 0.47 Part 3 gives 9,980 kg of 37,572 kg = 26.6% by weight for Chicago (approximately 3.7% without the soccer ball line of the Champro type). The basis of "11%" and "7%" (by lines, by value or by weight) is not written down. Do not use them.** An entry district is not a rail ramp. | CONFIRMED (the line shares); NOT CHECKED (the ball shares) |
 | An article that calls Chicago the "traditional" ramp for Indiana is approximately 9 years old and is about West Coast freight. It says nothing about Norfolk. | CONFIRMED |
 
 **Part 2. T by buyer class (judge; all GUESS)**
@@ -3512,7 +3512,7 @@ P(fact given class) = P(the box goes to a Chicago ramp given class) x P(turn of 
 
 $$P(\text{fact} \mid \neg B) = 0.23 \times 0.135 + 0.07 \times 0.081 + 0.07 \times 0.090 + 0.63 \times 0.003 = 0.045,\qquad T = \frac{0.182}{0.045} = 4.05$$
 
-If the share of clients in the Chicago area is 0.15, T is 5.9. If it is 0.5, T is 3.5. Low case 1.5, high case 10.
+If the share of clients in the Chicago area is 0.15, T is 5.9. If it is 0.5, T is 3.5. Low case 1.5, high case 10. **Corrected in round 51 (section 0.54): these 2 values were wrong. With the table of this part, a share of 0.15 gives T = 5.1 to 5.3, and a share of 0.5 gives T = 2.3 (2.26 to 2.38). With T = 2.3: b is approximately 0.77, A is approximately 0.69 and B is approximately 0.54 (GUESS). These values are inside the bands in use.**
 
 **Part 3. Decision**
 
@@ -3585,7 +3585,7 @@ What a key line is now (all for India ball lines with unlading Norfolk):
 | Split key | 2 or 3 lines that have 6,890 to 8,223 kg together. |
 | Merged key | A line of code 9506624080 with 10,590 to 13,523 kg (the lot and a regular lot in one line). It is a key if the price is above 3.16 USD for each piece, or if the weight for each piece is below 0.33 kg (a light lot inside). |
 
-Two values come from round 48 (section 0.48): the lowest ball weight of a key is 0.20 kg for each piece (before: 0.25), and the expected count is 21 to 50 balls for each carton (before: 21 to 28). The report text names the case: 21 to 28 means a ball of normal mass (approximately 16,500 balls); 38 to 50 means a light custom ball (approximately 26,000 to 34,000 balls).
+Two values come from round 48 (section 0.48): the lowest ball weight of a key is 0.20 kg for each piece (before: 0.25), and the expected count is 21 to 50 balls for each carton (before: 21 to 28). The report text names the case: 21 to 28 means a ball of normal mass (approximately 16,500 balls); 38 to 50 means a light custom ball (approximately 26,000 to 34,000 balls). **Note of round 51: the script uses the gross weight for each piece (11.5 kg for each carton / 0.30 kg = 38). The ball mass model of section 0.48 gives 32 to 34 balls for a ball of 0.30 kg. For 29 to 37 balls for each carton the script says "between the 2 cases": then read the weight for each piece by hand.**
 
 Known limits (the report shows a "read this line by hand" text in each case):
 
@@ -3627,6 +3627,57 @@ Best rival lots (all GUESS): the 7 hidden IFS rows of October 2026 (approximatel
 **New work for the scripts:** (1) save the port panel and the month chart of the pages of IFS, IFS Taiwan and ASF Global with each poll, and alert on a new row Kaohsiung to Los Angeles or Tacoma for ASF or on a text with "AM-59"; (2) from 2027-01-09: when the weight of am-5901 changes from the placeholder to a typed value, record it with the count in the variant title (the FUEL listing had a padding factor of approximately 1.48); (3) the Brazil import statistics of December 2026 when they are published.
 
 **New steps for a person (`HUMAN_STEPS.md`):** step 39 (read and save the tile bill ONEYTPEG82101300); new search words in step 38; a wider scope of step 18 (the 7 hidden October rows of the forwarder). Step 26 (the label of a 2026 kit box) is now one of the most useful open steps.
+
+### 0.54 Round 51: statistics of other kit countries, an independent estimate of T, a critic (2026-12-10)
+
+**Result: no change.** A (the piece is the rugby-shape ball of Sporting Syndicate) stays at approximately 0.76 (band 0.54 to 0.89). B (the Norfolk container is AndyMark's) stays at approximately 0.64 (band 0.38 to 0.83). 3 lanes, each with a skeptic, and a judge. The lanes found confirmed new facts. None of them is about the shape of the piece or about the buyer of the container.
+
+**Part 1. Import statistics of other kit countries (row 120 of the source list, tried for the first time).** Likelihood ratio 1.0 for A and B.
+
+| Fact | Level |
+|---|---|
+| Canada: the open data files of Statistics Canada (code of 10 digits, origin country, province, month, value, units) are public. The 2026 file has data to 2026-10 (file date 2026-11-23). | CONFIRMED |
+| Canada, inflatable balls from India (code 9506620090, rugby balls are in this code): September 2026 has 3,140 units (CAD 60,498). October 2026 has 878 units (CAD 7,239). The range of 2025 and 2026 is 285 to 11,794 units for each month. No province has a new row. | CONFIRMED |
+| Canada, Ontario, July 2026: 5,467 units for CAD 283,769 (CAD 51.9 for each unit). The usual value there is CAD 8 to 22. This is before the invoice of the Norfolk lot (2026-09-15). It is probably not related. | CONFIRMED (row); GUESS (meaning) |
+| Brazil (Comex Stat, data to 2026-11): the India rows of code 95066200 go to Sao Paulo (786 units in September, 1,850 in November). This is the regular importer of round 44. | CONFIRMED |
+| Brazil, October 2026: 355 balls of code 95066900 (not inflatable) from India to Espirito Santo (140 kg, 967 USD). The state had an India row in January 2024 too (500 units). The row is not unusual. It is not a lot of the piece. | CONFIRMED (rows); GUESS (meaning) |
+| Australia, Mexico, Turkey and Israel were not read. Each host refused, gave no answer, or showed a page with no data file at the one permitted try. | CONFIRMED |
+| Limit of the test: in Ontario, Quebec and Sao Paulo the monthly rows change by thousands of units. A lot of 100 to 5,000 balls does not show there. It shows only in a province or state with no India rows. Kits that AndyMark sends from the USA after 2027-01-11 show as India origin, but in data that comes after kickoff. | LIKELY |
+
+**Part 2. Independent estimate of T.** An analyst made an estimate of T before reading section 0.47 Part 5. T is the weight of the fact "rail from Norfolk to Chicago, truck out and empty back in one day".
+
+- The analyst's value: T = 3 (band 1.5 to 6). The value in use: T = 3.5 (band 1.3 to 10). The judge calculated T = 2.8 to 3.6 from the analyst's own numbers. **T stays 3.5.**
+- The analyst's chance of the fact for an AndyMark lot is lower (0.36), because a rail ramp at Indianapolis is nearer to Kokomo (65 to 75 road miles) than the Chicago ramps (134 to 150 road miles). The skeptic: this value is probably too low. The Norfolk to Indianapolis rail service started in August 2026 and is a CSX service. This container went on Norfolk Southern (ramp NS Landers). No public source shows that the carrier CMA CGM sells the Indianapolis service.
+- New text (CONFIRMED quote, LIKELY meaning): a CSX speaker said on 2026-08-05 that containers can now go by rail to Indianapolis "rather than routing through Chicago and trucking back south" (supplychaindive.com). Thus freight for central Indiana went through Chicago before. This is a sales sentence. It is weak support for the Chicago ramp.
+- The analyst's chance of the fact for a different buyer is higher (0.10 to 0.13), because the analyst assumed that most other buyers on this lane are in the Midwest. The skeptic: these weights have no source.
+- Truck time: Chicago ramp to Kokomo and back is approximately 290 miles (5.5 to 6.5 hours), plus 2 to 3 hours to unload and 1 hour at the gates: 9 to 11 hours. The recorded time from gate out (06:59) to gate in is 9 hours 34 minutes. A live unload in Kokomo is possible, but with little margin. A buyer near Chicago (Champro, Bannockburn: 38 road miles from the ramp) agrees with the time too.
+- The judge: no more rounds on T, truck times or ramps. No public measured data exists. Only person step 23, person step 39 or a named consignee can change T.
+
+**Part 3. Critic.** Likelihood ratio 1.0.
+
+- New source class: the weekly "Team Blast" emails of FIRST. All 18 emails from 2026-06-25 to 2026-12-03 were read. None gives a shape, size, material, count, pump, needle or inflation for the piece. (CONFIRMED)
+- The FIRST post of 2026-11-12 was read in full. The Season Specific box holds "BIOCORE Scoring Element(s)" and a Systemcore controller. (CONFIRMED; section 0.40 Part 2 is corrected)
+- The Kit of Parts page (read 2026-12-10) still says "size and weight tbd". The Virtual Kit list has no pump, needle or inflation item. More Virtual Kit vouchers come on 2027-01-09. (CONFIRMED)
+- Searches in Chinese, Turkish, Hebrew, Portuguese and Spanish, on video sites, and for a pump or needle as a new AndyMark product: nothing. These are search results with low power.
+
+**Part 4. Errors that the critic found in sections 0.40 and 0.47 to 0.49 (each is corrected at its line).**
+
+1. Section 0.49 Part 2: the 2 sensitivity values were wrong. A share of 0.5 for clients in the Chicago area gives T = 2.3, not 3.5. Then B is approximately 0.54. **The low side of B is thus nearer than the text said, but it is inside the band 0.38 to 0.83.**
+2. Section 0.48 Part 2, case 2: the ball mass, the count for each carton and the total did not agree. For a ball of 0.19 to 0.30 kg the count is 32 to 50 for each carton.
+3. Section 0.47 Part 8: the upper count 19,500 does not follow from its inputs (19,068).
+4. Section 0.49 Part 1: the shares "Chicago 11%, Cleveland district 7%" for India balls have no written basis and do not agree with section 0.47 Part 3. They are marked NOT CHECKED.
+5. Section 0.47 Part 5: $q$ was not scaled by T. With the correction: A = 0.756, B = 0.639.
+6. Section 0.47 Part 1 against section 0.48: pallets against a full load with no pallets. The 2 statements are GUESS.
+7. Section 0.40 Part 2: the box rule does not know the Systemcore controller in the 2027 box.
+
+**Part 5. New work.**
+
+- Script: read the newest Team Blast email each day through kickoff week (host info.firstinspires.org; robots.txt permits it). Search for pump, needle, inflat, scoring element and box size.
+- Script: before 2027-01-06, mark the box rule "Systemcore not corrected" if no public size of the Systemcore package is found.
+- Script: in early January 2027, read Brazil for 2026-12 and the Canada file when it has 2026-11. Alert on an India row of 9506.62 or 9506.69 in a state or province with no India history. Small value.
+- Person step 23 (sharper): look on a public page if CMA CGM sells Norfolk to Indianapolis, and with which railroad. If only CSX goes to Indianapolis and CMA CGM uses Norfolk Southern, T is approximately 4.5 to 5 and B approximately 0.70 (GUESS).
+- Person step 39 stays important (the tile bill).
+- New, optional: a public page with the size and weight of the Systemcore package.
 
 ## 1. Facts about the piece
 
