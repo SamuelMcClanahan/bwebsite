@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 49 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.50). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 49 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.51). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -867,6 +867,7 @@ Estimate of the second-lot picture: one dense container is the full sea order 35
 | Taiwan trade administration statistics site | Proxy error at the first try. Stopped. | LIKELY |
 | Taiwan Ministry of Finance database | Answered. It gives world totals for each 6-digit code only (no country, no weight, no count). Newest month: October 2026. | CONFIRMED |
 | China customs, Vietnam customs, UN Comtrade, ITC Trade Map, State Bank of Pakistan | Refused or gave no data at the first try. Stopped. | CONFIRMED |
+| China customs, public query form with a captcha (a person, 2026-12-10) | Exports to the United States of 3 codes by month. One order cannot show in the totals. See section 0.51. | CONFIRMED (a person) |
 | Pakistan Bureau of Statistics | World total for footballs only. Autumn 2026 is lower than autumn 2025. | CONFIRMED |
 | US Census 10-digit file (import side), January 2025 to October 2026 | Read again. See the calibration below. | CONFIRMED |
 
@@ -3550,6 +3551,22 @@ A person opened Volza, Seair, Eximpedia, Cybex, Export Genius and Zauba in a bro
 Meaning: a small minus for the route (LR approximately 0.95 for B, GUESS). It is less than the precision of the estimates. The delivery at Chicago separates the 681-carton lot from a buyer in Ohio, because a box for Ohio goes to a ramp in Ohio.
 
 **New steps for a person (step 38 of `HUMAN_STEPS.md`):** Zauba's free search in the goods text can find carton marks. A control search for the 2026 piece ("AM-5801") shows if the marks are in the text. If yes, the same search for "AM-5901" can find the 2027 piece. The 2 other result pages of "SSI 26-27" can show a second order number of the form "T" plus 5 digits, with a buyer that is not hidden.
+
+### 0.51 Result of a person: China customs statistics (2026-12-10)
+
+A person read the public query form of China Customs (step 22 of `HUMAN_STEPS.md`). The data is in `data/PERSON_RESULTS_2026-12-10.md` section M.
+
+| Fact | Level |
+|---|---|
+| Exports from China to the United States, August to October 2026 against the same months of 2025: code 95030089 (other toys) +21% to +45% by value; code 95066210 (basketballs, footballs, volleyballs) +12% to +52% by value; code 95066290 (other inflatable balls) +18% to +41% by value. | CONFIRMED (a person) |
+| The rise is in all 3 codes, and it is largest in the toy code. Thus it is a general rise. The cause is the low level of autumn 2025 (United States tariffs on goods from China). | LIKELY |
+| One month of code 95066290 has 831 to 1,016 tonnes and 3.5 to 6.8 million pieces. One month of code 95066210 has 1,094 to 1,289 tonnes. The months of one code differ by 100 to 200 tonnes. A piece order of 5 to 30 tonnes is 0.4% to 4% of one month. It cannot show. | CONFIRMED (arithmetic) |
+| October 2026, code 95066290: 3.32 million pieces more than September 2026, with only 110.6 tonnes and 1.13 million RMB more. Each extra piece has approximately 0.033 kg and 0.34 RMB. These are very small, very cheap items. They are not a game piece. | CONFIRMED (arithmetic) |
+| November 2026 is not published. | CONFIRMED (a person) |
+
+Meaning: the statistics of China by code and month cannot find one order of the size of a game piece. They do not separate "a maker in China" from "a maker in India". Likelihood ratio 1.0 (GUESS; band 0.95 to 1.05). **A stays at approximately 76% and B stays at approximately 64%.** The month November 2026 has the same limit.
+
+Correction: step 22 said that a step up in late 2026 is a small minus for A. That was too coarse. A step up of all toy codes together says nothing about one order.
 
 ## 1. Facts about the piece
 

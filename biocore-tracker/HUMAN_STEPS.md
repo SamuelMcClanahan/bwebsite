@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 38 (step 7 is closed; step 12 is done without an account; step 13 is done). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 38 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -202,7 +202,7 @@ Present state: the container went to Chicago by train. A truck took it on 2026-1
 | 19 | Tracking pages of the 2 forwarders | 5 minutes | Small chance, but a hit gives the delivery address |
 | 20 | India shipping bill status at the correct depot | 10 minutes | Medium (invoice value, thus the count of balls) |
 | 21 | Screenshots of the teaser video and of the product page | 10 minutes | Small to medium |
-| 22 | China customs statistics | 20 minutes | Small |
+| 22 | China customs statistics. **Done 2026-12-10** (no effect) | 20 minutes | Small |
 | 23 | CMA CGM list of inland points: rail from Norfolk to Indianapolis | 5 minutes | Medium (B can go from 64% to approximately 70%) |
 | 24 | A rugby ball on AndyMark or FIRST pages that is not a game piece | 10 minutes | Medium (a hit is a minus for A) |
 | 25 | Census rule for the month of an import record | 10 minutes | Small (tells which file has the lot) |
@@ -316,6 +316,8 @@ I can read pictures.
 3. Write down quantity and value for each month. Do the same months of 2025 for comparison.
 
 How to read the result: this step only tests the rival idea "a maker in China". A step up in late 2026 is a small minus for A.
+
+**Done on 2026-12-10.** Result: all 3 codes are above 2025 in August to October 2026, and the large toy code rose the most. The rise is general. One lot of 5 to 30 tonnes is 0.4% to 4% of one month of a ball code, thus this table cannot show one order. No effect on A or B. The sentence above was too coarse. It is not necessary to read November 2026. The data is in `data/PERSON_RESULTS_2026-12-10.md` section M.
 
 ---
 
@@ -476,6 +478,7 @@ Zauba (`zauba.com`) now has US sea bills, and its search in the goods text works
 | ICEGATE search by shipping bill `6932765` | Done 2026-12-09: "No Record Available" at 5 locations. |
 | ImportYeti public pages | Done 2026-12-08: nothing. The bill pages need a paid account. |
 | ImportDoor free account | Done 2026-12-09: the bill details are in a paid plan. The data stopped at October 2026. |
+| Step 22, China customs statistics | Done 2026-12-10: exports from China to the United States of 3 codes, August to October 2026 against 2025. All 3 codes rose, the toy code the most. The rise is general. One lot is less than 1% of a month of a ball code. No effect (likelihood ratio 1.0). |
 
 ## What comes without a person
 

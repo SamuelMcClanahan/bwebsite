@@ -223,3 +223,40 @@ Result: no picture of an oval ball. No post with the words FIRST, BIOCORE, AndyM
 Not read: the hidden pictures of 2 LinkedIn posts (the Independence Day post and the ceremony post). Indesco or Rhino pages with other names were not searched.
 
 Reading: a maker does not show a custom ball of a client before the client shows it. FIRST keeps the piece secret by contract. Thus "nothing" is the expected result in each case. Likelihood ratio 1.0. A and B do not change.
+
+## M. China customs statistics: exports to the United States (a person in a browser, 2026-12-10; step 22 of `HUMAN_STEPS.md`)
+
+Source: the public query form of China Customs (`stats.customs.gov.cn`, English page, with a captcha that the person solved). Flow: export. Partner: United States (code 502). Values in Renminbi Yuan (RMB). The site gives a count of items and a weight. November 2026 is not on the site (the month menu of 2026 stops at October).
+
+| Code | Month | 2025 pieces | 2025 kg | 2025 RMB | 2026 pieces | 2026 kg | 2026 RMB | Change of pieces | Change of kg | Change of value |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 95030089 other toys | Aug | 547,085,556 | 62,824,102 | 2,917,273,029 | 734,791,429 | 84,476,121 | 3,544,419,883 | +34.3% | +34.5% | +21.5% |
+| 95030089 | Sep | 508,114,813 | 65,482,929 | 3,123,114,845 | 886,170,553 | 114,067,937 | 4,522,111,474 | +74.4% | +74.2% | +44.8% |
+| 95030089 | Oct | 548,324,265 | 58,383,778 | 2,799,315,637 | 812,028,861 | 93,957,647 | 3,568,711,888 | +48.1% | +60.9% | +27.5% |
+| 95030089 | Nov | 585,981,535 | 39,854,008 | 2,013,707,116 | not published | | | | | |
+| 95066210 basketballs, footballs, volleyballs | Aug | 3,105,421 | 1,123,043 | 55,163,612 | 3,096,289 | 1,239,660 | 62,066,700 | -0.3% | +10.4% | +12.5% |
+| 95066210 | Sep | 3,516,741 | 986,282 | 44,237,993 | 2,996,083 | 1,094,423 | 58,181,497 | -14.8% | +11.0% | +31.5% |
+| 95066210 | Oct | 2,731,340 | 969,897 | 44,992,346 | 3,365,159 | 1,289,354 | 68,420,706 | +23.2% | +32.9% | +52.1% |
+| 95066210 | Nov | 1,939,240 | 656,113 | 35,853,323 | not published | | | | | |
+| 95066290 other inflatable balls | Aug | 1,855,836 | 791,497 | 25,572,023 | 3,980,084 | 830,864 | 36,104,152 | +114.5% | +5.0% | +41.2% |
+| 95066290 | Sep | 2,198,236 | 834,680 | 27,856,355 | 3,464,877 | 905,657 | 35,403,847 | +57.6% | +8.5% | +27.1% |
+| 95066290 | Oct | 3,389,167 | 994,939 | 30,956,332 | 6,788,444 | 1,016,305 | 36,531,350 | +100.3% | +2.1% | +18.0% |
+| 95066290 | Nov | 3,223,617 | 881,651 | 31,312,802 | not published | | | | | |
+
+Weight for each piece and value for each piece (calculated from the table):
+
+| Code | Aug 2025 | Sep 2025 | Oct 2025 | Nov 2025 | Aug 2026 | Sep 2026 | Oct 2026 |
+|---|---|---|---|---|---|---|---|
+| 95066210, kg for each piece | 0.362 | 0.280 | 0.355 | 0.338 | 0.400 | 0.365 | 0.383 |
+| 95066210, RMB for each piece | 17.76 | 12.58 | 16.47 | 18.49 | 20.05 | 19.42 | 20.33 |
+| 95066290, kg for each piece | 0.426 | 0.380 | 0.294 | 0.273 | 0.209 | 0.261 | 0.150 |
+| 95066290, RMB for each piece | 13.78 | 12.67 | 9.13 | 9.71 | 9.07 | 10.22 | 5.38 |
+
+Reading:
+
+1. **The rise is general. It is not specific to a ball code.** All 3 codes are above 2025 in August to October 2026. The large toy code rose the most (+21% to +45% by value, +34% to +74% by weight). A rise of all toy exports from China to the United States cannot come from one order. The cause is LIKELY the low level of autumn 2025 (the high United States tariffs on goods from China in 2025). This data does not confirm the cause.
+2. **One lot cannot show in these totals.** The India lot has 7.8 tonnes. This is 0.8% to 0.9% of one month of code 95066290 (831 to 1,016 tonnes), 0.6% to 0.7% of one month of code 95066210, and less than 0.01% of the toy code. The months of one code differ by 100 to 200 tonnes. A piece order from China of the same size (5 to 30 tonnes) is far below this variation.
+3. **The step of October 2026 in code 95066290 is not a game piece.** October 2026 has 3.32 million pieces more than September 2026, but only 110.6 tonnes and 1.13 million RMB more. Thus each extra piece has approximately 0.033 kg and approximately 0.34 RMB (approximately 0.05 USD). These are very small and very cheap items. A game piece order has 15,000 to 200,000 pieces at some USD for each piece.
+4. The weight for each piece in code 95066290 went down through 2025 and 2026 (0.43 kg to 0.15 kg): the mix of the code moved to light items. This is not specific to one buyer.
+
+Result: this table does not separate "a maker in China" from "a maker in India". Likelihood ratio 1.0 for A and for B (GUESS; band 0.95 to 1.05). A and B do not change. The text of step 22 said: "A step up in late 2026 is a small minus for A." That text was too coarse. A step up of all toy codes together says nothing about one order. The month November 2026 has the same limit: it cannot change the estimate.
