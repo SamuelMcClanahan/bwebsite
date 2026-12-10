@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 51 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.54). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 51 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.55). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -3678,6 +3678,31 @@ Best rival lots (all GUESS): the 7 hidden IFS rows of October 2026 (approximatel
 - Person step 23 (sharper): look on a public page if CMA CGM sells Norfolk to Indianapolis, and with which railroad. If only CSX goes to Indianapolis and CMA CGM uses Norfolk Southern, T is approximately 4.5 to 5 and B approximately 0.70 (GUESS).
 - Person step 39 stays important (the tile bill).
 - New, optional: a public page with the size and weight of the Systemcore package.
+
+### 0.55 The tracker has the watch rules of rounds 50 and 51 (2026-12-10)
+
+This section is about the tools. It has no new fact about the piece. The estimates do not change (76% and 64%).
+
+**Part 1. What the tracker does now with each poll.**
+
+- **Lane watch.** It reads 3 forwarder pages on ImportKey as before (no new request). The pages are those of ASF Global (the consignee of the Norfolk container) and of International Freight Services (2 pages; the usual forwarder of AndyMark from Taiwan). It stores the month chart, the port panel and the visible rows. It prints an ALERT when a new row has an AndyMark item number (AM-59 and related forms), a strong word (RUGBY, ROUNDBALL, BIOCORE), or a hidden buyer on a Taiwan route with goods that are not routine. It prints a NOTE for weaker signs.
+- **Product watch.** It compares the public product data of item am-5901. It prints an ALERT when the weight changes from the placeholder (453139 g), when a barcode shows, or when a variant, an option or an image changes. A real weight gives the mass of the kit lot, and from that the count and the mass of one piece.
+- **Stop rule for each host.** After a refusal (HTTP 401, 403, 429), a bot check page, a timeout, a reset or a cut answer, the tracker makes no second try and no more request to that host in the run.
+
+**Part 2. Owner decisions.**
+
+1. West coast rows on the ASF page give a NOTE, not an ALERT. Cause: ASF has many routine lots through Los Angeles. A rise of Kaohsiung in the port panel of ASF stays an ALERT.
+2. A hidden buyer with routine goods (seals, fasteners, tools) and no watch word gives a NOTE. Measured on the 300 stored rows with a hidden buyer: 167 ALERT before, 155 ALERT and 12 NOTE now.
+3. One bill on 2 pages gives one line, in one poll and across polls.
+
+**Part 3. Checks.** 3 passes of a fixer and an independent verifier. Final verdict: ready. 263 tests pass. A simulated poll makes the same requests as the old code (163 in a first poll, 118 in a second poll, on 14 hosts). With fault answers the new code never makes more requests than the old code (714 cases). 15,000 random pages and 15,000 random product pairs gave 0 exceptions.
+
+**Part 4. Known limits.**
+
+- 6 low defects stay open at this commit. The most important one: an item number directly after a decimal number of time form ("2.50 AM-5901") gives no hit. 0 of 11,691 stored rows have this form. A fix is in work (round 52).
+- One refusal or one timeout now loses all later sources of that host in the run (Chief Delphi 16 sources, FIRST 13, AndyMark 6, ImportKey 5). The next run tries again. Read the health table after each run.
+- An ImportKey page shows only the 5 newest rows. A row that comes and goes between 2 polls is not seen.
+- The first read of a page gives no alert. The first read was the poll of 2026-12-10 10:44 UTC: no row agreed with a rule.
 
 ## 1. Facts about the piece
 
