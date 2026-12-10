@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 to 41 are new). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 to 41 are of rounds 50 to 52; steps 42 to 49 are new, see the third list). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -497,6 +497,249 @@ Value: very small. Teams do not know the piece before kickoff. Do this only if y
 2. Look in the README and in the files with constants for a size, a mass or a shape of a game piece.
 3. Search github.com for `3658-BIOCORE-2027`. Do the same if the repository exists.
 4. Send me the lines that you find, or the words "nothing".
+
+## More steps for a person, third list (added 2026-12-10, round 53)
+
+A search job with 4 lanes, 2 critics and a judge made this list. 24 candidates came in. 8 steps are new. The others were duplicates of steps 1 to 41, not possible, or had no effect.
+
+| Step | Task | Time | Value |
+|---|---|---|---|
+| 42 | India export data vendors | 20 to 40 minutes | Large |
+| 43 | Carrier tracking page of Ocean Network Express for the AndyMark tile bill ONEYTPEG82101300 (primary source for step 39, and the truck turn time of a known AndyMark delivery) | 10 minutes | Medium |
+| 44 | India export data, months that are loaded now (2025-12 to 2026-08) | 20 minutes | Medium |
+| 45 | Base rate for the term T | 30 to 40 minutes | Medium |
+| 46 | Panjiva through a library that holds the licence | 10 minutes to book | Medium |
+| 47 | Local Kickoff hosts | 10 to 20 minutes for each pass, 3 or 4 passes | Small |
+| 48 | AndyMark email list: read the emails of last season in your own mailbox, then subscribe and read to kickoff | 5 minutes for part 1, 2 minutes to subscribe, 1 minute for each email | Very small |
+| 49 | US customs rulings database (CROSS) in a browser (2 candidates merged; do last) | 5 to 10 minutes | Very small |
+
+### Step 42. India export data vendors: ask for the one record of the 681-carton lot (trial, sample report, or one-time paid report) (added 2026-12-10, round 53)
+
+Value: large. When: Now. Do it again from 2027-01-02 to 2027-01-08 if September 2026 is not loaded (vendors load a month with a delay of 1 to 3 months).
+
+Time and cost: 20 to 40 minutes. The trial and the sample request are free. A paid report has no confirmed price: search snippets name amounts from approximately 125 USD to approximately 1,500 USD. Ask for the price first.
+
+Needs: 3 separate decisions of the person: (1) a trial account, (2) a message to a vendor, (3) a payment. The vendor will probably ask for a company name and a telephone number, and will call or write back.
+
+Why: India does not hide buyer names on export records, and a vendor page named ANDYMARK on the air sample row of 2025-12-09. The buyer name on shipping bill 6932765 decides B, and no other open step has this power before kickoff.
+
+1. Open `volza.com/pricing`. If the page offers a free trial for 0 USD, decide if you make an account. Enter true data only. A payment card is a second decision. Note: sources do not agree about this trial (7 days, or a guided demo, or no data of the newest 6 months).
+2. Control search first: India export data, exporter `SPORTING SYNDICATE INTERNATIONAL`, date 2025-12-09. The row (shipping bill `7708508`) must name ANDYMARK. If the row hides the buyer, this access level does not show names: stop at this site.
+3. Then search: the same exporter, 2026-09-01 to 2026-09-30, product code `95066940`, destination United States. Use the first credits on the row of 2026-09-17 (shipping bill `6932765`, invoice `SSI/26-27/EX5464`, 681 cartons).
+4. In the same account, search this exporter with the words of step 34: `FIRST`, `ROBOT`, `ANDYMARK`, `STUDICA`, `CUSTOMISED`, `CUSTOMSIED`.
+5. Ask for a one-time report. Use the Seair page "Get Free Import Export Data Sample Report" (`seair.co.in/import-export-data.aspx`), and one of Export Genius, Eximpedia or Cybex. Do not use the page `seair.co.in/free-trade-samples-export-data.aspx`: it is a goods page, not a form. Text: "Private research. India export data, exporter Sporting Syndicate International, September 2026, product code 95066940, destination USA, with buyer names. One exporter, one month. What is the price of a one-time report?" Give your true name.
+6. Before a payment, ask the vendor in writing: (a) Is September 2026 loaded for India exports? (b) Is the foreign buyer name filled? (c) Can you show the control row (2025-12-09, shipping bill 7708508, buyer ANDYMARK)? Pay only if the 3 answers are yes and you decide to pay.
+7. Write down for each row: buyer name and address, quantity and unit, unit price, FOB value, port of loading, port of discharge, shipping bill number and date, goods text.
+8. Do NOT name a company that you do not have. Do NOT give a false purpose. Do NOT publish the rows (vendor data is for own use): give the fields to the session.
+9. If only older months show, do step 44 in the same session.
+
+How to read the result:
+
+Chance of a row with a buyer name: approximately 5 to 10% with the free ways, approximately 35 to 45% with a paid report (GUESS).
+- Buyer ANDYMARK or FIRST: proof. A to approximately 99%, B to approximately 99%.
+- A different buyer name: B to approximately 1%, A to approximately 35% ($c = P(A \mid \neg B) = 0.345$). Give the name to the session.
+- The row shows the count $N$ and the price $p$ but hides the buyer: give the row to the session. Rough reading (GUESS): a count near 32,000 with $p$ below Rs. 300 means a light ball, likelihood ratio approximately 1.3 for B, $1.76 \times 1.3 = 2.29$, B to approximately 70%, A to approximately 80%. A count near 16,500 at Rs. 485 to 560: no change.
+- The control row hides the buyer, or September 2026 is not loaded: no change. Try again in January.
+
+State of the evidence: CONFIRMED (search snippets read by the lanes and the 2 critics; no page opened): the Volza pricing page lists a free trial at 0 USD, but one review says it is a guided demo and one says the newest 6 months are not in the trial. CONFIRMED: Seair has a sample report page. CONFIRMED (FINDINGS): a vendor page named ANDYMARK on the air sample row of 2025-12-09; step 12 without an account showed no buyer name. GUESS: the row of 2026-09-17 is loaded now; the price of a one-time report.
+
+### Step 43. Carrier tracking page of Ocean Network Express for the AndyMark tile bill ONEYTPEG82101300 (primary source for step 39, and the truck turn time of a known AndyMark delivery) (added 2026-12-10, round 53)
+
+Value: medium. When: Now. Carriers remove old records after some months.
+
+Time and cost: 10 minutes. Free.
+
+Needs: Nothing. No account, no message.
+
+Why: The estimate for B uses the fact "AndyMark freight goes by rail to Joliet", and no copy of that text is saved (the bill is not in `data/shipments.jsonl`). The carrier page can confirm it and can also show how long a truck keeps a container for a real AndyMark delivery, which no source measured until now.
+
+1. Open `one-line.com` in a browser. Select "Cargo Tracking". A person used this page on 2026-12-09 for a different bill.
+2. Enter the bill number without the first 4 letters: `TPEG82101300`. If there is no record, enter the full number `ONEYTPEG82101300`. Use only this number. Do not try other numbers.
+3. Write down for each container: container number, place of receipt, port of discharge, place of delivery, each rail ramp name, each rail event with date and time, the date and time of the gate out to the consignee, the date, time and place of the empty return, and the weight if shown.
+4. Save a copy of the page (print to PDF or a screenshot of each container).
+5. If the page shows only the sea voyage, write "no inland data". Step 39 then stays open.
+
+How to read the result:
+
+All numbers are GUESS.
+- Rail to a Chicago area ramp (Joliet, Elwood, Chicago) and delivery from there: the fact that B uses is confirmed at a primary source. B stays approximately 64%, and the risk of step 39 (B toward 50 to 55%) is closed.
+- In addition, gate out and empty return in one day shift: a live unload in one day is AndyMark's habit. Small plus: B to approximately 66 to 68%.
+- Empty return 2 days or more after the gate out: a live unload in one day is not the habit. T toward approximately 2.5, B to approximately 56%, A to approximately 71%.
+- A ramp that is not in the Chicago area, or no rail move: B toward approximately 50 to 55% (the same reading as step 39).
+- No record or no inland data: no change.
+
+State of the evidence: CONFIRMED: the bill number is in step 39 of HUMAN_STEPS.md and in FINDINGS. CONFIRMED: the Ocean Network Express page works for a person in a browser and gave an inland place of delivery for a different bill on 2026-12-09 (Columbus, Ohio). LIKELY: the page still has this bill (arrival Los Angeles 2026-11-05). GUESS: that it shows the rail ramp and the gate times for this bill (one search today found no description of the inland events). Idea of critic 1; not tested by a critic.
+
+### Step 44. India export data, months that are loaded now (2025-12 to 2026-08): all US buyers of the maker, and each row from the maker to ANDYMARK (added 2026-12-10, round 53)
+
+Value: medium. When: Now, in the same session as step 42.
+
+Time and cost: 20 minutes. Free with a trial or a free account. A paid account is a decision of the person.
+
+Needs: An account or a trial at a vendor (decision of the person), or the library consultation of step 46. No message.
+
+Why: All other steps ask only for the row of 2026-09-17, which is possibly not loaded or not in a trial. Older months are sufficient to see if the maker shipped to AndyMark again after the sample, and if the maker has a regular buyer of large rugby lots near Chicago.
+
+1. Use the account or trial of step 42. A second way is a free Trademo account (`trademo.com`; a person read on 2026-12-09 that its data ends 2026-03; not verified that a free account shows India buyer names).
+2. Control: exporter `SPORTING SYNDICATE INTERNATIONAL`, date 2025-12-09, shipping bill `7708508`. The buyer ANDYMARK must show. If not, stop: this access does not show names.
+3. Search: the same exporter, destination United States, 2025-12-01 to the newest loaded date. Write down each row: date, air or sea, buyer name and town, quantity, unit price, cartons, goods text.
+4. Search: buyer `ANDYMARK`, origin India, 2025-06-01 to the newest date. Write down each row and its exporter.
+5. Look for the row of August 2026 with invoice `SSI/26-27/EX5354` of 2026-08-07 (2,511 cartons; ladders, cones, footballs; arrival Norfolk 2026-09-25). Write down the buyer. This row shows that names of 2026 are filled.
+6. Write down the newest month that the site has.
+7. Do NOT publish the rows. Give the fields to the session.
+
+How to read the result:
+
+Chance of readable rows with names: approximately 30% free, approximately 70% paid (GUESS). All readings are GUESS.
+- 1 or more later rows from the maker to ANDYMARK with a rugby ball text: likelihood ratio approximately 5 for A. $3.17 \times 5 = 15.9$, A to approximately 94%, B to approximately 79%.
+- No such row in complete months, with the control row visible: likelihood ratio approximately 0.6 to 0.8 (samples by courier do not show). A to approximately 66 to 72%, B to approximately 55 to 60%.
+- A named buyer in Illinois, Indiana, Wisconsin or Michigan with rugby lots of 600 to 700 cartons: likelihood ratio approximately 0.25 for B. B to approximately 31%, A to approximately 55%. Give the name to the session.
+- No Midwest buyer in 9 to 12 months of named rows: likelihood ratio approximately 1.5 for B. B to approximately 73%, A to approximately 82%.
+- The control row hides the buyer: no change.
+
+State of the evidence: GUESS (idea of critic 2; not tested). CONFIRMED (FINDINGS and data/PERSON_RESULTS_2026-12-10.md): the control row of 2025-12-09 exists; the second lot has invoice SSI/26-27/EX5354 of 2026-08-07 and arrived at Norfolk on 2026-09-25 (correction of the judge: 2026-09-25 is the US arrival date, not an India date). CONFIRMED (source list row 7): Trademo data ends March 2026 (reading of a person).
+
+### Step 45. Base rate for the term T: place of delivery of the other containers of the same forwarder at Norfolk (public carrier tracking pages) (added 2026-12-10, round 53)
+
+Value: medium. When: Now. Again on 2026-12-20 for the bills of December.
+
+Time and cost: 30 to 40 minutes. Free.
+
+Needs: Nothing. No account, no message. Some carrier pages have a captcha; solve it by hand or skip the page.
+
+Why: FINDINGS names "the share of other buyers near Chicago that use the same forwarder" as the largest open term, and no source measured it. The carrier pages show the place of delivery of each lot, as the CMA CGM page did for the 681-carton lot.
+
+1. Track only the 11 bill numbers below. They are stored in `data/shipments.jsonl` from public record pages (consignee ASF Global, port Norfolk, arrival 2026-11-10 to 2026-12-03). Do NOT try other numbers.
+2. CMA CGM (`cma-cgm.com`, Tracking, as in step 1): `CHN4142742` (Shanghai, 2026-12-02) and `EID1008277` (Solitaire Logistic, Mundra, yarn, 2026-12-03).
+3. Ocean Network Express (`one-line.com`, Cargo Tracking): `MUMGA4816300` (Solitaire Logistic, cotton fabric, 2026-11-15) and `LIVG31575800` (Southampton, 2026-11-30).
+4. ZIM (`zim.com`, tracking): `ZIMUHCM80693014` (Vietnam, sofas, 2026-11-10).
+5. Yang Ming (`yangming.com`, Cargo Tracking): `YMJAT912013380` (Valencia, 2026-11-29). The carrier is a GUESS from the prefix. If there is no record, skip this bill.
+6. Hapag-Lloyd (`hapag-lloyd.com`, tracing): `HLCUSGN2609BTNU1`, `HLCUSGN2609BTPV4`, `HLCUSGN2609BTPY7`, `HLCUSGN2609BTOJ6`, `HLCUSGN2609BTPS0` (one shipper, Vietnam furniture, all 2026-12-03). If the full number gives no record, enter it without the first 4 letters.
+7. Write down for each bill: place of delivery, rail ramp if there is one, the dates of gate out and empty return, or "no record".
+8. Optional second way for the 2 India bills: the ICEGATE page "Manifest Details" of step 3 gives the destination port code (site `INMUN1` for the Mundra bill; the site of the cotton fabric bill is not verified).
+
+How to read the result:
+
+Count groups, not bills: the 5 Hapag-Lloyd bills are one group if their places are equal. The largest count is 7 groups. The 2 bills of Solitaire Logistic are the nearest to the lot; the session gives them more weight. All numbers are GUESS (sensitivity of section 0.49).
+- 0 groups with delivery at Chicago: other clients of the forwarder at Norfolk do not use the Chicago ramp. T to approximately 4.5 to 5, B from 64% to approximately 70 to 72%, A to approximately 80%.
+- 1 group at Chicago: no change.
+- 2 groups or more at Chicago: T to approximately 2 to 2.3, B to approximately 50 to 54%, A to approximately 67 to 70%.
+- Fewer than 5 groups readable: no change; give the rows to the session.
+Limit: the sample is small, and most rows are furniture and aircraft parts, not sports goods.
+
+State of the evidence: CONFIRMED (checked today in the stored file): the 11 bill numbers are in `data/shipments.jsonl` with consignee ASF GLOBAL LLC and port Norfolk. CONFIRMED: the CMA CGM page and the Ocean Network Express page gave an inland place of delivery to a person on 2026-12-09 and 2026-12-10. GUESS: that the ZIM, Yang Ming and Hapag-Lloyd pages show the inland place; the carrier of the bill YMJAT912013380; all reading thresholds. Idea of critic 1; not tested by a critic.
+
+### Step 46. Panjiva through a library that holds the licence: New York Public Library consultation, or your own university login (added 2026-12-10, round 53)
+
+Value: medium. When: Book now (free slots before 2027-01-09 can be few). Do the searches only if step 42 gave no buyer name: the 2 steps ask for the same record.
+
+Time and cost: 10 minutes to book. 30 minutes for the consultation. Free.
+
+Needs: A booking with a library (a message; decision of the person). A search snippet of an NYPL page says that a library card is not required (LIKELY). The university way needs an account that you have already. No payment.
+
+Why: The library holds the licence, so the person needs no own account, and step 9 has Panjiva only "if you have an account". A row with the buyer name on the India export side gives the proof or closes B.
+
+1. Open `libguides.nypl.org/az/panjiva` and read the access rule. Search snippets say: access only through a virtual consultation with a librarian of the Thomas Yoseloff Business Center. One line of the same guide says "Available only while at the Library". The 2 lines do not agree: ask the library.
+2. Book at `libcal.nypl.org/appointments/snfl-business`. Write the true purpose: private research on one public shipping record. Put 2 questions into the booking text: "Does Panjiva have India export shipment rows of September 2026? Do they show the foreign buyer?" If the library says that the service is not for this purpose or not for your place of residence, stop.
+3. Search 1 (control): India export data, consignee `ANDYMARK`, 2025-11-01 to 2026-01-31. The air sample of 2025-12-09 (shipping bill `7708508`) must show. If no row shows, Panjiva has no buyer names for India: stop.
+4. Search 2: India export data, shipper `SPORTING SYNDICATE INTERNATIONAL`, 2026-09-01 to the newest date. Look for the row of 2026-09-17 (shipping bill `6932765`, invoice `SSI/26-27/EX5464`, 681 cartons).
+5. Search 3: India export data, the same shipper, 2025-12-01 to the newest date. Write down each US buyer name (this is step 44).
+6. Search 4: US import data, bill `CMDUCEI0349988`, then container `FSCU8311034`. Open each row (master bill and house bill).
+7. Search 5 (the search of step 9): US import data, notify party that contains `1900 E NORTH` or `KOKOMO`, with consignee `ASF GLOBAL`, from 2026-10-01.
+8. Write down for each row: buyer or consignee name and address, notify party, house bill number, quantity and unit, unit price, value, weight, ports, goods text.
+9. University way: use only your own login. Read the licence first. If it permits academic work only, do not use it. Do NOT use the login of a different person. PIERS or Datamyne are also of use if the library has them.
+
+How to read the result:
+
+Chance of a row with a buyer name: approximately 4 to 7% (GUESS: a slot before kickoff and a librarian who runs the searches 35 to 45%; India rows of 2026-09 with buyer names 15 to 20%).
+- Buyer ANDYMARK or FIRST: A to approximately 99%, B to approximately 99%.
+- A different buyer name: B to approximately 1%, A to approximately 35%.
+- A notify party at Kokomo on a bill of ASF Global at Norfolk in November 2026: give the row to the session (strong plus for B).
+- Only the US house bill row with an empty consignee field: no change (FINDINGS 0.47 gives this fact a likelihood ratio of 1.0).
+- The control search gives nothing: no change. The step is then closed for Panjiva.
+
+State of the evidence: CONFIRMED (search snippets, also 1 search of the judge today; no page opened): the NYPL guide lists Panjiva with access through a virtual consultation with a business librarian; a booking page exists. Not resolved: the line "Available only while at the Library", and who can book. CONFIRMED: university licences use named accounts, so a visitor gets no access. GUESS: that Panjiva has India export rows of 2026-09 with the buyer name.
+
+### Step 47. Local Kickoff hosts: public posts, host pages and the pick-up email of your own team about the sealed kit pallets (3 candidates merged) (added 2026-12-10, round 53)
+
+Value: small. When: First the base-rate check (now, 10 minutes). Then 1 pass each week from 2026-12-21, and 1 pass from 2027-01-06 to 2027-01-08. After the FIRST box post (approximately 2027-01-06) a photo has value only for a label.
+
+Time and cost: 10 to 20 minutes for each pass, 3 or 4 passes. Free.
+
+Needs: Instagram, Facebook and X show little without an account (decision of the person). The host pages and Bluesky need no account. No message.
+
+Why: No present step reads the receiving side: the sealed pallets at the local Kickoff sites. A photo with a scale gives the size class of the Season Specific box before the FIRST post, and it is the only source if FIRST gives no size in 2027.
+
+1. Base-rate check first: on Instagram, Facebook, X and Bluesky search `kickoff kits arrived`, `kits are here FRC`, `"kit of parts" pallets`, `KOP pallets` for 2025-12-15 to 2026-01-09 (season 2026). If no host showed sealed boxes then, do only the pass of 2027-01-06 to 2027-01-08.
+2. Open the public FIRST list of Kickoff sites (`firstinspires.org/kickoff-calendar` or the Kickoff page of `firstinspires.org`). Write down 10 to 20 hosts: your own host, universities, district sites, sites outside the USA.
+3. Open the social page of each host and of the host team. Read the posts from 2026-12-21.
+4. Search on each platform, newest first: `kickoff kits arrived`, `kits are here FRC`, `"kit of parts" pallets`, `KOP pallets`, `"season specific" box`, `BIOCORE kickoff kits`, `"kit pickup" kickoff 2027`, `kickoff 2027 "what to bring"`. Other languages: `kickoff kitleri geldi`, `kits do kickoff chegaram`, `llegaron los kits kickoff FRC`, `FRC 套件 到了`.
+5. In each photo of sealed pallets, find the cardboard box that is not a Black Tote (approximately 27 x 17 x 15 in; the session verifies this size before it uses it as a scale) and not the long drive base box (approximately 7 x 7 x 33 in). This is the Season Specific box. Write down: its size against the tote, the count of boxes in one layer, each printed word. If a label is readable, write down only the weight and the sender town.
+6. Read the Kickoff page of your host and of your regional partner, and the pick-up email that your own team got. Copy each sentence about: the count of boxes for each team, a box size or weight, the words pump, needle, inflate, "bring".
+7. Save a screenshot of each hit with the date and the address of the post.
+8. Do NOT ask a host or a volunteer to open, measure, weigh or photograph a box, or to tell what is inside. Do NOT open, lift or weigh a box. Read only what hosts publish or send to your team.
+
+How to read the result:
+
+Chance of a photo with a usable scale: approximately 5 to 10%. Chance of a readable label: approximately 1%. Chance of a pump or inflation word in a host text: approximately 1% (hosts do not know the piece). All GUESS. Each size reading is "Systemcore not corrected" and has half the strength of the box rule of section 0.40 Part 2.
+- Box clearly smaller than the 2026 box, 0.9 cubic feet or less (the 2026 box was 18.25 x 12 x 11 in, approximately 1.39 cubic feet): likelihood ratio approximately 1.35. $3.17 \times 1.35 = 4.28$, A to approximately 81%, B to approximately 68%.
+- Box as large as the 2026 box or larger: likelihood ratio approximately 0.85 (weak, because the controller is in the box). A to approximately 73%, B to approximately 61%.
+- A pump, a needle or the word "inflate": likelihood ratio approximately 2.2. A to approximately 87%, B to approximately 74%.
+- A sender town on a label: it answers the question of step 26 for 2027. Kokomo or New Hampshire gives no change. A town near Chicago makes B go up.
+- No photo: no change (the usual condition).
+
+State of the evidence: CONFIRMED (search snippets of the lanes and the critics): FIRST gives the kits at local Kickoffs and delivers them there for free; a public Kickoff calendar page exists; hosts publish pick-up pages. LIKELY: some pallets arrive in the middle of December and most in the week of 2027-01-04. GUESS: that hosts post photos of sealed pallets. 5 searches (3 of the lanes, 1 of each critic) found no such post for any season; search engines do not index these platforms well. The Black Tote size is from a candidate and is not in the project files.
+
+### Step 48. AndyMark email list: read the emails of last season in your own mailbox, then subscribe and read to kickoff (added 2026-12-10, round 53)
+
+Value: very small. When: Part 1 now. Subscribe now. Read each email to 2027-01-09.
+
+Time and cost: 5 minutes for part 1, 2 minutes to subscribe, 1 minute for each email. Free.
+
+Needs: An email address given to AndyMark (decision of the person). Part 1 and part 4 need a mailbox or an order that you have already. No message to the company.
+
+Why: The email list of the seller is a channel that no script and no present step reads (the tracker reads only the FIRST emails). The cost is some minutes, and part 1 shows at no cost if this channel gave early data last season.
+
+1. If you are an AndyMark customer: search your mailbox for the sender AndyMark, 2025-11-01 to 2026-01-09. Write down the date and subject of each email, and each sentence or photo about the 2026 piece (FUEL) before 2026-01-10.
+2. If those emails had no data on the piece before kickoff: expect nothing in 2027. Then read only the subjects and search the text for pump, needle, inflate, deflated.
+3. Subscribe: the email field at the bottom of `andymark.com`, or the option for news in a customer account. If the page has no such field, the step ends. Read each email on the day it comes. Look for: pump, needle, inflate, gauge, deflated, "ships flat", bundle, "ships in", a box count or a shipping weight for am-5901, a new accessory.
+4. If your team has a pre-order of am-5901: read the order confirmation and each order update email. Copy the item lines, the name of the shipping method, and each text about a count of boxes or a separate shipment. Do not send your address.
+5. Give back the text and the pictures of each email with such content.
+6. Do NOT place an order for this step. Do NOT ask AndyMark staff about the piece (that is step 36 and a separate decision).
+
+How to read the result:
+
+Chance of new data on the piece before kickoff: approximately 1 to 2% (GUESS). AndyMark knows what is secret, so the emails most probably repeat the product page.
+- The words inflate, pump, needle or deflated about the 2027 piece: likelihood ratio approximately 2.2. A from 76% to approximately 87%, B to approximately 74%.
+- A shipping weight or a box count of a pre-order: give it to the session (it limits the mass of one piece and helps to decide between approximately 16,500 and approximately 32,000 balls).
+- No email with such content: no change (the usual condition).
+
+State of the evidence: LIKELY: AndyMark has an email list (normal for its shop type). GUESS: the place of the sign-up field (the searches of the lanes and of critic 1 found no sign-up page and no archive). CONFIRMED (FIRST posts): AndyMark handled the pre-orders of 2025 and 2026 and told customers the shipping dates.
+
+### Step 49. US customs rulings database (CROSS) in a browser (2 candidates merged; do last) (added 2026-12-10, round 53)
+
+Value: very small. When: One pass on 2027-01-04 (rulings come out with a delay of some weeks; 2 public copies were searched on 2026-12-09).
+
+Time and cost: 5 to 10 minutes. Free.
+
+Needs: Nothing. No account, no message.
+
+Why: FINDINGS 0.21 named this search as an optional step, the site refuses scripts (HTTP 403), and HUMAN_STEPS.md does not have it. A hit gives a full product text (shape, size, weight, material, origin), but the base rate is near zero.
+
+1. Open `https://rulings.cbp.gov` in a browser. Sort by date, newest first. Set the date from 2025-06-01 if the form has a date filter.
+2. Search one after the other: `AndyMark`, `"FIRST Robotics"`, `"robotics competition"`, `"game piece"`, `"scoring element"`, `rugby`, `oval ball`, `football India`.
+3. Search the tariff number `9506.62` and read the titles of the rulings of 2026.
+4. For each ruling about a ball or a game item for a robot contest, write down: ruling number, date, the firm or broker that asked, the product text (shape, size, weight, material, use), the country of origin, the tariff number.
+5. Give back the list, or the word "nothing".
+
+How to read the result:
+
+Chance of a hit: approximately 1% (GUESS). AndyMark has 0 rulings and FIRST has 1 (2015). A rugby ball has a settled code (9506.62.4040), so a firm has little reason to ask.
+- A ruling for a custom oval inflatable ball from India for a robot contest: A above 95%, B to approximately 80%.
+- A ruling for a different item for a robot contest (foam, plastic, a round ball) for AndyMark or FIRST: A below approximately 10 to 15%.
+- Nothing: no change (likelihood ratio approximately 1.0).
+
+State of the evidence: CONFIRMED: the site is public and has a keyword search; it gave HTTP 403 to the script (source list row 40). CONFIRMED (search snippets): rulings of 2026 about sports balls are in the database (N361634 of 2026-06-05). GUESS: that a ruling for the piece exists.
 
 ## Steps that are done or closed
 
