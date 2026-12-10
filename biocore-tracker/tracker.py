@@ -15,14 +15,15 @@ Rules the tracker obeys:
     a login wall, the tracker marks the source "blocked" and puts it in the
     manual checklist. It does not try to get around the block.
   * It waits between requests to the same host.
-  * For www.firstinspires.org (round 42): 7 seconds or more between two requests, one try
-    for each request, and the run stops for the host after HTTP 401, 403 or 429, a bot
-    check, a timeout, a reset or a cut answer. curl does not follow redirects for this
+  * For each host (round 51): after HTTP 401, 403 or 429, a bot check page, a timeout, a reset or a cut answer
+    the tracker makes no second try, and it makes no more request to that host in this run. The next scheduled run
+    tries again. HTTP 404, 410 and 5xx answers and an answer with an empty body do not stop the host.
+  * For www.firstinspires.org (round 42): 7 seconds or more between two requests, and one try
+    for each request (also after HTTP 5xx). curl does not follow redirects for this
     host: the tracker follows one redirect, and only to the same host. The checks of the
     plan of round 40 (polls A to D) have a time limit of 90 seconds for one run.
-  * For importkey.com: 3 seconds or more between two requests, one try for each request,
-    and the run stops for the host after HTTP 401, 403 or 429, a bot check, a timeout,
-    a reset or a cut answer. The next scheduled run tries again.
+  * For importkey.com: 3 seconds or more between two requests, and one try for each request
+    (also after HTTP 5xx).
   * The watch rules of round 50 make no request. They read the answers that the tracker
     already has (3 ImportKey pages and the product data of am-5901). A line of the output
     that starts with "ALERT" is an important change. A line that starts with "NOTE" is
@@ -62,15 +63,14 @@ MIN_REQUEST_S = 12.0        # a request with a time limit (see first_fetch) is n
 # A longer wait for the record site (many requests in a scan), and 7 seconds for the FIRST site (plan of round 40).
 HOST_DELAYS = {"importkey.com": 3.0, "www.firstinspires.org": 7.0, "firstinspires.org": 7.0,
                "community.firstinspires.org": 7.0}
-# Hosts with strict rules: one try for each request. After HTTP 401, 403 or 429, a bot check, a timeout or a
-# reset, the tracker makes no more requests to the host in this run. The next scheduled run tries again.
+# The stop rule (round 51) is for each host: after HTTP 401, 403 or 429, a bot check page, a timeout, a reset or a
+# cut answer, the tracker makes no second try and no more request to the host in this run. The next scheduled run
+# tries again. HTTP 404, 410 and 5xx answers and an answer with an empty body are not a refusal: the host stays open.
+# Hosts with strict rules: one try for each request (also after HTTP 5xx), and the tracker follows one redirect only.
 STRICT_HOSTS = {"www.firstinspires.org", "firstinspires.org", "community.firstinspires.org"}
-# Hosts with the stop rule only: one try for each request, and the same stop after HTTP 401, 403 or 429, a bot check,
-# a timeout or a reset. The redirect logic for these hosts is the default logic (curl follows redirects).
+# Hosts with one try for each request (also after HTTP 5xx). The redirect logic for these hosts is the default logic
+# (curl follows redirects). Each other host keeps its count of tries for HTTP 5xx and for an answer with an empty body.
 ONE_TRY_HOSTS = {"importkey.com"}
-# Exit codes of curl for no answer or a cut answer: name not found, no connection, cut transfer, timeout,
-# TLS fault, empty answer, send fault, reset.
-CUT_EXIT_CODES = {6, 7, 18, 28, 35, 52, 55, 56}
 BLOCK_MARKERS = (
     "just a moment...", "verifying your connection", "cf-mitigated",
     "attention required! | cloudflare", "enable javascript and cookies to continue",
@@ -79,7 +79,7 @@ BLOCK_MARKERS = (
 
 _last_hit: dict[str, float] = {}
 _new_used = [0.0]                       # seconds that the FIRST checks of round 42 used in this run (see first_fetch)
-_host_stopped: dict[str, str] = {}      # host -> cause. Only hosts of STRICT_HOSTS and ONE_TRY_HOSTS get in here.
+_host_stopped: dict[str, str] = {}      # host -> cause. The stop rule puts a host in here: no more request in this run.
 
 
 def now() -> str:
@@ -94,7 +94,7 @@ class Fetched:
         self.status = status
         self.body = body
         self.err = err
-        self.bot_check = False      # a small HTML page with a bot check and HTTP 200 (hosts with the stop rule only)
+        self.bot_check = False      # a small HTML page with a bot check and HTTP 200
 
     @property
     def text(self) -> str:
@@ -129,9 +129,9 @@ def _curl(url: str, timeout: int, headers: dict | None, follow: bool) -> tuple[F
     try:
         p = subprocess.run(cmd, capture_output=True, timeout=timeout + 15)
         rc = getattr(p, "returncode", 0) or 0
-        host = urllib.parse.urlsplit(url).netloc
-        if rc and (host in STRICT_HOSTS or (host in ONE_TRY_HOSTS and rc in CUT_EXIT_CODES)):
-            # curl stopped with an error (timeout, reset, cut answer). The body can be a part of the page. Do not use it.
+        if rc:
+            # curl stopped with an error (timeout, reset, cut answer). Each exit code that is not 0 is "no answer",
+            # also if curl gives an HTTP status. The body can be a part of the page. Do not use it.
             return Fetched(0, b"", f"curl exit {rc}: " + p.stderr.decode(errors="replace").strip()[:260]), ""
         out = p.stdout
         idx = out.rfind(b"\n")
@@ -151,16 +151,19 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
     """Ordinary GET with curl. curl obeys the proxy settings of the machine.
     same_host: curl does not follow redirects. The function follows one redirect, and only to the same host (https).
     The hosts of STRICT_HOSTS always get same_host.
-    The hosts of STRICT_HOSTS and ONE_TRY_HOSTS get one try, and no more request in this run after a refusal or no answer.
+    The stop rule is for each host: after a refusal (HTTP 401, 403, 429, a bot check page) or no answer (timeout, reset,
+    cut answer) the function makes no second try, and it makes no more request to the host in this run.
+    tries: the count of tries for an answer that is not a refusal (HTTP 5xx, an empty body). The hosts of STRICT_HOSTS and
+    ONE_TRY_HOSTS always get one try.
     deadline: a time (time.time()). The answer must be there before it. A redirect is not followed if too little time is left."""
     host = urllib.parse.urlsplit(url).netloc
     if host in _host_stopped:
         return Fetched(0, b"", f"no request: the run stopped for {host} ({_host_stopped[host]})")
     strict = host in STRICT_HOSTS
-    stop_rule = strict or host in ONE_TRY_HOSTS
+    one_try = strict or host in ONE_TRY_HOSTS
     if strict:
         tries, same_host = 1, True      # one try, and no curl -L: each redirect step is a request that must wait
-    elif stop_rule:
+    elif one_try:
         tries = 1
     last = Fetched(0, b"", "not tried")
     attempt = hops = 0
@@ -181,18 +184,18 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
                 continue        # the second request waits for the host delay, as each request does
             return Fetched(last.status, b"", "redirect not followed (rule: one redirect, same host only): "
                            + (t.geturl()[:200] if t else "no address"))
-        if stop_rule:
-            head = last.body[:20000].lower()
-            if last.status == 200 and len(last.body) < 20000 and b"<html" in head and \
-                    any(m.encode() in head for m in BLOCK_MARKERS):
-                last.bot_check = True
-            if last.blocked or last.status == 0:
-                _host_stopped[host] = f"HTTP {last.status}" + (" bot check" if last.bot_check else "") if last.status \
-                    else f"no answer, timeout or reset: {last.err[:80]}"
-        if last.ok or last.blocked or last.status == 404:
+        head = last.body[:20000].lower()
+        if last.status == 200 and len(last.body) < 20000 and b"<html" in head and \
+                any(m.encode() in head for m in BLOCK_MARKERS):
+            last.bot_check = True
+        if last.blocked or last.status == 0:    # the stop rule: a refusal or no answer. No second try.
+            _host_stopped[host] = f"HTTP {last.status}" + (" bot check" if last.bot_check else "") if last.status \
+                else f"no answer, timeout or reset: {last.err[:80]}"
+            return last
+        if last.ok or last.status == 404:
             return last
         attempt += 1
-        if attempt < tries or not stop_rule:
+        if attempt < tries or not one_try:
             time.sleep(3 * attempt)
     return last
 
@@ -686,6 +689,7 @@ GRAMS_FOR_1_LB = 453.59237
 ODD_WEIGHT_G = 100000               # a value above 100 kg is not a weight of this product: it can be a second placeholder
 ODD_WEIGHT_LB = 100                 # a full number of pounds from this value up can be a second placeholder
 TITLE_COUNT_MAX = 999               # a number above this at the start of a variant title is not a count (example: a year)
+MAX_DIGITS = 12                     # a number of a page or of the product data has 1 to 12 digits. A longer value is not read as a number.
 VARIANT_TEXT = ("title", "option1", "option2", "option3")
 COUNT_TITLE_RX = re.compile(r"\s*(\d+)(?![\d/.,])\b")      # "10 (Qty in Kit of Parts)". Not "1/5 of Full Field".
 # "10 scoring elements", "42 BIOCORE game pieces". Not a year ("2027 Scoring Elements") and not a part of a number or a date.
@@ -695,7 +699,7 @@ COUNT_TEXT_RX = re.compile(r"(?<![\d,./$-])\b(\d{1,3})\s+(?:[A-Za-z™®-]+\s+){
 def title_count(title) -> int | None:
     """The count of pieces at the start of a variant title (1 to TITLE_COUNT_MAX), or None."""
     m = COUNT_TITLE_RX.match(str(title or ""))
-    return int(m.group(1)) if m and 0 < int(m.group(1)) <= TITLE_COUNT_MAX else None
+    return int(m.group(1)) if m and len(m.group(1)) <= MAX_DIGITS and 0 < int(m.group(1)) <= TITLE_COUNT_MAX else None
 
 
 def to_number(v):
@@ -735,15 +739,15 @@ def product_parts(flat: dict) -> dict:
     options: dict[int, dict] = {}
     images: dict[int, dict] = {}
     for k, v in (flat if isinstance(flat, dict) else {}).items():
-        m = re.match(r"product\.variants\[(\d+)\]\.([a-z_0-9]+)$", k)
+        m = re.match(r"product\.variants\[(\d{1,9})\]\.([a-z_0-9]+)$", k)
         if m:
             variants.setdefault(m.group(1), {})[m.group(2)] = v
             continue
-        m = re.match(r"product\.options\[(\d+)\]\.(name|values\[\d+\])$", k)
+        m = re.match(r"product\.options\[(\d{1,9})\]\.(name|values\[\d{1,9}\])$", k)
         if m:
             options.setdefault(int(m.group(1)), {})[m.group(2)] = v
             continue
-        m = re.match(r"product\.images\[(\d+)\]\.(id|src)$", k)
+        m = re.match(r"product\.images\[(\d{1,9})\]\.(id|src)$", k)
         if m:
             images.setdefault(int(m.group(1)), {})[m.group(2)] = v
     by_id = {}
@@ -1081,62 +1085,71 @@ def h_importkey(src: dict, run: Run) -> None:
     n_new = n_read = lane_n = 0
     errs: list[str] = []                    # pages with no usable answer
     lane_warn: list[tuple[str, str]] = []   # (kind, text): layout, state, fault
+    lane_reads: list[dict] = []             # the reads of the lane pages of this run (lane_poll)
     stop = ""
     DATA.mkdir(exist_ok=True)
-    for c in src["companies"]:
-        if isinstance(c, str):              # a bare page name in sources.json
-            c = {"slug": c}
-        slug, role = c["slug"], c.get("role", "supplier")
-        url = f"https://importkey.com/i/{slug}"
-        host = urllib.parse.urlsplit(url).netloc
-        r = fetch(url)
-        if r.blocked or host in _host_stopped:
-            stop = f"{slug}: " + (f"HTTP {r.status}" + (" (bot check)" if r.bot_check else "") if r.status else (r.err or "no answer")[:90])
-            break
-        if not r.ok:
-            errs.append(f"{slug} HTTP {r.status}")
-            continue
-        rows, chart = _importkey_parse(r.text)
-        if not rows and not chart and any(m in r.text[:20000].lower() for m in BLOCK_MARKERS):
-            _host_stopped[host] = f"bot check page on {slug}"       # a bot check with HTTP 200: no more request in this run
-            stop = f"{slug}: HTTP {r.status} (bot check)"
-            break
-        n_read += 1
-        cs = comp_state.setdefault(slug, {"seen": [], "chart": {}})
-        first = first_run or not cs.get("init")
-        seen = set(cs["seen"])
-        for row in rows:
-            key = sha(f"{row['bol']}|{row['arrival_date']}|{row['description']}")
-            if key in seen:
+    try:
+        for c in src["companies"]:
+            if isinstance(c, str):              # a bare page name in sources.json
+                c = {"slug": c}
+            slug, role = c["slug"], c.get("role", "supplier")
+            url = f"https://importkey.com/i/{slug}"
+            host = urllib.parse.urlsplit(url).netloc
+            r = fetch(url)
+            if r.blocked or host in _host_stopped:
+                stop = f"{slug}: " + (f"HTTP {r.status}" + (" (bot check)" if r.bot_check else "") if r.status else (r.err or "no answer")[:90])
+                break
+            if not r.ok:
+                errs.append(f"{slug} HTTP {r.status}")
                 continue
-            seen.add(key)
-            n_new += 1
-            rec = dict(row, source="importkey", source_url=url, page_role=role, first_seen=run.ts)
-            with (DATA / "shipments.jsonl").open("a") as f:
-                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-            sc = correlate.score(rec, prof)
-            run.emit(src, "shipment",
-                     f"Import record ({role} page {slug}): {row['arrival_date']} {row['shipper']} -> "
-                     f"{row['consignee'] or '(hidden)'}: {row['description'][:80]}",
-                     url, f"route: {row['origin_port']} > {row['us_port']}\nBOL: {row['bol']}\n"
-                          f"correlation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
-                          f"game piece {sc['game_piece']}\n" + "\n".join(sc["why"][:8]),
-                     baseline=first, bonus=sc["combined"] if sc["in_window"] else 0)
-        old_chart = cs.get("chart", {})
-        if not first:
-            for label, val in chart.items():
-                if old_chart.get(label) != val:
-                    run.emit(src, "shipment_count",
-                             f"ImportKey {role} {slug}: shipments in {label} changed {old_chart.get(label, '0')} -> {val}",
-                             url, c.get("note", ""), bonus=35 if role == "supplier" else 45)
-        cs.update({"seen": sorted(seen), "chart": chart or old_chart, "init": True,
-                   "last_month": list(chart)[-1] if chart else cs.get("last_month", "")})
-        if c.get("lane_watch"):         # round 50: the same answer, no second request
-            lane_n += 1
-            try:
-                lane_warn += lane_poll(src, run, c, url, r.text, rows, chart, prof)
-            except Exception as e:      # a fault of the lane watch must not stop the record check of the other pages
-                lane_warn.append(("fault", f"{slug}: {type(e).__name__}: {e}"[:100]))
+            rows, chart = _importkey_parse(r.text)
+            if not rows and not chart and any(m in r.text[:20000].lower() for m in BLOCK_MARKERS):
+                _host_stopped[host] = f"bot check page on {slug}"       # a bot check with HTTP 200: no more request in this run
+                stop = f"{slug}: HTTP {r.status} (bot check)"
+                break
+            n_read += 1
+            cs = comp_state.setdefault(slug, {"seen": [], "chart": {}})
+            first = first_run or not cs.get("init")
+            seen = set(cs["seen"])
+            for row in rows:
+                key = sha(f"{row['bol']}|{row['arrival_date']}|{row['description']}")
+                if key in seen:
+                    continue
+                seen.add(key)
+                n_new += 1
+                rec = dict(row, source="importkey", source_url=url, page_role=role, first_seen=run.ts)
+                with (DATA / "shipments.jsonl").open("a") as f:
+                    f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                sc = correlate.score(rec, prof)
+                run.emit(src, "shipment",
+                         f"Import record ({role} page {slug}): {row['arrival_date']} {row['shipper']} -> "
+                         f"{row['consignee'] or '(hidden)'}: {row['description'][:80]}",
+                         url, f"route: {row['origin_port']} > {row['us_port']}\nBOL: {row['bol']}\n"
+                              f"correlation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
+                              f"game piece {sc['game_piece']}\n" + "\n".join(sc["why"][:8]),
+                         baseline=first, bonus=sc["combined"] if sc["in_window"] else 0)
+            old_chart = cs.get("chart", {})
+            if not first:
+                for label, val in chart.items():
+                    if old_chart.get(label) != val:
+                        run.emit(src, "shipment_count",
+                                 f"ImportKey {role} {slug}: shipments in {label} changed {old_chart.get(label, '0')} -> {val}",
+                                 url, c.get("note", ""), bonus=35 if role == "supplier" else 45)
+            cs.update({"seen": sorted(seen), "chart": chart or old_chart, "init": True,
+                       "last_month": list(chart)[-1] if chart else cs.get("last_month", "")})
+            if c.get("lane_watch"):         # round 50: the same answer, no second request
+                lane_n += 1
+                try:
+                    lane_reads.append(lane_poll(c, url, r.text, rows, chart, prof, run.ts))
+                except Exception as e:      # a fault of the lane watch must not stop the record check of the other pages
+                    lane_warn.append(("fault", f"{slug}: {type(e).__name__}: {e}"[:100]))
+    finally:
+        # Round 51: the lines of the lane watch come after the last page, because one bill on 2 pages gives one line.
+        # They come also if a page gave an exception: the state of a lane page is stored only together with its lines.
+        try:
+            lane_warn += lane_finish(src, run, lane_reads)
+        except Exception as e:
+            lane_warn.append(("fault", f"{type(e).__name__}: {e}"[:100]))
     st.update({"companies": comp_state, "last_ok": run.ts})
     save_state(src["id"], st)
     correlate.write_report()
@@ -1162,7 +1175,8 @@ def h_importkey(src: dict, run: Run) -> None:
 #   lane rule 3: the chart count of the newest 2 months changes by 2 or more (NOTE).
 #   lane rule 4: the port panel count of a watched port rises (the ASF page).
 # h_importkey reads each page one time. The functions below get that answer. They make no request.
-# lane_parse(), lane_row_check() and lane_check() write no file: the tests call them with saved pages.
+# lane_parse(), lane_row_check(), lane_check(), lane_join() and lane_poll() write no file: the tests call them with saved pages.
+# One run, one bill: one line that starts with ALERT or NOTE, and one event, also if 2 of the pages show the bill (round 51).
 # Keys of a company entry in sources.json:
 #   "lane_watch": true                  the page gets the checks of the lane rules (chart, port panel, visible rows)
 #   "lane_port_alert": ["Kaohsiung"]    lane rule 4: a rise of the panel count of these ports is an ALERT (the ASF page)
@@ -1194,6 +1208,16 @@ def _spaced(word: str) -> str:
 # AM-5901, AM5901, AM 5901, AM-59, AM-59XX, AM#5901, AM.5901, AM - 5901. Not AM59050977-P (an item number of a different
 # buyer) and not "8 AM 5900 MAIN ST".
 AM59_RX = re.compile(_NB + r"AM(?:(?: ?[-#.] ?){1,2}|(?<!\d AM) ?)59(?:\d\d[A-Za-z]?|\dX|XX)?" + _NA, re.I)
+# AM-59 in an uncertain form (round 51). The site or the shipper changed the text near the number:
+#   more letters after the number, or a letter and a digit: AM-5901KOP, AM-5901PARTIAL, AM5901BALL, AM-5901X2
+#   a digit before AM: PO12345AM-5901        a different sign between AM and the number: AM_5901, AM/5901, AM:5901
+#   one space in the 4 digits: AM-5 901, AM-590 1
+# These forms give the same level as AM-XXXX: an ALERT for a watched or hidden buyer, a NOTE for a different named buyer.
+# A fifth digit (AM-59010) is not the part number: a NOTE. No sign and more digits (AM59050977-P) is a different number: nothing.
+_AM_SIGN = r"(?: ?[-#._/:] ?){1,2}"
+AM59_LOOSE_RX = re.compile(r"(?<![A-Za-z])AM" + _AM_SIGN + r"(?:59\d\d|5 9\d\d|59\d \d)(?!\d)"
+                           "|" + _NB + r"AM(?<!\d AM) ?59\d\d(?=[A-Za-z])", re.I)
+AM59_LONG_RX = re.compile(r"(?<![A-Za-z])AM" + _AM_SIGN + r"59\d{3}(?!\d)", re.I)
 KKAM59_RX = re.compile(_NB + _spaced("KKAM59"), re.I)
 BIOCORE_RX = re.compile("BIOCORE|" + _NB + _spaced("BIOCORE"), re.I)
 LANE_STRONG = (("AM-59", AM59_RX), ("KK-AM59", KKAM59_RX), ("BIOCORE", BIOCORE_RX),
@@ -1226,6 +1250,7 @@ MATERIAL_WORDS = {"foam", "eva", "pvc", "rubber", "plastic", "vinyl", "polyureth
 TOOL_WORDS = ("socket", "wrench", "hose", "seal", "tool", "plier", "hammer", "drill", "nut", "washer", "valve", "knob", "handle",
               "hinge", "clip", "rivet", "clamp", "grinder", "spanner", "screwdriver")
 TOOL_RX = re.compile(r"\b(?:" + "|".join(TOOL_WORDS) + r")(?:e?s)?\b", re.I)
+ROUTINE_SHOWN = 4               # routine words that a cause text shows
 _MONTHS = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 _LEVELS = {"": 0, "NOTE": 1, "ALERT": 2}
 
@@ -1237,14 +1262,14 @@ def _squash(s) -> str:
 
 def importkey_ports(doc: str, bad: list | None = None) -> dict | None:
     """The port panel ("Top ports used by ...") of one ImportKey company page: {port name: count}. None if it is not found.
-    bad: a list that gets the items of the panel whose count is not a number."""
+    bad: a list that gets the items of the panel whose count is not a number of 1 to MAX_DIGITS digits."""
     m = re.search(r"(?is)Top ports used by.{0,1500}?<ul\b[^>]*>(.*?)</ul>", doc)
     if not m or "port name" not in m.group(1).lower():
         return None
     ports = {}
     for li in re.findall(r'(?is)<li class="dwnnor">(.*?)</li>', m.group(1)):
         cells = [strip_tags(c) for c in re.findall(r'(?is)<div class="dwncol[^"]*">(.*?)</div>', li)]
-        if len(cells) >= 2 and cells[0] and re.fullmatch(r"\d{1,3}(?:,\d{3})+|\d+", cells[1]):
+        if len(cells) >= 2 and cells[0] and re.fullmatch(r"\d{1,3}(?:,\d{3}){1,3}|\d{1,%d}" % MAX_DIGITS, cells[1]):
             ports[cells[0]] = int(cells[1].replace(",", ""))
         elif bad is not None and cells and cells[0]:
             bad.append(f"{cells[0][:40]} ('{cells[1][:20] if len(cells) > 1 else ''}')")
@@ -1252,12 +1277,13 @@ def importkey_ports(doc: str, bad: list | None = None) -> dict | None:
 
 
 def chart_months(chart: dict, bad: list | None = None) -> dict:
-    """{"Dec 2026": "223"} -> {"2026-12": 223}. An entry that is not a month and a count is dropped (and goes in `bad`)."""
+    """{"Dec 2026": "223"} -> {"2026-12": 223}. An entry that is not a month and a count of 1 to MAX_DIGITS digits is dropped
+    (and goes in `bad`)."""
     out = {}
     for label, val in (chart or {}).items():
         m = re.fullmatch(r"\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{4})\s*", str(label))
-        if m and m.group(1).lower() in _MONTHS and re.fullmatch(r"\d+", str(val).strip()):
-            out[f"{m.group(2)}-{_MONTHS[m.group(1).lower()]:02d}"] = int(val)
+        if m and m.group(1).lower() in _MONTHS and re.fullmatch(r"\d{1,%d}" % MAX_DIGITS, str(val).strip()):
+            out[f"{m.group(2)}-{_MONTHS[m.group(1).lower()]:02d}"] = int(str(val).strip())
         elif bad is not None:
             bad.append(f"'{str(label)[:20]}' = '{str(val)[:12]}'")
     return out
@@ -1336,9 +1362,10 @@ def lane_buyer(consignee, prof: dict) -> str:
 def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     """The watch words in a goods text: a list of (kind, label, position). The first entry of each label only.
     strong: the list of round 50 (AM-59, KK-AM59, BIOCORE, ROUNDBALL, RUGBY) and KK-AM with hidden digits.
-    part:   a different AndyMark part number (KK-AM + 4 digits, not 2499), or AM- with X in place of the digits.
+    part:   a different AndyMark part number (KK-AM + 4 digits, not 2499), AM- with X in place of the digits,
+            or AM-59 in an uncertain form (AM-5901KOP, AM_5901, AM-5 901: see AM59_LOOSE_RX).
     plain:  ROUND BALL, and the strong game-piece words of the profile (not in the list of round 50).
-    weak:   AM- with no digits."""
+    weak:   AM- with no digits, or AM-59 with a fifth digit (AM-59010)."""
     hits: list[tuple[str, str, int]] = []
     for label, rx in LANE_STRONG:
         m = rx.search(text)
@@ -1361,6 +1388,13 @@ def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     m = AM_BARE_RX.search(rest)
     if m:
         hits.append(("weak", "AM- (no digits)", m.start()))
+    if not any(h[0] == "strong" and h[1].startswith("AM") for h in hits):       # the exact form AM-59 is not in the text
+        m = AM59_LOOSE_RX.search(rest)
+        if m:
+            hits.append(("part", f"AM-59 in an uncertain form ('{one_line(m.group(0)).upper()}')", m.start()))
+        m = None if m else AM59_LONG_RX.search(rest)
+        if m:
+            hits.append(("weak", f"AM-59 and a fifth digit ('{one_line(m.group(0)).upper()}')", m.start()))
     if "ROUNDBALL" not in text.upper():
         m = ROUND_BALL_RX.search(text)
         if m:
@@ -1380,6 +1414,14 @@ def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
             labels.add(h[1])
             out.append(h)
     return out
+
+
+def routine_words(text: str, prof: dict) -> list[str]:
+    """The routine words of a goods text (round 51): the tool and hardware words (TOOL_WORDS) and the words of the profile
+    list desc_routine. Full words only, also with s or es at the end: "SEALS", "MOTOR". Not "HEADGEAR"."""
+    words = list(TOOL_WORDS) + [re.escape(str(w)) for w in (prof.get("desc_routine") or {}) if w and not str(w).startswith("re:")]
+    found = re.findall(r"\b(?:" + "|".join(words) + r")(?:e?s)?\b", text, re.I)
+    return list(dict.fromkeys(w.upper() for w in found))
 
 
 def is_tool_word(word: str, prof: dict) -> bool:
@@ -1428,6 +1470,10 @@ def lane_content_key(row: dict) -> str:
 
 def lane_row_check(row: dict, prof: dict, us_ports: tuple = LANE_US_PORTS, west_level: str = "ALERT") -> dict:
     """Lane rules 1 and 2 of round 50 for one visible row. The check reads the full goods text.
+    Round 51: a row of lane rule 1 with a hidden consignee gives a NOTE, not an ALERT, if the goods text has one or more
+    routine words (routine_words()), no watch word and no product word. A product word is the word of the pattern
+    "one product word and a size in mm", or a game-piece word of GAME_WORD_RX (BALL, INFLATABLE, FOAM). A hidden consignee
+    with an empty goods text, or with a text that has no routine word, keeps the ALERT.
     Returns {level: ALERT, NOTE or "", why: [causes], buyer, words: [watch words], pos: place of the first watch word or None}.
     us_ports: the US ports of unlading of lane rule 1 (sources.json can give a different list for one page: "lane_us_ports").
     west_level: the level of a row that agrees with lane rule 1 through its US port only (sources.json: "lane_west_level")."""
@@ -1445,6 +1491,8 @@ def lane_row_check(row: dict, prof: dict, us_ports: tuple = LANE_US_PORTS, west_
     watched = buyer in ("asf", "andymark", "first", "hidden")
     who = {"asf": "ASF GLOBAL", "andymark": "ANDYMARK", "first": "FIRST", "hidden": "hidden or empty"}.get(buyer, "")
     tools = bool(TOOL_RX.search(text)) or any(r in text.lower() for r in (prof.get("desc_routine") or {}))
+    routine = routine_words(text, prof)
+    routine_only = buyer == "hidden" and bool(routine) and not hits and not product and not GAME_WORD_RX.search(text)
     why, level = [], ""
 
     def up(new: str) -> str:
@@ -1479,6 +1527,10 @@ def lane_row_check(row: dict, prof: dict, us_ports: tuple = LANE_US_PORTS, west_
                    + f", and the consignee is {who}")
         if known_only:
             level = up("NOTE")
+        elif routine_only:
+            why.append("the goods text has routine words (" + ", ".join(routine[:ROUTINE_SHOWN]) + "), no watch word and no product word: "
+                       "with a hidden consignee this is a NOTE, not an ALERT")
+            level = up("NOTE")
         elif taiwan or level == "ALERT":
             level = "ALERT"
         else:
@@ -1509,6 +1561,43 @@ def lane_goods_detail(row: dict, pos: int | None) -> str:
         a = max(0, pos - 100)
         out += f"\ngoods text near the watch word (character {pos + 1}): " + ("..." if a else "") + text[a:pos + 200]
     return out
+
+
+def lane_row_flag(row: dict) -> dict:
+    """The flag (one line and one event) of one bill, or of one row with no bill number.
+    row: {group: the bill number, or "|" and the row key; pages: each page that showed it in this poll; level; head; causes;
+    top and tail: the parts of the detail text before and after the causes}."""
+    pages, bill = row["pages"], not row["group"].startswith("|")
+    title = f"lane watch {' and '.join(pages)}: {row['head']}. Cause: " + "; ".join(row["causes"]) + "."
+    if len(pages) > 1:
+        title += f" {len(pages)} pages show this {'bill' if bill else 'row'} in this poll: it is one {'bill' if bill else 'row'}."
+    return {"level": row["level"], "kind": "lane_row" if row["level"] == "ALERT" else "lane_row_note", "title": title,
+            "detail": ("page: " if len(pages) == 1 else "pages: ") + ", ".join(pages) + "\n" + row["top"] + "\n"
+                      + "\n".join(row["causes"]) + row["tail"], "row": row}
+
+
+def lane_join(reads: list[dict]) -> list[tuple[str, dict]]:
+    """Round 51: the flags of all pages of one run, as (page address, flag), in the sequence of the pages.
+    reads: one {slug, url, flags} for each page (lane_poll). One bill that 2 or more pages show in this run gives one flag:
+    the same bill number, or the same row key if the row has no bill number. The flag has the highest level of the pages
+    and the causes of all pages, and its text names each page. Each other flag stays as it is."""
+    out: list[list] = []
+    place: dict[str, int] = {}
+    for rd in reads:
+        for f in rd.get("flags") or []:
+            row = f.get("row")
+            if not row or row["group"] not in place:
+                if row:
+                    place[row["group"]] = len(out)
+                out.append([rd["url"], f])
+                continue
+            url, first = out[place[row["group"]]]
+            a = first["row"]
+            best = row if _LEVELS[row["level"]] > _LEVELS[a["level"]] else a        # the text of the page with the highest level
+            pages = a["pages"] + [p for p in row["pages"] if p not in a["pages"]]
+            causes = list(dict.fromkeys(a["causes"] + row["causes"]))
+            out[place[row["group"]]] = [rd["url"] if best is row else url, lane_row_flag(dict(best, pages=pages, causes=causes))]
+    return [(url, f) for url, f in out]
 
 
 def port_count(ports: dict | None, name: str) -> int | None:
@@ -1573,7 +1662,8 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
     us_ports, west_level: see lane_row_check().
     The first read of the rows stores them and gives a NOTE at most. A part that was not found gives no comparison.
     One bill gives one line in one poll. A bill that the tracker saw before gives a line again only if a new row of the
-    bill has a higher level or a watch word that the rows before did not have."""
+    bill has a higher level or a watch word that the rows before did not have.
+    A flag of a row has the key "row": the parts of its text. lane_join() uses them when 2 pages show one bill in one poll."""
     st, repaired = lane_state_clean(st)         # a copy: the caller keeps its state
     hist = st["history"]
     flags = []
@@ -1628,14 +1718,12 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
                 pass
             head = (f"new row {lane_row_text(r)}" if len(items) == 1
                     else f"{len(items)} new rows of bill {bol}. First row with a cause: {lane_row_text(r)}")
-            flags.append({"level": level, "kind": "lane_row" if level == "ALERT" else "lane_row_note",
-                          "title": f"lane watch {slug}: {head}. Cause: " + "; ".join(causes) + ".",
-                          "detail": f"page: {slug}\n" + lane_goods_detail(r, c["pos"]) + "\n"
-                                    f"route: {r.get('origin_port', '')} > {r.get('us_port', '')}\nbill: {r.get('bol', '')}\n"
-                                    + "\n".join(causes)
-                                    + (f"\ncorrelation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
-                                       f"game piece {sc['game_piece']}" if sc else "")
-                                    + ("\nall new rows of the bill:\n" + "\n".join(lane_row_text(x) for x, _ in items[:8]) if len(items) > 1 else "")})
+            flags.append(lane_row_flag({
+                "group": gid, "pages": [slug], "level": level, "head": head, "causes": causes,
+                "top": lane_goods_detail(r, c["pos"]) + f"\nroute: {r.get('origin_port', '')} > {r.get('us_port', '')}\nbill: {r.get('bol', '')}",
+                "tail": (f"\ncorrelation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
+                         f"game piece {sc['game_piece']}" if sc else "")
+                        + ("\nall new rows of the bill:\n" + "\n".join(lane_row_text(x) for x, _ in items[:8]) if len(items) > 1 else "")}))
         # the state of the bill: the highest level and all watch words of its rows
         if before is not None:
             level = max(level, before.get("level", ""), key=lambda x: _LEVELS[x])
@@ -1705,23 +1793,38 @@ def lane_state_id(slug: str) -> str:
     return "importkey_lane_" + re.sub(r"[^a-z0-9-]", "_", slug.lower())
 
 
-def lane_poll(src: dict, run: Run, c: dict, url: str, doc: str, rows: list, chart: dict, prof: dict) -> list[tuple[str, str]]:
-    """Round 50, lane rules, for one page that h_importkey read. Stores data/state/importkey_lane_<slug>.json,
-    writes the events and prints the lines. Returns the warnings for the health table: (kind, short text),
-    kind "layout" (the page) or "state" (the state file was repaired)."""
+def lane_poll(c: dict, url: str, doc: str, rows: list, chart: dict, prof: dict, ts: str) -> dict:
+    """Round 50, lane rules, for one page that h_importkey read. Compares the page with data/state/importkey_lane_<slug>.json.
+    Returns the read of the page: {slug, url, state, flags, problems}. The function writes no file and prints no line:
+    lane_finish() does this after the last page, because one bill on 2 pages gives one line (round 51)."""
     slug = c["slug"]
     parsed = lane_parse(doc, rows, chart)
     min_rise = c.get("lane_port_min_rise") if isinstance(c.get("lane_port_min_rise"), dict) else None
-    st, flags = lane_check(slug, parsed, load_state(lane_state_id(slug)), prof, run.ts, tuple(c.get("lane_port_alert", ())),
+    st, flags = lane_check(slug, parsed, load_state(lane_state_id(slug)), prof, ts, tuple(c.get("lane_port_alert", ())),
                            tuple(c.get("lane_us_ports", LANE_US_PORTS)), min_rise, str(c.get("lane_west_level", "ALERT")))
-    save_state(lane_state_id(slug), st)
-    for f in flags:
+    return {"slug": slug, "url": url, "state": st, "flags": flags, "problems": parsed["problems"]}
+
+
+def lane_finish(src: dict, run: Run, reads: list[dict]) -> list[tuple[str, str]]:
+    """Round 51: the end of the lane watch of one run, for the reads of lane_poll(). Stores the state of each page,
+    writes the events and prints the lines. One bill gives one line and one event, also if 2 pages show it (lane_join()).
+    Returns the warnings for the health table: (kind, short text), kind "layout" (the page), "state" (the state file
+    was repaired) or "fault"."""
+    warn: list[tuple[str, str]] = []
+    for rd in reads:
+        try:
+            save_state(lane_state_id(rd["slug"]), rd["state"])
+        except Exception as e:      # the lines of the page come also if its state file is not written
+            warn.append(("fault", f"{rd['slug']}: {type(e).__name__}: {e}"[:100]))
+        if any(f["kind"] == "lane_state" for f in rd["flags"]):
+            warn.append(("state", rd["slug"]))
+    for url, f in lane_join(reads):
         run.flag(src, f["level"], f["kind"], f["title"], url, f["detail"], baseline=f.get("baseline", False))
-    warn = [("state", slug)] if any(f["kind"] == "lane_state" for f in flags) else []
-    if parsed["problems"]:
-        print(f"NOTE lane watch {slug}: the page layout is not as expected ({', '.join(parsed['problems'])}). "
-              "The tracker made no comparison for this part.", flush=True)
-        warn.append(("layout", f"{slug} ({lane_short(parsed['problems'])})"))
+    for rd in reads:
+        if rd["problems"]:
+            print(f"NOTE lane watch {rd['slug']}: the page layout is not as expected ({', '.join(rd['problems'])}). "
+                  "The tracker made no comparison for this part.", flush=True)
+            warn.append(("layout", f"{rd['slug']} ({lane_short(rd['problems'])})"))
     return warn
 
 
@@ -1759,8 +1862,8 @@ def lane_report(slug: str, st: dict, port_alert: tuple = ()) -> list[str]:
         more_rows |= m in chart and r > chart[m]
         more_bills |= m in chart and b > chart[m]
     L += ["", "Reading: the page shows the newest rows only, thus the counts of the tracker are a lower limit. "
-          + ("The tracker saw more distinct bills than the chart count of a month: the chart does not count bills. " if more_bills
-             else "The tracker saw more distinct rows than the chart count of a month: the chart does not count rows. " if more_rows
+          + ("The tracker saw more distinct bills than the chart count of a month: the chart does not count bills, or the chart is behind the rows. " if more_bills
+             else "The tracker saw more distinct rows than the chart count of a month: the chart does not count rows, or the chart is behind the rows. " if more_rows
              else "No month has more seen rows or bills than its chart count: no conclusion at this time. ")
           + "If the chart count stays equal to the count of distinct bills while one bill has many rows, the chart counts bills, not rows.", ""]
     return L
@@ -2526,7 +2629,7 @@ def write_report(cfg: dict, run_ts: str, health: dict) -> None:
     try:
         L += round50_lines(cfg)
     except Exception as e:      # a fault of this section must not stop the report
-        L += ["", "## 7. Round 50 watch rules", "", f"This section was not made: {type(e).__name__}: {e}"]
+        L += ["", "## 7. Round 50 watch rules", "", f"The tracker did not make this section: {type(e).__name__}: {e}"]
     REPORT.write_text("\n".join(L) + "\n")
 
 

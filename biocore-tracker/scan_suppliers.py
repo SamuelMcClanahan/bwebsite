@@ -57,6 +57,11 @@ def scan_one(c: dict, prof: dict, ts: str) -> dict:
         if r.blocked:
             res["error"] = f"blocked HTTP {r.status}"
             return res
+        if "importkey.com" in tracker._host_stopped:
+            # No answer (timeout, reset, cut answer): tracker.py makes no more request to the host in this run.
+            # Without this stop, the scan records each next company as "not found".
+            res["error"] = "no more request to importkey.com in this run (" + tracker._host_stopped["importkey.com"][:120] + ")"
+            return res
         if not r.ok or "No data found" in r.text:
             continue
         rows, chart = tracker._importkey_parse(r.text)
