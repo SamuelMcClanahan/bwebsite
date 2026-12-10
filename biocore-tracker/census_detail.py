@@ -378,6 +378,8 @@ def write_report(rows: list[dict], res: dict | None = None, st: list[dict] | Non
     else:
         L.append("No line with a score of 50 or more. The Norfolk lot arrived on 2026-11-09. It will be in the file of November or December 2026.")
     L += ["", "How to read a line here (round 6 judge, 2026-12-09; corrected in round 39):", "",
+          f"- Round 47: the reading rule above looks for the weight of the lot ({KEY_KG[0]:,} to {KEY_KG[1]:,} kg by sea), and it has a price filter for code {CHAMPRO_CODE}. "
+          "The score and the notes below are from round 39 (8,000 pieces or more). They are a help to find lines only.",
           "- Round 39: the entry district, the number of entries and the price for each piece do not decide the buyer. Only the state row does (reading rule above). Read the notes below as weak signs.",
           "- Code 9506624040 (footballs), unlading Norfolk, 8,000 to 47,000 pieces: this is most likely the Norfolk lot. No such line from India was at Norfolk from June 2025 to October 2026. Entry Chicago or Cleveland agrees with AndyMark, but it is not a proof.",
           "- Corrected in round 13: the code is not safe. One importer of rugby balls (Net World Sports) most likely uses code 9506624080 (soccer balls). Read the codes 9506624080 and 9506628060 with unlading Norfolk too. A lot under 9506624080 with entry Chicago goes into the regular Champro line: look for a jump of 5,000 pieces or more, or a higher price for each ball.",

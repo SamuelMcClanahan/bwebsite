@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 12 to 25. The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 12 to 37 (step 7 is closed). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -344,6 +344,108 @@ Why: the estimate assumes that AndyMark has no reason to buy 17,000 rugby balls 
 3. Give back: the sentence and the page address.
 
 Why: the container came on 2026-11-09 and left the rail ramp on 2026-11-16. If the month follows the entry or release date, the lot is in the November file (2027-01-07). If the entry was late, it is in the December file (after kickoff).
+
+## More steps for a person, second list (added 2026-12-10)
+
+Present state: A = approximately 76%, B = approximately 64%. Three things are missing: the name of the buyer, a picture of the piece, and the count of balls. Each step below looks for one of them. "Not verified" means: I do not know if the page shows this without an account. Do not make an account or pay unless you decide to.
+
+| Step | Task | Looks for | Time | Effect |
+|---|---|---|---|---|
+| 26 | Label of a box that AndyMark or FIRST sent to your team in January 2026 | the place where kits are packed | 2 minutes | Medium: tells if the kits come from Kokomo or from a warehouse near Chicago |
+| 27 | Norfolk Southern container trace | the truck firm that took the box at the Landers ramp | 5 minutes | Medium to large (not verified) |
+| 28 | Port of Virginia container page | customs status: released at Norfolk or moved "in bond" to Chicago | 5 minutes | Small to medium (not verified) |
+| 29 | India customs: drawback or incentive status of the shipping bill | the export value, thus the count of balls | 10 minutes | Medium (not verified) |
+| 30 | AndyMark posts of 2026-11-16 to 2026-11-25 | a container at the dock, cartons with "MADE IN INDIA" | 10 minutes | Large, if a picture shows it |
+| 31 | LinkedIn search | a post of staff of the maker, the forwarder or AndyMark | 10 minutes | Large, if a post names the ball |
+| 32 | Web Archive copies | older versions of the AndyMark product page and of the maker's site | 15 minutes | Small to medium |
+| 33 | Shops of AndyMark's partners in other countries | an early listing of the piece with weight, size or picture | 15 minutes | Medium |
+| 34 | India export data: the same maker to FIRST partners in other countries | a second record with the text "ANDYMARK/FIRST" | with step 12 | Large, if a record is found |
+| 35 | Pages of the sponsor Haas and of FIRST partners | a photo with the piece | 10 minutes | Small |
+| 36 | Question to AndyMark sales (your decision) | shipping weight and box size of am-5901 | 5 minutes | Medium, if they answer |
+| 37 | Maker's site and catalog | a new rugby ball product that is light, or the words "custom" or "robot" | 10 minutes | Small to medium |
+
+### Step 26. Label of a 2026 kit box
+
+1. Find a box or a photo of a box that your team got in January 2026: the "Season Specific" kickoff box, or an order of the 2026 piece (FUEL) from AndyMark.
+2. Read the sender address on the label and the carrier (UPS, FedEx).
+3. Give back: the town and state of the sender. Do not send your own address.
+
+Why: the container went to a place inside one truck day of Chicago. If kit boxes come from Kokomo, the present reading stays. If they come from a warehouse in Illinois or northwest Indiana, the truck time fits AndyMark even better, and the buyer class "warehouse near Chicago" is then partly AndyMark's own.
+
+### Step 27. Norfolk Southern container trace (not verified)
+
+1. Open `nscorp.com` in a browser. Look for "Track and Trace" or "Intermodal" shipment trace. Use it only if it works without an account.
+2. Enter the container `FSCU8311034`.
+3. Give back: each line of the result. Look for a truck firm name or a 4-letter truck code at the event "out gate" of 2026-11-16, Chicago Landers.
+
+Why: the truck firm is a clue. A firm from Kokomo or Indianapolis points to AndyMark. A firm that only works in the Chicago area points to a near buyer. The railroad keeps such data for a short time; the record can be gone.
+
+### Step 28. Port of Virginia container page (not verified)
+
+1. Open `portofvirginia.com` in a browser. Look for "Track Cargo" or "PRO-PASS". Use it only if it works without an account.
+2. Enter the container `FSCU8311034` or the bill `CEI0349988`.
+3. Give back: the customs status, the holds, the words "in-bond" or "IT", and the rail destination.
+
+Why: if the box moved in bond, the customs entry was made at Chicago or at Indianapolis. That tells which district has the lot in the Census file of 2027-01-07.
+
+### Step 29. India customs: drawback or incentive status (not verified)
+
+1. Open `https://foservices.icegate.gov.in/#/public-enquiries/document-status` in a browser (the same site as step 3).
+2. Look for an enquiry with the words "Drawback", "DBK", "RoDTEP" or "Scroll". Enter shipping bill `6932765`, date `17-09-2026`. For the location try `INMUN1`, then the Ludhiana depot codes of step 20.
+3. Give back: each amount that the page shows, with its label.
+
+Why: India pays the exporter a small share of the export value back. From this amount I can compute the value of the lot. Value divided by the price of one ball gives the count: approximately 16,500 normal balls or approximately 32,000 light balls.
+
+### Step 30. AndyMark posts of the week of the delivery
+
+1. Open the Instagram, Facebook, X, TikTok and YouTube pages of AndyMark in a browser.
+2. Read the posts and stories from 2026-11-16 to 2026-11-25. The truck took the box on Monday 2026-11-16.
+3. Look for: a sea container at a dock door, a truck, stacks of brown cartons, the words "MADE IN INDIA", a count of 681, "busy day in the warehouse".
+4. Give back: a screenshot and the date of the post.
+
+### Step 31. LinkedIn search
+
+1. Open `linkedin.com` in a browser (your own account, if you have one).
+2. Search posts for: `"Sporting Syndicate" robotics`, `"Sporting Syndicate" FIRST`, `Jalandhar "FIRST Robotics"`, `"Solitaire Logistic" Norfolk`, `AndyMark rugby`, `AndyMark "game piece" 2027`.
+3. Look at the profiles of the export staff of the maker and of the purchasing staff of AndyMark for posts of September to December 2026.
+4. Give back: the text or a screenshot of each hit.
+
+### Step 32. Web Archive copies
+
+1. Open `https://web.archive.org` in a browser.
+2. Enter these addresses and compare the copies of 2026: the AndyMark product page of `am-5901` (search the site for am-5901 to get the address), `sportingsyndicate.com` (or the present site of the maker), and the FIRST page "Kit of Parts".
+3. Look for text or pictures that were there for a short time and are gone now: a weight, a size, a material, a picture.
+4. Give back: the date of the copy and the text.
+
+### Step 33. Partner shops in other countries
+
+1. Open the shops that sell FIRST parts outside the USA. Start with `studica.ca` and `studica.com` (Canada and USA). Then the AndyMark distributor list on `andymark.com` (page "Distributors" or "International").
+2. Search each shop for `am-5901`, `BIOCORE`, `2027 game piece`, `scoring element`.
+3. Give back: the page address and all data of the listing (weight, size, picture, customs code, country of origin).
+
+Why: a partner shop needs the weight and the customs code to import the piece. Some shops publish them before kickoff by error. "Country of origin: India" would be a strong plus for A.
+
+### Step 34. Same maker, other buyers (add this to step 12)
+
+On the India export data sites of step 12, search the exporter `SPORTING SYNDICATE INTERNATIONAL` with these words in the goods text or the buyer name: `FIRST`, `ROBOT`, `ANDYMARK`, `STUDICA`, `CUSTOMISED`, `CUSTOMSIED` (the record of 2025-12 has this spelling error). Months: July 2026 to December 2026. Countries: USA, Canada, Israel, Turkey, Australia, Mexico, Taiwan, China.
+
+Why: FIRST partners in other countries need balls too. A direct lot from the maker to one of them would name FIRST in a record that has no US name protection.
+
+### Step 35. Sponsor and partner pages
+
+1. Open the news and social pages of Haas Automation and the Gene Haas Foundation (the game is "presented by Haas"), and of the FIRST partners in Canada, Israel, Turkey and Australia.
+2. Look for photos of a photo shoot, a kit preview or a training day of November or December 2026 with a ball in them.
+3. Give back: a screenshot and the page address.
+
+### Step 36. Question to AndyMark sales (your decision; a script does not send messages)
+
+A customer can ask a normal question by the contact form or by telephone: "For a pre-order of am-5901_partial to a team outside the USA: what are the shipping weight and the box size, and from which town does it ship?" Give back the answer. An answer "not available before kickoff" is the expected one; a weight or a town is new information.
+
+### Step 37. Maker's site and catalog
+
+1. Open the web site of Sporting Syndicate (brands Indesco and Rhino) in a browser. Open the rugby pages, the news page and the catalog PDF of 2026 or 2027 if there is one.
+2. Look for: a size 5 rugby ball with a low weight (0.2 to 0.3 kg), a ball without panels or laces in one plain colour (yellow, green), the words "custom", "promotional", "robot", "STEM".
+3. Give back: the page address and a screenshot.
 
 ## Steps that are done or closed
 
