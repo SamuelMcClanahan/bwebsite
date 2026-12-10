@@ -24,6 +24,10 @@ Rules the tracker obeys:
     plan of round 40 (polls A to D) have a time limit of 90 seconds for one run.
   * For importkey.com: 3 seconds or more between two requests, and one try for each request
     (also after HTTP 5xx).
+  * For info.firstinspires.org (round 52, the blast watch): the tracker reads only an email address that is on the
+    Team Blast archive page. First read: 1 email. Later polls: 2 new emails at most for each poll. No new email: no
+    request. 7 seconds or more between two requests, one try, no redirect. It never requests a path that the
+    robots.txt of the host disallows.
   * The watch rules of round 50 make no request. They read the answers that the tracker
     already has (3 ImportKey pages and the product data of am-5901). A line of the output
     that starts with "ALERT" is an important change. A line that starts with "NOTE" is
@@ -62,12 +66,12 @@ HOST_DELAY_S = 1.5          # minimum wait between two requests to one host
 MIN_REQUEST_S = 12.0        # a request with a time limit (see first_fetch) is not made if less time than this is left
 # A longer wait for the record site (many requests in a scan), and 7 seconds for the FIRST site (plan of round 40).
 HOST_DELAYS = {"importkey.com": 3.0, "www.firstinspires.org": 7.0, "firstinspires.org": 7.0,
-               "community.firstinspires.org": 7.0}
+               "community.firstinspires.org": 7.0, "info.firstinspires.org": 7.0}
 # The stop rule (round 51) is for each host: after HTTP 401, 403 or 429, a bot check page, a timeout, a reset or a
 # cut answer, the tracker makes no second try and no more request to the host in this run. The next scheduled run
 # tries again. HTTP 404, 410 and 5xx answers and an answer with an empty body are not a refusal: the host stays open.
 # Hosts with strict rules: one try for each request (also after HTTP 5xx), and the tracker follows one redirect only.
-STRICT_HOSTS = {"www.firstinspires.org", "firstinspires.org", "community.firstinspires.org"}
+STRICT_HOSTS = {"www.firstinspires.org", "firstinspires.org", "community.firstinspires.org", "info.firstinspires.org"}
 # Hosts with one try for each request (also after HTTP 5xx). The redirect logic for these hosts is the default logic
 # (curl follows redirects). Each other host keeps its count of tries for HTTP 5xx and for an answer with an empty body.
 ONE_TRY_HOSTS = {"importkey.com"}
@@ -87,7 +91,7 @@ BOT_PAGE_MAX = 20000            # bytes. A larger answer is not a bot check page
 BOT_PAGE_TEXTS = tuple(m.encode() for m in BLOCK_MARKERS if m not in ("captcha", "access denied"))
 BOT_TITLE_WORDS = (b"captcha", b"access denied")
 BOT_TITLE_RX = re.compile(rb"<(title|h1)\b[^>]*>(.{0,300}?)</\1\s*>", re.S)
-BOT_ADDRESS_RX = re.compile(rb"""\b(?:src|href)\s?=\s?(?:"[^"]*"|'[^']*'|[^\s>]*)""")
+BOT_ADDRESS_RX = re.compile(rb"""(?<![\w-])(?:src|href)\s?=\s?(?:"[^"]*"|'[^']*'|[^\s>]*)""")
 
 _last_hit: dict[str, float] = {}
 _new_used = [0.0]                       # seconds that the FIRST checks of round 42 used in this run (see first_fetch)
@@ -195,7 +199,7 @@ def _curl(url: str, timeout: int, headers: dict | None, follow: bool) -> tuple[F
 
 
 def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = None, same_host: bool = False,
-          deadline: float = 0) -> Fetched:
+          deadline: float = 0, redirect: bool = True) -> Fetched:
     """Ordinary GET with curl. curl obeys the proxy settings of the machine.
     same_host: curl does not follow redirects. The function follows one redirect, and only to the same host (https).
     The hosts of STRICT_HOSTS always get same_host.
@@ -203,12 +207,15 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
     cut answer) the function makes no second try, and it makes no more request to the host in this run.
     tries: the count of tries for an answer that is not a refusal (HTTP 5xx, an empty body). The hosts of STRICT_HOSTS and
     ONE_TRY_HOSTS always get one try.
-    deadline: a time (time.time()). The answer must be there before it. A redirect is not followed if too little time is left."""
+    deadline: a time (time.time()). The answer must be there before it. A redirect is not followed if too little time is left.
+    redirect: False = the function follows no redirect (the blast watch: only an address that is on the archive page)."""
     host = urllib.parse.urlsplit(url).netloc
     if host in _host_stopped:
         return Fetched(0, b"", f"no request: the run stopped for {host} ({_host_stopped[host]})")
     strict = host in STRICT_HOSTS
     one_try = strict or host in ONE_TRY_HOSTS
+    if not redirect:
+        same_host = True
     if strict:
         tries, same_host = 1, True      # one try, and no curl -L: each redirect step is a request that must wait
     elif one_try:
@@ -225,6 +232,9 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
         _last_hit[host] = time.time()
         if same_host and last.status in (301, 302, 303, 307, 308):
             t = urllib.parse.urlsplit(urllib.parse.urljoin(url, target)) if target else None
+            if not redirect:
+                return Fetched(last.status, b"", "redirect not followed (rule: no redirect for this address): "
+                               + (t.geturl()[:200] if t else "no address"))
             if t and not hops and t.scheme == "https" and t.netloc == host:
                 if deadline and deadline - time.time() - HOST_DELAYS.get(host, HOST_DELAY_S) < MIN_REQUEST_S:
                     return Fetched(last.status, b"", "redirect not followed: the time limit of the run is used up")
@@ -411,7 +421,8 @@ class Run:
 # --------------------------------------------------------------------------
 def h_page(src: dict, run: Run, r: Fetched | None = None) -> bool | None:
     """A web page. Reports the lines that are new since the last poll.
-    r: an answer that the caller already has. Returns True if the page was read."""
+    r: an answer that the caller already has. Returns True if the page was read.
+    blast_watch (round 52): the page is the Team Blast archive. blast_watch() reads the new emails that the page links."""
     r = r or fetch(src["url"])
     if r.blocked:
         return run.set_health(src, "blocked", f"HTTP {r.status} (bot check or login wall)")
@@ -453,6 +464,12 @@ def h_page(src: dict, run: Run, r: Fetched | None = None) -> bool | None:
     st.update({"line_hashes": hashes, "fields": fields, "last_ok": run.ts})
     save_state(src["id"], st)
     run.set_health(src, "ok", f"{len(lines)} lines")
+    if src.get("blast_watch"):      # round 52: the email links of the same answer. No second request for the page.
+        try:
+            status, note = blast_watch(src, run, r.text)
+        except Exception as e:      # a fault of the blast watch must not stop the page check
+            status, note = "error", f"BLAST WATCH FAULT: {type(e).__name__}: {e}"[:200]
+        run.set_health(src, status, f"{len(lines)} lines; {note}")
     return True
 
 
@@ -505,7 +522,11 @@ def h_onshape(src: dict, run: Run) -> None:
 def h_head(src: dict, run: Run) -> None:
     """Public file URLs that do not exist yet (HTTP 404). One HEAD request for each URL in the active period.
     Reports the first time a file is there, and each new Last-Modified time. For a small ZIP file it reads the
-    list of file names (the names are readable when the content is encrypted). It never tries a password."""
+    list of file names (the names are readable when the content is encrypted). It never tries a password.
+    The stop rule (round 52): the handler makes no request to a host that the stop rule stopped. After HTTP 401, 403 or 429,
+    a timeout, a reset or a curl exit code other than 0 it stops the host: no more request to the host in this run, and
+    the health is "blocked" (401, 403, 429) or "error". HTTP 404 is the normal answer (the file does not exist yet): it
+    does not stop the host. The download of a small ZIP file obeys the same rule."""
     import tempfile
     import zipfile
     today = now()[:10]
@@ -513,21 +534,46 @@ def h_head(src: dict, run: Run) -> None:
         return run.set_health(src, "ok", f"not active (active {src.get('active_from', '')} to {src.get('active_to', '')})")
     st = load_state(src["id"])
     seen = st.setdefault("urls", {})
-    n_there = 0
-    for url in src["urls"]:
-        host = urllib.parse.urlsplit(url).netloc
+    n_there = n_read = 0
+    lost: list[str] = []            # addresses with no answer, or with no request (the stop rule)
+    refused = False                 # HTTP 401, 403 or 429
+
+    def pause(host: str) -> None:
         wait = HOST_DELAYS.get(host, HOST_DELAY_S) - (time.time() - _last_hit.get(host, 0))
         if wait > 0:
             time.sleep(wait)
+
+    def stop(host: str, cause: str, name: str) -> None:
+        nonlocal refused
+        _host_stopped[host] = cause
+        refused = refused or cause in ("HTTP 401", "HTTP 403", "HTTP 429")
+        lost.append(f"{name}: {cause}")
+
+    for url in src["urls"]:
+        host = urllib.parse.urlsplit(url).netloc
+        name = url.rsplit("/", 1)[-1][:80]
+        if host in _host_stopped:
+            lost.append(f"{name}: no request: the run stopped for {host} ({_host_stopped[host]})")
+            continue
+        pause(host)
+        cause = ""
         try:
             p = subprocess.run(["curl", "-sS", "-I", "-L", "-m", "30", "-A", UA, url], capture_output=True, timeout=45)
             head = p.stdout.decode(errors="replace")
+            rc = getattr(p, "returncode", 0) or 0
+            if rc:
+                cause = f"no answer, timeout or reset: curl exit {rc}"
         except Exception as e:
-            head = ""
-            run.set_health(src, "error", f"{type(e).__name__} on {url}")
+            head, cause = "", f"no answer, timeout or reset: {type(e).__name__}"
         _last_hit[host] = time.time()
         codes = re.findall(r"^HTTP/\S+ (\d{3})", head, re.M)
         code = int(codes[-1]) if codes else 0
+        if not cause and code in (401, 403, 429):
+            cause = f"HTTP {code}"
+        if cause:               # the stop rule: no second try, and the stored state of the address stays
+            stop(host, cause, name)
+            continue
+        n_read += 1
         size = (re.findall(r"(?im)^content-length:\s*(\d+)", head) or ["?"])[-1]
         modified = (re.findall(r"(?im)^last-modified:\s*(.+?)\s*$", head) or [""])[-1]
         old = seen.get(url, {})
@@ -538,19 +584,34 @@ def h_head(src: dict, run: Run) -> None:
                 if url.lower().endswith(".zip") and size.isdigit() and int(size) <= 5_000_000:
                     with tempfile.TemporaryDirectory() as tmp:      # the file is not kept
                         z = Path(tmp) / "f.zip"
-                        subprocess.run(["curl", "-sS", "-L", "-m", "120", "-A", UA, "-o", str(z), url], capture_output=True, timeout=140)
+                        pause(host)
                         try:
-                            names = [f"{i.filename} ({i.file_size:,} bytes, {i.date_time[0]}-{i.date_time[1]:02d}-{i.date_time[2]:02d})"
-                                     for i in zipfile.ZipFile(z).infolist()]
-                            detail += "\nfiles in the ZIP (names only; no password was tried):\n" + "\n".join(names[:40])
+                            p = subprocess.run(["curl", "-sS", "-L", "-m", "120", "-A", UA, "-o", str(z), "-w", "%{http_code}", url],
+                                               capture_output=True, timeout=140)
+                            rc, got = getattr(p, "returncode", 0) or 0, p.stdout.decode(errors="replace").strip()[-3:]
+                            cause = f"no answer, timeout or reset: curl exit {rc}" if rc else f"HTTP {got}" if got in ("401", "403", "429") else ""
                         except Exception as e:
-                            detail += f"\nthe file list was not readable: {type(e).__name__}"
+                            cause = f"no answer, timeout or reset: {type(e).__name__}"
+                        _last_hit[host] = time.time()
+                        if cause:
+                            stop(host, cause, name + " (download)")
+                            detail += f"\nthe tracker did not read the file list: {cause}"
+                        else:
+                            try:
+                                names = [f"{i.filename} ({i.file_size:,} bytes, {i.date_time[0]}-{i.date_time[1]:02d}-{i.date_time[2]:02d})"
+                                         for i in zipfile.ZipFile(z).infolist()]
+                                detail += "\nfiles in the ZIP (names only; no password was tried):\n" + "\n".join(names[:40])
+                            except Exception as e:
+                                detail += f"\nthe file list was not readable: {type(e).__name__}"
                 run.emit(src, "file_posted", f"FIRST file is public: {url.rsplit('/', 1)[-1]} ({size} bytes, {modified})", url, detail,
                          bonus=int(src.get("change_bonus", 70)))
         seen[url] = {"code": code, "size": size, "modified": modified, "ts": run.ts}
     save_state(src["id"], st)
-    if run.health.get(src["id"], {}).get("status") != "error":
-        run.set_health(src, "ok", f"{len(src['urls'])} URLs, {n_there} exist")
+    if lost:
+        return run.set_health(src, "blocked" if refused else "error",
+                              f"{n_read} of {len(src['urls'])} URLs read, {n_there} exist; {len(lost)} not read ({lost[0]}); "
+                              "no more request to the host in this run")
+    run.set_health(src, "ok", f"{len(src['urls'])} URLs, {n_there} exist")
 
 
 def h_discourse_topic(src: dict, run: Run) -> None:
@@ -1812,10 +1873,39 @@ def lane_join(reads: list[dict]) -> list[tuple[str, dict]]:
     the same bill number, or the same row key if the row has no bill number. A row with a bill number on one page and with
     no bill number on a different page is one row too: the same content key (date, shipper, consignee, goods text).
     The flag has the highest level of the pages and the causes of all pages, and its text names each page.
+    Round 52: each row with no bill number that has the same content key as a row of a bill of this run is a row of that bill
+    (a bill with 5 rows on page A and the same 5 rows with no bill number on page B give one flag, not 5).
     Each other flag stays as it is."""
-    out: list[list] = []
+    out: list[list | None] = []
     place: dict[str, int] = {}          # group -> index in out
     by_key: dict[str, list[int]] = {}   # content key of a row -> indexes in out
+
+    def merge(i: int, url_b: str, f: dict) -> None:
+        """Joins the flag f of the page url_b with the flag at index i."""
+        url, first = out[i]
+        a, row = first["row"], f["row"]
+        a_bill, bill = not a["group"].startswith("|"), not row["group"].startswith("|")
+        # the text of the page with the highest level. With the same level: a full line before a line for an earlier
+        # poll, and a row with its bill number before a row with no bill number.
+        higher = _LEVELS[row["level"]] - _LEVELS[a["level"]]
+        rank = lambda x: (not x.get("also"), not x["group"].startswith("|"))
+        best = row if higher > 0 or (higher == 0 and rank(row) > rank(a)) else a
+        pages = a["pages"] + [p for p in row["pages"] if p not in a["pages"]]
+        causes = list(dict.fromkeys(a["causes"] + row["causes"]))
+        nobill = list(a.get("nobill_pages") or [])
+        if a_bill != bill:
+            nobill += [p for p in (a if bill else row)["pages"] if p not in nobill]
+        group = a["group"] if a_bill or not bill else row["group"]
+        top, head = best["top"], best["head"]
+        if a_bill != bill and best["group"].startswith("|"):       # the text names the bill number that the other page shows
+            if top.endswith("\nbill: "):
+                top += cut(group, 60)
+            if head.endswith("bill (none)"):
+                head = head[:-len("(none)")] + cut(group, 60)
+        keys = list(dict.fromkeys((a.get("keys") or []) + (row.get("keys") or [])))
+        out[i] = [url_b if best is row else url,
+                  lane_row_flag(dict(best, group=group, pages=pages, causes=causes, keys=keys, top=top, head=head, nobill_pages=nobill))]
+
     for rd in reads:
         for f in rd.get("flags") or []:
             row = f.get("row")
@@ -1831,35 +1921,23 @@ def lane_join(reads: list[dict]) -> list[tuple[str, dict]]:
                 i = len(out)
                 out.append([rd["url"], f])
             else:
-                url, first = out[i]
-                a = first["row"]
-                a_bill = not a["group"].startswith("|")
-                # the text of the page with the highest level. With the same level: a full line before a line for an earlier
-                # poll, and a row with its bill number before a row with no bill number.
-                higher = _LEVELS[row["level"]] - _LEVELS[a["level"]]
-                rank = lambda x: (not x.get("also"), not x["group"].startswith("|"))
-                best = row if higher > 0 or (higher == 0 and rank(row) > rank(a)) else a
-                pages = a["pages"] + [p for p in row["pages"] if p not in a["pages"]]
-                causes = list(dict.fromkeys(a["causes"] + row["causes"]))
-                nobill = list(a.get("nobill_pages") or [])
-                if a_bill != bill:
-                    nobill += [p for p in (a if bill else row)["pages"] if p not in nobill]
-                group = a["group"] if a_bill or not bill else row["group"]
-                top, head = best["top"], best["head"]
-                if a_bill != bill and best["group"].startswith("|"):       # the text names the bill number that the other page shows
-                    if top.endswith("\nbill: "):
-                        top += cut(group, 60)
-                    if head.endswith("bill (none)"):
-                        head = head[:-len("(none)")] + cut(group, 60)
-                keys = list(dict.fromkeys((a.get("keys") or []) + (row.get("keys") or [])))
-                out[i] = [rd["url"] if best is row else url,
-                          lane_row_flag(dict(best, group=group, pages=pages, causes=causes, keys=keys, top=top, head=head, nobill_pages=nobill))]
+                merge(i, rd["url"], f)
             place.setdefault(row["group"], i)
             place.setdefault(out[i][1]["row"]["group"], i)
             for k in row.get("keys") or []:
                 if i not in by_key.setdefault(k, []):
                     by_key[k].append(i)
-    return [(url, f) for url, f in out]
+    # Round 52: the other rows with no bill number of a bill. The loop above joins one row of a page with the bill.
+    for i, x in enumerate(out):
+        if not x or not x[1].get("row") or x[1]["row"]["group"].startswith("|"):
+            continue
+        for k in list(x[1]["row"].get("keys") or []):
+            for j in by_key.get(k, []):
+                y = out[j]
+                if j != i and y and y[1]["row"]["group"].startswith("|"):
+                    merge(i, y[0], y[1])
+                    out[j] = None
+    return [(x[0], x[1]) for x in out if x]
 
 
 def port_count(ports: dict | None, name: str) -> int | None:
@@ -2026,7 +2104,9 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
                    + " // ".join(lane_row_text(r) + " (" + "; ".join(c["why"]) + ")" for r, c in match[:5]) if match
                    else "No row agrees with lane rule 1 or lane rule 2."))
         flags.append({"level": "NOTE", "kind": "lane_first_read", "title": text, "detail": text, "baseline": True})
-    for gid, items in groups.items():
+    # Round 52: the bills first, then the rows with no bill number. A copy of a row of a bill with no bill number on the same
+    # page gives no second line, and the line has the bill number (also if the copy is higher on the page).
+    for gid, items in sorted(groups.items(), key=lambda kv: kv[0].startswith("|")):
         bol = "" if gid.startswith("|") else gid
         level = max((c["level"] for _, c in items), key=lambda x: _LEVELS[x])
         words = sorted({w for _, c in items for w in c["words"]})
@@ -2080,7 +2160,7 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
                 head = lane_row_text(r) + (f" ({len(items)} rows of the bill are new on the page)" if len(items) > 1 else "")
             flags.append(lane_row_flag({
                 "group": gid, "pages": [slug], "level": "NOTE" if also else level, "head": head, "causes": causes, "also": also,
-                "keys": list(dict.fromkeys(lane_content_key(x) for x, _ in items))[:LANE_BILL_KEYS],
+                "keys": list(dict.fromkeys(lane_content_key(x) for x, _ in items)),
                 "top": lane_goods_detail(r, c["pos"]) + f"\nroute: {cut(r.get('origin_port', ''))} > {cut(r.get('us_port', ''))}\nbill: {cut(r.get('bol', ''), 60)}",
                 "tail": (f"\ncorrelation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
                          f"game piece {sc['game_piece']}" if sc else "")
@@ -2095,6 +2175,7 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
             keys = list(dict.fromkeys(list((bills.get(bol) or {}).get("keys", [])) + [lane_content_key(r) for r, _ in items]))[-LANE_BILL_KEYS:]
             bills.pop(bol, None)
             bills[bol] = {"bol": bol, "level": level, "words": words, "keys": keys, "line": line}
+            bill_of_key.update((k, bol) for k in keys)      # a copy of the row with no bill number, lower on the page, is the same row
         else:
             for r, c in items:
                 nobill[lane_content_key(r)] = {"key": lane_content_key(r), "level": c["level"], "words": c["words"], "line": line}
@@ -2918,6 +2999,359 @@ def h_first_watch(src: dict, run: Run) -> None:
     run.set_health(src, "ok", note)
 
 
+# --------------------------------------------------------------------------
+# Round 52, blast watch: the weekly email of FIRST to the teams ("Team Blast").
+# The source first_team_blast_page (sources.json: "blast_watch": true) reads the archive list with each poll. The blast
+# watch takes the email links from that answer (no second request for the archive page) and reads each new email one time.
+# An email can be the first public place that names a property of the game piece (a pump, a needle, the kit box).
+# Access rules:
+#   * The tracker requests only an address that is on the archive page: https, host info.firstinspires.org, and a path of
+#     one segment of lower-case letters, digits and hyphens. It drops the query and the fragment. It follows no redirect.
+#   * The robots.txt of the host (read on 2026-12-10) permits the email pages. It disallows /_hcms/preview/,
+#     /hs/manage-preferences/, /hs/preferences-center/ and each address with hs_preview or hsCacheBuster. The tracker
+#     drops each link that has one of the texts of BLAST_FORBIDDEN.
+#   * Each request goes through the fetch function: 7 seconds or more between 2 requests, one try, and the stop rule for the host.
+#   * First read (no stored link): the tracker stores each link and reads the newest email only (1 request).
+#     Later polls: BLAST_MAX_READS requests at most for each poll. No new link and no link that waits: no request.
+# Output: each email that the tracker read gives one line. ALERT: the text has an alert word (BLAST_ALERT_RX, or a strong
+# or part watch word of lane_hits(); BIOCORE alone is not an alert word, because each email has the game name).
+# NOTE: no alert word. The line shows the sentences with a note word (BLAST_NOTE_RX).
+# State: data/state/blast_watch.json. Text of each read email: data/snapshots/blast_watch/<name of the email>.txt.
+# --------------------------------------------------------------------------
+BLAST_HOST = "info.firstinspires.org"
+BLAST_STATE = "blast_watch"
+BLAST_MAX_READS = 2             # requests for emails in one poll
+BLAST_MAX_TRIES = 4             # runs with a failed read of one email. Then the tracker stops the tries for that link.
+BLAST_TEXT_MAX = 200000         # characters of the plain text of one email
+BLAST_DOC_MAX = 2000000         # characters of an email page that the text function reads
+BLAST_PAGE_LINKS = 200          # email links that the tracker takes from one archive page
+BLAST_LINKS_MAX = 600           # links that the state file keeps
+BLAST_SENTENCES = 3             # sentences that one line shows
+BLAST_SENTENCE_MAX = 300        # characters of one sentence in a line
+BLAST_PATH_RX = re.compile(r"/[a-z0-9-]{3,80}")
+BLAST_FORBIDDEN = ("_hcms", "/hs/", "hs_preview", "hscachebuster")       # robots.txt of the host. The comparison ignores case.
+BLAST_STATUS = ("stored", "not read", "read", "stopped", "gone")
+BLAST_STATUS_TEXT = {"stored": "stored at the first read, not read", "not read": "not read, waits", "read": "read",
+                     "stopped": "not read, the tracker stopped the tries", "gone": "not read, the link left the archive page"}
+_NL, _NR = r"(?<![A-Za-z])", r"(?![A-Za-z])"        # no letter before, after: "pumped" and "pumpkin" are not "pump"
+BLAST_ALERT_RX = re.compile(_NL + r"(?:pumps?|needles?|inflate|inflated|inflation|inflatable|inflator|deflate|deflated|bladders?)" + _NR, re.I)
+BLAST_NOTE_RX = re.compile(_NL + r"(?:scoring elements?|game pieces?|kit of parts|kickoff kits?|season[ -]specific|black totes?|psi|valves?)" + _NR, re.I)
+BLAST_CORE_RX = re.compile(_NL + "systemcore" + _NR, re.I)
+BLAST_SIZE_RX = re.compile(_NL + r"(?:size|weight|dimension|dimensions|inches|lbs|pounds|kg)" + _NR, re.I)
+_BLAST_DROP_RX = re.compile(r"(?is)<(script|style|noscript|svg|template)\b[^<>]*>.*?(?:</\1\s*>|\Z)|<!--.*?(?:-->|\Z)")
+_BLAST_BLOCK_RX = re.compile(r"(?i)</?(?:p|div|br|li|ul|ol|tr|td|th|table|h[1-6]|title|section|article|header|footer|blockquote|hr)\b[^<>]*(?:>|\Z)")
+_BLAST_TAG_RX = re.compile(r"<[A-Za-z/!?][^<>]*(?:>|\Z)")
+_BLAST_SPLIT_RX = re.compile(r"(?<=[A-Za-z])(?:<[A-Za-z/][^<>]*>)+(?=[a-z])")     # a tag in a word: "V<span>eteran", "in<b>flation"
+_BLAST_HIDDEN_RX = re.compile("[\u00ad\u034f\u200b-\u200f\u2060\ufeff]")      # soft hyphen and characters with no width
+_BLAST_SENTENCE_RX = re.compile("(?<=[.!?])\\s+(?=[A-Z0-9\"'(\u201c])")
+
+
+def blast_address(href) -> str:
+    """The address of an email, or "" if the tracker must not request the link.
+    The link must have https, the host BLAST_HOST and a path of one segment (BLAST_PATH_RX). The query and the fragment
+    are dropped. A link with a text of BLAST_FORBIDDEN (robots.txt) in each part gives "". The function builds no address."""
+    h = html.unescape(str(href or "")).strip()
+    if len(h) > 400 or any(f in h.lower() for f in BLAST_FORBIDDEN):
+        return ""
+    try:
+        u = urllib.parse.urlsplit(h)
+    except ValueError:
+        return ""
+    if u.scheme != "https" or u.netloc != BLAST_HOST or not BLAST_PATH_RX.fullmatch(u.path):
+        return ""
+    return f"https://{BLAST_HOST}{u.path}"
+
+
+def blast_links(doc: str) -> list[str]:
+    """The email addresses in the links of the archive page, in the sequence of the page (the newest email first), each
+    address one time. Only the links (<a href>) of the page: not a script, and not a text."""
+    out: list[str] = []
+    for h in re.findall(r"""(?is)<a\b[^<>]*?\bhref\s*=\s*["']([^"'<>]{1,400})["']""", _NO_TEXT_RX.sub(" ", str(doc or "")[:BLAST_DOC_MAX])):
+        u = blast_address(h)
+        if u and u not in out:
+            out.append(u)
+            if len(out) >= BLAST_PAGE_LINKS:
+                break
+    return out
+
+
+def blast_text(doc) -> str:
+    """Plain text of an email page: no script, no style and no tag, and the character references as characters.
+    A block tag (p, div, br, li, td) ends a line. A different tag becomes a space, but a tag between a letter and a
+    lower-case letter is removed with no space (the editor of the email can put a tag in a word).
+    BLAST_TEXT_MAX characters at most. Odd HTML or cut HTML gives the text that the function can read: a script with no
+    end is dropped to the end of the page. The function raises no exception."""
+    try:
+        t = _BLAST_DROP_RX.sub(" ", str(doc or "")[:BLAST_DOC_MAX])
+        t = _BLAST_TAG_RX.sub(" ", _BLAST_SPLIT_RX.sub("", _BLAST_BLOCK_RX.sub("\n", t)))
+        t = _BLAST_HIDDEN_RX.sub("", html.unescape(t))
+        lines = [one_line(l) for l in t.split("\n")]
+        return "\n".join(l for l in lines if l)[:BLAST_TEXT_MAX]
+    except Exception:
+        return ""
+
+
+def blast_part(s: str, pos: int = 0) -> str:
+    """A sentence for a line: BLAST_SENTENCE_MAX characters at most. A longer sentence gives the part near the word at `pos`."""
+    if len(s) <= BLAST_SENTENCE_MAX:
+        return s
+    a = max(0, min(pos - 100, len(s) - BLAST_SENTENCE_MAX + 6))
+    part = s[a:a + BLAST_SENTENCE_MAX - (6 if a else 3)]
+    return ("..." if a else "") + part + ("..." if a + len(part) < len(s) else "")
+
+
+def blast_words(text: str, prof: dict | None = None) -> dict:
+    """The words of the blast watch in the plain text of one email (blast_text()).
+    Returns {"words": the alert words, "alert": one (words, sentence) for each sentence with an alert word,
+    "notes": the sentences with a note word}. Each sentence has BLAST_SENTENCE_MAX characters at most.
+    Alert words: the words of BLAST_ALERT_RX (full words, each letter case), and each strong or part watch word of lane_hits()
+    but not BIOCORE. Note words: BLAST_NOTE_RX, and "systemcore" together with a size or weight word in one sentence."""
+    sents = [s for line in str(text or "").split("\n") for s in _BLAST_SENTENCE_RX.split(line) if s]
+    found: dict[str, tuple[int, int]] = {}          # alert word -> (index of its first sentence, place in the sentence)
+    for i, s in enumerate(sents):
+        for m in BLAST_ALERT_RX.finditer(s):
+            found.setdefault(m.group(0).lower(), (i, m.start()))
+    try:
+        hits = lane_hits("\n".join(sents), prof if isinstance(prof, dict) else {})
+    except Exception:           # a fault of the lane patterns must not stop the word check
+        hits = []
+    starts, n = [], 0
+    for s in sents:
+        starts.append(n)
+        n += len(s) + 1
+    for kind, label, pos in hits:
+        if kind in ("strong", "part") and label != "BIOCORE":
+            i = max((k for k, a in enumerate(starts) if a <= pos), default=0)
+            found.setdefault(label, (i, pos - starts[i] if starts else 0))
+    groups: dict[int, list] = {}
+    for w, (i, pos) in found.items():
+        groups.setdefault(i, [[], pos])[0].append(w)
+    notes = []
+    for s in sents:
+        m = BLAST_NOTE_RX.search(s) or (BLAST_SIZE_RX.search(s) and BLAST_CORE_RX.search(s))
+        if m and blast_part(s, m.start()) not in notes:
+            notes.append(blast_part(s, m.start()))
+    return {"words": list(found), "alert": [(ws, blast_part(sents[i], pos)) for i, (ws, pos) in sorted(groups.items())], "notes": notes}
+
+
+def blast_check(doc: str, prof: dict | None = None) -> dict:
+    """The check of one email page. It makes no request. Returns {title, text, words, alert, notes, complete}."""
+    text = blast_text(doc)
+    return dict(blast_words(text, prof), title=page_title(str(doc or "")[:BLAST_DOC_MAX])[:VALUE_MAX] or "(no title)", text=text,
+                complete=page_complete(str(doc or "")))
+
+
+def blast_name(url: str) -> str:
+    """The name of an email: the last part of its address ("frc-blast-12-3-26")."""
+    return url.rsplit("/", 1)[-1]
+
+
+def blast_line(url: str, res: dict) -> tuple[str, str, str]:
+    """The line and the event detail for one email that the tracker read: (level, text, detail)."""
+    words, alert, notes = res["words"], res["alert"], res["notes"]
+    head = f"'{cut(res['title'], 120)}' ({url})"
+    n = len(notes)
+    if words:
+        level = "ALERT"
+        text = (f"the email {head} has {len(words)} alert {'word' if len(words) == 1 else 'words'}: {', '.join(cut(w, 60) for w in words[:8])}. "
+                + ("Sentence: " if len(alert) == 1 else "Sentences: ")
+                + " // ".join(f"[{', '.join(cut(w, 60) for w in ws[:4])}] {s}" for ws, s in alert[:BLAST_SENTENCES])
+                + (f" // {len(alert) - BLAST_SENTENCES} more (see the snapshot)." if len(alert) > BLAST_SENTENCES else ""))
+    else:
+        level = "NOTE"
+        text = (f"the tracker read the email {head}. It has no alert word. "
+                + (f"{n} {'sentence has' if n == 1 else 'sentences have'} a note word: " + " // ".join(notes[:BLAST_SENTENCES])
+                   + (f" // {n - BLAST_SENTENCES} more (see the snapshot)." if n > BLAST_SENTENCES else "") if n else "No sentence has a note word."))
+    if not res.get("complete", True):
+        text += " The page has no end mark (</html>): the text can be a part of the email."
+    detail = (f"email: {res['title']}\naddress: {url}\nalert words: {', '.join(words) or 'none'}\n"
+              + "".join(f"sentence with an alert word [{', '.join(ws)}]: {s}\n" for ws, s in alert[:BLAST_SENTENCES])
+              + f"sentences with a note word: {n}\n" + "".join(f"  {s}\n" for s in notes[:BLAST_SENTENCES])
+              + f"text: {len(res['text'])} characters. The snapshot {BLAST_STATE}/{blast_name(url)}.txt has the text. The start of the text:\n"
+              + res["text"][:400])
+    return level, text, detail
+
+
+def blast_state_clean(st) -> tuple[dict, list[str]]:
+    """A copy of the stored state with the right form, and the names of the parts that had a wrong form.
+    A link with an address that the tracker must not request is dropped. An entry with a wrong form stays a known link with
+    the status "stored": the tracker makes no request for it. If no link is left, the next read is a first read."""
+    bad: list[str] = []
+    try:
+        st = json.loads(json.dumps(st)) if isinstance(st, dict) else None
+    except Exception:
+        st = None
+    if st is None:
+        st, bad = {}, ["file"]
+    links = st.get("links", {})
+    if not isinstance(links, dict):
+        links = {}
+        bad.append("links")
+    text = lambda v: v if isinstance(v, str) else ""
+    count = lambda v: v if isinstance(v, int) and not isinstance(v, bool) and 0 <= v <= 10 ** 6 else 0
+    good: dict[str, dict] = {}
+    for u, e in links.items():
+        ok = (isinstance(e, dict) and e.get("status") in BLAST_STATUS and count(e.get("tries", 0)) == e.get("tries", 0)
+              and count(e.get("notes", 0)) == e.get("notes", 0) and isinstance(e.get("words", []), list)
+              and all(isinstance(w, str) for w in e.get("words", [])) and all(isinstance(e.get(k, ""), str) for k in ("first_seen", "title", "read_ts", "last")))
+        if blast_address(u) != u or not ok:
+            if "links" not in bad:
+                bad.append("links")
+            if blast_address(u) != u:
+                continue
+            e = {"first_seen": text(e.get("first_seen")) if isinstance(e, dict) else "", "status": "stored"}
+        good[u] = {"first_seen": e.get("first_seen", "")[:40], "status": e["status"], "tries": count(e.get("tries", 0)), "notes": count(e.get("notes", 0)),
+                   "words": [w[:80] for w in e.get("words", [])[:20]], "title": e.get("title", "")[:VALUE_MAX], "read_ts": e.get("read_ts", "")[:40],
+                   "last": e.get("last", "")[:VALUE_MAX]}
+    order = st.get("order", [])
+    if not isinstance(order, list) or not all(isinstance(u, str) for u in order):
+        order = []
+        bad.append("order")
+    order = [u for u in dict.fromkeys(order) if u in good]
+    order += [u for u in good if u not in set(order)]
+    return {"links": good, "order": order, "first_ok": text(st.get("first_ok"))[:40], "last_ok": text(st.get("last_ok"))[:40]}, bad
+
+
+def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
+    """Round 52: the blast watch for one answer of the archive page (h_page has the answer: no second request for it).
+    Reads new emails (see the access rules above), prints the lines, writes the events and stores the state.
+    Returns (health status, text for the health note). The status is "error" if a read failed, if the page has no email
+    link, or if the state file had a wrong form."""
+    raw = load_state(BLAST_STATE)
+    st, bad = blast_state_clean(raw)
+    if not raw and (STATE_DIR / f"{BLAST_STATE}.json").exists():        # load_state() gives {} for a file that is not JSON
+        bad = ["file"]
+    known, ts = st["links"], run.ts
+    first = not known
+    links = blast_links(doc)
+    warn: list[str] = []
+    if bad:
+        warn.append("BLAST STATE REPAIRED")
+        text = (f"blast watch: the stored state had a wrong form ({', '.join(bad)}). The tracker repaired it."
+                + (" The next read is a first read." if first else ""))
+        run.flag(src, "NOTE", "blast_state", text, src["url"], text)
+    if not links:
+        if bad:
+            save_state(BLAST_STATE, st)
+        print(cut("NOTE blast watch: the archive page has no email link of the expected form. The tracker made no request for an email.",
+                  LINE_MAX), flush=True)
+        return "error", "; ".join(warn + [f"blast watch: NO EMAIL LINK on the archive page ({len(known)} stored links), no request"])
+    gone = []
+    if first:
+        known.update((u, {"first_seen": ts, "status": "stored", "tries": 0, "notes": 0, "words": [], "title": "", "read_ts": "", "last": ""}) for u in links)
+        known[links[0]]["status"] = "not read"
+        st["first_ok"] = ts
+    else:
+        for u in links:
+            if u not in known:
+                known[u] = {"first_seen": ts, "status": "not read", "tries": 0, "notes": 0, "words": [], "title": "", "read_ts": "", "last": ""}
+            elif known[u]["status"] == "gone":      # the link is on the page again. The count of failed runs stays.
+                known[u]["status"] = "not read"
+        for u, e in known.items():
+            if e["status"] == "not read" and u not in links:        # the tracker requests only an address that is on the page now
+                e["status"] = "gone"
+                gone.append(u)
+    order = links + [u for u in st["order"] if u not in set(links)]
+    for u in order[BLAST_LINKS_MAX:]:
+        known.pop(u, None)
+    st.update({"order": order[:BLAST_LINKS_MAX], "last_ok": ts})
+    save_state(BLAST_STATE, st)
+    todo = [u for u in links if known[u]["status"] == "not read"]
+    prof: dict = {}
+    if todo:
+        try:
+            import correlate
+            prof = correlate.load_profile()
+        except Exception:       # the alert words of BLAST_ALERT_RX do not need the profile
+            warn.append("BLAST WATCH WARNING: the profile was not read")
+    n_read = tried = 0
+    fails: list[str] = []
+    first_text = (f" First read: the tracker stored {len(links)} {'link' if len(links) == 1 else 'links'} of the archive page "
+                  "and read the newest email only.") if first else ""
+    for u in todo:
+        if tried >= BLAST_MAX_READS or BLAST_HOST in _host_stopped:
+            break
+        tried += 1
+        e = known[u]
+        r = fetch(u, redirect=False)
+        if r.ok and not r.blocked:
+            res = blast_check(r.text, prof)
+            n_read += 1
+            e.update({"status": "read", "read_ts": ts, "title": res["title"], "words": [w[:80] for w in res["words"][:20]],
+                      "notes": len(res["notes"]), "last": ""})
+            save_state(BLAST_STATE, st)         # an email is read one time, also if a later step fails
+            level, text, detail = blast_line(u, res)
+            try:
+                d = SNAP_DIR / BLAST_STATE
+                d.mkdir(parents=True, exist_ok=True)
+                (d / (blast_name(u) + ".txt")).write_text(res["text"], encoding="utf-8")
+            except OSError as x:
+                detail = f"the snapshot was not written: {type(x).__name__}\n" + detail
+            run.flag(src, level, "blast_email", "blast watch: " + text + first_text, u, detail, baseline=first and level == "NOTE")
+            continue
+        cause = cut(f"HTTP {r.status}" + (" bot check" if r.bot_check else "") if r.blocked
+                    else f"HTTP {r.status} {r.err}".strip() if r.status else r.err or "no answer", 120)
+        e["tries"] += 1
+        e["last"] = cause
+        fails.append(f"{blast_name(u)}: {cause}")
+        if e["tries"] >= BLAST_MAX_TRIES:
+            e["status"] = "stopped"
+            text = (f"blast watch: the tracker did not read {u} in {e['tries']} runs. It stops the tries for this link. "
+                    f"A person must read the email. Last cause: {cause}.")
+            run.flag(src, "NOTE", "blast_not_read", text, u, text)
+        save_state(BLAST_STATE, st)
+    wait = [u for u in links if known[u]["status"] == "not read"]
+    if first and not n_read:
+        text = (f"blast watch: first read. The tracker stored {len(links)} {'link' if len(links) == 1 else 'links'} of the archive page. "
+                f"It did not read the newest email ({fails[0] if fails else 'no request'})."
+                + (" The next run tries again." if wait else ""))
+        run.flag(src, "NOTE", "blast_first_read", text, src["url"], text, baseline=True)
+    elif wait and not first:
+        text = (f"blast watch: {len(wait)} {'link waits' if len(wait) == 1 else 'links wait'} for a read in a later poll "
+                f"(the limit is {BLAST_MAX_READS} emails for each poll): {', '.join(blast_name(u) for u in wait[:6])}"
+                + (", ..." if len(wait) > 6 else "") + "."
+                + (f" {len(fails)} {'read' if len(fails) == 1 else 'reads'} gave no answer in this poll ({'; '.join(fails)})." if fails else ""))
+        run.flag(src, "NOTE", "blast_wait", text, src["url"], text)
+    note = ("blast watch: " + (f"first read, {len(links)} links stored; " if first else "")
+            + f"{n_read} new {'email' if n_read == 1 else 'emails'} read, {len(wait)} wait")
+    if fails:
+        note += f"; EMAIL NOT READ: {'; '.join(fails)}"
+    if gone:
+        note += f"; {len(gone)} {'link' if len(gone) == 1 else 'links'} left the archive page before a read"
+    return ("error" if fails or warn else "ok"), "; ".join(warn + [note])
+
+
+def blast_lines(cfg: dict) -> list[str]:
+    """The section "Team Blast emails" of data/REPORT.md. It reads the stored state only. No source with the switch
+    "blast_watch": no section."""
+    if not any(s.get("blast_watch") and not s.get("disabled") for s in cfg.get("sources", [])):
+        return []
+    st = blast_state_clean(load_state(BLAST_STATE))[0]
+    links, order = st["links"], st["order"]
+    L = ["", "## 8. Team Blast emails", "",
+         "Blast watch: the tracker reads each new weekly email of FIRST to the teams one time. An email with an alert word "
+         "(pump, needle, inflation, bladder, a part number) gives a line that starts with ALERT.", ""]
+    if not links:
+        return L + ["No stored read.", ""]
+    count = lambda s: sum(e["status"] == s for e in links.values())
+    L += [f"Known links: {len(links)}. Read: {count('read')}. Stored at the first read and not read: {count('stored')}. "
+          f"Last read of the archive page: {st['last_ok'] or 'not known'}.", "",
+          "The newest 3 links:", "", "| Email | First seen | Status | Alert words | Sentences with a note word |", "|---|---|---|---|---|"]
+    cell = lambda s, n: str(s or "").replace("|", "/")[:n]
+    for u in order[:3]:
+        e = links[u]
+        status = BLAST_STATUS_TEXT[e["status"]] + (f" ({e['tries']} failed runs, last cause: {e['last']})" if e["tries"] and e["status"] != "read" else "")
+        L.append(f"| [{cell(e['title'], 80) or blast_name(u)}]({u}) | {cell(e['first_seen'], 20)} | {cell(status, 160)} | "
+                 f"{cell(', '.join(e['words']), 160) or ('none' if e['status'] == 'read' else '-')} | {e['notes'] if e['status'] == 'read' else '-'} |")
+    wait = [u for u in order if links[u]["status"] == "not read"]
+    stopped = [u for u in order if links[u]["status"] in ("stopped", "gone")]
+    L += ["", "Links that wait for a read: " + (", ".join(f"<{u}>" for u in wait[:20]) + (", ..." if len(wait) > 20 else "") if wait else "none") + "."]
+    if stopped:
+        L.append("Links that the tracker did not read and does not try again (a person must read them): "
+                 + ", ".join(f"<{u}>" for u in stopped[:20]) + (", ..." if len(stopped) > 20 else "") + ".")
+    return L + [""]
+
+
 def h_manual(src: dict, run: Run) -> None:
     """A source that a script may not read. It goes in the manual checklist."""
     run.set_health(src, "manual", src.get("why", "needs a person with a browser"))
@@ -2997,6 +3431,10 @@ def write_report(cfg: dict, run_ts: str, health: dict) -> None:
         L += round50_lines(cfg)
     except Exception as e:      # a fault of this section must not stop the report
         L += ["", "## 7. Round 50 watch rules", "", f"The tracker did not make this section: {type(e).__name__}: {e}"]
+    try:
+        L += blast_lines(cfg)
+    except Exception as e:      # a fault of this section must not stop the report
+        L += ["", "## 8. Team Blast emails", "", f"The tracker did not make this section: {type(e).__name__}: {e}"]
     REPORT.write_text("\n".join(L) + "\n")
 
 

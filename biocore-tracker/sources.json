@@ -237,7 +237,8 @@
    "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive",
    "include_regex": "2026|2027|blast|\\[link\\]|biocore|kickoff|scoring",
    "weight": 4,
-   "change_bonus": 15
+   "change_bonus": 15,
+   "blast_watch": true
   },
   {
    "id": "importkey_companies",
