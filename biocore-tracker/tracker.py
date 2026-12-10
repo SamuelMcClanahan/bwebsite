@@ -76,6 +76,12 @@ BLOCK_MARKERS = (
     "attention required! | cloudflare", "enable javascript and cookies to continue",
     "captcha", "access denied",
 )
+# A bot check page with HTTP 200 (see bot_check_page). A real small page can have the words "captcha" (a form with a
+# check box) or "access denied" (a sentence) in its text: these 2 words count only in the title or in a heading of level 1.
+BOT_PAGE_MAX = 20000            # bytes. A larger answer is not a bot check page.
+BOT_PAGE_TEXTS = tuple(m.encode() for m in BLOCK_MARKERS if m not in ("captcha", "access denied"))
+BOT_TITLE_WORDS = (b"captcha", b"access denied")
+BOT_TITLE_RX = re.compile(rb"<(title|h1)\b[^>]*>(.{0,300}?)</\1\s*>", re.S)
 
 _last_hit: dict[str, float] = {}
 _new_used = [0.0]                       # seconds that the FIRST checks of round 42 used in this run (see first_fetch)
@@ -84,6 +90,16 @@ _host_stopped: dict[str, str] = {}      # host -> cause. The stop rule puts a ho
 
 def now() -> str:
     return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def no_answer(r, url: str) -> str:
+    """The cause, if a request got no answer (timeout, reset) or the tracker did not make it (the stop rule for the host).
+    Empty text if not.
+    A handler that reads 2 or more addresses uses this: it must not report "ok" for an address that it did not read."""
+    host = urllib.parse.urlsplit(url).netloc
+    if r.status and host not in _host_stopped:
+        return ""
+    return (r.err or f"the run stopped for {host} ({_host_stopped.get(host, 'no answer')})")[:120]
 
 
 # --------------------------------------------------------------------------
@@ -113,6 +129,24 @@ class Fetched:
     @property
     def ok(self) -> bool:
         return 200 <= self.status < 300 and bool(self.body)
+
+
+def bot_check_page(body: bytes) -> bool:
+    """True if an answer with HTTP 200 is a small HTML page with a bot check.
+    The answer must start with "<" and must have an <html> tag: a JSON answer or a text answer is not a bot check page,
+    also if a text in it has these words. A text of a challenge page (BOT_PAGE_TEXTS) counts in each part of the page.
+    The words "captcha" and "access denied" count only in the title or in a heading of level 1 (h1)."""
+    if not body or len(body) >= BOT_PAGE_MAX:
+        return False
+    doc = body.lower()
+    if doc.startswith(b"\xef\xbb\xbf"):
+        doc = doc[3:]
+    doc = doc.lstrip()
+    if not doc.startswith(b"<") or b"<html" not in doc:
+        return False
+    if any(m in doc for m in BOT_PAGE_TEXTS):
+        return True
+    return any(w in m.group(2) for m in BOT_TITLE_RX.finditer(doc) for w in BOT_TITLE_WORDS)
 
 
 def _curl(url: str, timeout: int, headers: dict | None, follow: bool) -> tuple[Fetched, str]:
@@ -184,9 +218,7 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
                 continue        # the second request waits for the host delay, as each request does
             return Fetched(last.status, b"", "redirect not followed (rule: one redirect, same host only): "
                            + (t.geturl()[:200] if t else "no address"))
-        head = last.body[:20000].lower()
-        if last.status == 200 and len(last.body) < 20000 and b"<html" in head and \
-                any(m.encode() in head for m in BLOCK_MARKERS):
+        if last.status == 200 and bot_check_page(last.body):
             last.bot_check = True
         if last.blocked or last.status == 0:    # the stop rule: a refusal or no answer. No second try.
             _host_stopped[host] = f"HTTP {last.status}" + (" bot check" if last.bot_check else "") if last.status \
@@ -404,18 +436,19 @@ def h_onshape(src: dict, run: Run) -> None:
     first = "seen" not in st
     owner_re = src.get("owner_regex", r"^FIRST\b|FIRST @ PTC|AndyMark")
     n = 0
+    lost: list[str] = []            # search terms with no usable answer
     for term in src["terms"]:
-        r = fetch("https://cad.onshape.com/api/v6/documents?q=" + urllib.parse.quote(term) + "&filter=4&limit=20",
-                  tries=1, headers={"Accept": "application/json"})
+        url = "https://cad.onshape.com/api/v6/documents?q=" + urllib.parse.quote(term) + "&filter=4&limit=20"
+        r = fetch(url, tries=1, headers={"Accept": "application/json"})
         if r.blocked or r.status in (401, 403):
             return run.set_health(src, "blocked", f"HTTP {r.status} (the search needs the session's Onshape access)")
         if not r.ok:
-            run.set_health(src, "error", f"HTTP {r.status} on term {term!r}")
+            lost.append(f"term {term!r}: " + (no_answer(r, url) or f"HTTP {r.status}"))
             continue
         try:
             items = json.loads(r.text).get("items", [])
         except ValueError:
-            run.set_health(src, "error", f"no JSON for term {term!r}")
+            lost.append(f"term {term!r}: no JSON")
             continue
         for it in items:
             did, owner = it.get("id", ""), (it.get("owner") or {}).get("name", "")
@@ -430,6 +463,8 @@ def h_onshape(src: dict, run: Run) -> None:
                          baseline=first and not official, bonus=70 if official else 4)
     st["seen"] = sorted(seen)
     save_state(src["id"], st)
+    if lost:        # the health state is not "ok" if the tracker did not read each search term
+        return run.set_health(src, "error", f"{len(lost)} of {len(src['terms'])} search terms not read ({'; '.join(lost[:2])}); {n} new documents")
     run.set_health(src, "ok", f"{n} new documents")
 
 
@@ -504,11 +539,13 @@ def h_discourse_topic(src: dict, run: Run) -> None:
     min_score = int(src.get("min_score", 8))
     title = d.get("title", str(tid))
     got = 0
+    lost = ""           # the cause, if a request for posts got no answer, or the stop rule gave no request
     for i in range(0, len(todo), 20):
         chunk = todo[i:i + 20]
         q = "&".join(f"post_ids[]={x}" for x in chunk)
         rr = fetch(f"{base}/t/{tid}/posts.json?{q}")
         if not rr.ok:
+            lost = no_answer(rr, base)
             break
         for p in json.loads(rr.text).get("post_stream", {}).get("posts", []):
             seen.add(p["id"])
@@ -527,6 +564,8 @@ def h_discourse_topic(src: dict, run: Run) -> None:
         run.emit(src, "topic_activity", f"{title}: {got} new posts", f"{base}/t/{tid}", "", bonus=0)
     st.update({"seen": sorted(seen), "posts_count": d.get("posts_count"), "last_ok": run.ts})
     save_state(src["id"], st)
+    if lost:
+        return run.set_health(src, "error", f"{got} of {len(todo)} new posts read, then no answer ({lost}); topic has {d.get('posts_count')}")
     run.set_health(src, "ok", f"{got} new posts read, topic has {d.get('posts_count')}")
 
 
@@ -537,11 +576,15 @@ def h_discourse_latest(src: dict, run: Run) -> None:
     first = "seen" not in st
     seen = set(st.get("seen", []))
     n = 0
-    for path in src.get("paths", ["/latest.json?order=created"]):
+    paths = src.get("paths", ["/latest.json?order=created"])
+    lost: list[str] = []            # lists with no answer, or with no request (the stop rule)
+    for path in paths:
         r = fetch(base + path)
         if r.blocked:
             return run.set_health(src, "blocked", f"HTTP {r.status}")
         if not r.ok:
+            if no_answer(r, base):
+                lost.append(f"{path}: {no_answer(r, base)}")
             continue
         for t in json.loads(r.text).get("topic_list", {}).get("topics", []):
             if t["id"] in seen:
@@ -553,6 +596,8 @@ def h_discourse_latest(src: dict, run: Run) -> None:
                      bonus=int(src.get("topic_bonus", 0)))
     st.update({"seen": sorted(seen)[-20000:], "last_ok": run.ts})
     save_state(src["id"], st)
+    if lost:
+        return run.set_health(src, "error", f"{len(lost)} of {len(paths)} lists not read ({lost[0]}); {n} new topics")
     run.set_health(src, "ok", f"{n} new topics")
 
 
@@ -617,6 +662,7 @@ def h_sitemap(src: dict, run: Run) -> None:
     todo, urls, pages = [src["url"]], set(), 0
     limit = int(src.get("max_sitemaps", 60))
     child_rx = src.get("child_regex")
+    lost: list[str] = []            # child sitemaps with no answer, or with no request (the stop rule)
     while todo and pages < limit:
         u = todo.pop(0)
         r = fetch(u)
@@ -625,6 +671,8 @@ def h_sitemap(src: dict, run: Run) -> None:
         if not r.ok:
             if u == src["url"]:
                 return run.set_health(src, "error", f"HTTP {r.status} {r.err}")
+            if no_answer(r, u):
+                lost.append(f"{u[:80]}: {no_answer(r, u)}")
             continue
         pages += 1
         locs = [html.unescape(x.strip()) for x in re.findall(r"<loc>\s*(.*?)\s*</loc>", r.text, re.S)]
@@ -649,6 +697,8 @@ def h_sitemap(src: dict, run: Run) -> None:
     if urls:
         st.update({"urls": sorted(urls | old), "last_ok": run.ts})
         save_state(src["id"], st)
+    if lost:
+        return run.set_health(src, "error", f"{len(lost)} child sitemaps not read ({lost[0]}); {len(urls)} URLs, {0 if first else len(new)} new")
     run.set_health(src, "ok", f"{len(urls)} URLs, {0 if first else len(new)} new")
 
 
@@ -703,15 +753,29 @@ def title_count(title) -> int | None:
 
 
 def to_number(v):
-    """A number from a number or from a text of digits ("4990", "4990.5"). None for each other value."""
+    """A number from a number or from a text of digits ("4990", "4990.5"). None for each other value.
+    A number with more than MAX_DIGITS digits before the decimal point is not read as a number: None.
+    (The JSON reader accepts an integer of 4,300 digits. Such a value must not give an exception.)"""
     if isinstance(v, bool):
         return None
-    if isinstance(v, (int, float)):
-        return v if math.isfinite(v) else None
+    if isinstance(v, int):
+        return v if -10 ** MAX_DIGITS < v < 10 ** MAX_DIGITS else None       # no float conversion: a long integer has no float value
+    if isinstance(v, float):
+        return v if math.isfinite(v) and abs(v) < 10 ** MAX_DIGITS else None
     if isinstance(v, str) and re.fullmatch(r"\s*\d{1,12}(?:\.\d{1,6})?\s*", v):
         f = float(v)
         return int(f) if f == int(f) else f
     return None
+
+
+def grams_text(g) -> str:
+    """A weight value as text for a line: "none", "4990 g". An integer that to_number() does not read (more than MAX_DIGITS
+    digits) gets a short text, not all its digits."""
+    if g is None:
+        return "none"
+    if isinstance(g, int) and not isinstance(g, bool) and to_number(g) is None:
+        return f"a number of more than {MAX_DIGITS} digits"
+    return f"{g} g"
 
 
 def is_placeholder(grams) -> bool:
@@ -824,7 +888,7 @@ def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list
         num = to_number(g) is not None
         typed = num and g > 0 and not is_placeholder(g)
         if ovid is None:
-            add("ALERT", "product_variant", f"new {label}. Weight: " + ("none" if g is None else f"{g} g") + (" (placeholder)." if is_placeholder(g) else ".")
+            add("ALERT", "product_variant", f"new {label}. Weight: " + grams_text(g) + (" (placeholder)." if is_placeholder(g) else ".")
                 + (f" The value can be a second placeholder: {odd_weight(g)}." if typed and odd_weight(g) else
                    " " + weight_text(g, v.get("title"), new["body"]) if typed else "")
                 + (f" Barcode: {v.get('barcode')}." if v.get("barcode") else ""))
@@ -833,8 +897,9 @@ def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list
         o = old["variants"][ovid]
         og = o.get("grams")
         if g != og:
-            was = ("none" if og is None else f"{og} g") + (" (placeholder)" if is_placeholder(og) else "")
-            now_ = "none" if g is None else f"{g} g" if num else f"'{g}'"
+            was = grams_text(og) + (" (placeholder)" if is_placeholder(og) else "")
+            now_ = (grams_text(g) if g is None or num or (isinstance(g, int) and not isinstance(g, bool))
+                    else "'" + str(g)[:60] + ("..." if len(str(g)) > 60 else "") + "'")
             if is_placeholder(g) and is_placeholder(og):
                 add("NOTE", "product_weight", f"the weight of {label} is a placeholder value: old value {was}, new value {now_} (placeholder).")
             elif is_placeholder(g):
@@ -1086,6 +1151,7 @@ def h_importkey(src: dict, run: Run) -> None:
     errs: list[str] = []                    # pages with no usable answer
     lane_warn: list[tuple[str, str]] = []   # (kind, text): layout, state, fault
     lane_reads: list[dict] = []             # the reads of the lane pages of this run (lane_poll)
+    lane_slugs = tuple(c["slug"] for c in src["companies"] if isinstance(c, dict) and c.get("lane_watch"))
     stop = ""
     DATA.mkdir(exist_ok=True)
     try:
@@ -1140,7 +1206,7 @@ def h_importkey(src: dict, run: Run) -> None:
             if c.get("lane_watch"):         # round 50: the same answer, no second request
                 lane_n += 1
                 try:
-                    lane_reads.append(lane_poll(c, url, r.text, rows, chart, prof, run.ts))
+                    lane_reads.append(lane_poll(c, url, r.text, rows, chart, prof, run.ts, lane_slugs))
                 except Exception as e:      # a fault of the lane watch must not stop the record check of the other pages
                     lane_warn.append(("fault", f"{slug}: {type(e).__name__}: {e}"[:100]))
     finally:
@@ -1177,6 +1243,8 @@ def h_importkey(src: dict, run: Run) -> None:
 # h_importkey reads each page one time. The functions below get that answer. They make no request.
 # lane_parse(), lane_row_check(), lane_check(), lane_join() and lane_poll() write no file: the tests call them with saved pages.
 # One run, one bill: one line that starts with ALERT or NOTE, and one event, also if 2 of the pages show the bill (round 51).
+# One bill in 2 runs: if page B shows a bill in a later poll than page A, page B gives one NOTE that names page A, not a
+# second ALERT. The full line comes again only for a higher level or a new watch word.
 # Keys of a company entry in sources.json:
 #   "lane_watch": true                  the page gets the checks of the lane rules (chart, port panel, visible rows)
 #   "lane_port_alert": ["Kaohsiung"]    lane rule 4: a rise of the panel count of these ports is an ALERT (the ASF page)
@@ -1210,14 +1278,31 @@ def _spaced(word: str) -> str:
 AM59_RX = re.compile(_NB + r"AM(?:(?: ?[-#.] ?){1,2}|(?<!\d AM) ?)59(?:\d\d[A-Za-z]?|\dX|XX)?" + _NA, re.I)
 # AM-59 in an uncertain form (round 51). The site or the shipper changed the text near the number:
 #   more letters after the number, or a letter and a digit: AM-5901KOP, AM-5901PARTIAL, AM5901BALL, AM-5901X2
-#   a digit before AM: PO12345AM-5901        a different sign between AM and the number: AM_5901, AM/5901, AM:5901
-#   one space in the 4 digits: AM-5 901, AM-590 1
+#   a digit before AM: PO12345AM-5901, 12345AM5901        a reference word before AM: ITEMAM-5901, ITEMAM5901
+#   a different sign between AM and the number: AM_5901, AM/5901, AM:5901, AM=5901, AM+5901, AM*5901, AM~5901, AM|5901,
+#   AM,5901, AM'5901, a backslash, or a dash sign of Unicode (U+2010 to U+2015, U+2212)
+#   one space in the 4 digits: AM-5 901, AM-590 1, and with no sign AM5 901, AM 5 901, AM590 1 (a letter or the text end follows)
+#   a space in AM: A M-5901
 # These forms give the same level as AM-XXXX: an ALERT for a watched or hidden buyer, a NOTE for a different named buyer.
-# A fifth digit (AM-59010) is not the part number: a NOTE. No sign and more digits (AM59050977-P) is a different number: nothing.
-_AM_SIGN = r"(?: ?[-#._/:] ?){1,2}"
-AM59_LOOSE_RX = re.compile(r"(?<![A-Za-z])AM" + _AM_SIGN + r"(?:59\d\d|5 9\d\d|59\d \d)(?!\d)"
-                           "|" + _NB + r"AM(?<!\d AM) ?59\d\d(?=[A-Za-z])", re.I)
-AM59_LONG_RX = re.compile(r"(?<![A-Za-z])AM" + _AM_SIGN + r"59\d{3}(?!\d)", re.I)
+# A fifth digit (AM-59010, AM59010) is not the part number: a NOTE. A number of 3 digits (AM-590) gives nothing.
+# No sign and more digits (AM59050977-P) is a different number: nothing.
+# A time or a radio band before AM is not a part number (see am_not_a_part): "9:15 AM:5901 PCS", "11AM-5901 CTNS",
+# "10 AM. 5901 CTNS", "FM/AM 5901 RADIO".
+_DASHES = "\u2010\u2011\u2012\u2013\u2014\u2015\u2212"
+_AM_SIGN = r"(?:(?: ?[-#._/:" + _DASHES + r"] ?){1,2}|[=+*~|,'\\])"
+# No letter before AM, or one of these reference words directly before AM.
+_AM_WORD = r"(?:(?<=ITEM)|(?<=PART)|(?<=SKU)|(?<=MODEL)|(?<=STYLE)|(?<=CODE)|(?<=REF))"
+_AM_START = r"(?:(?<![A-Za-z])|" + _AM_WORD + ")A ?M"
+_TEXT_END = r"[\s.,;)]*$"
+AM59_LOOSE_RX = re.compile(_AM_START + _AM_SIGN + r"(?:59\d\d|5 9\d\d|59\d \d)(?!\d)"
+                           "|" + _NB + r"AM(?<!\d AM) ?59\d\d(?=[A-Za-z])"
+                           "|" + _NB + r"AM(?<!\d AM) ?(?:5 9\d\d|59\d \d)(?=[A-Za-z]|" + _TEXT_END + ")"
+                           r"|(?<=\d)AM59\d\d" + _NA + "|" + _AM_WORD + r"AM59\d\d(?!\d)", re.I)
+AM59_LONG_RX = re.compile(_AM_START + _AM_SIGN + r"59\d{3}(?!\d)|" + _NB + r"AM(?<!\d AM) ?59\d{3}" + _NA, re.I)
+# The text before AM: a time ("9:15 ", "11", "10 "), a time with minutes ("9:15 "), a radio band ("FM/").
+AM_HOUR_RX = re.compile(r"(?<![\dA-Za-z])\d{1,2}(?:[:.]\d\d)? ?$")
+AM_CLOCK_RX = re.compile(r"(?<![\dA-Za-z])\d{1,2}[:.]\d\d ?$")
+AM_BAND_RX = re.compile(r"(?<![A-Za-z])FM ?[/&-] ?$", re.I)
 KKAM59_RX = re.compile(_NB + _spaced("KKAM59"), re.I)
 BIOCORE_RX = re.compile("BIOCORE|" + _NB + _spaced("BIOCORE"), re.I)
 LANE_STRONG = (("AM-59", AM59_RX), ("KK-AM59", KKAM59_RX), ("BIOCORE", BIOCORE_RX),
@@ -1234,6 +1319,9 @@ KNOWN_FREIGHT_RX = re.compile(_NB + r"K ?K[- ]?A ?M[- ]?2 ?4 ?9 ?9" + _NA + "|" 
 TILE_NAME_RX = re.compile(_NB + _spaced("FTCSOFTTILE") + "S?", re.I)
 # A bill with the tile text gets the NOTE only if the other text has none of these game-piece words.
 GAME_WORD_RX = re.compile(r"\bBALLS?\b|INFLATABLE|FOAM(?! ?(?:TILE|MAT|FLOOR))|RUGBY|GAME ?PIECE|SCORING ?ELEMENT", re.I)
+# A ball word with letters before it: FOOTBALL, BASKETBALLS, DODGEBALLS. It is a product word for the routine check of a
+# hidden consignee (lane_row_check). Not BALLAST, BALLPOINT or BALLOONS: the word must end with BALL or BALLS.
+BALL_END_RX = re.compile(r"BALLS?\b", re.I)
 # A size in mm: "150MM", "(150 MM)", "( MM)" (the site removed the digits). Each part has a length limit: the time is linear.
 MM_RX = re.compile(r"\(?\s{0,3}(?:\d{1,6}(?:[.,]\d{1,4})?\s{0,3})?(?<![A-Za-z])MM(?![A-Za-z])\.?\s{0,3}\)?", re.I)
 # Words of a goods text that are not goods: packing units and bill words.
@@ -1248,7 +1336,7 @@ REF_RX = re.compile(r"(?<![A-Za-z])(?:S/?C|NO|NOS|NBR|CODE|PO|HTS|HS|REF|INV|INV
 MATERIAL_WORDS = {"foam", "eva", "pvc", "rubber", "plastic", "vinyl", "polyurethane", "inflatable"}
 # A tool or hardware word (the profile list desc_routine has more). A named buyer with these goods gets no ALERT.
 TOOL_WORDS = ("socket", "wrench", "hose", "seal", "tool", "plier", "hammer", "drill", "nut", "washer", "valve", "knob", "handle",
-              "hinge", "clip", "rivet", "clamp", "grinder", "spanner", "screwdriver")
+              "hinge", "clip", "rivet", "clamp", "grinder", "spanner", "screwdriver", "fastener")
 TOOL_RX = re.compile(r"\b(?:" + "|".join(TOOL_WORDS) + r")(?:e?s)?\b", re.I)
 ROUTINE_SHOWN = 4               # routine words that a cause text shows
 _MONTHS = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
@@ -1369,16 +1457,36 @@ def _touching(text: str, m) -> str:
     return one_line(text[a:b]).upper()
 
 
+def am_not_a_part(text: str, m, exact: bool) -> bool:
+    """True if the text before a match of an AM-59 pattern shows that AM is not a part number: AM is a time of day
+    or a radio band. exact: the match is of AM59_RX (the exact form).
+    Exact form: a time with minutes ("9:15 AM-5901"), a radio band ("FM/AM 5901"), or an hour and the end of a sentence
+    ("10 AM. 5901 CTNS"). The text "8 AM-5901" stays a watch word.
+    Uncertain form: each time ("11AM-5901", "9:15 AM:5901") and a radio band."""
+    before = text[max(0, m.start() - 12):m.start()]
+    if AM_BAND_RX.search(before) or AM_CLOCK_RX.search(before):
+        return True
+    if not AM_HOUR_RX.search(before):
+        return False
+    return not exact or bool(re.match(r"A ?M ?\. ", m.group(0), re.I))
+
+
+def _first(rx, text: str, exact: bool = False):
+    """The first match of an AM-59 pattern that is a part number (see am_not_a_part), or None."""
+    return next((m for m in rx.finditer(text) if not am_not_a_part(text, m, exact)), None)
+
+
 def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     """The watch words in a goods text: a list of (kind, label, position). The first entry of each label only.
     strong: the list of round 50 (AM-59, KK-AM59, BIOCORE, ROUNDBALL, RUGBY) and KK-AM with hidden digits.
     part:   a different AndyMark part number (KK-AM + 4 digits, not 2499), AM- with X in place of the digits,
             or AM-59 in an uncertain form (AM-5901KOP, AM_5901, AM-5 901: see AM59_LOOSE_RX).
     plain:  ROUND BALL, and the strong game-piece words of the profile (not in the list of round 50).
-    weak:   AM- with no digits, or AM-59 with a fifth digit (AM-59010)."""
+    weak:   AM- with no digits, or AM-59 with a fifth digit (AM-59010).
+    AM after a time of day or a radio band is not a watch word (am_not_a_part)."""
     hits: list[tuple[str, str, int]] = []
     for label, rx in LANE_STRONG:
-        m = rx.search(text)
+        m = _first(rx, text, exact=True) if label == "AM-59" else rx.search(text)
         if m:
             found = one_line(m.group(0)).upper()
             hits.append(("strong", found if label == "AM-59" else label, m.start()))
@@ -1399,10 +1507,10 @@ def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     if m:
         hits.append(("weak", "AM- (no digits)", m.start()))
     if not any(h[0] == "strong" and h[1].startswith("AM") for h in hits):       # the exact form AM-59 is not in the text
-        m = AM59_LOOSE_RX.search(rest)
-        if m:
-            hits.append(("part", f"AM-59 in an uncertain form ('{_touching(rest, m)}')", m.start()))
-        m = None if m else AM59_LONG_RX.search(rest)
+        loose = _first(AM59_LOOSE_RX, rest)
+        if loose:
+            hits.append(("part", f"AM-59 in an uncertain form ('{_touching(rest, loose)}')", loose.start()))
+        m = None if loose else _first(AM59_LONG_RX, rest)
         if m:
             hits.append(("weak", f"AM-59 and a fifth digit ('{_touching(rest, m)}')", m.start()))
     if "ROUNDBALL" not in text.upper():
@@ -1426,11 +1534,18 @@ def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     return out
 
 
+def _plural(word: str) -> str:
+    """The pattern of a word and its plural: "seal", "seals", "boxes"; "battery", "batteries"."""
+    if len(word) > 2 and word[-1] in "yY" and word[-2] not in "aeiouAEIOU":
+        return re.escape(word[:-1]) + "(?:y|ies)"
+    return re.escape(word) + "(?:e?s)?"
+
+
 def routine_words(text: str, prof: dict) -> list[str]:
     """The routine words of a goods text (round 51): the tool and hardware words (TOOL_WORDS) and the words of the profile
-    list desc_routine. Full words only, also with s or es at the end: "SEALS", "MOTOR". Not "HEADGEAR"."""
-    words = list(TOOL_WORDS) + [re.escape(str(w)) for w in (prof.get("desc_routine") or {}) if w and not str(w).startswith("re:")]
-    found = re.findall(r"\b(?:" + "|".join(words) + r")(?:e?s)?\b", text, re.I)
+    list desc_routine. Full words only, also in the plural: "SEALS", "MOTOR", "BATTERIES". Not "HEADGEAR"."""
+    words = list(TOOL_WORDS) + [str(w) for w in (prof.get("desc_routine") or {}) if w and not str(w).startswith("re:")]
+    found = re.findall(r"\b(?:" + "|".join(_plural(w) for w in words) + r")\b", text, re.I)
     return list(dict.fromkeys(w.upper() for w in found))
 
 
@@ -1482,7 +1597,8 @@ def lane_row_check(row: dict, prof: dict, us_ports: tuple = LANE_US_PORTS, west_
     """Lane rules 1 and 2 of round 50 for one visible row. The check reads the full goods text.
     Round 51: a row of lane rule 1 with a hidden consignee gives a NOTE, not an ALERT, if the goods text has one or more
     routine words (routine_words()), no watch word and no product word. A product word is the word of the pattern
-    "one product word and a size in mm", or a game-piece word of GAME_WORD_RX (BALL, INFLATABLE, FOAM). A hidden consignee
+    "one product word and a size in mm", a game-piece word of GAME_WORD_RX (BALL, INFLATABLE, FOAM), or a word that ends
+    with BALL or BALLS (FOOTBALL, BASKETBALLS). A hidden consignee
     with an empty goods text, or with a text that has no routine word, keeps the ALERT.
     Returns {level: ALERT, NOTE or "", why: [causes], buyer, words: [watch words], pos: place of the first watch word or None}.
     us_ports: the US ports of unlading of lane rule 1 (sources.json can give a different list for one page: "lane_us_ports").
@@ -1500,9 +1616,10 @@ def lane_row_check(row: dict, prof: dict, us_ports: tuple = LANE_US_PORTS, west_
     known_only = known and not hits and not product and not game_word      # the bill has the tile text and no other watched goods
     watched = buyer in ("asf", "andymark", "first", "hidden")
     who = {"asf": "ASF GLOBAL", "andymark": "ANDYMARK", "first": "FIRST", "hidden": "hidden or empty"}.get(buyer, "")
-    tools = bool(TOOL_RX.search(text)) or any(r in text.lower() for r in (prof.get("desc_routine") or {}))
     routine = routine_words(text, prof)
-    routine_only = buyer == "hidden" and bool(routine) and not hits and not product and not GAME_WORD_RX.search(text)
+    tools = bool(TOOL_RX.search(text)) or bool(routine) or any(r in text.lower() for r in (prof.get("desc_routine") or {}))
+    routine_only = (buyer == "hidden" and bool(routine) and not hits and not product and not GAME_WORD_RX.search(text)
+                    and not BALL_END_RX.search(text))
     why, level = [], ""
 
     def up(new: str) -> str:
@@ -1576,11 +1693,21 @@ def lane_goods_detail(row: dict, pos: int | None) -> str:
 def lane_row_flag(row: dict) -> dict:
     """The flag (one line and one event) of one bill, or of one row with no bill number.
     row: {group: the bill number, or "|" and the row key; pages: each page that showed it in this poll; level; head; causes;
-    top and tail: the parts of the detail text before and after the causes}."""
+    top and tail: the parts of the detail text before and after the causes;
+    also (optional): {pages, level}: the tracker saw the bill in an earlier poll on these other pages, with this level.
+    A row with "also" gives a NOTE that names the earlier pages (round 51: no second ALERT for one bill in a later poll)}."""
     pages, bill = row["pages"], not row["group"].startswith("|")
-    title = f"lane watch {' and '.join(pages)}: {row['head']}. Cause: " + "; ".join(row["causes"]) + "."
-    if len(pages) > 1:
-        title += f" {len(pages)} pages show this {'bill' if bill else 'row'} in this poll: it is one {'bill' if bill else 'row'}."
+    what = "bill" if bill else "row"
+    if row.get("also"):
+        also = row["also"]
+        title = (f"lane watch {' and '.join(pages)}: " + (f"bill {row['group']}" if bill else "a row with no bill number")
+                 + f" is now on {'this page' if len(pages) == 1 else 'these pages'} also. The tracker saw this {what} in an earlier poll on page "
+                 f"{' and '.join(also['pages'])} (level {also['level']}). The level is not higher and the row has no new watch word: "
+                 f"this line is information only. Row: {row['head']}.")
+    else:
+        title = f"lane watch {' and '.join(pages)}: {row['head']}. Cause: " + "; ".join(row["causes"]) + "."
+        if len(pages) > 1:
+            title += f" {len(pages)} pages show this {what} in this poll: it is one {what}."
     return {"level": row["level"], "kind": "lane_row" if row["level"] == "ALERT" else "lane_row_note", "title": title,
             "detail": ("page: " if len(pages) == 1 else "pages: ") + ", ".join(pages) + "\n" + row["top"] + "\n"
                       + "\n".join(row["causes"]) + row["tail"], "row": row}
@@ -1603,7 +1730,9 @@ def lane_join(reads: list[dict]) -> list[tuple[str, dict]]:
                 continue
             url, first = out[place[row["group"]]]
             a = first["row"]
-            best = row if _LEVELS[row["level"]] > _LEVELS[a["level"]] else a        # the text of the page with the highest level
+            # the text of the page with the highest level. With the same level: a full line before a line for an earlier poll.
+            higher = _LEVELS[row["level"]] - _LEVELS[a["level"]]
+            best = row if higher > 0 or (higher == 0 and a.get("also") and not row.get("also")) else a
             pages = a["pages"] + [p for p in row["pages"] if p not in a["pages"]]
             causes = list(dict.fromkeys(a["causes"] + row["causes"]))
             out[place[row["group"]]] = [rd["url"] if best is row else url, lane_row_flag(dict(best, pages=pages, causes=causes))]
@@ -1664,8 +1793,43 @@ def lane_state_clean(st) -> tuple[dict, list[str]]:
     return st, bad
 
 
+def lane_other_marks(slugs) -> dict:
+    """Round 51: the bills, and the rows with no bill number, in the stored state of other lane pages (the polls before this run).
+    Returns {"bills": {bill number: mark}, "nobill": {row key: mark}}, mark = {level, words, pages}: the highest level,
+    all watch words, and the pages that have the bill. The function reads the state files. It makes no request and writes no file."""
+    out: dict[str, dict] = {"bills": {}, "nobill": {}}
+    for slug in slugs:
+        try:
+            st = lane_state_clean(load_state(lane_state_id(slug)))[0]
+        except Exception:       # a state file that is not readable gives no mark
+            continue
+        for part, key in (("bills", "bol"), ("nobill", "key")):
+            for b in st[part]:
+                m = out[part].setdefault(b[key], {"level": "", "words": [], "pages": []})
+                m["level"] = max(m["level"], b.get("level", ""), key=lambda x: _LEVELS.get(x, 0))
+                m["words"] = sorted(set(m["words"]) | {w for w in b.get("words", []) if isinstance(w, str)})
+                if slug not in m["pages"]:
+                    m["pages"].append(slug)
+    return out
+
+
+def lane_other_mark(other: dict | None, bol: str, items: list) -> dict | None:
+    """The mark of one bill (or of its rows with no bill number) in the marks of the other pages, or None."""
+    if not other:
+        return None
+    if bol and bol in other.get("bills", {}):
+        return other["bills"][bol]
+    found = [other["nobill"][k] for k in (lane_content_key(r) for r, _ in items) if k in other.get("nobill", {})]
+    if not found or len(found) != len(items):
+        return None
+    return {"level": max((f.get("level", "") for f in found), key=lambda x: _LEVELS.get(x, 0)),
+            "words": sorted({w for f in found for w in f.get("words", [])}),
+            "pages": list(dict.fromkeys(pg for f in found for pg in f.get("pages", [])))}
+
+
 def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, port_alert: tuple = (),
-               us_ports: tuple = LANE_US_PORTS, port_min_rise: dict | None = None, west_level: str = "ALERT") -> tuple[dict, list[dict]]:
+               us_ports: tuple = LANE_US_PORTS, port_min_rise: dict | None = None, west_level: str = "ALERT",
+               other: dict | None = None) -> tuple[dict, list[dict]]:
     """Round 50, lane rules 1 to 4. Compares one read of a page (lane_parse) with the stored state of the page.
     Returns (new state, list of {level, kind, title, detail}). The function writes nothing.
     port_alert: the ports of lane rule 4. port_min_rise: {port: value}, a rise below the value is a NOTE (default: each rise is an ALERT).
@@ -1673,6 +1837,9 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
     The first read of the rows stores them and gives a NOTE at most. A part that was not found gives no comparison.
     One bill gives one line in one poll. A bill that the tracker saw before gives a line again only if a new row of the
     bill has a higher level or a watch word that the rows before did not have.
+    other: the marks of the other lane pages from the polls before this run (lane_other_marks()). A bill that is new on this
+    page, but that a different page showed in an earlier poll, gives one NOTE that names the earlier page, not a second ALERT.
+    It gives the full line only for a higher level or a new watch word.
     A flag of a row has the key "row": the parts of its text. lane_join() uses them when 2 pages show one bill in one poll."""
     st, repaired = lane_state_clean(st)         # a copy: the caller keeps its state
     hist = st["history"]
@@ -1714,12 +1881,27 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
             if len(old) == len(items):
                 before = {"level": max((o.get("level", "") for o in old), key=lambda x: _LEVELS[x]),
                           "words": sorted({w for o in old for w in o.get("words", [])})}
-        again = before is not None and (_LEVELS[level] > _LEVELS[before.get("level", "")] or not set(words) <= set(before.get("words", [])))
-        if not first and level and (before is None or again):
+        # Round 51: the same bill in the stored state of a different lane page (an earlier poll).
+        cross = lane_other_mark(other, bol, items)
+        ref = before
+        if cross is not None:
+            ref = {"level": max(cross.get("level", ""), (before or {}).get("level", ""), key=lambda x: _LEVELS.get(x, 0)),
+                   "words": sorted(set(cross.get("words", [])) | set((before or {}).get("words", [])))}
+        again = ref is not None and (_LEVELS[level] > _LEVELS.get(ref.get("level", ""), 0) or not set(words) <= set(ref.get("words", [])))
+        also = None             # the bill is new on this page only: a different page showed it in an earlier poll
+        if before is None and cross is not None and not again:
+            also = {"pages": list(cross.get("pages", [])), "level": cross.get("level", "")}
+        if not first and level and (ref is None or again or also):
             r, c = max(items, key=lambda rc: _LEVELS[rc[1]["level"]])
             causes = list(dict.fromkeys(w for _, x in items for w in x["why"]))
-            if before is not None:
+            what = "bill" if bol else "row"
+            if also:
+                causes.append(f"the tracker saw this {what} in an earlier poll on page {' and '.join(also['pages'])} (level {also['level']})")
+            elif before is not None:
                 causes.append("the tracker saw this bill before; the new row has a higher level or a new watch word")
+            elif cross is not None:
+                causes.append(f"the tracker saw this {what} in an earlier poll on page {' and '.join(cross.get('pages', []))}; "
+                              "the new row has a higher level or a new watch word")
             sc = None
             try:
                 import correlate
@@ -1728,16 +1910,18 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
                 pass
             head = (f"new row {lane_row_text(r)}" if len(items) == 1
                     else f"{len(items)} new rows of bill {bol}. First row with a cause: {lane_row_text(r)}")
+            if also:
+                head = lane_row_text(r) + (f" ({len(items)} rows of the bill are new on the page)" if len(items) > 1 else "")
             flags.append(lane_row_flag({
-                "group": gid, "pages": [slug], "level": level, "head": head, "causes": causes,
+                "group": gid, "pages": [slug], "level": "NOTE" if also else level, "head": head, "causes": causes, "also": also,
                 "top": lane_goods_detail(r, c["pos"]) + f"\nroute: {r.get('origin_port', '')} > {r.get('us_port', '')}\nbill: {r.get('bol', '')}",
                 "tail": (f"\ncorrelation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
                          f"game piece {sc['game_piece']}" if sc else "")
                         + ("\nall new rows of the bill:\n" + "\n".join(lane_row_text(x) for x, _ in items[:8]) if len(items) > 1 else "")}))
-        # the state of the bill: the highest level and all watch words of its rows
-        if before is not None:
-            level = max(level, before.get("level", ""), key=lambda x: _LEVELS[x])
-            words = sorted(set(words) | set(before.get("words", [])))
+        # the state of the bill: the highest level and all watch words of its rows (also of the rows on a different page)
+        if ref is not None:
+            level = max(level, ref.get("level", ""), key=lambda x: _LEVELS.get(x, 0))
+            words = sorted(set(words) | set(ref.get("words", [])))
         if bol:
             bills.pop(bol, None)
             bills[bol] = {"bol": bol, "level": level, "words": words}
@@ -1803,15 +1987,18 @@ def lane_state_id(slug: str) -> str:
     return "importkey_lane_" + re.sub(r"[^a-z0-9-]", "_", slug.lower())
 
 
-def lane_poll(c: dict, url: str, doc: str, rows: list, chart: dict, prof: dict, ts: str) -> dict:
+def lane_poll(c: dict, url: str, doc: str, rows: list, chart: dict, prof: dict, ts: str, others: tuple = ()) -> dict:
     """Round 50, lane rules, for one page that h_importkey read. Compares the page with data/state/importkey_lane_<slug>.json.
     Returns the read of the page: {slug, url, state, flags, problems}. The function writes no file and prints no line:
-    lane_finish() does this after the last page, because one bill on 2 pages gives one line (round 51)."""
+    lane_finish() does this after the last page, because one bill on 2 pages gives one line (round 51).
+    others: the names of the other lane pages. The function reads their state files (the polls before this run): a bill that
+    one of them showed in an earlier poll gives no second ALERT on this page (see lane_check)."""
     slug = c["slug"]
     parsed = lane_parse(doc, rows, chart)
     min_rise = c.get("lane_port_min_rise") if isinstance(c.get("lane_port_min_rise"), dict) else None
+    other = lane_other_marks([o for o in others if o != slug]) if others else None
     st, flags = lane_check(slug, parsed, load_state(lane_state_id(slug)), prof, ts, tuple(c.get("lane_port_alert", ())),
-                           tuple(c.get("lane_us_ports", LANE_US_PORTS)), min_rise, str(c.get("lane_west_level", "ALERT")))
+                           tuple(c.get("lane_us_ports", LANE_US_PORTS)), min_rise, str(c.get("lane_west_level", "ALERT")), other)
     return {"slug": slug, "url": url, "state": st, "flags": flags, "problems": parsed["problems"]}
 
 
@@ -1899,7 +2086,7 @@ def round50_lines(cfg: dict) -> list[str]:
             for vid, v in parts["variants"].items():
                 g = v.get("grams")
                 num = to_number(g) is not None
-                L.append(f"- Variant {v.get('sku') or vid} ('{v.get('title')}'): weight " + ("none" if g is None else f"{g} g")
+                L.append(f"- Variant {v.get('sku') or vid} ('{v.get('title')}'): weight " + grams_text(g)
                          + (" (placeholder, no typed weight)" if is_placeholder(g) else
                             f" (the value can be a second placeholder: {odd_weight(g)})" if num and odd_weight(g) else
                             f" = {g / 1000:.2f} kg; with the padding factor of approximately {PADDING_FACTOR:g} (GUESS) the true mass can be "
