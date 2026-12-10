@@ -80,3 +80,12 @@ Level: CONFIRMED (saved copies of the pages that a person read in a browser and 
 - 2026-09-18 18:18 "ICD OUT" and 2026-09-23 08:35 "ICD IN" at Pristine ICD Chawapail, Ludhiana (the page lists the two events in this sequence; the meaning of the sequence is not clear).
 - 2026-09-28 01:17: terminal in, Adani CMA Mundra Terminal. Planned departure of APL ANTWERP: 2026-10-06. Gate cut-off: 2026-10-13. Real departure: 2026-10-14 18:20. Thus the vessel left 8 days late.
 - Reading: the container was filled between 2026-09-15 and 2026-09-19. This agrees with the invoice date (2026-09-15) and the shipping bill date (2026-09-17). The inland depot at Chawapail is approximately 70 km from Jalandhar, the town of the maker. The page names no shipper and no buyer.
+
+## I. ImportInfo page of AndyMark (a person, 2026-12-10; public page without login)
+
+- The page has 161 bills for AndyMark from 2012-12-05 to 2026-09-12. Records in the last 30 days: 0. In the last 90 days: 1. In the last year: 7.
+- The 4 bills that the page shows are the known lots of the 2026 piece (FUEL): house bills ASFNIFS2511076, ASFNIFS2512030, ASFNIFS2601007, ASFNIFS2601030; arrivals Los Angeles 2025-12-20, 2026-01-02, 2026-01-24, 2026-02-03; each 940 cartons and 9,870 kg; shipper Macro Giant Enterprises; text "ROUNDBALL".
+- Port table: Los Angeles newest 2026-09-14 (from Shanghai), Long Beach newest 2026-08-05 (from Yantian), Nansha newest 2026-08-24. Thus the 3 other records of the last year are of August and September 2026. The page does not show them.
+- The "sample bill" on the page (arrival Long Beach 2026-08-04, "MARINE SEATS", 1 piece, 3 kg) has the consignee "ANDY PARK", a private person in New Jersey. The site merged this name with AndyMark by error. This explains the search snippet of section 6 of `FINDINGS.md` ("a ROUNDBALL row with arrival 2026-08-04"): there is no such row. The date belongs to the bill of the other person.
+- No record names AndyMark from 2026-09-15 to 2026-12-10. This agrees with the manifest confidentiality of AndyMark (section 4 of `FINDINGS.md`). It is not new evidence. Likelihood ratio 1.0.
+- Open detail: the records of 2026-08-24 (Nansha) and 2026-09-14 (Shanghai to Los Angeles). They are possibly bills of a different name that the site merged, or bills with a spelling of AndyMark that the confidentiality list does not have. A person with an account can open them and read the goods text.
