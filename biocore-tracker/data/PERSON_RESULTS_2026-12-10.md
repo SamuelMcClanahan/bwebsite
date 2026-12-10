@@ -206,6 +206,8 @@ Reading:
 - The Norfolk lot of 2026-11-09 is not in Zauba yet (its data stop near 2026-10-30).
 - The 195-package lot of 2026-09-30 is the known Indesco Rhino lot (10.4 kg for each carton).
 
+Store note (2026-12-10): the 3 bills of the exporter search (CUIASPD130926224, MFSRUS025887, SIFKFMT042600649) are in `data/shipments.jsonl` with the source "zauba (read by a person)". The bill OIAGS02200812 is not in the store on purpose: the score of `correlate.py` does not know the forwarder or the form of the order number, and it gives this lot the label "VERY LIKELY" (88). That label is wrong for a lot of a different buyer. The bill stays recorded here and in `FINDINGS.md` section 0.50.
+
 ## L. Social pages of the maker and of the India forwarder (a person in a browser, 2026-12-10; step 13 of `HUMAN_STEPS.md`)
 
 Result: no picture of an oval ball. No post with the words FIRST, BIOCORE, AndyMark, robot or rugby. No post of the forwarder about a container to the USA.

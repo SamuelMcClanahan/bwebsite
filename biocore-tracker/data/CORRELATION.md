@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-10 04:33
+Made (UTC): 2026-12-10 07:57
 
-Records compared: 11584
+Records compared: 11587
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -138,6 +138,7 @@ A high score is a correlation. It is not a proof.
 | 26 | WEAK | 22 | 30 | 2026-09-28 | HUIZHOU DOUBLE STAR SPORTS GOODS C | No Record | GOSPORTS 8 FT PORTABLE POOL TABLE NO ASSEMB LY REQUIRED FOLD | Yantian, China > Los Angeles, Cal | MAEU721644050 | importkey |
 | 26 | WEAK | 16 | 42 | 2026-09-29 | APEX TOYS VIETNAM CO LTD | No Record | PO 1NRTOF4J1TMVMJ5F2OCTJ19A36BC5ZPB3SD4PMTW7M 7E9QUJ8Z1EBRVL | Ning Bo, China > New York/Newark  | MAEU274407789 | importkey |
 | 26 | WEAK | 7 | 100 | 2026-09-30 | SPORTING SYNDICATE INTERNATIONAL P | INDESCO RHINO | INFLATABLE BALL MADE OF SYNTHETIC RUBBER RUG BY BALL | Jawaharlal Nehrul, > New York, New Yo | CMDUAMC2595499 | importkey |
+| 26 | WEAK | 7 | 100 | 2026-09-30 | SPORTING SYNDICATE | (hidden) | RUGBY BALL 195 PKG 2026 KG | Jawaharlal Nehru,  > New York, New Yo | CUIASPD130926224 | zauba (read by a perso |
 | 26 | WEAK | 23 | 30 | 2026-10-16 | HANGZHOU KUDO OUTDOORS INC | No Record | PADDLE HTS: 442199 | Ning Bo, China > Long Beach, Cali | COSU9510071610 | importkey |
 | 26 | WEAK | 16 | 42 | 2026-11-02 | SHANGHAI ORILAND TOYS CO LTD | No Record | PLUSH TOYS HS 950300 . | Shanghai, China > Tacoma, Washingt | ONEYSHAGEU752500 | importkey |
 | 26 | WEAK | 11 | 62 | 2026-11-13 | INTEX INDUSTRIES XIAMEN CO LTD | No Record | HTS3926907500 POXXXXXXXX XXXXX DURABEAM DELUX E COMFORTPLUSH | Busan, South Korea > New York/Newark  | MAEU721674214 | importkey |
@@ -209,7 +210,6 @@ A high score is a correlation. It is not a proof.
 | 21 | WEAK | 11 | 42 | 2026-08-19 | GENIUS WIN VIETNAM RUBBER PLASTIC  | No Record | MOBY SPOUT COVER, ZOO PULL-GO SUBMARINE MONKEY, SLC PULL-PLA | Vung Tau, Vietnam > Savannah, Georgi | ONEYSGNGG3311800 | importkey |
 | 21 | WEAK | 15 | 30 | 2026-09-09 | SHENZHEN KEAN SILICONE PRODUCT CO  | No Record | SILICONE WALL PANEL SILICONE NECKLACE HS CODE 950300 711791 | Yantian, China > New York/Newark  | ZIMUSHH32243760 | importkey |
 | 21 | WEAK | 15 | 30 | 2026-09-15 | NINGBO HARDWORK ART CRAFT CO LTD | No Record | VIGNETTE CURIO COLLAGE PAPER | Ning Bo, China > Jacksonville, Fl | ZIMUNGB20991109 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-09-16 | HIP CHUN TOYS CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX GIANT METAL SONIC PLAYSET 35TH AN | Yantian, China > New York/Newark  | MEDUYA493293 | importkey |
 
 ## Cause of each score (top 25 records)
 
