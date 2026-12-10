@@ -615,6 +615,23 @@ def classify(rows: list[dict], st: list[dict], months: set, all_months: set, mon
                 agree=agree_lines)
 
 
+# Round 39 inputs of the rule: the chance of each outcome in the 3 states (B; A and not B; not A).
+# O1b is the rest (1 minus the sum of the 3 other outcomes). All values are GUESS.
+RULE_P = {"O1": (0.518, 0.092, 0.027), "O1b": (0.107, 0.251, 0.014), "O2": (0.153, 0.474, 0.691), "O3": (0.222, 0.183, 0.268)}
+NOW_A, NOW_B = 0.571, 0.349     # FINDINGS.md section 0.43 (the first paragraph gives 0.57 and 0.35)
+
+
+def rule_now(a: float = NOW_A, b: float = NOW_B) -> dict:
+    """The reading rule from given start values. Return for each outcome: (chance of the outcome, new B, new A)."""
+    states = (b, a - b, 1 - a)
+    out = {}
+    for k, like in RULE_P.items():
+        parts = [x * y for x, y in zip(states, like)]
+        tot = sum(parts)
+        out[k] = (tot, parts[0] / tot, (parts[0] + parts[1]) / tot)
+    return out
+
+
 def rule_lines(res: dict) -> list[str]:
     """The report section for the reading rule (the same text in CENSUS.md and CENSUS_DETAIL.md)."""
     L = ["## Reading rule for the November 2026 file", "", f"**{res['top']}**", ""]
@@ -624,6 +641,10 @@ def rule_lines(res: dict) -> list[str]:
           "If A or B changed before (for example after the box post), use the likelihood ratio and not the new values.", "",
           "| Outcome | What the file shows | Likelihood ratio for B | New B | New A |", "|---|---|---|---|---|"]
     L += [f"| {k} | {v[0]} | {v[1]} | {v[2]} | {v[3]} |" for k, v in RULE.items()]
+    L += ["", f"The table above starts from the values of round 39. The present estimates are A = {NOW_A:.2f} and B = {NOW_B:.2f} (FINDINGS.md, first paragraph, after round 43). "
+          "From the present estimates the same rule gives:", "", "| Outcome | Chance of this outcome | New B | New A |", "|---|---|---|---|"]
+    L += [f"| {k} | {p_o:.2f} | {b_:.2f} | {a_:.2f} |" for k, (p_o, b_, a_) in rule_now().items()]
+    L += [f"| O0 | | {NOW_B:.2f} (no change) | {NOW_A:.2f} (no change) |"]
     L += ["",
           "- Lot line: an India ball line (code 9506.62 or 9506.69) with unlading Norfolk and 8,000 pieces or more, or a jump of 5,000 pieces or more in a regular line at a different price. "
           "Small Norfolk lines that have 8,000 pieces or more together are one lot line (a lot split over codes or entry districts). "

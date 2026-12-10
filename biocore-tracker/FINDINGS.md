@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 41 search rounds and 1 analysis panel, each with skeptic checks: approximately 57% that this is the BIOCORE piece (band 38 to 70%), and approximately 35% that the container of 2026-11-09 is for AndyMark (band 18 to 50%; sections 0.6 to 0.44). The pair moved 3 times on 2026-12-10 (56% and 32%, then 53% and 29% after round 41, then 57% and 35% after round 43). These moves are smaller than the precision of the estimates. The largest open term is the meaning of the empty container at Omaha (section 0.43). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 42 search rounds and 1 analysis panel, each with skeptic checks: approximately 57% that this is the BIOCORE piece (band 38 to 70%), and approximately 35% that the container of 2026-11-09 is for AndyMark (band 18 to 50%; sections 0.6 to 0.45). The pair moved 3 times on 2026-12-10 (56% and 32%, then 53% and 29% after round 41, then 57% and 35% after round 43). These moves are smaller than the precision of the estimates. The largest open term is the meaning of the empty container at Omaha (section 0.43). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -2290,6 +2290,8 @@ $$Z = 0.32\,P(O \mid B) + 0.24\,P(O \mid A\neg B) + 0.44\,P(O \mid \neg A),\qqua
 | O3: no lot-size line (only the regular importers, or nothing) | approximately 0.23 | 0.93 (0.74 to 1.07) | 0.31 | 0.49 |
 | O0: the file does not come before kickoff, or the control fails | | 1 | 0.32 | 0.56 |
 
+**Update of round 44 (2026-12-10):** the table above starts from the values of round 39 (B 0.32, A and not B 0.24, not A 0.44). The present values are B 0.349, A and not B 0.222, not A 0.429 (section 0.43). With the present values the same rule gives: O1: chance 0.21, B 0.85, A 0.95. O1b: chance 0.10, B 0.38, A 0.94. O2: chance 0.46, B 0.12, A 0.35. O3: chance 0.23, B 0.33, A 0.51. O0: B 0.35, A 0.57. The likelihood inputs did not change. (GUESS for all values; the arithmetic is CONFIRMED by 3 independent calculations.)
+
 Worked arithmetic for O1: $Z = 0.32 \times 0.518 + 0.24 \times 0.092 + 0.44 \times 0.027 = 0.1658 + 0.0221 + 0.0119 = 0.1998$. $B' = 0.1658 / 0.1998 = 0.83$. $A' = (0.1658 + 0.0221) / 0.1998 = 0.94$.
 
 Notes for the reading:
@@ -2306,7 +2308,7 @@ The scripts `census_watch.py` and `census_detail.py` had gaps against this rule 
 
 Earlier boxes (from FIRST posts): 2026: 18.25 x 12 x 11 in = 1.39 cubic feet, 8 lb, with 10 FUEL balls (approximately 60% of the weight). 2025: 23 x 11 x 8 in = 1.17 cubic feet, 8 lb. 2023: 9 x 14 x 9 in, 5 lb (LIKELY, snippets). FIRST gives whole pounds only and says that the numbers are "deliberately vague". A FIRST post of 2026-11-12 says that the 2027 box contains the BIOCORE scoring elements and the new Systemcore controller (LIKELY, snippet).
 
-Box evidence is about the type of the piece. B implies A, thus B moves by the same factor as A. Posterior odds = prior odds × likelihood ratio; prior odds of A = $0.56 / 0.44 = 1.27$.
+Box evidence is about the type of the piece. B implies A, thus B moves by the same factor as A. Posterior odds = prior odds × likelihood ratio; prior odds of A = $0.56 / 0.44 = 1.27$. (Update of round 44: the present start values are A 0.57 and B 0.35. The tracker script gives the new A and B from the two start pairs; section 0.44 Part 2. If A or B changed before, use the likelihood ratio and not the values of the table.)
 
 | Observation | Likelihood ratio for A | A after | B after |
 |---|---|---|---|
@@ -2385,7 +2387,7 @@ Likelihood ratio for B: 1.0 (GUESS). The Omaha fact was already in this file (se
 | Fact | Level | Source |
 |---|---|---|
 | The India Patent Office Journal is public. A plain request gives the list of issues and the PDF files. No captcha. | CONFIRMED | search.ipindia.gov.in/IPOJournal |
-| 25 design parts were read: issues 22/2026 (2026-05-29) to 49/2026 (2026-12-04), without issues 28, 29 and 35. They have 26,089 entries. 476 entries are in class 21. | CONFIRMED | journal text files |
+| 25 design parts were read: issues 22/2026 (2026-05-29) to 49/2026 (2026-12-04), without issues 28, 29 and 35. They have 26,089 entries. 476 entries are in class 21. (Round 44 read issues 28, 29, 35/2026 and 46/2025 to 21/2026: section 0.45.) | CONFIRMED | journal text files |
 | Issue 41/2026 (2026-10-09) has 2 designs of Sporting Syndicate International Pvt Ltd, Jalandhar, class 21-02: 495928-001 "Soccer Ball" and 495929-001 "SOCCER BALL". Date of registration 2026-03-24. Priority: none. | CONFIRMED | journal 41/2026, design part |
 | The lane did not read the images of these 2 designs. The main session then read them (journal 41/2026, pages 132363 and 132364): the 2 designs are round soccer balls. 495928-001 is a white ball with a new panel layout. 495929-001 is a white ball with blue and gold print. They are not oval. They are not related to the piece. | CONFIRMED | journal images, read 2026-12-10 |
 | No entry names AndyMark, FIRST, a rugby ball or an oval ball. Image pages have no text, so this is true for the text only. | CONFIRMED | 25 text files |
@@ -2500,7 +2502,7 @@ No lane opened a site of the do-not-try list, logged in, solved a captcha, or op
 
 1. Add the Census state export file to `census_watch.py`: read `STHS6M2611.ZIP` on 2027-01-07. Report E1 (code 950662 only) and E2 (New Hampshire 950300 to Australia, 1,000 kg or more). Information only; no alert for 950669.
 2. Poll the KoP page for a change of "size and weight tbd" and the kickoff topic page for a new post, 2 times each day (plan in `round40/signals/poll_plan.md`).
-3. Read the India design journal issues 28, 29 and 35/2026 ("4th docx" part) and issues 46/2025 to 21/2026, one file at a time, in later rounds. Keep the 150 MB limit.
+3. Read the India design journal issues 28, 29 and 35/2026 ("4th docx" part) and issues 46/2025 to 21/2026, one file at a time, in later rounds. Keep the 150 MB limit. (DONE in round 44, section 0.45: no design of SSI, AndyMark or FIRST, and no oval sports ball.)
 4. (Withdrawn by the main session.) A weekly poll of the gazette data service is not added, because that route is a direct call to the data service of an application. A person can use the USPTO trademark search in a browser.
 5. Do not repeat the container tracking by script. The public sources are used up.
 
@@ -2774,7 +2776,7 @@ Apply the rules of section 0.40 first. Do not multiply 2 signs that show the sam
 
 | Sign | Date | LR for B | Note |
 |---|---|---|---|
-| Census November file: outcomes O1, O1b, O2, O3 | 2027-01-07 | 10.4, 1.1, 0.25, 0.93 | Section 0.40 Part 1. Start from A = 0.53 and B = 0.29: the states are B 0.29, A and not B 0.24, not A 0.47. |
+| Census November file: outcomes O1, O1b, O2, O3 | 2027-01-07 | 10.4, 1.1, 0.25, 0.93 | Section 0.40 Part 1. Start from A = 0.53 and B = 0.29: the states are B 0.29, A and not B 0.24, not A 0.47. (Old start values. After round 43 use A 0.57, B 0.35: states 0.349, 0.222, 0.429. The results are in the update note of section 0.40 Part 1.) |
 | Same file: a lot-size row of India balls for Nebraska, Iowa or South Dakota in `data/census/state_india.csv.gz` (corrected in round 43: Minnesota is removed, because one Minnesota importer brings India balls each month) | 2027-01-07 | approximately 0.05 to 0.1 | The buyer is near Omaha. B goes near 0.03. A goes to approximately 0.36. |
 | CMA CGM tracking by a person (bill CEI0349988): place of delivery Omaha, Council Bluffs, Lincoln or Sioux Falls | any time | approximately 0.05 | Section 0.41, step 1 for a person. |
 | Same: Indianapolis, Kokomo or Chicago | any time | approximately 3 | B goes to approximately 0.55 to 0.6. |
@@ -3032,6 +3034,60 @@ This section is about the scripts. It gives no new fact about the piece. The est
 **Part 7. One more source that is closed**
 
 - Onshape (a CAD site) has a search of public documents. A public model with the word BIOCORE or am-5901 would show the piece. I made 1 request through the connected Onshape account on 2026-12-10. The answer was HTTP 402 "API limit exceeded". I stopped. (CONFIRMED) A person can do this search in a browser: open cad.onshape.com, select "Public", and search for `BIOCORE`, `am-5901` and `2027 FRC`.
+
+### 0.45 Round 44: the rest of the India design journal, and a third completeness critic (2026-12-10)
+
+2 lanes, a skeptic for each, 1 judge. **Result: no new fact about the piece or about the buyer. A stays approximately 0.57. B stays approximately 0.35.** (GUESS)
+
+**Part 1. India design journal (public PDF files of the Indian Patent Office)**
+
+| Fact | Level |
+|---|---|
+| 31 more issues are read: 46/2025 to 52/2025, 01/2026 to 21/2026, and 28, 29, 35/2026. They have 25,405 design entries. 484 entries are in class 21 (games, toys, sports goods). | CONFIRMED |
+| With round 40, all issues from 46/2025 (2025-11-14) to 49/2026 (2026-12-04) are read. Issues before 46/2025 are not read. | CONFIRMED |
+| No entry has Sporting Syndicate, Indesco, AndyMark or FIRST as owner. No entry has the word rugby. The only SSI designs in this period are the 2 round soccer balls of issue 41/2026 (section 0.41). | CONFIRMED |
+| All sports-ball designs of class 21 in these issues are round: Freewill Sports (2 footballs), GDM Sports of Belgium (3 balls with ring marks), Soccer International (a panel set). | CONFIRMED (4 pictures seen, 2 from the text) |
+| One entry with the title "BALL" is not round: design 464131-001 (issue 12/2026, owner a private person in Pune). It is a white egg shape with a relief of petals. It is probably decorative. It has no link to SSI or FIRST. | CONFIRMED (text), LIKELY (shape) |
+| The time from registration to publication was approximately 6.5 months for the SSI designs of issue 41/2026. Thus a design that was registered after approximately May 2026 is mostly not published yet. | LIKELY |
+
+- Meaning: no hit is weak evidence. Most custom balls are not registered, and a late registration is not visible yet. Likelihood ratio 1.0. (GUESS)
+- Access: 1 list page and 31 file requests, all with answer 200, 12 seconds or more between requests. No refusal. Each PDF was deleted after the text was extracted.
+
+**Part 2. Third completeness critic**
+
+The critic compared all documents with a list of 10 source classes. It did 3 items.
+
+| Item | Result | Level |
+|---|---|---|
+| Brazil official trade statistics (Comex Stat, a documented open-data interface; robots.txt permits all paths). Data to November 2026. | India inflatable balls (code 95066200) to São Paulo in November 2026: 1,850 balls, 804 kg. February 2026 had almost the same row (1,924 balls, 885 kg). Thus it is a regular importer and not a FIRST lot. Likelihood ratio 1.0. | CONFIRMED (rows), LIKELY (meaning) |
+| The Census reading rule with the present start values | The values are in the update note of section 0.40 Part 1. This is arithmetic only. It is not evidence. | CONFIRMED (arithmetic), GUESS (inputs) |
+| Logic audit of sections 0.42 and 0.43 and of the model | One possible overlap of 2 terms (the term "only India row to AndyMark" and the round 41 term 0.96). The skeptic said that the 2 terms make different inferences. The effect is 4% or less on the odds of A. No change. | GUESS |
+
+Statements of the critic that the skeptic refuted (do not use them):
+
+- "Brazil statistics cannot see FIRST kits." The test for this was not valid: the downloaded data had no December month for any year. The answer is not known.
+- "The other India months in Brazil were small." This is wrong: March 2024 had 46,150 balls to Rio Grande do Sul.
+
+Other results:
+
+- 6 searches (search engine snippets only) found nothing: no Jalandhar news about a US robot-game order, no newsletter of the Indian sports goods export council for September to December 2026, no FIRST event text about a pump or a pressure gauge, no customs ruling for an oval inflatable ball in 2026. These searches have low power. (CONFIRMED: no result)
+- Not done, because the value is low: import statistics of Israel, Mexico, Turkey, Canada and Australia. These statistics record the country of origin, and most kits go by courier after 2027-01-11. Their data come after kickoff.
+- Closed: India GST search and the exporter code details (captcha forms).
+
+**Part 3. Change to the scripts**
+
+- `data/CENSUS.md` and `data/CENSUS_DETAIL.md` now show a second table of the reading rule: the results from the present estimates. The script calculates them from the round 39 inputs. With the old start values the calculation gives the old table again (check: O1 0.83 and 0.94; O2 0.10 and 0.35). (CONFIRMED)
+
+**Part 4. What decides now**
+
+No open source that a script can read is left on the lists of the 3 critics, other than the dated ones. The dated tests are:
+
+1. The FIRST post about the kit boxes (approximately 2027-01-04 to 01-08): box rule.
+2. The Census files of November 2026 (2027-01-07): import rule and export test.
+3. India export statistics of October and November 2026 (not published on 2026-12-10).
+4. New rows on the forwarder pages (ASF Global, Solitaire Logistic), 2 polls each day.
+
+The strongest step is still a step for a person: the CMA CGM tracking of bill `CEI0349988` in a browser (section 9, step 8).
 
 ## 1. Facts about the piece
 

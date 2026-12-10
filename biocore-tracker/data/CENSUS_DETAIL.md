@@ -1,6 +1,6 @@
 # Census detail watch (10-digit import file)
 
-Written: 2026-12-10 03:06 UTC. Months in the store: 202506 to 202610.
+Written: 2026-12-10 03:40 UTC. Months in the store: 202506 to 202610.
 
 One line is one 10-digit code, one country, one district of entry and one district of unlading. "Entries" is the number of customs entries in the line.
 
@@ -17,6 +17,16 @@ The rule is from round 39 (judge). All values are GUESS. A = the piece is the ru
 | O2 | a Norfolk lot line, and no Indiana or New Hampshire row (a strong minus, not a refutation) | 0.25 (0.15 to 0.49) | 0.10 | 0.35 |
 | O3 | no lot line, or only lines at the level of the regular importers | 0.93 (0.74 to 1.07) | 0.31 | 0.49 |
 | O0 | the file is not published before kickoff, or the control fails | 1 | 0.32 (no change) | 0.56 (no change) |
+
+The table above starts from the values of round 39. The present estimates are A = 0.57 and B = 0.35 (FINDINGS.md, first paragraph, after round 43). From the present estimates the same rule gives:
+
+| Outcome | Chance of this outcome | New B | New A |
+|---|---|---|---|
+| O1 | 0.21 | 0.85 | 0.95 |
+| O1b | 0.10 | 0.38 | 0.94 |
+| O2 | 0.46 | 0.12 | 0.35 |
+| O3 | 0.23 | 0.33 | 0.51 |
+| O0 | | 0.35 (no change) | 0.57 (no change) |
 
 - Lot line: an India ball line (code 9506.62 or 9506.69) with unlading Norfolk and 8,000 pieces or more, or a jump of 5,000 pieces or more in a regular line at a different price. Small Norfolk lines that have 8,000 pieces or more together are one lot line (a lot split over codes or entry districts). A regular importer at its usual price is not a lot line (Champro type: 9506624080, entry Chicago, approximately 2.75 USD each; Net World Sports type: 9506624080, entry and unlading Norfolk, 400 to 2,000 pieces). Exception: a line of 8,000 pieces or more that equals an Indiana or New Hampshire row is a lot line at any price, because the state row decides.
 - State row: an India ball row of Indiana or New Hampshire with 2,000 kg or more by sea. It agrees with a Norfolk line if the row equals the line, or a sum of 2 to 4 lines with this line. If the row equals no line and no sum, it agrees if the sea kg are within 20% of the line (for a regular line with a jump: of the part above a regular lot). A row that equals a line at a different port does not agree. A Norfolk line of fewer than 8,000 pieces does not give O1.
