@@ -3763,15 +3763,23 @@ This section is about the tools. It has no new fact about the piece. The estimat
 - A link stops after 4 failed runs, and a person must then read that email. Accepted.
 - Side effect of fix 1: a text such as "8.30 AM 5901 MAIN ST" now gives an alert. Accepted: a false alert is the safe direction, and 0 of 11,705 stored rows changed their level.
 
-**Part 6. Known limits (8 low defects, none makes a request to an address that is not on the archive page).**
+**Part 6. Fixes of round 53 (same day, verdict of the independent verifier: ready after 2 passes; 515 tests pass).**
 
-- A line break in the source of an email, in the middle of a phrase, hides a phrase of 2 words ("AM" + line break + "5901", "kickoff" + line break + "kit"). Single words (pump, needle) are not affected. 0 of the 18 saved emails have this form. **A fix is in work.**
-- If an internal fault occurs after a good answer, the tracker reads the same email again in each poll with no limit (1 request each poll). No real input gave such a fault. **A fix is in work.**
-- The title of an email goes into the report with no cleaning of control characters and link marks. **A fix is in work.**
+- A line break in the source of an email is now a space. A phrase of 2 words across a line break is found ("AM" + line break + "5901", "kickoff" + line break + "kit"). The alert check reads the text 2 times (with the line break as a line end and as a space), so that no alert word of the old code is lost.
+- An internal fault for one email now counts as a failed run. The tracker stops the tries for that email after 4 runs and continues with the next email. Before, it read the same email again in each poll with no limit. A real trigger was found: a redirect with a target that the address parser refuses.
+- The title and each other text of an email are cleaned (no control characters; no link to a different site in the table of report section 8).
+- The health text keeps the part about stopped links.
+- Request count: equal to the state before the fixes in each compared case (1,260 fault cases).
+
+**Part 7. Known limits that stay (all low).**
+
+- If the print of an email line has a fault, the email gets the status "read" with no printed line. The event and the health text still name the email. Only a forced fault gave this.
+- A redirect of the archive page to a target that the address parser refuses raises an exception in that one handler. The poll continues. This is old code.
 - Text after a block start that is only text in an attribute (for example `title="<style>"`) can be dropped. An open quote can give a false alert.
 - In 18 built page forms, the tracker takes an address for a link that a browser shows as text. The address is on the archive page and has the permitted form.
 - A bill with more than 20 rows on 2 pages still gives more than 1 line.
 - An alert word after the first 200,000 characters of an email is not found. The line says when the text was cut.
+- The slowest built email of 200,000 characters takes approximately 0.7 s (before: 0.4 s).
 
 ## 1. Facts about the piece
 
