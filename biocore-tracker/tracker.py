@@ -3052,9 +3052,16 @@ def h_first_watch(src: dict, run: Run) -> None:
 # A <br> tag ends a line in the stored text and a sentence in the word check. In a note word it is a space ("kit of<br>parts").
 # Only a block tag and a <br> tag end a line. A line break, a carriage return, a tab or a form feed of the page source is a
 # space ("kickoff" + line break + "kit" is "kickoff kit"), also if a character reference gives it (&#10;).
+# The alert check reads the page in 2 forms (blast_check()): the text above, and the text in the lines of the page source
+# (blast_marked(doc, source=True): a line break of the page source ends a line, and a control character stays). The result
+# has each alert word of the 2 forms. Cause: a number at a line end and "AM 5901" at the start of the next line of the
+# page source ("quantity 2" + line break + "AM 5901") is a time of day for the lane patterns if the line break is a space.
 # The text, the title and the cause of a failed read have no control character, no direction mark and no character with no
 # width (blast_clean(), _BLAST_HIDDEN_RX). In a cell of the report table a space replaces each character that can make a
-# Markdown link, an image, a tag or a new cell (blast_cell()).
+# Markdown link, an image, a tag or a new cell (blast_cell()). The same is done for the causes in the health text, and
+# for the title and the detail of each event of the blast watch in sections 1 to 4 of the report (blast_safe(),
+# event_text()): a viewer makes no link and no image from the text of an email or of an answer. The printed line, the
+# event file and the state file keep the text (with no control character).
 # A page with no end mark (</html>) can be a part of the email: the tracker reads the email one more time in the next run.
 # A fault of the tracker (an exception) in the request or in the work for one email is a failed run for that link, as a
 # read with no answer is: NOTE "internal fault", and the link stops after BLAST_MAX_TRIES runs. The next email is read.
@@ -3114,6 +3121,10 @@ _BLAST_TAG_RX = re.compile(r"""<(?:/?[A-Za-z][^\s<>/]*(?:\s+[^\s"'<>/=]+(?:\s*=\
                            r"""|[A-Za-z/!?][^<>]*>"""
                            r"""|[A-Za-z/!?][^<>]*(?:<(?![A-Za-z/!?])[^<>]*)*\Z)""")
 _BLAST_BLOCK = frozenset("p div li ul ol tr td th table h1 h2 h3 h4 h5 h6 title section article header footer blockquote hr".split())
+# More block tags (round 53): a browser shows their text in a line of its own. In the text in the lines of the page source
+# (blast_marked(doc, source=True)) they are not block tags.
+_BLAST_BLOCK_MORE = frozenset(("pre dl dt dd center figure figcaption caption address form fieldset legend main nav aside details summary "
+                               "option optgroup select tbody thead tfoot body menu dir").split())
 # Marks in the text while the text function works. The page can not have them: the function removes these 4 characters first,
 # and a character reference does not give them.
 _BLAST_JOIN = "\x01"            # one or more tags between 2 letters or digits with no space: "in<b>flation", "hand<b>pump</b>"
@@ -3129,7 +3140,13 @@ _BLAST_CONTROL_RX = re.compile("[\x00-\x1f\x7f-\x9f\u200b-\u200f\u2028-\u202e\u2
 # The text function removes these characters: the soft hyphen, U+034F, and each character of _BLAST_CONTROL_RX that is not
 # white space and not a mark of the text function. White space (also U+0085, U+2028, U+2029) becomes a space.
 _BLAST_HIDDEN_RX = re.compile("[\x00\x05-\x08\x0e-\x1b\x7f-\x84\x86-\x9f\u00ad\u034f\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]")
-_BLAST_CELL_RX = re.compile(r"[\[\]()<>`|\\]")       # Markdown: link, image, tag, code, cell end, escape sign
+# The text in the lines of the page source: only the soft hyphen and the characters with no width are removed.
+_BLAST_NO_WIDTH_RX = re.compile("[\u00ad\u034f\u200b-\u200f\u2060\ufeff]")
+# Markdown: link, image, tag, code, cell end, escape sign, character reference, email address. And the start of an address
+# that a viewer makes a link (the scheme sign "://", and "www."). The text of a cell has no parentheses also.
+_BLAST_SAFE = r"\[\]<>`|\\&@"
+_BLAST_SAFE_RX = re.compile("[" + _BLAST_SAFE + r"]|://|(?<![A-Za-z0-9])www\.", re.I)
+_BLAST_CELL_RX = re.compile("[()" + _BLAST_SAFE + r"]|://|(?<![A-Za-z0-9])www\.", re.I)
 _BLAST_SENTENCE_RX = re.compile("(?<=[.!?])\\s+(?=[A-Z0-9\"'(\u201c])")
 _BLAST_BAD_ADDRESS_RX = re.compile(r"[\s\x00-\x20\x7f\\]")
 
@@ -3235,15 +3252,21 @@ def blast_links(doc: str) -> list[str]:
     return reader.out
 
 
-def _blast_tag(m) -> str:
-    """The mark _BLAST_LINE (a line end) for a block tag (p, div, li, td). The mark _BLAST_BR for <br>. The mark
-    _BLAST_MARK for each other tag."""
+def _blast_tag(m, source: bool = False) -> str:
+    """The mark _BLAST_LINE (a line end) for a block tag (p, div, li, td, and the tags of _BLAST_BLOCK_MORE). The mark
+    _BLAST_BR for <br>. The mark _BLAST_MARK for each other tag.
+    source: the text in the lines of the page source. A line break for a tag of _BLAST_BLOCK. A tag of _BLAST_BLOCK_MORE
+    is not a block tag."""
     name = re.match(r"</?([A-Za-z][^\s<>/]*)", m.group(0))
     name = name.group(1).lower() if name else ""
-    return _BLAST_BR if name == "br" else _BLAST_LINE if name in _BLAST_BLOCK else _BLAST_MARK
+    if name == "br":
+        return _BLAST_BR
+    if name in _BLAST_BLOCK:
+        return "\n" if source else _BLAST_LINE
+    return _BLAST_LINE if name in _BLAST_BLOCK_MORE and not source else _BLAST_MARK
 
 
-def blast_marked(doc) -> tuple[str, bool, bool]:
+def blast_marked(doc, source: bool = False) -> tuple[str, bool, bool]:
     """The text of an email page for the word check, True if the function cut the page or the text, and True if the
     function had a fault (then the text is empty).
     The text has no script, no style, no comment and no tag, and the character references are characters. A block tag
@@ -3253,18 +3276,24 @@ def blast_marked(doc) -> tuple[str, bool, bool]:
     A line break, a carriage return, a tab or a form feed of the page source is a space: it does not end a line, and a
     phrase across it stays one phrase ("kickoff" + line break + "kit"). The text has no character of _BLAST_CONTROL_RX
     but the line end.
+    source: the text in the lines of the page source, for the second reading of the alert check (blast_check()). A line
+    break of the page source ends a line. A tag of _BLAST_BLOCK_MORE is not a block tag. Only the soft hyphen and the
+    characters with no width are removed: a control character stays, thus this text is not for a line or for the report.
     BLAST_TEXT_MAX characters at most, from the first BLAST_DOC_MAX characters of the page. Odd HTML or cut HTML gives the
     text that the function can read: a script with no end is dropped to the end of the page. No exception."""
     try:
         t = str(doc or "")
         was_cut = len(t) > BLAST_DOC_MAX
-        t = t[:BLAST_DOC_MAX].replace(_BLAST_JOIN, "").replace(_BLAST_MARK, "").replace(_BLAST_BR, "").replace(_BLAST_LINE, "")
+        t = t[:BLAST_DOC_MAX].replace(_BLAST_JOIN, "").replace(_BLAST_MARK, "").replace(_BLAST_BR, "")
+        if not source:
+            t = t.replace(_BLAST_LINE, "")
         t = _BLAST_LONG_REF_RX.sub(_blast_long_ref, t)
         t = _BLAST_DROP_RX.sub(lambda m: "" if m.group(0).startswith("<!--") else " ", t)     # a comment in a word: "pu<!-- x -->mp"
-        t = _BLAST_HIDDEN_RX.sub("", html.unescape(_BLAST_TAG_RX.sub(_blast_tag, t)))
+        t = html.unescape(_BLAST_TAG_RX.sub((lambda m: _blast_tag(m, True)) if source else _blast_tag, t))
+        t = (_BLAST_NO_WIDTH_RX if source else _BLAST_HIDDEN_RX).sub("", t)
         t = _BLAST_IN_WORD_RX.sub(_BLAST_JOIN, t).replace(_BLAST_MARK, " ")
         # one_line(): each white space of the page (a line break, a tab) is a space. Only the mark of a block tag ends a line.
-        lines = [_BLAST_BR_RX.sub(_BLAST_BR, one_line(l)).strip(_BLAST_BR) for l in t.split(_BLAST_LINE)]
+        lines = [_BLAST_BR_RX.sub(_BLAST_BR, one_line(l)).strip(_BLAST_BR) for l in t.split("\n" if source else _BLAST_LINE)]
         t = "\n".join(l for l in lines if l)
         return t[:BLAST_TEXT_MAX], was_cut or len(t) > BLAST_TEXT_MAX, False
     except Exception:
@@ -3290,10 +3319,20 @@ def blast_clean(s, n: int = VALUE_MAX) -> str:
     return one_line(_BLAST_CONTROL_RX.sub("", one_line(as_text(s or ""))))[:n].strip()
 
 
+def blast_safe(s) -> str:
+    """A text of an email or of an answer for the report, not in a table: a space in place of each character that can
+    make a Markdown link, an image, a tag, a code part or a character reference ([ ] < > ` | & @ and the backslash), and
+    in place of the start of an address ("://", "www."). A viewer makes no link and no image from the result. The
+    parentheses stay: they make no link if the text has no square bracket. The line breaks stay. No exception."""
+    return _BLAST_SAFE_RX.sub(" ", as_text(s or ""))
+
+
 def blast_cell(s, n: int) -> str:
     """A text for one cell of the report table: blast_clean(), and a space in place of each character that can make a
-    Markdown link, an image, a tag, a code part or a new cell ([ ] ( ) < > ` | and the backslash). n characters at most."""
-    return one_line(_BLAST_CELL_RX.sub(" ", blast_clean(s, 4 * n)))[:n].strip()
+    Markdown link, an image, a tag, a code part, a character reference or a new cell ([ ] ( ) < > ` | & @ and the
+    backslash) and in place of the start of an address ("://", "www."): a viewer makes no link from the text.
+    n characters at most. A longer text ends with "..."."""
+    return cut(one_line(_BLAST_CELL_RX.sub(" ", blast_clean(s, 4 * n))), n).strip()
 
 
 def blast_title(doc) -> str:
@@ -3386,11 +3425,23 @@ def blast_words(text: str, prof: dict | None = None) -> dict:
 def blast_check(doc: str, prof: dict | None = None) -> dict:
     """The check of one email page. It makes no request. Returns {title, text, words, alert, notes, complete, cut, fault}.
     complete: the page has its end mark (</html>). cut: the function read only a part of the page or of the text.
-    fault: the text function had a fault. Then the text is empty, and a person must read the email."""
+    fault: the text function had a fault. Then the text is empty, and a person must read the email.
+    The alert check has 2 readings of the page. The first reading is the text (blast_marked()): it gives the text, the
+    sentences with a note word and its alert words. The second reading is the text in the lines of the page source
+    (blast_marked(doc, source=True)): each alert word of it that the first reading does not have goes to the end of
+    "words", with its sentence at the end of "alert". Thus a line break of the page source hides no alert word
+    ("quantity 2" + line break + "AM 5901" is not a time of day)."""
     doc = str(doc or "")
     marked, was_cut, fault = blast_marked(doc)
-    return dict(blast_words(marked, prof), title=blast_title(doc) or BLAST_NO_TITLE, text=blast_plain(marked),
-                complete=page_complete(doc), cut=was_cut, fault=fault)
+    res = blast_words(marked, prof)
+    lines, _, fault_2 = blast_marked(doc, source=True)
+    for ws, s in blast_words(lines, prof)["alert"]:
+        more = [w for w in (blast_clean(w) for w in ws) if w and w not in res["words"]]
+        if more:
+            res["words"] += more
+            res["alert"].append((more, blast_clean(s, BLAST_SENTENCE_MAX)))
+    return dict(res, title=blast_title(doc) or BLAST_NO_TITLE, text=blast_plain(marked),
+                complete=page_complete(doc), cut=was_cut, fault=fault or fault_2)
 
 
 def blast_name(url: str) -> str:
@@ -3484,6 +3535,11 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
     A fault (an exception) in the request or in the work for one email (the check, the line, the snapshot, the event) is
     a failed run for that link (the count of the 4 run stop), with a NOTE. It does not stop the read of the next email.
     A link gets the status "read" only after its line is printed.
+    A fault in the line step after the event of the email is written (the fault is in the print step or after it): the
+    email is done, because the report has its event. The tracker counts the fault and prints the NOTE, and it does not
+    read the email again: one email gives its event and its line one time at most.
+    A fault in a different line of the watch (the NOTE of a fault, of a stopped link, of the links that wait) does not
+    stop the watch: the health text gets a warning, and it has the names of the emails.
     An email page with no end mark (</html>) gives its line and the status "part": the next run reads it one more time.
     A fault of the state file does not stop the lines: the result stays in the memory for this run."""
     raw = load_state(BLAST_STATE)
@@ -3503,16 +3559,28 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
             if text not in warn:
                 warn.append(text)
 
+    def say(kind: str, text: str, url: str, detail: str = "", **k) -> None:
+        """One NOTE line of the watch and its event. A fault in it does not stop the watch: the health text gets a warning."""
+        try:
+            run.flag(src, "NOTE", kind, text, url, detail or text, **k)
+        except Exception as x:
+            text = f"BLAST WATCH WARNING: a line was not printed ({cut(type(x).__name__, 40)})"
+            if text not in warn:
+                warn.append(text)
+
     if bad:
         warn.append("BLAST STATE REPAIRED")
         text = (f"blast watch: the stored state had a wrong form ({', '.join(bad)}). The tracker repaired it."
                 + (" The next read is a first read." if first else ""))
-        run.flag(src, "NOTE", "blast_state", text, src["url"], text)
+        say("blast_state", text, src["url"])
     if not links:
         if bad:
             save()
-        print(cut("NOTE blast watch: the archive page has no email link of the expected form. The tracker made no request for an email.",
-                  LINE_MAX), flush=True)
+        try:
+            print(cut("NOTE blast watch: the archive page has no email link of the expected form. The tracker made no request for an email.",
+                      LINE_MAX), flush=True)
+        except Exception:           # the health text has the same information
+            pass
         return "error", "; ".join(warn + [f"blast watch: NO EMAIL LINK on the archive page ({len(known)} stored links), no request"])
     gone = []
     new_entry = lambda status: {"first_seen": ts, "status": status, "tries": 0, "notes": 0, "part": 0, "words": [], "title": "", "read_ts": "", "last": ""}
@@ -3574,8 +3642,14 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
                     (d / (blast_name(u) + ".txt")).write_text(res["text"], encoding="utf-8")
                 except OSError as x:
                     detail = f"the snapshot was not written: {type(x).__name__}\n" + detail
-                run.flag(src, level, "blast_email", "blast watch: " + text + first_text, u, detail, baseline=first and level == "NOTE")
-                # The line is printed. Only now the link is "read": an email is read one time.
+                made = len(run.events)
+                try:
+                    run.flag(src, level, "blast_email", "blast watch: " + text + first_text, u, detail, baseline=first and level == "NOTE")
+                except Exception as x:
+                    if not any(v.get("kind") == "blast_email" and v.get("url") == u for v in run.events[made:]):
+                        raise               # no event and no line: a failed run for this link (see below)
+                    kind = cut(type(x).__name__, 40)        # the event is written: the fault is in the print step or after it
+                # The line is printed (or the report has the event). Only now the link is "read": an email is read one time.
                 e.update({"status": "read", "read_ts": ts, "title": res["title"], "words": [w[:80] for w in res["words"][:20]],
                           "notes": len(res["notes"]), "last": "", "part": 0})
                 if not res["complete"]:
@@ -3587,7 +3661,16 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
                     e["last"] = "fault of the text function"
                     faults.append(short(u))
                 n_read += 1
+                if kind:                    # the fault after the event: counted, with a NOTE. The email is not read again.
+                    e["tries"] += 1
+                    e["last"] = f"internal fault ({kind}) in the line step, after the event of the email"
+                    broken.append((u, kind))
                 save()
+                if kind:
+                    text = (f"blast watch: the work for the email {u} had an internal fault ({kind}) in the line step, after the tracker "
+                            "wrote the event of the email. The report has the event. It is possible that the line of the email was "
+                            "not printed. The tracker does not read the email again. A person must read the email if the fault stays.")
+                    say("blast_fault", text, u)
                 continue
             cause = cut(blast_clean(f"HTTP {r.status}" + (" bot check" if r.bot_check else "") if r.blocked
                                     else f"HTTP {r.status} {r.err}" if r.status else r.err or "no answer", 400), 120)
@@ -3606,23 +3689,18 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
         if stop:
             e["status"] = "read" if second else "stopped"       # a link with a read in part keeps that result
         save()                                  # before the lines: the count of failed runs stays, also if a line has a fault
-        try:
-            if kind:
-                text = (f"blast watch: the work for the email {u} had an internal fault ({kind}). "
-                        f"The tracker counts a failed run for this link ({e['tries']} of {BLAST_MAX_TRIES}). "
-                        "A person must read the email if the fault stays.")
-                run.flag(src, "NOTE", "blast_fault", text, u, text + f"\nplace of the fault: {place}")
-            if stop:
-                text = (f"blast watch: the second read of {u} failed in {e['tries']} runs. The first read gave a page with no end mark "
-                        "(</html>): the text can be a part of the email. The tracker stops the tries for this link. "
-                        f"A person must read the email. Last cause: {cause}." if second else
-                        f"blast watch: the tracker did not read {u} in {e['tries']} runs. It stops the tries for this link. "
-                        f"A person must read the email. Last cause: {cause}.")
-                run.flag(src, "NOTE", "blast_not_read", text, u, text)
-        except Exception as x:                  # the state has the count. A fault of a line must not stop the next email.
-            text = f"BLAST WATCH WARNING: a line was not printed ({cut(type(x).__name__, 40)})"
-            if text not in warn:
-                warn.append(text)
+        if kind:
+            text = (f"blast watch: the work for the email {u} had an internal fault ({kind}). "
+                    f"The tracker counts a failed run for this link ({e['tries']} of {BLAST_MAX_TRIES}). "
+                    "A person must read the email if the fault stays.")
+            say("blast_fault", text, u, text + f"\nplace of the fault: {place}")
+        if stop:
+            text = (f"blast watch: the second read of {u} failed in {e['tries']} runs. The first read gave a page with no end mark "
+                    "(</html>): the text can be a part of the email. The tracker stops the tries for this link. "
+                    f"A person must read the email. Last cause: {cause}." if second else
+                    f"blast watch: the tracker did not read {u} in {e['tries']} runs. It stops the tries for this link. "
+                    f"A person must read the email. Last cause: {cause}.")
+            say("blast_not_read", text, u)
     wait = [u for u in links if known[u]["status"] == "not read"]
     stopped = [u for u in links if known[u]["status"] == "stopped"]
     if first and not n_read:
@@ -3630,7 +3708,7 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
         text = (f"blast watch: first read. The tracker stored {len(links)} {'link' if len(links) == 1 else 'links'} of the archive page. "
                 f"It did not read the newest email ({why})."
                 + (" The next run tries again." if wait else ""))
-        run.flag(src, "NOTE", "blast_first_read", text, src["url"], text, baseline=True)
+        say("blast_first_read", text, src["url"], baseline=True)
     elif wait and not first:
         text = (f"blast watch: {len(wait)} {'link waits' if len(wait) == 1 else 'links wait'} for a read in a later poll "
                 f"(the limit is {BLAST_MAX_READS} emails for each poll): {', '.join(blast_name(u) for u in wait[:6])}"
@@ -3638,45 +3716,62 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
                 + (f" {len(fails)} {'read' if len(fails) == 1 else 'reads'} gave no answer in this poll ({'; '.join(said(f) for f in fails)})." if fails else "")
                 + (f" {len(broken)} {'read' if len(broken) == 1 else 'reads'} had an internal fault in this poll "
                    f"({', '.join(blast_name(b) for b, k in broken)})." if broken else ""))
-        run.flag(src, "NOTE", "blast_wait", text, src["url"], text)
+        say("blast_wait", text, src["url"])
     head = ("blast watch: " + (f"first read, {len(links)} {'link' if len(links) == 1 else 'links'} stored; " if first else "")
             + f"{n_read} new {'email' if n_read == 1 else 'emails'} read, {len(wait)} wait")
+    # A cause has text of the answer (the address of a redirect, the error text of curl): blast_safe() for the report
     note = blast_health("; ".join(warn + [head]), [short(u) for u in stopped], [(short(u), k) for u, k in broken], faults, parts, len(gone),
-                        [(short(u) + (" (second read)" if second else ""), cause) for u, second, cause in fails])
+                        [(short(u) + (" (second read)" if second else ""), one_line(blast_safe(cause))) for u, second, cause in fails])
     return ("error" if fails or broken or faults or warn else "ok"), note
 
 
 def blast_health(head: str, stopped: list, broken: list, faults: list, parts: list, gone: int, fails: list) -> str:
     """The health text of the blast watch. The health note keeps 300 characters, thus the sequence is: `head` (the warnings
     and the counts), the stopped links, the emails with an internal fault (name, exception class), the emails with a
-    fault of the text function, the emails with a page that had no end mark, the reads with no answer (name, cause),
-    and last the count of links that left the page.
+    fault of the text function, the emails with a page that had no end mark, the count of links that left the page, and
+    last the reads with no answer (name, cause).
     Each cause has BLAST_CAUSE_MAX characters at most. If the text has too little room, each cause gets an equal part of
-    the room that is left, but not less than BLAST_CAUSE_MIN characters. If the text is then longer than BLAST_NOTE_MAX
-    characters, the function gives the short form: 2 names of stopped links at most, and shorter fixed texts.
-    Thus each part is in the health note for 2 failed reads, 2 stopped links and 1 fault."""
-    def text(short: bool) -> str:
-        n = 2 if short else 3
-        note = head
+    the room that is left after all other parts, but not less than BLAST_CAUSE_MIN characters.
+    The function gives the first of these 4 forms that has BLAST_NOTE_MAX characters at most:
+    0. the full form;
+    1. the short form: 2 names of stopped links at most, and shorter fixed texts;
+    2. the short form with the names of the reads with no answer and no cause;
+    3. the count form: each warning of `head` with no text in parentheses and no text after it ("WARNING" in place of
+       "BLAST WATCH WARNING"), and the count of the emails of each part in place of the names and the causes.
+    The count form has room for each part, also with 4 warnings: each part is in the health note. The state file and
+    section 8 of the report have the names and the full causes."""
+    def text(form: int) -> str:
+        n = 3 if form == 0 else 2
+        count = lambda items: str(len(items))
+        note = head if form < 3 else "; ".join(p.split(" (")[0].replace("BLAST WATCH WARNING: ", "WARNING: ") for p in head.split("; "))
         if stopped:
-            note += (f"; {len(stopped)} STOPPED {'LINK' if len(stopped) == 1 else 'LINKS'} (not read, a person must read): "
-                     + ", ".join(stopped[:n]) + (", ..." if len(stopped) > n else ""))
+            note += f"; {len(stopped)} STOPPED {'LINK' if len(stopped) == 1 else 'LINKS'}"
+            if form < 3:
+                note += " (not read, a person must read): " + ", ".join(stopped[:n]) + (", ..." if len(stopped) > n else "")
         if broken:
-            note += "; INTERNAL FAULT: " + ", ".join(f"{name} ({kind})" for name, kind in broken)
+            note += "; INTERNAL FAULT: " + (count(broken) if form == 3 else ", ".join(f"{name} ({kind})" for name, kind in broken))
         if faults:
-            note += "; TEXT FUNCTION FAULT" + ("" if short else " (a person must read the email)") + ": " + ", ".join(faults)
+            note += ("; TEXT FUNCTION FAULT" + ("" if form else " (a person must read the email)") + ": "
+                     + (count(faults) if form == 3 else ", ".join(faults)))
         if parts:
-            note += "; PAGE WITH NO END MARK" + ("" if short else " (the text can be a part of the email)") + ": " + ", ".join(parts)
-        last = f"; {gone} {'link' if gone == 1 else 'links'} left the " + ("page" if short else "archive page before a read") if gone else ""
-        if fails:
+            note += ("; PAGE WITH NO END MARK" + ("" if form else " (the text can be a part of the email)") + ": "
+                     + (count(parts) if form == 3 else ", ".join(parts)))
+        if gone:
+            note += f"; {gone} {'link' if gone == 1 else 'links'} left the " + ("page" if form else "archive page before a read")
+        if fails and form >= 2:
+            note += "; EMAIL NOT READ: " + (count(fails) if form == 3 else ", ".join(name for name, cause in fails))
+        elif fails:                 # the causes come last: they get the room that is left
             start = "; EMAIL NOT READ: "
-            room = BLAST_NOTE_MAX - len(note) - len(start) - sum(len(name) + 4 for name, cause in fails) + 2 - len(last)
+            room = BLAST_NOTE_MAX - len(note) - len(start) - sum(len(name) + 4 for name, cause in fails) + 2
             each = max(BLAST_CAUSE_MIN, min(BLAST_CAUSE_MAX, room // len(fails)))
             note += start + "; ".join(f"{name}: {cut(cause, each)}" for name, cause in fails)
-        return note + last
+        return note
 
-    note = text(False)
-    return note if len(note) <= BLAST_NOTE_MAX else text(True)
+    for form in (0, 1, 2):
+        note = text(form)
+        if len(note) <= BLAST_NOTE_MAX:
+            return note
+    return text(3)
 
 
 def blast_lines(cfg: dict) -> list[str]:
@@ -3741,14 +3836,25 @@ def read_events() -> list[dict]:
     return out
 
 
+def event_text(e: dict, key: str) -> str:
+    """The title or the detail of an event for the report. An event of the blast watch (round 53) has text of an email
+    (the title, the sentences) and the cause of a failed read: blast_safe() gives a text that makes no Markdown link and
+    no image. The address of the event (the email, the archive page) stays. Each other event: the text with no change."""
+    t = e.get(key) or ""
+    if not str(e.get("kind", "")).startswith("blast_"):
+        return t
+    t, u = as_text(t), e.get("url")
+    return u.join(blast_safe(p) for p in t.split(u)) if u and isinstance(u, str) else blast_safe(t)
+
+
 def fmt_event(e: dict) -> str:
-    s = f"- **[{e['score']}]** `{e['source']}` {e['title']}"
+    s = f"- **[{e['score']}]** `{e['source']}` {event_text(e, 'title')}"
     if e.get("url"):
         s += f"  \n  <{e['url']}>"
     if e.get("hits"):
         s += f"  \n  watch words: {', '.join(e['hits'])}"
     if e.get("detail"):
-        d = e["detail"].strip().replace("\n", "\n  > ")
+        d = event_text(e, "detail").strip().replace("\n", "\n  > ")
         s += f"\n  > {d[:700]}"
     return s
 
@@ -3774,7 +3880,7 @@ def write_report(cfg: dict, run_ts: str, health: dict) -> None:
         L += [fmt_event(e) for e in top]
     L += ["", f"## 4. Alerts from the last 14 days", ""]
     old_hot = sorted([e for e in recent if e["score"] >= alert], key=lambda e: (e["ts"], e["score"]), reverse=True)
-    L += [f"- {e['ts'][:10]} **[{e['score']}]** `{e['source']}` {e['title']} <{e.get('url', '')}>" for e in old_hot[:80]] or ["None."]
+    L += [f"- {e['ts'][:10]} **[{e['score']}]** `{e['source']}` {event_text(e, 'title')} <{e.get('url', '')}>" for e in old_hot[:80]] or ["None."]
     L += ["", "## 5. Source health", "", "| Source | Status | Note |", "|---|---|---|"]
     for sid, h in sorted(health.items(), key=lambda kv: (kv[1].get("status") == "ok", kv[0])):
         L.append(f"| {h.get('name', sid)} | {h.get('status')} | {h.get('note', '').replace('|', '/')} |")
