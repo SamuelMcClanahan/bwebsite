@@ -1,92 +1,258 @@
 # BIOCORE tracker report
 
-Run time (UTC): 2026-12-09T22:17:38Z
+Run time (UTC): 2026-12-10T10:44:51Z
 
-## 1. Alerts from this run (score 40 or more): 4
+## 1. Alerts from this run (score 40 or more): 1
 
-- **[123]** `andymark_am5901_product` AndyMark am-5901 product data (weight, images, text, variants): 1 fields changed  
-  <https://andymark.com/products/biocore-frc-scoring-element-pre-order.json>  
-  watch words: am-5901, biocore, scoring element, pre-order
-  > ~ product.body_html: Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th i  ->  Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th i
-- **[100]** `andymark_catalog` Watched AndyMark product changed: BIOCORE™ FRC Scoring Element Pre-Orders (2 fields)  
-  <https://andymark.com/products/biocore-frc-scoring-element-pre-order>  
-  watch words: am-5901, biocore, scoring element, inflatable, pre-order
-  > COUNT IN A VARIANT TITLE: am-5901_partial: 1. Reading (GUESS): a kit count of 3 to 5 agrees with a large inflatable ball at approximately 17 USD each; a kit count of 11 to 13 agrees with a foam piece at approximately 6 USD each.
-  > ~ body_html: Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and will ship after pre-orders have been fulfilled. Scoring element pre-orders will be prioritized and begin shipping January 11th i  ->  Description Documentation Pre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available f
-- **[95]** `andymark_am5901_page` AndyMark am-5901 product page (visible text and image links): 2 new lines, 2 removed  
-  <https://andymark.com/products/biocore-frc-scoring-element-pre-order>  
-  watch words: am-5901, biocore, scoring element, kickoff kit, distributor, pre-order
-  > [json-ld] { "@context": "http://schema.org/", "@type": "Product", "name": "BIOCORE™ FRC Scoring Element Pre-Orders", "image": "https:\/\/andymark.com\/cdn\/shop\/files\/am-5901_1024x1024.jpg?v=1780496914", "description": "\n\u003c!-- more --\u003e\n\u003cul class=\"tabs\"\u003e\n\t\u003cli\u003eDescription\u003c\/li\u003e\n\t\u003cli id=\"docstab\" style=\"display:none\"\u003eDocumentation\u003c\/li\u003e\n\u003c\/ul\u003e\n\u003cul class=\"tabs-content\"\u003e\n\t\u003cli class=\"active\"\u003e\n\t\t\u003c!-- Description --\u003e\n\t\t\u003cp\u003ePre-orders will be open from now until Kickoff on January 9, 2027. After Kickoff, the scoring elements will be available for regular ordering and
-- **[71]** `vessel_watch` Vessel YM UNIFORMITY: sails to Keelung (Chilung), Taiwan, forecast arrival Dec 10, 06:00  
+- **[71]** `vessel_watch` Vessel YM UNIFORMITY: arrived at Keelung (Chilung), Taiwan on Dec 10, 06:24  
   <https://www.vesselfinder.com/vessels/details/9462691>  
   watch words: game piece, taiwan, kaohsiung
   > last port: Kaohsiung, Taiwan (left Dec 9, 14:54)
-  > changed: destination, arrived, last_port
+  > changed: destination, arrived
   > This ship is at or was at the port that loaded the 2026 game piece (Kaohsiung).
   > Carried the 2026-01-24 batch (bill ASFNIFS2601007).
 
-## 2. Other changes from this run: 17
+## 2. Other changes from this run: 14
 
-- **[25]** `andymark_catalog` AndyMark product removed or hidden: panel-mount-pressure-gauge-with-1-4-in-press-in-tube-fitting  
-  <https://andymark.com/products/panel-mount-pressure-gauge-with-1-4-in-press-in-tube-fitting>
-- **[24]** `cd_topic_predictions` 2027 Game Predictions: “BIOCORE” Presented by Haas #610 (by jtinnell23, 2026-12-09)  
-  <https://www.chiefdelphi.com/t/519808/610>  
-  watch words: biocore, game piece, hts
-  > I would, for example, enjoy a game where Recycle Rush-style (or smaller) totes are used to create stacks on dynamic scoring locations. In such a game, perhaps you have to build your stack as high as you can while that location is active, and move them to the next active location when the first becomes deactivated. That would allow for a fairly small number of game pieces to be present on the field while maintaining a high scoring ceiling. Not to mention lights to indicate multiple potentially active scoring locations would explain Collin’s comment about the lights in the video explaining the new match start process.
-- **[20]** `cd_topic_predictions` 2027 Game Predictions: “BIOCORE” Presented by Haas #605 (by FRCAlum, 2026-12-09)  
-  <https://www.chiefdelphi.com/t/519808/605>  
-  watch words: biocore, scoring element, game piece
-  > cwm9: that means there would be 35 scoring elements on the field, and that number is odd, which seems an unlikely initial starting condition of the game. Unlikely, but not impossible; 2024 Crescendo started with 5 game pieces across the center line, resulting in an odd number on the field. idk123_3296: why is top team domination an issue, Top teams always dominate, but not to the degree seen in Rebuilt. I’m not necessarily here to say whether that was a good thing or not, I’m only pointing out that Rebuilt was a particularly dominant year for top teams (or, from another perspective, a particularly bad year for bottom teams).
-- **[20]** `first_frc_blog_rss` FIRST blog, FRC topic (RSS): 2027 KitBot Shopping List (Wed, 09 Dec 2026)  
-  <https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027>  
-  watch words: pvc, kickoff kit
-  > Updated 12/9/2026 at ~10:30am ET: The part number and link for the bumper bracket has been corrected. The 2027 FIRST ® Robotics Competition Kickoff is fast approaching and we cannot wait for teams to see this year’s season’s game! As we have done the past few years, we are sharing a shopping list for the KitBot for items that are not included in the Kickoff Kits. The items in this table are needed to make this year’s KitBot (including bumpers) in addition to the items provided in the Kickoff Kits. Material Qty Info 12in x 24in Sheet of ½in Plywood (61cm x 122cm, 19mm thickness) 1 Used for electronics board. Other materials may be used but have not been tested and bolt lengths may be affected
-- **[17]** `first_blog_rss` FIRST community blog (RSS): 2027 KitBot Shopping List (Wed, 09 Dec 2026)  
-  <https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027>  
-  watch words: pvc, kickoff kit
-  > Updated 12/9/2026 at ~10:30am ET: The part number and link for the bumper bracket has been corrected. The 2027 FIRST ® Robotics Competition Kickoff is fast approaching and we cannot wait for teams to see this year’s season’s game! As we have done the past few years, we are sharing a shopping list for the KitBot for items that are not included in the Kickoff Kits. The items in this table are needed to make this year’s KitBot (including bumpers) in addition to the items provided in the Kickoff Kits. Material Qty Info 12in x 24in Sheet of ½in Plywood (61cm x 122cm, 19mm thickness) 1 Used for electronics board. Other materials may be used but have not been tested and bolt lengths may be affected
-- **[6]** `cd_topic_predictions` 2027 Game Predictions: “BIOCORE” Presented by Haas: 11 new posts  
+- **[6]** `cd_topic_predictions` 2027 Game Predictions: “BIOCORE” Presented by Haas: 2 new posts  
   <https://www.chiefdelphi.com/t/519808>  
   watch words: biocore
-- **[2]** `andymark_catalog` AndyMark product removed or hidden: 0-375-in-id-0-500-in-od-0-438-in-long-nylon-spacer  
-  <https://andymark.com/products/0-375-in-id-0-500-in-od-0-438-in-long-nylon-spacer>
-- **[2]** `andymark_catalog` AndyMark product removed or hidden: sydney-reefscape-game-pieces  
-  <https://andymark.com/products/sydney-reefscape-game-pieces>
-- **[0]** `cd_topic_523601` WCP 2026-27 | Product Release & Updates: 1 new posts  
-  <https://www.chiefdelphi.com/t/523601>
-- **[0]** `cd_new_topics` New topic: Community feedback for scouting application (2026-12-09)  
-  <https://www.chiefdelphi.com/t/526894>
-  > Hello FRC community 
-  > My name is Adam, and in my college UX/UI design class, we did a semester project to design a collection based project. Out of 6 pitches, a scouting application was picked for my p…
-- **[0]** `cd_new_topics` New topic: CAD work related to previous years (2026-12-09)  
-  <https://www.chiefdelphi.com/t/526893>
-  > Hi everyone, I’m going to do a CAD project for 2018, but most of the robots don’t have CAD plans or anything like “behind the bumpers” videos, and the CAD plans contain many errors. What’s the best …
-- **[0]** `cd_new_topics` New topic: Announcing wpilib-simulator (2026-12-09)  
-  <https://www.chiefdelphi.com/t/526885>
-  > Salutations everyone, 
-  > Today I’m pleased to announce wpilib-simulator, a tool to enable programmatic interactions with robot code simulations from browsers, Node.js, or the terminal. 
-  > Use it to build …
-- **[0]** `cd_new_topics` New topic: Looking for a Picture of 167 Robot from 1999 (2026-12-09)  
-  <https://www.chiefdelphi.com/t/526884>
-  > I am wondering if there are any FRC historians that have pictures or videos of 167’s robot from 1999. The team has searched public archives and haven’t found any. They are trying to put together a vid…
-- **[0]** `cd_new_topics` New topic: Scheduled Maintenance - Dec 9 10pm CST (2026-12-09)  
-  <https://www.chiefdelphi.com/t/526883>
-  > As we get ready for the new year and FRC kickoff we will be performing some discourse updates around 2026-12-10T04:00:00Z (UTC) . CD may become available for a period of time. I will update when compl…
-- **[0]** `cd_new_topics` New topic: Team 4472, SuperNOVA Based Out of Woodbridge, VA Looking for Mentors (2026-12-09)  
-  <https://www.chiefdelphi.com/t/526877>
-  > Hi ChiefDelphi, 
-  > I am the captain of Team 4472, SuperNOVA, based out of Freedom High School in Woodbridge, Virginia. We take students from every high school in Prince William County Schools without a …
-- **[0]** `cd_new_topics` New topic: [FRC Blog] 2027 KitBot Shopping List (2026-12-09)  
-  <https://www.chiefdelphi.com/t/526876>
-  > 2027 KitBot Shopping List
-  > By FIRST Robotics Competition Staff 
-  >  
-  > The 2027 FIRST ® Robotics Competition Kickoff is fast approaching and we cannot wait for teams to see this year’s season’s game! As we…
-- **[0]** `cd_topic_526863` Kitbot tools 2027: 1 new posts  
-  <https://www.chiefdelphi.com/t/526863>
+- **[6]** `wcp_catalog` New WCP product: Full Robot Tube Bundle (The Big One) [BND-0073]  
+  <https://wcproducts.com/products/bnd-0073>
+  > type: 
+  > created: 2026-12-04T09:39:11-08:00
+  > weight (g): [5]
+  > images: https://cdn.shopify.com/s/files/1/0440/0326/2624/files/BND-0073.png?v=1796681021
+  > This Page is for Reference Only
+- **[6]** `wcp_catalog` New WCP product: Superstructure Tube Bundle (2x1 .062 + 1x1 .062) [BND-0072]  
+  <https://wcproducts.com/products/bnd-0072>
+  > type: 
+  > created: 2026-12-04T09:39:11-08:00
+  > weight (g): [5]
+  > images: https://cdn.shopify.com/s/files/1/0440/0326/2624/files/BND-0072.png?v=1796681021
+  > This Page is for Reference Only
+- **[6]** `wcp_catalog` New WCP product: Frame Tube Bundle (2x1 .062 + 2x1 .125, 2" pattern) [BND-0071]  
+  <https://wcproducts.com/products/bnd-0071>
+  > type: 
+  > created: 2026-12-04T09:39:10-08:00
+  > weight (g): [5]
+  > images: https://cdn.shopify.com/s/files/1/0440/0326/2624/files/BND-0071.png?v=1796681021
+  > This Page is for Reference Only
+- **[6]** `wcp_catalog` New WCP product: 2x1 x .125 Plain Tube Bundle [BND-0070]  
+  <https://wcproducts.com/products/bnd-0070>
+  > type: 
+  > created: 2026-12-04T09:39:09-08:00
+  > weight (g): [5]
+  > images: https://cdn.shopify.com/s/files/1/0440/0326/2624/files/BND-0070.png?v=1796421889
+  > This Page is for Reference Only
+- **[6]** `wcp_catalog` New WCP product: 2x1 x .062 Plain Tube Bundle [BND-0069]  
+  <https://wcproducts.com/products/bnd-0069>
+  > type: 
+  > created: 2026-12-04T09:39:08-08:00
+  > weight (g): [5]
+  > images: https://cdn.shopify.com/s/files/1/0440/0326/2624/files/BND-0069.png?v=1796421889
+  > This Page is for Reference Only
+- **[5]** `vessel_watch` Vessel YM UBIQUITY: sails to Oakland, United States (USA), forecast arrival Dec 11, 22:00  
+  <https://www.vesselfinder.com/vessels/details/9462706>
+  > last port:  (left )
+  > changed: eta
+  > 
+  > Sister ship. Not seen in the 2026 records.
+- **[0]** `cd_new_topics` New topic: No one wants your Team Management App, and that's OK! (2026-12-10)  
+  <https://www.chiefdelphi.com/t/526906>
+  > You vibe coded a Team Management App. Cool! Maybe you’ve even been using it for more than a month and loving it! That’s great! I genuinely believe the app is useful for you. We live in a world where s…
+- **[0]** `cd_new_topics` New topic: Auton Dev Thread: Free scouting + team management app for developing teams (2026-12-10)  
+  <https://www.chiefdelphi.com/t/526904>
+  > Hey CD, Rafe from 4456 (Mech Cadets). A few weeks ago I posted AUTON as an open beta (link to see that thread). Thanks to everyone who replied, and the feedback I received which has since ben acted up…
+- **[0]** `cd_new_topics` New topic: Kitbot CAD (2026-12-10)  
+  <https://www.chiefdelphi.com/t/526900>
+  > If you’re trying to improve in the kitbot, by doing things like switching to swerve or whatnot, would you have to reCAD the whole kitbot subsystem? How would you CAD on the kitbot?
+- **[0]** `cd_new_topics` New topic: A couple of cli tools - wpilog2json and nt2json (2026-12-10)  
+  <https://www.chiefdelphi.com/t/526898>
+  > Hi all, 
+  > Dropping a couple of quick cli tools. These are designed around agentic debugging and development. I recognize that you or an agent can do the exact same behaviors with scratchpad scripts usi…
+- **[0]** `cd_new_topics` New topic: China Teams in MoSimulator (2026-12-10)  
+  <https://www.chiefdelphi.com/t/526897>
+  > Hi Chief Delphi!
+  > I wanted to make this post in the hopes to reach more people and possibly get more team CADs for future mods! This post specifically is about my China Modpack, currently including 881…
+- **[0]** `cd_new_topics` New topic: Team 1403 - Cougar Robotics 2026 CAD Release (2026-12-10)  
+  <https://www.chiefdelphi.com/t/526896>
+  > Team 1403 is excited to release our cad for our 2026 robot! 
+  > Onshape 
+  >   
+  > Key features are: 
+  > -29.5” x 23.5” drivebase 
+  > -MK4I L2 swerve 
+  > -Slapdown intake with 2 1.25” silicon covered polycarb rollers 
+  > -…
+- **[0]** `cd_new_topics` New topic: Accuracy of Match13 analysis tool (2026-12-09)  
+  <https://www.chiefdelphi.com/t/526895>
+  > I am currently making changes to my own frc tool Lampyra that I posted yesterday about. I was given the suggestion to add Match13 as part of the data used for it. I’m not familiar with it (also the fi…
+
+## 3. First-read items (a source was read for the first time): 17
+
+These items are not changes. The 40 with the highest score follow.
+
+- **[51]** `importkey_companies` Import record (consignee page weisser-distributing-inc): 2026-11-17 GOLCONDA SOURCE COMPANY LIMITED -> WEISSER DISTRIBUTING INC: AIR TOOLS & PARTS  
+  <https://importkey.com/i/weisser-distributing-inc>  
+  watch words: game piece, import record, taiwan
+  > route: Kao Hsiung, China > Long Beach, California
+  > BOL: OOLU2342525160
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 40
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING INC)
+  > AM +14: origin port kao hsiung
+  > AM +8: US port long beach
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+  > GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
+- **[51]** `importkey_companies` Import record (consignee page weisser-distributing-inc): 2026-11-17 JUI SHIH YA ENTERPRISE CO LTD -> WEISSER DISTRIBUTING INC: HAND TOOLS  
+  <https://importkey.com/i/weisser-distributing-inc>  
+  watch words: game piece, import record, taiwan
+  > route: Kao Hsiung, China > Long Beach, California
+  > BOL: OOLU2342525160
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 40
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING INC)
+  > AM +14: origin port kao hsiung
+  > AM +8: US port long beach
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+  > GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
+- **[41]** `importkey_companies` Import record (consignee page weisser-distributing-inc): 2026-11-30 HANGZHOU WINTOOLS TECHNOLOGY DEVE -> WEISSER DISTRIBUTING INC: HAND TOOLS  
+  <https://importkey.com/i/weisser-distributing-inc>  
+  watch words: game piece, import record
+  > route: Ching Tao, China > Oakland, California
+  > BOL: ONEYTA6PUR425900
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 30
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING INC)
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+- **[41]** `importkey_companies` Import record (consignee page weisser-distributing-inc): 2026-11-22 HANGZHOU WINTOOLS TECHNOLOGY DEVE -> WEISSER DISTRIBUTING INC: HAND TOOLS  
+  <https://importkey.com/i/weisser-distributing-inc>  
+  watch words: game piece, import record
+  > route: Ching Tao, China > Long Beach, California
+  > BOL: ONEYTA6PUR425900
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 30
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING INC)
+  > AM +8: US port long beach
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+- **[41]** `importkey_companies` Import record (consignee page weisser-distributing): 2026-11-30 QINGDAO MINGBAILI INDUSTRY AND TRAD -> WEISSER DISTRIBUTING: PROPANE CYLINDER DOLLY  
+  <https://importkey.com/i/weisser-distributing>  
+  watch words: game piece, import record
+  > route: Ching Tao, China > Oakland, California
+  > BOL: ONEYTA6PUR425900
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 30
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING)
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+- **[41]** `importkey_companies` Import record (consignee page weisser-distributing): 2026-11-30 ANHUI RSC IMP EXP CO LTD -> WEISSER DISTRIBUTING: MUFFLER CLAMPS  
+  <https://importkey.com/i/weisser-distributing>  
+  watch words: game piece, import record
+  > route: Ching Tao, China > Oakland, California
+  > BOL: ONEYTA6PUR425900
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 30
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING)
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+- **[41]** `importkey_companies` Import record (consignee page weisser-distributing): 2026-11-22 ANHUI RSC IMP EXP CO LTD -> WEISSER DISTRIBUTING: MUFFLER CLAMPS  
+  <https://importkey.com/i/weisser-distributing>  
+  watch words: game piece, import record
+  > route: Ching Tao, China > Long Beach, California
+  > BOL: ONEYTA6PUR425900
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 30
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING)
+  > AM +8: US port long beach
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+- **[41]** `importkey_companies` Import record (consignee page weisser-distributing): 2026-11-22 QINGDAO MINGBAILI INDUSTRY AND TRAD -> WEISSER DISTRIBUTING: PROPANE CYLINDER DOLLY  
+  <https://importkey.com/i/weisser-distributing>  
+  watch words: game piece, import record
+  > route: Ching Tao, China > Long Beach, California
+  > BOL: ONEYTA6PUR425900
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 30
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING)
+  > AM +8: US port long beach
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+- **[41]** `importkey_companies` Import record (consignee page weisser-distributing): 2026-10-09 JTAPE LIMITEDHULLEY ROAD -> WEISSER DISTRIBUTING: FREIGHT PREPAID ADVANCED FOAM TAPE 2ND XXXXXXXXXXXX LTD HULLEY ROAD, MACCLESFIEL  
+  <https://importkey.com/i/weisser-distributing>  
+  watch words: game piece, import record
+  > route: Southhampton, United Kingdom > Norfolk, Virginia
+  > BOL: CMDULPL1557341
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 50
+  > AM -45: the record names a different buyer (WEISSER DISTRIBUTING)
+  > AM +8: US port norfolk
+  > GP +20: arrival date is in the 2027-season window
+  > GP +10: arrival month is one in which game pieces arrived in past years
+  > GP +20: description contains 'foam'
+- **[41]** `importkey_companies` Import record (consignee page mindware): 2026-03-04 CENTURY DISTRIBUTION SYSTEMS INC -> MINDWARE: GREETING CARDS & POSTCARDS, PRINTED OR ILLUST RATED AND MY SECRET KEEP OUT DIARY  
+  <https://importkey.com/i/mindware>  
+  watch words: game piece, import record
+  > route: Vung Tau, Vietnam > Los Angeles, California
+  > BOL: ONEYSGNG16551400
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 0
+  > AM -45: the record names a different buyer (MINDWARE)
+  > AM +8: US port los angeles
+  > GP -60: arrival date is outside the 2027-season window
+  > GP +18: description contains 'ball'
+- **[41]** `importkey_companies` Import record (consignee page mindware): 2024-05-01 CENTURY DISTRIBUTION SYSTEMS SHENZ -> MINDWARE: BANDHOLIDAY DECORATIONJEWELRY WAREPLASITC WAR EPLASTIC WAREPAPER WAREPLASTIC TOY  
+  <https://importkey.com/i/mindware>  
+  watch words: game piece, import record
+  > route: Ning Bo, China > Los Angeles, California
+  > BOL: CMDUNGP0969296
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 0
+  > AM -45: the record names a different buyer (MINDWARE)
+  > AM +5: origin port ning bo
+  > AM +8: US port los angeles
+  > GP -60: arrival date is outside the 2027-season window
+  > GP +12: description contains 'toy'
+- **[41]** `importkey_companies` Import record (consignee page mindware): 2024-04-26 XINXIANG ALPHA MANUFACTURING LTD -> MINDWARE: LAVA LIP GLOSS LABLAVA LIP GLOSS SCIENCE KITS QUISHY BALL SCIENCE KIT  
+  <https://importkey.com/i/mindware>  
+  watch words: game piece, import record
+  > route: Ching Tao, China > Long Beach, California
+  > BOL: CMDUQGD0722383
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 0
+  > AM -45: the record names a different buyer (MINDWARE)
+  > AM +8: US port long beach
+  > GP -60: arrival date is outside the 2027-season window
+  > GP +18: description contains 'ball'
+- **[41]** `importkey_companies` Import record (consignee page mindware): 2024-04-12 BSM ENTERPRISE LTD -> MINDWARE: PLASTIC TOYKEY RINGHATREMOVABLE PENCILGLASS W AREGRAD ROBEPLASTIC WAREFANDECORAT  
+  <https://importkey.com/i/mindware>  
+  watch words: game piece, import record
+  > route: Ning Bo, China > Los Angeles, California
+  > BOL: CMDUNGP0937540
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 0
+  > AM -45: the record names a different buyer (MINDWARE)
+  > AM +5: origin port ning bo
+  > AM +8: US port los angeles
+  > GP -60: arrival date is outside the 2027-season window
+  > GP +12: description contains 'toy'
+- **[41]** `importkey_companies` Import record (consignee page mindware): 2024-02-15 ASMODEE ASIA LIMITED -> MINDWARE: QWIRKLE CUBES - BIG BOXIMAGINATION PATTERNSIM AGINATION PATTERNS DELUXESPARKLE A  
+  <https://importkey.com/i/mindware>  
+  watch words: game piece, import record
+  > route: Yantian, China > Los Angeles, California
+  > BOL: CMDUHKA2371625
+  > correlation: combined 0 (WEAK), AndyMark 0, game piece 0
+  > AM -45: the record names a different buyer (MINDWARE)
+  > AM +4: origin port yantian
+  > AM +8: US port los angeles
+  > GP -60: arrival date is outside the 2027-season window
+- **[10]** `importkey_companies` lane watch asf-global-llc: first read. The tracker stored 5 visible rows. No row agrees with lane rule 1 or lane rule 2.  
+  <https://importkey.com/i/asf-global-llc>
+  > lane watch asf-global-llc: first read. The tracker stored 5 visible rows. No row agrees with lane rule 1 or lane rule 2.
+- **[10]** `importkey_companies` lane watch international-freight-services: first read. The tracker stored 5 visible rows. No row agrees with lane rule 1 or lane rule 2.  
+  <https://importkey.com/i/international-freight-services>
+  > lane watch international-freight-services: first read. The tracker stored 5 visible rows. No row agrees with lane rule 1 or lane rule 2.
+- **[10]** `importkey_companies` lane watch international-freight-services-taiw: first read. The tracker stored 5 visible rows. No row agrees with lane rule 1 or lane rule 2.  
+  <https://importkey.com/i/international-freight-services-taiw>
+  > lane watch international-freight-services-taiw: first read. The tracker stored 5 visible rows. No row agrees with lane rule 1 or lane rule 2.
 
 ## 4. Alerts from the last 14 days
 
+- 2026-12-09 **[123]** `andymark_am5901_product` AndyMark am-5901 product data (weight, images, text, variants): 1 fields changed <https://andymark.com/products/biocore-frc-scoring-element-pre-order.json>
+- 2026-12-09 **[100]** `andymark_catalog` Watched AndyMark product changed: BIOCORE™ FRC Scoring Element Pre-Orders (2 fields) <https://andymark.com/products/biocore-frc-scoring-element-pre-order>
+- 2026-12-09 **[95]** `andymark_am5901_page` AndyMark am-5901 product page (visible text and image links): 2 new lines, 2 removed <https://andymark.com/products/biocore-frc-scoring-element-pre-order>
+- 2026-12-09 **[71]** `vessel_watch` Vessel YM UNIFORMITY: sails to Keelung (Chilung), Taiwan, forecast arrival Dec 10, 06:00 <https://www.vesselfinder.com/vessels/details/9462691>
 - 2026-12-09 **[95]** `andymark_am5901_page` AndyMark am-5901 product page (visible text and image links): 1 new lines, 1 removed <https://andymark.com/products/biocore-frc-scoring-element-pre-order>
 - 2026-12-09 **[95]** `andymark_am5901_page` AndyMark am-5901 product page (visible text and image links): 1 new lines, 2 removed <https://andymark.com/products/biocore-frc-scoring-element-pre-order>
 - 2026-12-08 **[75]** `andymark_am5901_page` AndyMark am-5901 product page (visible text and image links): 1 new lines, 0 removed <https://andymark.com/products/biocore-frc-scoring-element-pre-order>
@@ -110,15 +276,15 @@ Run time (UTC): 2026-12-09T22:17:38Z
 | Import records of the ships in the vessel watch | manual | Vessel pages of the record sites show a captcha or need a login. |
 | AndyMark am-5901 product image file | ok | 143409 bytes |
 | AndyMark am-5901 product page (visible text and image links) | ok | 46 lines |
-| AndyMark am-5901 product data (weight, images, text, variants) | ok | 83 fields, 1 changed |
+| AndyMark am-5901 product data (weight, images, text, variants) | ok | 83 fields, 0 changed; product watch (round 50): 0 alerts |
 | AndyMark BIOCORE collection (product list) | ok | 58 fields, 0 changed |
-| AndyMark full catalog (new products, and changes to BIOCORE / game-piece products) | ok | 1973 products, 0 new, 1 watched products changed |
+| AndyMark full catalog (new products, and changes to BIOCORE / game-piece products) | ok | 1973 products, 0 new, 0 watched products changed |
 | AndyMark collection 'New for 2027' (product list; 11 products on 2026-12-08) | ok | 1741 fields, 0 changed |
 | AndyMark sitemap (new pages and collections) | ok | 260 URLs, 0 new |
 | Chief Delphi: new topics and Rumor Mill | ok | 7 new topics |
 | Chief Delphi: 2027 thread 509619 | ok | 0 new posts read, topic has 89 |
 | Chief Delphi: topic 521731 (pre-order shipping notices: box size and weight; a weak test) | ok | 0 new posts read, topic has 100 |
-| Chief Delphi: WCP vendor release thread | ok | 1 new posts read, topic has 268 |
+| Chief Delphi: WCP vendor release thread | ok | 0 new posts read, topic has 268 |
 | Chief Delphi: FIRST Scoring Element Process Reflection | ok | 0 new posts read, topic has 20 |
 | Chief Delphi: Official Scorer role missing from 2027 volunteer roles | ok | 0 new posts read, topic has 10 |
 | Chief Delphi: 2027 thread 524211 (AndyMark staff weights) | ok | 0 new posts read, topic has 21 |
@@ -128,14 +294,14 @@ Run time (UTC): 2026-12-09T22:17:38Z
 | Chief Delphi: 2027 thread 526167 | ok | 0 new posts read, topic has 75 |
 | Chief Delphi: 2027 thread 526343 | ok | 0 new posts read, topic has 7 |
 | Chief Delphi: 2027 thread 526822 | ok | 0 new posts read, topic has 23 |
-| Chief Delphi: KitBot tools thread 526863 | ok | 1 new posts read, topic has 6 |
-| Chief Delphi: 2027 Game Predictions BIOCORE | ok | 11 new posts read, topic has 606 |
+| Chief Delphi: KitBot tools thread 526863 | ok | 0 new posts read, topic has 6 |
+| Chief Delphi: 2027 Game Predictions BIOCORE | ok | 2 new posts read, topic has 608 |
 | Chief Delphi: [FRC Blog] Pre-Orders for 2027 Scoring Elements | ok | 0 new posts read, topic has 100 |
 | FIRST file store: Kit of Parts checklists (the line 'Game Piece' gives the name, part number and count; posted on kickoff day) | ok | not active (active 2027-01-05 to 2027-01-12) |
 | FIRST file store: encrypted game manual, Team Update 00, scoring element drawings (posted 2 to 7 days before kickoff in 2025 and 2026) | ok | not active (active 2026-12-28 to 2027-01-12) |
-| FIRST community blog (RSS) | ok | 5 items, 1 new |
+| FIRST community blog (RSS) | ok | 5 items, 0 new |
 | FIRST emcee and game announcer training page (a BIOCORE file before kickoff would name the piece) | ok | 20 linked files (baseline 20, equals the baseline); 0 link addresses with a watch word; 0 text lines with a watch word |
-| FIRST blog, FRC topic (RSS) | ok | 5 items, 1 new |
+| FIRST blog, FRC topic (RSS) | ok | 5 items, 0 new |
 | FIRST Game and Season page | ok | 76 lines |
 | FIRST blog, topic kickoff (the post 'Just a few days until Kickoff' gives the size and weight of the Season Specific box, expected near 2027-01-05) | ok | 14 lines; FRC block: 6 posts, 0 new, block equals the baseline |
 | FIRST Kit of Parts page (Season Specific box size and weight) | ok | 50 lines; box check: 'size and weight tbd' 8 times (baseline 8), section equals the baseline |
@@ -147,7 +313,7 @@ Run time (UTC): 2026-12-09T22:17:38Z
 | FIRST Team Blast archive (emails to teams) | ok | 108 lines |
 | FIRST volunteer role list (a new role for balls or inflation is a sign of the piece) | ok | 75 role slugs (baseline 75, equals the baseline) |
 | Giga Robotics (Mexico distributor) am-5901 listing | ok | 76 lines |
-| ImportKey: import records of AndyMark and its known suppliers | ok | 43 company pages, 0 new shipment records, 0 page errors |
+| ImportKey: import records of AndyMark and its known suppliers | ok | 46 company pages, 14 new shipment records, 0 page errors; lane watch (round 50): 3 pages |
 | India export records that name AndyMark (India customs data, names are not hidden) | ok | 4 lines |
 | India export records of Sporting Syndicate International (maker of the ANDYMARK/FIRST rugby ball) | ok | 0 lines |
 | Mexico import records that name AndyMark (data to 2026-09-30 on 2026-12-09; newer rows show from approximately February 2027) | ok | 1 lines |
@@ -158,7 +324,7 @@ Run time (UTC): 2026-12-09T22:17:38Z
 | Sporting Syndicate brand shop syncoshop.com (new products; robot or FIRST words) | ok | 399 products, 0 new, 0 watched products changed |
 | The Thrifty Bot catalog (new products on kickoff morning show the size of the piece) | ok | 265 products, 0 new, 0 watched products changed |
 | Ships of the Kaohsiung to Los Angeles service that carried the 2026 game piece | ok | 8 vessel pages read, 0 page errors |
-| West Coast Products catalog (new products on kickoff morning show the size of the piece) | ok | 2297 products, 0 new, 0 watched products changed |
+| West Coast Products catalog (new products on kickoff morning show the size of the piece) | ok | 2302 products, 5 new, 0 watched products changed |
 | YouTube: FIRST main channel | ok | 15 items, 0 new |
 | YouTube: FIRST Robotics Competition channel | ok | 15 items, 0 new |
 | YouTube: FRC channel, all-uploads playlist | ok | 15 items, 0 new |
@@ -206,3 +372,85 @@ A script may not read these sources. Open each one in your browser.
 - [ ] **Import records of the ships in the vessel watch**: <https://www.importinfo.com/vessels>  
   When data/VESSELS.md shows that a ship arrived in Los Angeles, wait 4 to 7 days. Then search the record site for the ship name and the house bill prefix ASFNIFS, origin Kaohsiung. Copy the rows into data/manual/.  
   Cause: Vessel pages of the record sites show a captcha or need a login.
+
+## 7. Round 50 watch rules
+
+Lane rules 1 to 4: the rival lane from Taiwan (3 ImportKey pages). Product rule: the typed weight of the product am-5901. The tracker prints a line that starts with ALERT or NOTE when a rule applies.
+
+### Product data `andymark_am5901_product`
+
+- Variant am-5901_kop ('# included in the Kit of Parts'): weight 453139 g (placeholder, no typed weight); barcode none.
+- Variant am-5901_partial ('1/5 of Full Field'): weight 453139 g (placeholder, no typed weight); barcode none.
+- Options: Quantity: # included in the Kit of Parts / 1/5 of Full Field.
+- Count of images: 1.
+
+### ImportKey page `asf-global-llc`
+
+Last read: 2026-12-10T10:44:51Z. Stored reads: 1 (the file keeps 60 at most).
+- Layout problems of the last read: none.
+- Month chart (shipments for each month): 2025-12 1045; 2026-01 1607; 2026-02 1234; 2026-03 1387; 2026-04 975; 2026-05 1097; 2026-06 1061; 2026-07 944; 2026-08 1213; 2026-09 890; 2026-10 1052; 2026-11 925; 2026-12 223.
+- Port panel (the highest count first): VUNG TAU, VIETNAM 6188; SAVANNAH, GEORGIA 3856; LOS ANGELES, CALIFORNIA 2363; NEW YORK/NEWARK AREA, NEWARK, NEW JERSEY 1895; YANTIAN, CHINA 1597.
+- Watched ports that the panel does not show: Kaohsiung. The panel shows 5 ports. The tracker cannot read the count of a port below them: lane rule 4 gives a line for such a port only when the port comes into the panel.
+
+| Date | Shipper | Consignee | Goods text | Ports | Bill |
+|---|---|---|---|---|---|
+| 2026-12-04 | NINGBO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | 2PK 9OZ INS ACT C N 3PK 10OZ CLKT 2H GRL SC XXXXXXX BULLET NO:GCFL FREIGHT COLLECT -ACTING | Busan, South Korea > Mobile, Alabama | CMDUNGP4316783 |
+| 2026-12-04 | NINGBO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | PLASTIC CUP SNACK N' SIP CUP SMALL SILVER NIPPLE SHIELDS LARGE SILVER NIPPLE SHIELDS SQUEE | Busan, South Korea > Mobile, Alabama | CMDUNGP4316842 |
+| 2026-12-04 | NINGBO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | PLASTIC CUP TEETHER REPLACEMENT SPOUTS SNACK KEEPER SQUEEZE FEEDER SC XXXXXXX BULLET NO:GC | Busan, South Korea > Mobile, Alabama | CMDUNGP4316794 |
+| 2026-12-04 | NINGBO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | PLASTIC CUP TEETHER REPLACEMENT SPOUTS SNACK KEEPER SQUEEZE FEEDER SC XXXXXXX BULLET NO:GC | Busan, South Korea > Mobile, Alabama | CMDUNGP4316794 |
+| 2026-12-04 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | BABY CARE PRODUCTS: 3PC TOOL TTH SET NEU S/C:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX FRE | Shekou, China > Mobile, Alabama | CMDUSHZ8683117 |
+
+| Month | Chart count | Distinct bills in the rows that the tracker saw | Distinct rows that the tracker saw |
+|---|---|---|---|
+| 2026-10 | 1052 | 0 | 0 |
+| 2026-11 | 925 | 0 | 0 |
+| 2026-12 | 223 | 4 | 5 |
+
+Reading: the page shows the newest rows only, thus the counts of the tracker are a lower limit. No month has more seen rows or bills than its chart count: no conclusion at this time. If the chart count stays equal to the count of distinct bills while one bill has many rows, the chart counts bills, not rows.
+
+### ImportKey page `international-freight-services`
+
+Last read: 2026-12-10T10:44:51Z. Stored reads: 1 (the file keeps 60 at most).
+- Layout problems of the last read: none.
+- Month chart (shipments for each month): 2025-12 12; 2026-01 13; 2026-02 7; 2026-03 2; 2026-04 4; 2026-05 2; 2026-06 3; 2026-07 4; 2026-08 2; 2026-09 1; 2026-10 7; 2026-11 4; 2026-12 2.
+- Port panel (the highest count first): KAO HSIUNG, CHINA 29; LOS ANGELES, CALIFORNIA 26; SAVANNAH, GEORGIA 22; SHANGHAI, CHINA 17; OAKLAND, CALIFORNIA 8.
+
+| Date | Shipper | Consignee | Goods text | Ports | Bill |
+|---|---|---|---|---|---|
+| 2026-12-01 | INTERNATIONAL FREIGHT SERVICES | COSMIC EXPRESS CORP | SOCKETS,WRENCH,DIE GRINDER 465 CTNS = 16 PLTS SOCKETS / 820420000 WRENCH / 82041100 DIE GR | Kao Hsiung, China > Los Angeles, California | EGLV003601319244 |
+| 2026-12-01 | INTERNATIONAL FREIGHT SERVICES | COSMIC EXPRESS CORP | GEAR REDUCERS AND PARTS 1136 PKGS= 517 UNITS(15PLTS)+619 PCS(1W/CASE)= 16 PKGS GEAR REDUCE | Kao Hsiung, China > Los Angeles, California | EGLV003601314218 |
+| 2026-11-21 | INTERNATIONAL FREIGHT SERVICES | COSMIC EXPRESS CORP | RUBBER HOSE | Taibei, China > Los Angeles, California | EGLV003601287784 |
+| 2026-11-21 | INTERNATIONAL FREIGHT SERVICES | COSMIC EXPRESS CORP | RUBBER HOSE 3,554 PKGS=3,534 COILS+20 REELS=36 PLTS RUBBER HOSE JACKHAMMER HOSE HS CODE 40 | Taibei, China > Los Angeles, California | EGLV003601287784 |
+| 2026-11-17 | INTERNATIONAL FREIGHT SERVICES | COSMIC EXPRESS CORP | SOCKET,WRENCH,AIR DUSTER 1070 CTNS = 34 PALLETS TOOLS 1.SOCKET-- HS CODE 8204.20 2.WRENCH- | Kao Hsiung, China > Los Angeles, California | EGLV003601262366 |
+
+| Month | Chart count | Distinct bills in the rows that the tracker saw | Distinct rows that the tracker saw |
+|---|---|---|---|
+| 2026-10 | 7 | 0 | 0 |
+| 2026-11 | 4 | 2 | 3 |
+| 2026-12 | 2 | 2 | 2 |
+
+Reading: the page shows the newest rows only, thus the counts of the tracker are a lower limit. No month has more seen rows or bills than its chart count: no conclusion at this time. If the chart count stays equal to the count of distinct bills while one bill has many rows, the chart counts bills, not rows.
+
+### ImportKey page `international-freight-services-taiw`
+
+Last read: 2026-12-10T10:44:51Z. Stored reads: 1 (the file keeps 60 at most).
+- Layout problems of the last read: none.
+- Month chart (shipments for each month): 2025-12 48; 2026-01 26; 2026-02 41; 2026-03 30; 2026-04 48; 2026-05 35; 2026-06 32; 2026-07 43; 2026-08 32; 2026-09 60; 2026-10 39; 2026-11 18.
+- Port panel (the highest count first): KAO HSIUNG, CHINA 452; LONG BEACH, CALIFORNIA 422; NEW YORK/NEWARK AREA, NEWARK, NEW JERSEY 19; SAVANNAH, GEORGIA 10; BALTIMORE, MARYLAND 1.
+
+| Date | Shipper | Consignee | Goods text | Ports | Bill |
+|---|---|---|---|---|---|
+| 2026-11-24 | INTERNATIONAL FREIGHT SERVICES TAI | PG US LLC | 530 CTNS = 30 PLTS OIL SEAL HS CODE: 401693 SCAC CODE: CXNC HB/L NO.: IFS2611020 | Kao Hsiung, China > Long Beach, California | OOLU2343183440 |
+| 2026-11-24 | INTERNATIONAL FREIGHT SERVICES TAI | PG US LLC | 445 CTNS = 14 PLTS COMPONENTS FOR ELECTRICAL HOISTS. PO# XXXXX XXXXXXXXXXXXXXXXXX POWER FE | Kao Hsiung, China > Long Beach, California | OOLU2343183440 |
+| 2026-11-24 | INTERNATIONAL FREIGHT SERVICES TAI | WORLDWIDE EXPRESS INC | 1178 CTNS = 42 PLTS OIL SEALS HS CODE:8487.90 SCAC CODE:CXNC HB/L NO:IFS2611007 | Kao Hsiung, China > Long Beach, California | OOLU2341851070 |
+| 2026-11-24 | INTERNATIONAL FREIGHT SERVICES TAI | PG US LLC | 94 CTNS = 4 PLTS OIL SEALS HS CODE:8487.90 SCAC CODE: CXNC HB/L NO: IFS2611019 | Kao Hsiung, China > Long Beach, California | OOLU2343183440 |
+| 2026-11-24 | INTERNATIONAL FREIGHT SERVICES TAI | PG US LLC | AUTOMOTIVE ACCESSORIES (BATTERY SWITCH) HS CODE:8547.90 SCAC CODE: SCNL AMS NO.: 5US261100 | Kao Hsiung, China > Long Beach, California | OOLU2343183440 |
+
+| Month | Chart count | Distinct bills in the rows that the tracker saw | Distinct rows that the tracker saw |
+|---|---|---|---|
+| 2026-09 | 60 | 0 | 0 |
+| 2026-10 | 39 | 0 | 0 |
+| 2026-11 | 18 | 2 | 5 |
+
+Reading: the page shows the newest rows only, thus the counts of the tracker are a lower limit. No month has more seen rows or bills than its chart count: no conclusion at this time. If the chart count stays equal to the count of distinct bills while one bill has many rows, the chart counts bills, not rows.
+

@@ -637,6 +637,24 @@
     "df639fd11149a503"
    ]
   },
+  "mindware": {
+   "chart": {
+    "Apr 2024": "4",
+    "Feb 2024": "4",
+    "Jan 2024": "1",
+    "Mar 2026": "1",
+    "May 2024": "3"
+   },
+   "init": true,
+   "last_month": "Mar 2026",
+   "seen": [
+    "1ea752c8c14d7cfa",
+    "33bc1cf1233b7d66",
+    "5d30831a8d8feef2",
+    "9cc591343fd63cd4",
+    "e90545fe444941f9"
+   ]
+  },
   "nanchang-horse-sporting-goods-co-ltd": {
    "chart": {},
    "init": true,
@@ -964,7 +982,53 @@
    "seen": [
     "445ddac894ce1e98"
    ]
+  },
+  "weisser-distributing": {
+   "chart": {
+    "Aug 2026": "2",
+    "Dec 2025": "1",
+    "Feb 2026": "4",
+    "Jul 2026": "4",
+    "Jun 2026": "3",
+    "Mar 2026": "2",
+    "May 2026": "7",
+    "Nov 2026": "4",
+    "Oct 2026": "1"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "54ddc4c892169191",
+    "6459d41da2593d53",
+    "94530876b1eadce6",
+    "e5b81b59c56a0308",
+    "e99bd958d51adfb9"
+   ]
+  },
+  "weisser-distributing-inc": {
+   "chart": {
+    "Apr 2026": "3",
+    "Aug 2026": "11",
+    "Dec 2025": "1",
+    "Feb 2026": "2",
+    "Jan 2026": "2",
+    "Jul 2026": "2",
+    "Jun 2026": "2",
+    "Mar 2026": "5",
+    "May 2026": "9",
+    "Nov 2026": "7",
+    "Oct 2026": "2",
+    "Sep 2026": "3"
+   },
+   "init": true,
+   "last_month": "Nov 2026",
+   "seen": [
+    "0aa02a9d17909c1c",
+    "3525525cc8932b31",
+    "8415e8f7934ea8b6",
+    "e9fb23d2c31fddc7"
+   ]
   }
  },
- "last_ok": "2026-12-09T22:17:38Z"
+ "last_ok": "2026-12-10T10:44:51Z"
 }
