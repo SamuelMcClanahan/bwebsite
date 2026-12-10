@@ -663,7 +663,8 @@ def champro(r: dict) -> bool:
 
 
 def dist_text(code: str) -> str:
-    return f"{code} ({DIST[code]})" if code in DIST else code
+    """A district with its name, for example "39 Chicago". A district with no stored name shows as its number."""
+    return f"{code} {DIST[code]}" if code in DIST else code
 
 
 def key_line_text(r: dict) -> str:
@@ -912,7 +913,8 @@ def rule_lines(res: dict) -> list[str]:
           f"Weak key: one line with {WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg that is not in the strong window.",
           f"- Split key (weak): 2 or 3 Norfolk ball lines that are not a key alone and have {KEY_KG[0]:,} to {KEY_KG[1]:,} kg together (one lot in 2 or 3 codes or entry districts).",
           f"- Merged key (weak): a line with code {CHAMPRO_CODE} and {MERGED_KG[0]:,} to {MERGED_KG[1]:,} kg. The lot can be inside the line of the regular importer: "
-          f"the line minus a regular lot of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg is in the window. Only a state row can confirm this key. Without a state row it does not give N3.",
+          f"the line minus a regular lot of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg is in the window. The price of such a line can be below or above {KEY_USD:.2f} USD for each piece "
+          "(a regular lot at approximately 2.75 USD and the lot in one line). Only a state row can confirm this key. Without a state row it does not give N3.",
           f"- Ball weight: each line of a key has {BALL_KG[0]} to {BALL_KG[1]} kg for each piece. A line with no pieces or no sea weight is not a key.",
           f"- Price filter: a line with code {CHAMPRO_CODE} is a key only if it has {KEY_USD:.2f} USD or more for each piece. A line with a different code is a key at any price. "
           f"Why: a regular importer (Champro type: code {CHAMPRO_CODE}, entry Chicago, {CHAMPRO_USD[0]:.2f} to {CHAMPRO_USD[1]:.2f} USD for each piece, Illinois) uses the same path "
