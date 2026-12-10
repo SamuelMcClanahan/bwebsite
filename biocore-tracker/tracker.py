@@ -553,7 +553,8 @@ def h_head(src: dict, run: Run) -> None:
     for url in src["urls"]:
         host = urllib.parse.urlsplit(url).netloc
         name = url.rsplit("/", 1)[-1][:80]
-        if host in _host_stopped:
+        if host in _host_stopped:           # a different source stopped the host. A refusal ("HTTP 403") gives "blocked" here also.
+            refused = refused or _host_stopped[host].startswith("HTTP ")
             lost.append(f"{name}: no request: the run stopped for {host} ({_host_stopped[host]})")
             continue
         pause(host)
@@ -3030,8 +3031,10 @@ def h_first_watch(src: dict, run: Run) -> None:
 #   * The tracker requests only an address that is on the archive page: https, host info.firstinspires.org, and a path of
 #     one segment of lower-case letters, digits and hyphens. It drops the query and the fragment. It follows no redirect.
 #     The address is the full value of the href attribute of a link (<a href="...">, the value in quotes). The tracker
-#     does not cut a value: a value with a quote sign, a space or a second segment gives no request. A link in a
-#     comment, in a script or in a text field (textarea) is not a link.
+#     does not cut a value and removes nothing from a value: a value with a quote sign, a space, a "<" sign or a second
+#     segment gives no request. The HTML parser of the standard library reads the tags of the page in their sequence
+#     (_BlastLinkReader). Thus an <a> tag in a comment, in a CDATA part, in a script or in the attribute value of a
+#     different tag is not a link. An <a> tag in a block of _BLAST_NO_LINK (textarea, title, select, svg) is not a link.
 #   * The robots.txt of the host (read on 2026-12-10) permits the email pages. It disallows /_hcms/preview/,
 #     /hs/manage-preferences/, /hs/preferences-center/ and each address with hs_preview or hsCacheBuster. The tracker
 #     drops each link that has one of the texts of BLAST_FORBIDDEN.
@@ -3044,8 +3047,12 @@ def h_first_watch(src: dict, run: Run) -> None:
 # A word with a hyphen before or after it is a full word: "hand-pump", "re-inflate" and "inflation-adjusted" give an ALERT.
 # A tag in a word ("in<b>flation", "PU<b>MP</b>") and a tag between 2 words with no space ("hand<b>pump</b>"): the word
 # check reads the text with the 2 parts joined and with a space between the 2 parts. A wrong ALERT is better than no ALERT.
+# The text of an attribute is not text of the email (<img alt="pump < 5 psi">). Limit: a value in quotes that has a tag
+# in it (alt="<b>pump</b>") is read as text, and it can give a wrong ALERT.
+# A <br> tag ends a line in the stored text and a sentence in the word check. In a note word it is a space ("kit of<br>parts").
 # A page with no end mark (</html>) can be a part of the email: the tracker reads the email one more time in the next run.
-# The time of each text function is linear in the length of the page (a pattern stops at the next "<" sign or has a limit).
+# The time of each text function is linear in the length of the page (a pattern stops at the next tag start or has a limit).
+# The time of the link search is the time of the HTML parser of the standard library (linear in Python 3.13).
 # State: data/state/blast_watch.json. Text of each read email: data/snapshots/blast_watch/<name of the email>.txt.
 # --------------------------------------------------------------------------
 BLAST_HOST = "info.firstinspires.org"
@@ -3071,24 +3078,36 @@ BLAST_ALERT_RX = re.compile(_NL + r"(?:pumps?|needles?|inflate|inflated|inflatio
 BLAST_NOTE_RX = re.compile(_NL + r"(?:scoring elements?|game pieces?|kit of parts|kickoff kits?|season[ -]specific|black totes?|psi|valves?)" + _NR, re.I)
 BLAST_CORE_RX = re.compile(_NL + "systemcore" + _NR, re.I)
 BLAST_SIZE_RX = re.compile(_NL + r"(?:size|weight|dimension|dimensions|inches|lbs|pounds|kg)" + _NR, re.I)
-# A block with no visible text (to its end tag, or to the end of the page if it has no end tag), and a comment.
+# A block with no visible text (to its end tag, or to the end of the page if it has no end tag), and a comment. The name
+# of the block ends at a space, "/" or ">": <svg-icon> and <style-guide> are not blocks. An end tag can have text after
+# the name (</script foo>). An <svg .../> tag that closes itself is not a block.
 _BLAST_COMMENT = r"<!--(?:-?>|.*?(?:--!?>|\Z))"
-_BLAST_DROP_RX = re.compile(r"(?is)<(script|style|noscript|svg|template)\b[^<>]*>.*?(?:</\1\s*>|\Z)|" + _BLAST_COMMENT)
-# The link search drops more blocks: the text of a text field or of a title is not a link.
-_BLAST_NO_LINK_RX = re.compile(r"(?is)<(script|style|noscript|svg|template|textarea|title|xmp|iframe)\b[^<>]*>.*?(?:</\1\s*>|\Z)|" + _BLAST_COMMENT)
+_BLAST_DROP_RX = re.compile(r"(?is)<svg(?=[\s/>])[^<>]*/>|<(script|style|noscript|svg|template)(?=[\s/>]).*?(?:</\1(?=[\s/>])[^>]*(?:>|\Z)|\Z)|"
+                            + _BLAST_COMMENT)
+# The link search: an <a> tag in one of these blocks is not a link (the text of a text field, of a title, of a list box).
+_BLAST_NO_LINK = frozenset("script style noscript svg math template textarea title xmp iframe noembed noframes plaintext select".split())
 # One <a> tag with its attributes. A value in quotes has no "<" and no ">" sign. One attribute: name, and a value in double
 # quotes, in single quotes or with no quotes.
 _BLAST_A_RX = re.compile(r"""(?is)<a\s((?:[^<>"']|"[^"<>]*"|'[^'<>]*')*)>""")
 _BLAST_ATTR_RX = re.compile(r"""(?s)[\s/]*([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|[^\s<>]+))?""")
-# A tag. The first form is a tag with attributes of the correct form: a value in quotes can have a ">" sign
-# (title='a > b'), and it has no "<" sign: a quote with no end takes no visible text. The second form ends at the first ">".
-_BLAST_TAG_RX = re.compile(r"""<(?:/?[A-Za-z][^\s<>/]*(?:\s+[^\s"'<>/=]+(?:\s*=\s*(?:"[^"<]*"|'[^'<]*'|[^\s"'<>=`]+))?)*\s*/?>"""
-                           r"""|[A-Za-z/!?][^<>]*(?:>|\Z))""")
-_BLAST_BLOCK = frozenset("p div br li ul ol tr td th table h1 h2 h3 h4 h5 h6 title section article header footer blockquote hr".split())
-# Marks in the text while the text function works. The page can not have them: the function removes these 2 characters first,
+# A decimal character reference with 8 or more digits. html.unescape() raises ValueError for a number of more than 4,300 digits.
+_BLAST_LONG_REF_RX = re.compile(r"&#([0-9]{8,});?")
+_BLAST_LT_REF_RX = re.compile(r"<&#[0-9]{8,}")          # "<" and such a reference: the link search stops here (see blast_links())
+# A tag of the text function. A tag start is "<" and a letter, "/", "!" or "?".
+# The first form is a tag with attributes of the correct form. A value in quotes can have a ">" sign (title='a > b') and a
+# "<" sign that is not a tag start (alt="pump < 5 psi"). It has no tag start: a quote with no end takes no visible text.
+# The second form ends at the first ">". The third form is a tag with no end: the page ends in the tag.
+_BLAST_QUOTED = r"""(?:"[^"<]*(?:<(?![A-Za-z/!?])[^"<]*)*"|'[^'<]*(?:<(?![A-Za-z/!?])[^'<]*)*')"""
+_BLAST_TAG_RX = re.compile(r"""<(?:/?[A-Za-z][^\s<>/]*(?:\s+[^\s"'<>/=]+(?:\s*=\s*(?:""" + _BLAST_QUOTED + r"""|[^\s"'<>=`]+))?)*\s*/?>"""
+                           r"""|[A-Za-z/!?][^<>]*>"""
+                           r"""|[A-Za-z/!?][^<>]*(?:<(?![A-Za-z/!?])[^<>]*)*\Z)""")
+_BLAST_BLOCK = frozenset("p div li ul ol tr td th table h1 h2 h3 h4 h5 h6 title section article header footer blockquote hr".split())
+# Marks in the text while the text function works. The page can not have them: the function removes these 3 characters first,
 # and a character reference does not give them.
 _BLAST_JOIN = "\x01"            # one or more tags between 2 letters or digits with no space: "in<b>flation", "hand<b>pump</b>"
 _BLAST_MARK = "\x02"            # a tag that is not a block tag
+_BLAST_BR = "\x03"              # a <br> tag: a line end in the text for a person, a space in a note word ("kit of<br>parts")
+_BLAST_BR_RX = re.compile(" ?" + _BLAST_BR + "[ " + _BLAST_BR + "]*")
 _BLAST_IN_WORD_RX = re.compile(r"(?<=[^\W_])" + _BLAST_MARK + r"+(?=[^\W_])")
 _BLAST_SHOW_RX = re.compile(_BLAST_JOIN + "(?=[a-z])")
 _BLAST_HIDDEN_RX = re.compile("[\u00ad\u034f\u200b-\u200f\u2060\ufeff]")      # soft hyphen and characters with no width
@@ -3102,9 +3121,11 @@ def blast_address(href) -> str:
     are dropped. A link with a text of BLAST_FORBIDDEN (robots.txt) in each part gives "". The function builds no address:
     a value with a space, a line break, a control character or a backslash in it gives "" (the function removes nothing
     from the middle of a value), and the result must be the start of the value as the page has it (a value with the
-    scheme in upper case, or with a character reference before the query, gives "")."""
+    scheme in upper case, or with a character reference before the query, gives ""). No exception."""
     raw = str(href or "").strip(" \t\r\n\f")
-    h = html.unescape(raw)
+    if len(raw) > 2000:
+        return ""
+    h = html.unescape(_BLAST_LONG_REF_RX.sub(_blast_long_ref, raw))
     if len(h) > 400 or _BLAST_BAD_ADDRESS_RX.search(h) or any(f in h.lower() for f in BLAST_FORBIDDEN):
         return ""
     try:
@@ -3117,61 +3138,119 @@ def blast_address(href) -> str:
     return out if raw.startswith(out) and raw[len(out):len(out) + 1] in ("", "?", "#") else ""
 
 
+def _blast_long_ref(m) -> str:
+    """A decimal character reference with 8 or more digits in a form that html.unescape() reads with no exception:
+    the same reference with no zeros before the number, or the replacement character for a number above 9,999,999
+    (html.unescape() gives that character for each number above 1,114,111)."""
+    d = m.group(1).lstrip("0")
+    return f"&#{d or '0'};" if len(d) <= 7 else "\ufffd"
+
+
+def _blast_link(tag: str, attrs: list) -> str:
+    """The address of one <a> tag, or "". `tag` is the text of the tag as the page has it, `attrs` are its attributes as
+    the HTML parser read them. The tag must have the form of _BLAST_A_RX (a value in quotes has no "<" and no ">" sign).
+    The address is the first href attribute, with its value in quotes. The 2 readings of the tag must give the same address."""
+    m = _BLAST_A_RX.fullmatch(tag)
+    if not m:
+        return ""
+    text, pos, href = m.group(1), 0, None
+    while href is None:             # the attributes in their sequence. The first href attribute is the address.
+        a = _BLAST_ATTR_RX.match(text, pos)
+        if not a:
+            break
+        if a.group(1).lower() == "href":
+            href = a.group(2) if a.group(2) is not None else a.group(3) or ""
+        pos = a.end()
+    u = blast_address(href) if href else ""
+    return u if u and blast_address(next((v for k, v in attrs if k == "href"), None)) == u else ""
+
+
+class _BlastLinkReader(HTMLParser):
+    """The email links of an archive page (see blast_links()). The HTML parser of the standard library reads the tags
+    of the page in their sequence, thus it gives no <a> tag for the text of a comment, of a CDATA part, of a script or of
+    an attribute value of a different tag. This class counts the open blocks of _BLAST_NO_LINK: an <a> tag in such a
+    block is not a link. A block with no end tag takes the rest of the page."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.out: list[str] = []
+        self.open: dict[str, int] = {}          # block name -> start tags that have no end tag
+
+    def handle_starttag(self, tag, attrs):
+        if tag in _BLAST_NO_LINK:
+            self.open[tag] = self.open.get(tag, 0) + 1
+        elif tag == "a" and len(self.out) < BLAST_PAGE_LINKS and not any(self.open.values()):
+            u = _blast_link(self.get_starttag_text() or "", attrs)
+            if u and u not in self.out:
+                self.out.append(u)
+
+    def handle_startendtag(self, tag, attrs):
+        # A tag that closes itself (<svg/>, <title/> in an svg block) opens no block in an svg or math block. In HTML it does.
+        if tag in _BLAST_NO_LINK and (tag in ("svg", "math") or self.open.get("svg") or self.open.get("math")):
+            return
+        self.handle_starttag(tag, attrs)
+
+    def handle_endtag(self, tag):
+        if self.open.get(tag) and tag != "plaintext":          # <plaintext> has no end
+            self.open[tag] -= 1
+
+
 def blast_links(doc: str) -> list[str]:
     """The email addresses in the links of the archive page, in the sequence of the page (the newest email first), each
-    address one time. Only the links of the page: an <a> tag with an attribute href that has its value in quotes. The
-    address is the full value (blast_address() drops the query and the fragment only). Not a link: a text, a comment, a
-    script, a text field (textarea), a different attribute (data-href), and the text in the value of a different attribute.
-    A tag with a quote sign that has no partner gives no link."""
-    out: list[str] = []
-    for tag in _BLAST_A_RX.findall(_BLAST_NO_LINK_RX.sub(" ", str(doc or "")[:BLAST_DOC_MAX])):
-        pos, href = 0, None
-        while href is None:             # the attributes in their sequence. The first href attribute is the address.
-            m = _BLAST_ATTR_RX.match(tag, pos)
-            if not m:
-                break
-            if m.group(1).lower() == "href":
-                href = m.group(2) if m.group(2) is not None else m.group(3) or ""
-            pos = m.end()
-        u = blast_address(href) if href else ""
-        if u and u not in out:
-            out.append(u)
-            if len(out) >= BLAST_PAGE_LINKS:
-                break
-    return out
+    address one time, BLAST_PAGE_LINKS at most. Only the links of the page: an <a> tag with an attribute href that has
+    its value in quotes. The address is the full value (blast_address() drops the query and the fragment only). The
+    function removes nothing from the page before the search. Not a link: a text, a comment, a CDATA part, a script, a
+    block of _BLAST_NO_LINK (textarea, title, select), a different attribute (data-href), and the text in the value of an
+    attribute. A tag with a quote sign that has no partner gives no link.
+    The search stops at a "<" sign that has a long character reference directly after it: a tool that replaces the
+    reference can read a tag start there, and a different tool can read text. The links before that place stay.
+    No exception."""
+    reader = _BlastLinkReader()
+    text = str(doc or "")[:BLAST_DOC_MAX]
+    stop = _BLAST_LT_REF_RX.search(text)
+    try:
+        reader.feed(_BLAST_LONG_REF_RX.sub(_blast_long_ref, text[:stop.start()] if stop else text))
+        reader.close()
+    except Exception:               # a fault of the parser: the links before the fault stay
+        pass
+    return reader.out
 
 
 def _blast_tag(m) -> str:
-    """A line end for a block tag (p, div, br, li, td). The mark _BLAST_MARK for each other tag."""
-    name = re.match(r"</?([A-Za-z][A-Za-z0-9]*)", m.group(0))
-    return "\n" if name and name.group(1).lower() in _BLAST_BLOCK else _BLAST_MARK
+    """A line end for a block tag (p, div, li, td). The mark _BLAST_BR for <br>. The mark _BLAST_MARK for each other tag."""
+    name = re.match(r"</?([A-Za-z][^\s<>/]*)", m.group(0))
+    name = name.group(1).lower() if name else ""
+    return _BLAST_BR if name == "br" else "\n" if name in _BLAST_BLOCK else _BLAST_MARK
 
 
-def blast_marked(doc) -> tuple[str, bool]:
-    """The text of an email page for the word check, and True if the function cut the page or the text.
+def blast_marked(doc) -> tuple[str, bool, bool]:
+    """The text of an email page for the word check, True if the function cut the page or the text, and True if the
+    function had a fault (then the text is empty).
     The text has no script, no style, no comment and no tag, and the character references are characters. A block tag
-    (p, div, br, li, td) ends a line. A different tag is a space. One or more tags between 2 letters or digits with no
-    space ("in<b>flation", "hand<b>pump</b>") are the mark _BLAST_JOIN: blast_plain() and blast_words() read it.
+    (p, div, li, td) ends a line. A <br> tag is the mark _BLAST_BR. A different tag is a space. One or more tags between
+    2 letters or digits with no space ("in<b>flation", "hand<b>pump</b>") are the mark _BLAST_JOIN: blast_plain() and
+    blast_words() read the marks.
     BLAST_TEXT_MAX characters at most, from the first BLAST_DOC_MAX characters of the page. Odd HTML or cut HTML gives the
     text that the function can read: a script with no end is dropped to the end of the page. No exception."""
     try:
         t = str(doc or "")
         was_cut = len(t) > BLAST_DOC_MAX
-        t = t[:BLAST_DOC_MAX].replace(_BLAST_JOIN, "").replace(_BLAST_MARK, "")
+        t = t[:BLAST_DOC_MAX].replace(_BLAST_JOIN, "").replace(_BLAST_MARK, "").replace(_BLAST_BR, "")
+        t = _BLAST_LONG_REF_RX.sub(_blast_long_ref, t)
         t = _BLAST_DROP_RX.sub(lambda m: "" if m.group(0).startswith("<!--") else " ", t)     # a comment in a word: "pu<!-- x -->mp"
         t = _BLAST_HIDDEN_RX.sub("", html.unescape(_BLAST_TAG_RX.sub(_blast_tag, t)))
         t = _BLAST_IN_WORD_RX.sub(_BLAST_JOIN, t).replace(_BLAST_MARK, " ")
-        lines = [one_line(l) for l in t.split("\n")]
+        lines = [_BLAST_BR_RX.sub(_BLAST_BR, one_line(l)).strip(_BLAST_BR) for l in t.split("\n")]
         t = "\n".join(l for l in lines if l)
-        return t[:BLAST_TEXT_MAX], was_cut or len(t) > BLAST_TEXT_MAX
+        return t[:BLAST_TEXT_MAX], was_cut or len(t) > BLAST_TEXT_MAX, False
     except Exception:
-        return "", False
+        return "", False, True
 
 
 def blast_plain(marked: str) -> str:
     """The text of blast_marked() with no mark, for a person: tags in a word are removed with no space if a lower-case
-    letter follows ("V<span>eteran", "in<b>flation"). If not, the tags are a space."""
-    return _BLAST_SHOW_RX.sub("", marked).replace(_BLAST_JOIN, " ")
+    letter follows ("V<span>eteran", "in<b>flation"). If not, the tags are a space. A <br> tag is a line end."""
+    return _BLAST_SHOW_RX.sub("", marked).replace(_BLAST_JOIN, " ").replace(_BLAST_BR, "\n")
 
 
 def blast_text(doc) -> str:
@@ -3200,6 +3279,25 @@ def blast_part(s: str, pos: int = 0) -> str:
     return ("..." if a else "") + part + ("..." if a + len(part) < len(s) else "")
 
 
+def _blast_sentences(line: str) -> list[str]:
+    """The sentences of one line of the text with marks. A <br> mark ends a sentence. A <br> mark in a note word
+    ("kit of<br>parts", "game<br>piece") is a space: the 2 parts stay in one sentence."""
+    if _BLAST_BR not in line:
+        return [s for s in _BLAST_SENTENCE_RX.split(line) if s]
+    line = _BLAST_BR_RX.sub(_BLAST_BR, line).strip(_BLAST_BR)
+    flat = line.replace(_BLAST_BR, " ")             # the same length as the line
+    keep = {i for m in BLAST_NOTE_RX.finditer(flat) for i in range(m.start(), m.end()) if line[i] == _BLAST_BR}
+    out, cur, pos = [], [], 0
+    for part in line.split(_BLAST_BR):
+        if cur and pos - 1 not in keep:             # pos - 1: the place of the mark before this part
+            out.append(" ".join(cur))
+            cur = []
+        cur.append(part)
+        pos += len(part) + 1
+    out.append(" ".join(cur))
+    return [s for piece in out for s in _BLAST_SENTENCE_RX.split(piece) if s]
+
+
 def blast_words(text: str, prof: dict | None = None) -> dict:
     """The words of the blast watch in the text of one email: the plain text (blast_text()) or the text with marks
     (blast_marked()).
@@ -3207,10 +3305,11 @@ def blast_words(text: str, prof: dict | None = None) -> dict:
     "notes": the sentences with a note word}. Each sentence has BLAST_SENTENCE_MAX characters at most.
     Alert words: the words of BLAST_ALERT_RX (full words, each letter case), and each strong or part watch word of lane_hits()
     but not BIOCORE. Note words: BLAST_NOTE_RX, and "systemcore" together with a size or weight word in one sentence.
+    A <br> tag (the mark _BLAST_BR) ends a sentence. In a note word it is a space: "kit of<br>parts" is "kit of parts".
     Tags in a word or between 2 words with no space (the mark _BLAST_JOIN): the alert check reads the plain sentence, the
     sentence with the 2 parts joined and the sentence with a space between the 2 parts ("PU<b>MP</b>", "hand<b>pump</b>").
     The result shows the sentence in the first of these forms that has the alert word."""
-    marked = [s for line in str(text or "").split("\n") for s in _BLAST_SENTENCE_RX.split(line) if s]
+    marked = [s for line in str(text or "").split("\n") for s in _blast_sentences(line)]
     sents = [blast_plain(s) for s in marked]
     joined = [s.replace(_BLAST_JOIN, "") for s in marked]
     found: dict[str, tuple[int, int, str]] = {}     # alert word -> (index of its first sentence, place in the sentence, the sentence)
@@ -3247,12 +3346,13 @@ def blast_words(text: str, prof: dict | None = None) -> dict:
 
 
 def blast_check(doc: str, prof: dict | None = None) -> dict:
-    """The check of one email page. It makes no request. Returns {title, text, words, alert, notes, complete, cut}.
-    complete: the page has its end mark (</html>). cut: the function read only a part of the page or of the text."""
+    """The check of one email page. It makes no request. Returns {title, text, words, alert, notes, complete, cut, fault}.
+    complete: the page has its end mark (</html>). cut: the function read only a part of the page or of the text.
+    fault: the text function had a fault. Then the text is empty, and a person must read the email."""
     doc = str(doc or "")
-    marked, was_cut = blast_marked(doc)
+    marked, was_cut, fault = blast_marked(doc)
     return dict(blast_words(marked, prof), title=blast_title(doc) or "(no title)", text=blast_plain(marked),
-                complete=page_complete(doc), cut=was_cut)
+                complete=page_complete(doc), cut=was_cut, fault=fault)
 
 
 def blast_name(url: str) -> str:
@@ -3277,6 +3377,8 @@ def blast_line(url: str, res: dict, reads: int = 1) -> tuple[str, str, str]:
         text = (f"the tracker read the email {head}. It has no alert word. "
                 + (f"{n} {'sentence has' if n == 1 else 'sentences have'} a note word: " + " // ".join(notes[:BLAST_SENTENCES])
                    + (f" // {n - BLAST_SENTENCES} more (see the snapshot)." if n > BLAST_SENTENCES else "") if n else "No sentence has a note word."))
+    if res.get("fault"):
+        text += " TEXT FUNCTION FAULT: the tracker did not read the text of this page. A person must read the email."
     if res.get("cut"):
         text += f" The tracker read only the first {BLAST_TEXT_MAX:,} characters."
     if not res.get("complete", True):
@@ -3338,8 +3440,8 @@ def blast_state_clean(st) -> tuple[dict, list[str]]:
 def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
     """Round 52: the blast watch for one answer of the archive page (h_page has the answer: no second request for it).
     Reads new emails (see the access rules above), prints the lines, writes the events and stores the state.
-    Returns (health status, text for the health note). The status is "error" if a read failed, if the page has no email
-    link, if the state file had a wrong form or if the state file was not written.
+    Returns (health status, text for the health note). The status is "error" if a read failed, if the text function had
+    a fault, if the page has no email link, if the state file had a wrong form or if the state file was not written.
     An email page with no end mark (</html>) gives its line and the status "part": the next run reads it one more time.
     A fault of the state file does not stop the lines: the result stays in the memory for this run."""
     raw = load_state(BLAST_STATE)
@@ -3405,6 +3507,7 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
     n_read = tried = 0
     fails: list[str] = []
     parts: list[str] = []           # emails with a page that had no end mark in this run
+    faults: list[str] = []          # emails with a fault of the text function in this run
     first_text = (f" First read: the tracker stored {len(links)} {'link' if len(links) == 1 else 'links'} of the archive page "
                   "and read the newest email only.") if first else ""
     for u in todo:
@@ -3424,6 +3527,9 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
                 parts.append(blast_name(u) + (" (2 reads, no more read)" if reads > 1 else ""))
                 if reads < 2:
                     e["status"] = "part"        # one more read in the next run
+            if res.get("fault"):
+                e["last"] = "fault of the text function"
+                faults.append(blast_name(u))
             save()                              # an email is read one time, also if a later step fails
             level, text, detail = blast_line(u, res, reads)
             try:
@@ -3436,12 +3542,16 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
             continue
         cause = cut(f"HTTP {r.status}" + (" bot check" if r.bot_check else "") if r.blocked
                     else f"HTTP {r.status} {r.err}".strip() if r.status else r.err or "no answer", 120)
+        second = e["status"] == "part"          # the first read gave a page with no end mark, and its line
         e["tries"] += 1
         e["last"] = cause
-        fails.append(f"{blast_name(u)}: {cause}")
+        fails.append(f"{blast_name(u)}{' (second read)' if second else ''}: {cause}")
         if e["tries"] >= BLAST_MAX_TRIES:
-            e["status"] = "stopped" if e["status"] == "not read" else "read"       # a link with a read in part keeps that result
-            text = (f"blast watch: the tracker did not read {u} in {e['tries']} runs. It stops the tries for this link. "
+            e["status"] = "read" if second else "stopped"       # a link with a read in part keeps that result
+            text = (f"blast watch: the second read of {u} failed in {e['tries']} runs. The first read gave a page with no end mark "
+                    "(</html>): the text can be a part of the email. The tracker stops the tries for this link. "
+                    f"A person must read the email. Last cause: {cause}." if second else
+                    f"blast watch: the tracker did not read {u} in {e['tries']} runs. It stops the tries for this link. "
                     f"A person must read the email. Last cause: {cause}.")
             run.flag(src, "NOTE", "blast_not_read", text, u, text)
         save()
@@ -3458,10 +3568,12 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
                 + (", ..." if len(wait) > 6 else "") + "."
                 + (f" {len(fails)} {'read' if len(fails) == 1 else 'reads'} gave no answer in this poll ({'; '.join(fails)})." if fails else ""))
         run.flag(src, "NOTE", "blast_wait", text, src["url"], text)
-    note = ("blast watch: " + (f"first read, {len(links)} links stored; " if first else "")
+    note = ("blast watch: " + (f"first read, {len(links)} {'link' if len(links) == 1 else 'links'} stored; " if first else "")
             + f"{n_read} new {'email' if n_read == 1 else 'emails'} read, {len(wait)} wait")
     if parts:
         note += f"; PAGE WITH NO END MARK (the text can be a part of the email): {', '.join(parts)}"
+    if faults:
+        note += f"; TEXT FUNCTION FAULT (a person must read the email): {', '.join(faults)}"
     if fails:
         note += f"; EMAIL NOT READ: {'; '.join(fails)}"
     if stopped:
@@ -3469,7 +3581,7 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
                  + ", ".join(blast_name(u) for u in stopped[:3]) + (", ..." if len(stopped) > 3 else ""))
     if gone:
         note += f"; {len(gone)} {'link' if len(gone) == 1 else 'links'} left the archive page before a read"
-    return ("error" if fails or warn else "ok"), "; ".join(warn + [note])
+    return ("error" if fails or faults or warn else "ok"), "; ".join(warn + [note])
 
 
 def blast_lines(cfg: dict) -> list[str]:
