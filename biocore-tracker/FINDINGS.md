@@ -3137,7 +3137,20 @@ Reason: the goal check said again that the supplier list is not complete. 2 lane
 **Part 4. Scan of the new names**
 
 - The 27 names are in `suppliers.json` (`"added": "round 45"`). The list has 6,854 companies.
-- The shipment scan was started on 2026-12-10 at approximately 04:15 UTC. It reads the public import-record page of each company. The result comes into `data/SUPPLIER_SCAN.md`.
+- The shipment scan read the public import-record pages on 2026-12-10 (04:05 to 04:34 UTC). Result: `data/SUPPLIER_SCAN.md`.
+- **Scan result of the 27 names: no row fits a game piece lot.** Counts: 27 names, 10 with a public record page, 7 with shipments in the season (August 2026 to January 2027). (CONFIRMED)
+
+| Company | Rows in the season | What the rows show |
+|---|---|---|
+| Dongguan YongnKids | 4 (October 2026) | Stress balls and plush toys for Balloon Museum USA and a home goods buyer. The buyers have names. |
+| Taizhou Cario | 2 (November 2026) | Stress balls for Kikkerland Design. |
+| Yiwu Feide Sports Goods | 4 | Dumbbells and fitness goods for PulseLabz. No balls. |
+| Intex Industries (Xiamen) | 439 | Air mattresses and pools of the Intex brand. The buyer is not shown, but the goods are Intex retail goods. |
+| Taiwan Powco | 4 | Plastic toys for Ross (a retail chain), Yantian to Los Angeles. |
+| BSM Enterprise | 82 | Covers for Tonies, clothes. No balls. |
+| Perseidas Enterprise | 1 | Rubber discs for a barbell company. |
+
+- The 17 other names have no public record page. This is usual for firms that sell in China or that export through a trading company.
 
 **Part 5. Hosts that refused in round 45 (do not try again)**
 

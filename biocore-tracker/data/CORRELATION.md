@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-09 23:44
+Made (UTC): 2026-12-10 04:33
 
-Records compared: 11544
+Records compared: 11584
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -40,6 +40,7 @@ A high score is a correlation. It is not a proof.
 | 35 | POSSIBLE | 25 | 50 | 2026-12-02 | QINGDAO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | P/O NO.63252505 ESTR PARENT N BBY PLSH LGE (HTS 9503000090)  | Ching Tao, China > Oakland, Califor | CMDUQGD3673477 | importkey |
 | 33 | WEAK | 36 | 30 | 2026-06-09 | REAL LOCKS SECURITY CO LTD | No Record | LOCKS 6PLT 194CTNS HS CODE 8301.60 | Chi Lung, China > Los Angeles, Cal | ONEYTPEG35176600 | importkey |
 | 33 | WEAK | 27 | 40 | 2026-10-26 | SUPERWEIGH ENTERPRISE CO LTD | No Record | PHYSIOCYCLE XT, UPRIGHT BIKE UBE SERIAL NUMBER: 3XT800-ZJ-00 | Kao Hsiung, China > Tacoma, Washingt | YMJAW216183477 | importkey |
+| 33 | WEAK | 18 | 60 | 2026-11-11 | INTEX INDUSTRIES XIAMEN CO LTD | No Record | INTEX 64417ED 22IN QUEEN DURA-BEAM COMFORT PL USH HIGH-RISE  | Amoy, China > Long Beach, Cali | MEDUY0374312 | importkey |
 | 33 | WEAK | 37 | 30 | 2026-11-28 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (CHAIR PARTS) - "HSCD_D ESCRIPTION" (S | Colombo, Sri Lanka > Charleston, Sout | ONEYMAAG39132300 | importkey |
 | 33 | WEAK | 36 | 30 | 2026-12-02 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Shanghai, China > Norfolk, Virgini | CMDUCHN4142742 | importkey |
 | 33 | WEAK | 37 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | OXYGEN CONCENTRATOR+ OXYGEN CONCENTRATOR SPAR E PARTS S/C: 7 | Yantian, China > Long Beach, Cali | ZIMUSHH32393993 | importkey |
@@ -64,6 +65,7 @@ A high score is a correlation. It is not a proof.
 | 30 | WEAK | 22 | 40 | 2026-06-11 | XIAMEN EFIT SPORTS CO LTD | No Record | PO#XXXXXXXX UPPERCUTS OTD HOOP- CLAM SHELL HT S:9503000073 4 | Yantian, China > Long Beach, Cali | MEDUTB754926 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-08-19 | DANLI TOYS LONGCHUAN CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX DISNEY STITCH ULTI MATE STITCH IN | Yantian, China > Norfolk, Virgini | MEDUYE512767 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-08-19 | HUIZHOU KIDTOYS CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX BATTAT PLAY CIRCL E SINGING TEAPO | Yantian, China > Norfolk, Virgini | MEDUYE521321 | importkey |
+| 30 | WEAK | 22 | 42 | 2026-09-21 | TAIWAN POWCO LTD | No Record | E-MAIL: CISROSSDOC CARMNET.COM PLASTIC TOYS PO NO.:XXXXXXXX, | Yantian, China > Los Angeles, Cal | CMDUSHZ8449318 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-09-26 | SHAO GUAN EARLY LIGHT INTERNATIONA | No Record | HTS#9503000073 PO#XXXXXXXX LITTLEST PET SHOP DELUXE HOLIDAY  | Yantian, China > Long Beach, Cali | MEDUAFT42466 | importkey |
 | 30 | WEAK | 31 | 30 | 2026-10-28 | TIANJIN GANGHANG SUPPLY | ASF GLOBAL LLC | GLASS VASE & GLASS CANDLE HOLDER PO XXXXX/13366 SELF FILING  | Ning Bo, China > Savannah, Georgi | HLCUTS12607BQSF7 | importkey |
 | 30 | WEAK | 21 | 42 | 2026-11-09 | TAIZHOU LINFENG OUTDOOR PRODUCTS C | No Record | CARRIER SO. 202655177460 HTS# 9503.00.0073 DE SCRIPTION: PLA | Shanghai, China > Long Beach, Cali | MEDUAIG11204 | importkey |
@@ -138,6 +140,7 @@ A high score is a correlation. It is not a proof.
 | 26 | WEAK | 7 | 100 | 2026-09-30 | SPORTING SYNDICATE INTERNATIONAL P | INDESCO RHINO | INFLATABLE BALL MADE OF SYNTHETIC RUBBER RUG BY BALL | Jawaharlal Nehrul, > New York, New Yo | CMDUAMC2595499 | importkey |
 | 26 | WEAK | 23 | 30 | 2026-10-16 | HANGZHOU KUDO OUTDOORS INC | No Record | PADDLE HTS: 442199 | Ning Bo, China > Long Beach, Cali | COSU9510071610 | importkey |
 | 26 | WEAK | 16 | 42 | 2026-11-02 | SHANGHAI ORILAND TOYS CO LTD | No Record | PLUSH TOYS HS 950300 . | Shanghai, China > Tacoma, Washingt | ONEYSHAGEU752500 | importkey |
+| 26 | WEAK | 11 | 62 | 2026-11-13 | INTEX INDUSTRIES XIAMEN CO LTD | No Record | HTS3926907500 POXXXXXXXX XXXXX DURABEAM DELUX E COMFORTPLUSH | Busan, South Korea > New York/Newark  | MAEU721674214 | importkey |
 | 26 | WEAK | 22 | 30 | 2026-11-19 | GUANGDONG YUANHUA NEW MATERIAL IND | No Record | YOGA MAT PO NO.XXXXXXXX | Yantian, China > Long Beach, Cali | MEDUAKQ68399 | importkey |
 | 26 | WEAK | 23 | 30 | 2026-11-22 | SHAOXING SUNKU SPORTS GOODS CO LTD | No Record | BOXING EQUIPMENT | Ning Bo, China > Long Beach, Cali | MEDUAHD73525 | importkey |
 | 26 | WEAK | 23 | 30 | 2026-11-22 | SHAOXING SUNKU SPORTS GOODS CO LTD | No Record | BOXING PUNCH MITT | Ning Bo, China > Long Beach, Cali | MEDUAHD73525 | importkey |
@@ -178,6 +181,8 @@ A high score is a correlation. It is not a proof.
 | 23 | WEAK | 11 | 48 | 2026-11-10 | DONGGUAN GUANGFA RUBBER PRODUCTS C | No Record | C&R BASEBALL SET 9506919000 | Busan, South Korea > New York/Newark  | MAEU276805529 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-11-11 | BLUE HORIZON CO LTD | No Record | FISKARS GARDENING GLOVES HTS: 621600 | unknown, Vietnam > Long Beach, Cali | ZIMUHCM80688343 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-11-11 | GREAT BESTWAY MANUFACTURING CO LTD | No Record | TRAVERSE GLOVE HTS: 420321 NECK GAITER HTS: 420321 JETSTREAM | All Other Viet Nam > Long Beach, Cali | ZIMUPKH8308453 | importkey |
+| 23 | WEAK | 18 | 30 | 2026-11-11 | INTEX INDUSTRIES XIAMEN CO LTD | No Record | INTEX DURA-BEAM STANDARD 10" TWIN SIZE AIR MA TTRESS, PUMP S | Amoy, China > Long Beach, Cali | MEDUY0374312 | importkey |
+| 23 | WEAK | 18 | 30 | 2026-11-11 | INTEX INDUSTRIES XIAMEN CO LTD | No Record | INTEX 64758E DURA-BEAM STANDARD DOWNY AIR MAT TRESS: FIBER-T | Amoy, China > Long Beach, Cali | MEDUY0374312 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-11-17 | DANU INTERNATIONAL LIMITED | No Record | BAG CHARM MAGNET DISNEY THEME PARK MERCHAND ISE ORDER L97601 | Vung Tau, Vietnam > Los Angeles, Cal | MAEU279303439 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-11-17 | DANU INTERNATIONAL LIMITED | No Record | CARTOON BADGE HS CODE 7117.19.20 PO L981849 2 UPC 4010609112 | Vung Tau, Vietnam > Los Angeles, Cal | MAEU279303439 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-11-17 | DANU INTERNATIONAL LIMITED | No Record | INVOICE XXXXXXXXXXXXX POL9720437 STYLE10001 14476 DESCRIPTIO | Vung Tau, Vietnam > Los Angeles, Cal | MAEU279303439 | importkey |
@@ -205,11 +210,6 @@ A high score is a correlation. It is not a proof.
 | 21 | WEAK | 15 | 30 | 2026-09-09 | SHENZHEN KEAN SILICONE PRODUCT CO  | No Record | SILICONE WALL PANEL SILICONE NECKLACE HS CODE 950300 711791 | Yantian, China > New York/Newark  | ZIMUSHH32243760 | importkey |
 | 21 | WEAK | 15 | 30 | 2026-09-15 | NINGBO HARDWORK ART CRAFT CO LTD | No Record | VIGNETTE CURIO COLLAGE PAPER | Ning Bo, China > Jacksonville, Fl | ZIMUNGB20991109 | importkey |
 | 21 | WEAK | 15 | 30 | 2026-09-16 | HIP CHUN TOYS CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX GIANT METAL SONIC PLAYSET 35TH AN | Yantian, China > New York/Newark  | MEDUYA493293 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-09-16 | HIP CHUN TOYS CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX GIANT METAL SONIC PLAYSET 35TH AN | Yantian, China > New York/Newark  | MEDUYA493285 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-10-13 | NINGBO HARDWORK ART CRAFT CO LTD | No Record | VIGNETTE BOXES | Ning Bo, China > Jacksonville, Fl | ZIMUNGB20991685 | importkey |
-| 21 | WEAK | 11 | 42 | 2026-10-21 | HANGZHOU BRIGHT RUBBER PLASTIC PRO | No Record | RUBBER SEALS | Yangshan, China > New York, New Yo | YMJAE237084757 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | GLITTER GIRLS 14-INCH DOLL CLOTHES GLISTEN & GLAM LACE OVERA | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
-| 21 | WEAK | 15 | 30 | 2026-11-04 | WAH FUNG TOYS SHENZHEN CO LTD | No Record | BATTAT CLASSIC SCOOP & TOSS PLAYSET 4 PIECE S CATCH & THROW  | Yantian, China > Savannah, Georgi | MEDUAAT26936 | importkey |
 
 ## Cause of each score (top 25 records)
 
