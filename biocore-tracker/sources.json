@@ -82,6 +82,7 @@
    "name": "AndyMark am-5901 product data (weight, images, text, variants)",
    "type": "json",
    "url": "https://andymark.com/products/biocore-frc-scoring-element-pre-order.json",
+   "product_watch": true,
    "ignore_keys": [
     "updated_at"
    ],
@@ -302,16 +303,23 @@
     {
      "slug": "asf-global-llc",
      "role": "forwarder",
+     "lane_watch": true,
+     "lane_port_alert": [
+      "Kaohsiung"
+     ],
+     "lane_west_level": "NOTE",
      "note": "Forwarder on the 2026 FUEL house bills. The Solitaire > CMA CGM > Norfolk lane also files under this name (yarn bill CMDUEID1008277, arrival 2026-12-03). Approximately 925 rows in November 2026 and 223 in December; only the 5 newest show. Look for SSI/, ABDCS2600K, 95066940, PO T + 5 digits, RUGBY, INFLATABLE BALL."
     },
     {
      "slug": "international-freight-services",
      "role": "forwarder",
+     "lane_watch": true,
      "note": "IFS Taipei, origin agent of AndyMark. Its master bills to ASF GLOBAL LLC stay public and keep AndyMark part numbers (example KK-AM2499). A new row to ASF GLOBAL is the best signal. Look for AM-5901, AM5901, KK-AM59, BIOCORE."
     },
     {
      "slug": "international-freight-services-taiw",
      "role": "forwarder",
+     "lane_watch": true,
      "note": "Second IFS page (CXNC and OOCL lane). It has many shipments with hidden buyers (2026: Aug 32, Sep 60, Oct 39, Nov 18). Look for ASF GLOBAL or an AM- number."
     },
     {

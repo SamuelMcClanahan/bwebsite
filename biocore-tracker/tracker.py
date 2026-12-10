@@ -20,6 +20,13 @@ Rules the tracker obeys:
     check, a timeout, a reset or a cut answer. curl does not follow redirects for this
     host: the tracker follows one redirect, and only to the same host. The checks of the
     plan of round 40 (polls A to D) have a time limit of 90 seconds for one run.
+  * For importkey.com: 3 seconds or more between two requests, one try for each request,
+    and the run stops for the host after HTTP 401, 403 or 429, a bot check, a timeout,
+    a reset or a cut answer. The next scheduled run tries again.
+  * The watch rules of round 50 make no request. They read the answers that the tracker
+    already has (3 ImportKey pages and the product data of am-5901). A line of the output
+    that starts with "ALERT" is an important change. A line that starts with "NOTE" is
+    information.
 """
 from __future__ import annotations
 
@@ -58,6 +65,12 @@ HOST_DELAYS = {"importkey.com": 3.0, "www.firstinspires.org": 7.0, "firstinspire
 # Hosts with strict rules: one try for each request. After HTTP 401, 403 or 429, a bot check, a timeout or a
 # reset, the tracker makes no more requests to the host in this run. The next scheduled run tries again.
 STRICT_HOSTS = {"www.firstinspires.org", "firstinspires.org", "community.firstinspires.org"}
+# Hosts with the stop rule only: one try for each request, and the same stop after HTTP 401, 403 or 429, a bot check,
+# a timeout or a reset. The redirect logic for these hosts is the default logic (curl follows redirects).
+ONE_TRY_HOSTS = {"importkey.com"}
+# Exit codes of curl for no answer or a cut answer: name not found, no connection, cut transfer, timeout,
+# TLS fault, empty answer, send fault, reset.
+CUT_EXIT_CODES = {6, 7, 18, 28, 35, 52, 55, 56}
 BLOCK_MARKERS = (
     "just a moment...", "verifying your connection", "cf-mitigated",
     "attention required! | cloudflare", "enable javascript and cookies to continue",
@@ -66,7 +79,7 @@ BLOCK_MARKERS = (
 
 _last_hit: dict[str, float] = {}
 _new_used = [0.0]                       # seconds that the FIRST checks of round 42 used in this run (see first_fetch)
-_host_stopped: dict[str, str] = {}      # host -> cause. Only hosts of STRICT_HOSTS get in here.
+_host_stopped: dict[str, str] = {}      # host -> cause. Only hosts of STRICT_HOSTS and ONE_TRY_HOSTS get in here.
 
 
 def now() -> str:
@@ -81,7 +94,7 @@ class Fetched:
         self.status = status
         self.body = body
         self.err = err
-        self.bot_check = False      # a small HTML page with a bot check and HTTP 200 (strict hosts only)
+        self.bot_check = False      # a small HTML page with a bot check and HTTP 200 (hosts with the stop rule only)
 
     @property
     def text(self) -> str:
@@ -116,7 +129,8 @@ def _curl(url: str, timeout: int, headers: dict | None, follow: bool) -> tuple[F
     try:
         p = subprocess.run(cmd, capture_output=True, timeout=timeout + 15)
         rc = getattr(p, "returncode", 0) or 0
-        if rc and urllib.parse.urlsplit(url).netloc in STRICT_HOSTS:
+        host = urllib.parse.urlsplit(url).netloc
+        if rc and (host in STRICT_HOSTS or (host in ONE_TRY_HOSTS and rc in CUT_EXIT_CODES)):
             # curl stopped with an error (timeout, reset, cut answer). The body can be a part of the page. Do not use it.
             return Fetched(0, b"", f"curl exit {rc}: " + p.stderr.decode(errors="replace").strip()[:260]), ""
         out = p.stdout
@@ -137,13 +151,17 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
     """Ordinary GET with curl. curl obeys the proxy settings of the machine.
     same_host: curl does not follow redirects. The function follows one redirect, and only to the same host (https).
     The hosts of STRICT_HOSTS always get same_host.
+    The hosts of STRICT_HOSTS and ONE_TRY_HOSTS get one try, and no more request in this run after a refusal or no answer.
     deadline: a time (time.time()). The answer must be there before it. A redirect is not followed if too little time is left."""
     host = urllib.parse.urlsplit(url).netloc
     if host in _host_stopped:
         return Fetched(0, b"", f"no request: the run stopped for {host} ({_host_stopped[host]})")
     strict = host in STRICT_HOSTS
+    stop_rule = strict or host in ONE_TRY_HOSTS
     if strict:
         tries, same_host = 1, True      # one try, and no curl -L: each redirect step is a request that must wait
+    elif stop_rule:
+        tries = 1
     last = Fetched(0, b"", "not tried")
     attempt = hops = 0
     while attempt < tries:
@@ -163,7 +181,7 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
                 continue        # the second request waits for the host delay, as each request does
             return Fetched(last.status, b"", "redirect not followed (rule: one redirect, same host only): "
                            + (t.geturl()[:200] if t else "no address"))
-        if strict:
+        if stop_rule:
             head = last.body[:20000].lower()
             if last.status == 200 and len(last.body) < 20000 and b"<html" in head and \
                     any(m.encode() in head for m in BLOCK_MARKERS):
@@ -174,7 +192,7 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
         if last.ok or last.blocked or last.status == 404:
             return last
         attempt += 1
-        if attempt < tries or not strict:
+        if attempt < tries or not stop_rule:
             time.sleep(3 * attempt)
     return last
 
@@ -290,14 +308,27 @@ class Run:
         _new_used[0] = 0.0      # the time limit of the FIRST checks of round 42 is for one run
 
     def emit(self, src: dict, kind: str, title: str, url: str = "", detail: str = "",
-             baseline: bool = False, bonus: int = 0) -> None:
+             baseline: bool = False, bonus: int = 0, cap: int | None = None) -> None:
+        """cap: the highest score that the event can get (for an event that must stay below the alert score)."""
         score, hits = score_text(f"{title}\n{detail}\n{url}", self.cfg)
         score += bonus + int(src.get("weight", 0))
+        if cap is not None:
+            score = min(score, cap)
         self.events.append({
             "ts": self.ts, "source": src["id"], "kind": kind, "title": title[:300],
             "url": url, "detail": detail[:1500], "score": score, "hits": hits,
             "baseline": baseline,
         })
+
+    def flag(self, src: dict, level: str, kind: str, title: str, url: str = "", detail: str = "",
+             baseline: bool = False) -> None:
+        """Round 50: one output line that starts with ALERT or NOTE, and one event.
+        An ALERT event goes in the alert list of the report. A NOTE event stays below the alert score."""
+        if level == "ALERT":
+            self.emit(src, kind, title, url, detail, baseline=baseline, bonus=high_bonus(self))
+        else:
+            self.emit(src, kind, title, url, detail, baseline=baseline, cap=int(self.cfg.get("alert_score", 40)) - 1)
+        print(f"{level} {title}", flush=True)
 
     def set_health(self, src: dict, status: str, note: str = "") -> None:
         self.health[src["id"]] = {"status": status, "note": note[:300], "ts": self.ts,
@@ -645,9 +676,217 @@ def _diff_flat(old: dict, new: dict) -> list[str]:
                 lines.append(f"~ {k}: {str(old[k])[:300]}  ->  {str(new[k])[:300]}")
     return lines
 
+# --------------------------------------------------------------------------
+# Round 50, product rule: the typed weight of the product am-5901.
+# product_check() gets the stored product data and the new product data. It makes no request and writes no file.
+# --------------------------------------------------------------------------
+PLACEHOLDER_GRAMS = (453139,)       # 999 lb. The shop shows this value when no weight is typed.
+PADDING_FACTOR = 1.48               # GUESS: listing weight of the 2026 piece / true mass of the 2026 piece
+GRAMS_FOR_1_LB = 453.59237
+ODD_WEIGHT_G = 100000               # a value above 100 kg is not a weight of this product: it can be a second placeholder
+ODD_WEIGHT_LB = 100                 # a full number of pounds from this value up can be a second placeholder
+TITLE_COUNT_MAX = 999               # a number above this at the start of a variant title is not a count (example: a year)
+VARIANT_TEXT = ("title", "option1", "option2", "option3")
+COUNT_TITLE_RX = re.compile(r"\s*(\d+)(?![\d/.,])\b")      # "10 (Qty in Kit of Parts)". Not "1/5 of Full Field".
+# "10 scoring elements", "42 BIOCORE game pieces". Not a year ("2027 Scoring Elements") and not a part of a number or a date.
+COUNT_TEXT_RX = re.compile(r"(?<![\d,./$-])\b(\d{1,3})\s+(?:[A-Za-z™®-]+\s+){0,2}?(?:scoring\s+elements?|game\s+pieces?|pieces|balls)\b", re.I)
+
+
+def title_count(title) -> int | None:
+    """The count of pieces at the start of a variant title (1 to TITLE_COUNT_MAX), or None."""
+    m = COUNT_TITLE_RX.match(str(title or ""))
+    return int(m.group(1)) if m and 0 < int(m.group(1)) <= TITLE_COUNT_MAX else None
+
+
+def to_number(v):
+    """A number from a number or from a text of digits ("4990", "4990.5"). None for each other value."""
+    if isinstance(v, bool):
+        return None
+    if isinstance(v, (int, float)):
+        return v if math.isfinite(v) else None
+    if isinstance(v, str) and re.fullmatch(r"\s*\d{1,12}(?:\.\d{1,6})?\s*", v):
+        f = float(v)
+        return int(f) if f == int(f) else f
+    return None
+
+
+def is_placeholder(grams) -> bool:
+    g = to_number(grams)
+    return g is not None and any(abs(g - p) <= 1 for p in PLACEHOLDER_GRAMS)
+
+
+def odd_weight(grams) -> str:
+    """The cause, if a weight value can be a second placeholder and not a typed weight. Empty text if not."""
+    g = to_number(grams)
+    if g is None:
+        return ""
+    lb = round(g / GRAMS_FOR_1_LB)
+    if lb >= ODD_WEIGHT_LB and abs(g - lb * GRAMS_FOR_1_LB) <= 1:
+        return f"the value is a full number of pounds ({lb} lb)"
+    if g > ODD_WEIGHT_G:
+        return f"the value is more than {ODD_WEIGHT_G // 1000} kg"
+    return ""
+
+
+def product_parts(flat: dict) -> dict:
+    """The watched parts of the stored product data (the flat form of h_json):
+    variants by variant id (by sku if the id is absent), option texts, image addresses, description."""
+    variants: dict[str, dict] = {}
+    options: dict[int, dict] = {}
+    images: dict[int, dict] = {}
+    for k, v in (flat if isinstance(flat, dict) else {}).items():
+        m = re.match(r"product\.variants\[(\d+)\]\.([a-z_0-9]+)$", k)
+        if m:
+            variants.setdefault(m.group(1), {})[m.group(2)] = v
+            continue
+        m = re.match(r"product\.options\[(\d+)\]\.(name|values\[\d+\])$", k)
+        if m:
+            options.setdefault(int(m.group(1)), {})[m.group(2)] = v
+            continue
+        m = re.match(r"product\.images\[(\d+)\]\.(id|src)$", k)
+        if m:
+            images.setdefault(int(m.group(1)), {})[m.group(2)] = v
+    by_id = {}
+    for idx, v in sorted(variants.items(), key=lambda kv: int(kv[0])):
+        if to_number(v.get("grams")) is not None:
+            v["grams"] = to_number(v["grams"])          # the text "4990" is the number 4990
+        elif v.get("grams") is None and to_number(v.get("weight")) is not None:
+            unit = {"g": 1, "kg": 1000, "lb": GRAMS_FOR_1_LB, "oz": 28.349523}.get(str(v.get("weight_unit")), None)
+            if unit:
+                v["grams"] = round(to_number(v["weight"]) * unit)
+        by_id[str(v.get("id") or v.get("sku") or f"index {idx}")] = v
+    opt = [f"{o.get('name')}: " + " / ".join(str(o[k]) for k in sorted(o, key=lambda x: (len(x), x)) if k != "name")
+           for _, o in sorted(options.items())]
+    return {"variants": by_id, "options": opt, "images": [str(i.get("src") or i.get("id")) for _, i in sorted(images.items())],
+            "body": str((flat if isinstance(flat, dict) else {}).get("product.body_html") or "")}
+
+
+def weight_text(grams, title, body: str) -> str:
+    """The text for a typed weight: kg, the reading with the padding factor, and the mass for each piece if a count is known."""
+    kg = grams / 1000
+    t = (f"The weight is {kg:.2f} kg; the listing weight of the 2026 piece had a padding factor of approximately {PADDING_FACTOR:g} (GUESS): "
+         f"the true mass can be approximately {kg / PADDING_FACTOR:.2f} kg.")
+    n = title_count(title)
+    if n:
+        t += (f" The variant title names {n} pieces: {grams / n:.0f} g for each piece from the listing weight, "
+              f"approximately {grams / n / PADDING_FACTOR:.0f} g for each piece with the padding factor (GUESS).")
+    else:
+        counts = list(dict.fromkeys(int(c) for c in COUNT_TEXT_RX.findall(body or "") if int(c) > 0))[:3]
+        for c in counts:
+            t += (f" The description names {c} pieces. If this variant has {c} pieces: {grams / c:.0f} g for each piece from the "
+                  f"listing weight, approximately {grams / c / PADDING_FACTOR:.0f} g for each piece with the padding factor (GUESS).")
+    if abs(grams - GRAMS_FOR_1_LB) <= 1:
+        t += " A weight of 1 lb can be a default value of the shop."
+    return t
+
+
+def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list[dict]:
+    """Round 50, product rule. Compares two reads of the product data. Returns a list of {level, kind, title, detail}.
+    ALERT: a variant gets a weight that is not the placeholder; a barcode appears; a variant title, an option or an
+    image changes; the count of images changes; a variant is new or gone. No change gives an empty list.
+    One change gives one line: a change of the title and of the option texts of one variant is one ALERT.
+    New data with no variant gives one ALERT (the caller keeps the stored data, see h_json)."""
+    old, new = product_parts(old_flat), product_parts(new_flat)
+    out = []
+
+    def add(level, kind, text):
+        out.append({"level": level, "kind": kind, "title": f"product watch {name}: {text}", "detail": text})
+
+    if not new["variants"]:
+        if old["variants"]:
+            add("ALERT", "product_no_data", f"the answer has no product data (no variant). The stored data has {len(old['variants'])} variants "
+                f"and {len(old['images'])} {'image' if len(old['images']) == 1 else 'images'}. The tracker makes no comparison.")
+        return out
+    if not old["variants"]:
+        add("NOTE", "product_first_data", f"the answer has {len(new['variants'])} variants. The stored data has no variant: no comparison.")
+        return out
+
+    used: set[str] = set()
+
+    def stored(vid: str, v: dict):
+        """The stored variant of a new variant: the same id, or the same sku if one of the 2 reads has no id."""
+        if vid in old["variants"] and vid not in used:
+            return vid
+        for ovid, o in old["variants"].items():
+            if ovid not in used and v.get("sku") and o.get("sku") == v.get("sku") and (o.get("id") is None or v.get("id") is None):
+                return ovid
+        return None
+
+    text_lines = []         # index in `out` of the first ALERT for a title or option change of a variant
+    for vid, v in new["variants"].items():
+        label = f"variant {v.get('sku') or vid} ('{v.get('title')}')"
+        ovid = stored(vid, v)
+        g = v.get("grams")
+        num = to_number(g) is not None
+        typed = num and g > 0 and not is_placeholder(g)
+        if ovid is None:
+            add("ALERT", "product_variant", f"new {label}. Weight: " + ("none" if g is None else f"{g} g") + (" (placeholder)." if is_placeholder(g) else ".")
+                + (f" The value can be a second placeholder: {odd_weight(g)}." if typed and odd_weight(g) else
+                   " " + weight_text(g, v.get("title"), new["body"]) if typed else "")
+                + (f" Barcode: {v.get('barcode')}." if v.get("barcode") else ""))
+            continue
+        used.add(ovid)
+        o = old["variants"][ovid]
+        og = o.get("grams")
+        if g != og:
+            was = ("none" if og is None else f"{og} g") + (" (placeholder)" if is_placeholder(og) else "")
+            now_ = "none" if g is None else f"{g} g" if num else f"'{g}'"
+            if is_placeholder(g) and is_placeholder(og):
+                add("NOTE", "product_weight", f"the weight of {label} is a placeholder value: old value {was}, new value {now_} (placeholder).")
+            elif is_placeholder(g):
+                add("NOTE", "product_weight", f"the weight of {label} is the placeholder again: old value {was}, new value {now_} (placeholder).")
+            elif typed and odd_weight(g):
+                add("ALERT", "product_weight", f"weight of {label} changed: old value {was}, new value {now_}. The value can be a second placeholder: "
+                    f"{odd_weight(g)}. The tracker gives no mass reading for this value.")
+            elif typed:
+                add("ALERT", "product_weight", f"TYPED WEIGHT of {label}: old value {was}, new value {now_}. "
+                    + weight_text(g, v.get("title"), new["body"]))
+            else:
+                add("ALERT", "product_weight", f"weight of {label} changed: old value {was}, new value {now_}. This is not a typed weight.")
+        ob, nb = o.get("barcode"), v.get("barcode")
+        if nb not in (None, "") and nb != ob:
+            add("ALERT", "product_barcode", f"barcode of {label}: old value {ob if ob not in (None, '') else 'none'}, new value {nb}.")
+        pairs: dict[tuple, list[str]] = {}
+        for f in VARIANT_TEXT:
+            if o.get(f) != v.get(f):
+                pairs.setdefault((str(o.get(f)), str(v.get(f))), []).append("title" if f == "title" else f"option {f[-1]}")
+        if pairs:
+            n = title_count(v.get("title")) if o.get("title") != v.get("title") else None
+            text_lines.append(len(out))
+            add("ALERT", "product_variant", f"text of variant {v.get('sku') or vid} changed: "
+                + "; ".join(f"{' and '.join(names)}: old value '{a}', new value '{b}'" for (a, b), names in pairs.items()) + "."
+                + (f" The title names {n} pieces." if n else ""))
+        if o.get("image_id") != v.get("image_id"):
+            add("ALERT", "product_variant", f"image of variant {v.get('sku') or vid} changed: old value '{o.get('image_id')}', new value '{v.get('image_id')}'.")
+    for ovid, o in old["variants"].items():
+        if ovid not in used:
+            add("ALERT", "product_variant", f"variant {o.get('sku') or ovid} ('{o.get('title')}') is gone.")
+    if old["options"] != new["options"]:
+        text = f"old value [{'; '.join(old['options'])}], new value [{'; '.join(new['options'])}]."
+        if text_lines:      # the same edit as the title or option change of a variant: one line
+            i = text_lines[0]
+            out[i]["detail"] += " Product options: " + text
+            out[i]["title"] += " Product options: " + text
+        else:
+            add("ALERT", "product_variant", "options changed: " + text)
+    if len(old["images"]) != len(new["images"]):
+        add("ALERT", "product_images", f"count of images changed: old value {len(old['images'])}, new value {len(new['images'])}. "
+            "Images now: " + " ".join(new["images"][:8]))
+    elif old["images"] != new["images"]:
+        ch = [f"old value {a}, new value {b}" for a, b in zip(old["images"], new["images"]) if a != b]
+        n = len(new["images"])
+        add("ALERT", "product_images", f"image changed ({n} {'image' if n == 1 else 'images'}): " + "; ".join(ch[:4]) + ".")
+    return out
+
+
+def has_product_data(flat: dict) -> bool:
+    return any(k.startswith("product.variants[") for k in (flat if isinstance(flat, dict) else {}))
+
 
 def h_json(src: dict, run: Run) -> None:
-    """A JSON endpoint. Reports each field that changed. Keeps each new answer."""
+    """A JSON endpoint. Reports each field that changed. Keeps each new answer.
+    product_watch (round 50): the checks of product_check() on the same answer. No second request.
+    An answer with no product data does not replace the stored product data of the product watch ("product_flat")."""
     url = src["url"]
     for k, v in (src.get("env_params") or {}).items():   # e.g. an API key from the environment
         if os.environ.get(v):
@@ -677,9 +916,36 @@ def h_json(src: dict, run: Run) -> None:
     elif changes:
         run.emit(src, "json_changed", f"{src.get('name', src['id'])}: {len(changes)} fields changed",
                  src["url"], "\n".join(changes[:60]), bonus=int(src.get("change_bonus", 30)))
+    watch_note = ""
+    if src.get("product_watch"):
+        try:
+            name = src.get("product_name", "am-5901")
+            base = st.get("product_flat") if isinstance(st.get("product_flat"), dict) else st.get("flat")
+            flags = []
+            if has_product_data(flat):
+                if not first:
+                    flags = product_check(base, flat, name)
+                    if st.get("product_missing"):
+                        text = f"the answer has product data again (no product data since {st['product_missing']})."
+                        flags.insert(0, {"level": "NOTE", "kind": "product_data_back", "title": f"product watch {name}: {text}", "detail": text})
+                st["product_flat"] = flat
+                st.pop("product_missing", None)
+            else:
+                if not first and not st.get("product_missing"):     # one ALERT at the first answer with no product data
+                    flags = product_check(base, flat, name)
+                if has_product_data(base):
+                    st["product_flat"] = base
+                st.setdefault("product_missing", run.ts)
+                watch_note = "; PRODUCT WATCH WARNING: the answer has no product data, the stored product data stays"
+            for f in flags:
+                run.flag(src, f["level"], f["kind"], f["title"], src["url"], f["detail"])
+            if not first:
+                watch_note = f"; product watch (round 50): {sum(f['level'] == 'ALERT' for f in flags)} alerts" + watch_note
+        except Exception as e:      # a fault of the product watch must not stop the field check
+            watch_note = f"; PRODUCT WATCH WARNING: {type(e).__name__}: {e}"[:160]
     st.update({"flat": flat, "last_ok": run.ts})
     save_state(src["id"], st)
-    run.set_health(src, "ok", f"{len(flat)} fields, {len(changes)} changed")
+    run.set_health(src, "error" if "WARNING" in watch_note else "ok", f"{len(flat)} fields, {len(changes)} changed" + watch_note)
 
 
 def h_shopify_catalog(src: dict, run: Run) -> None:
@@ -731,7 +997,7 @@ def h_shopify_catalog(src: dict, run: Run) -> None:
                     # Round 20: after kickoff, AndyMark writes the count into the variant title
                     # (2026: "10 (Qty in Kit of Parts)", "42 (1/12 of a Full Field)").
                     cnt = [f"{v.get('sku')}: {m.group(1)}" for v in p.get("variants", [])
-                           if (m := re.match(r"\s*(\d+)(?![\d/.,])\b", v.get("title") or ""))]  # not "1/5 of Full Field"
+                           if (m := COUNT_TITLE_RX.match(v.get("title") or ""))]  # not "1/5 of Full Field"
                     if cnt and re.search(r"biocore|am-59", blob, re.I):
                         ch.insert(0, "COUNT IN A VARIANT TITLE: " + "; ".join(cnt) + ". Reading (GUESS): a kit count of 3 to 5 "
                                      "agrees with a large inflatable ball at approximately 17 USD each; a kit count of 11 to 13 "
@@ -775,6 +1041,15 @@ def h_file(src: dict, run: Run) -> None:
     run.set_health(src, "ok", f"{len(r.body)} bytes")
 
 
+def _importkey_chart(doc: str) -> tuple[list[str], list[str]]:
+    """The labels and the values of the shipments-per-month chart of one ImportKey company page, as the page has them."""
+    lab = re.search(r"labels\s*:\s*\[([^\]]*)\]", doc)
+    dat = re.search(r"data\s*:\s*\[([^\]]*)\]", doc)
+    if not (lab and dat):
+        return [], []
+    return re.findall(r"'([^']+)'", lab.group(1)), [v.strip() for v in dat.group(1).split(",") if v.strip()]
+
+
 def _importkey_parse(doc: str) -> tuple[list[dict], dict]:
     """Shipment rows and the shipments-per-month chart of one ImportKey company page."""
     rows = []
@@ -787,39 +1062,46 @@ def _importkey_parse(doc: str) -> tuple[list[dict], dict]:
                      "description": cells[3], "origin_port": re.sub(r"^\d+\s+", "", cells[4]),
                      "us_port": re.sub(r"^\d+\s+", "", cells[5]),
                      "hs_code": "" if "unavailable" in cells[6].lower() else cells[6], "bol": cells[7]})
-    chart = {}
-    lab = re.search(r"labels\s*:\s*\[([^\]]*)\]", doc)
-    dat = re.search(r"data\s*:\s*\[([^\]]*)\]", doc)
-    if lab and dat:
-        labels = re.findall(r"'([^']+)'", lab.group(1))
-        vals = [v.strip() for v in dat.group(1).split(",") if v.strip()]
-        chart = dict(zip(labels, vals))
-    return rows, chart
+    labels, vals = _importkey_chart(doc)
+    return rows, dict(zip(labels, vals))
 
 
 def h_importkey(src: dict, run: Run) -> None:
     """Public company pages of importkey.com (US import records, about 1 week behind).
     Each page shows the newest shipments of one company and its shipments per month.
-    New shipments go into data/shipments.jsonl and get a correlation score."""
+    New shipments go into data/shipments.jsonl and get a correlation score.
+    Each page gets one request for each poll. After a refusal (HTTP 401, 403, 429), a bot check, a timeout or a reset
+    the handler reads no more page in this run: it stores the state of the pages that it read, and the fetch function makes
+    no more request to the host."""
     import correlate
     prof = correlate.load_profile()
     st = load_state(src["id"])
     first_run = "companies" not in st
     comp_state = st.get("companies", {})
-    n_new = n_err = 0
+    n_new = n_read = lane_n = 0
+    errs: list[str] = []                    # pages with no usable answer
+    lane_warn: list[tuple[str, str]] = []   # (kind, text): layout, state, fault
+    stop = ""
     DATA.mkdir(exist_ok=True)
     for c in src["companies"]:
         if isinstance(c, str):              # a bare page name in sources.json
             c = {"slug": c}
         slug, role = c["slug"], c.get("role", "supplier")
         url = f"https://importkey.com/i/{slug}"
+        host = urllib.parse.urlsplit(url).netloc
         r = fetch(url)
-        if r.blocked:
-            return run.set_health(src, "blocked", f"HTTP {r.status} on {slug}")
+        if r.blocked or host in _host_stopped:
+            stop = f"{slug}: " + (f"HTTP {r.status}" + (" (bot check)" if r.bot_check else "") if r.status else (r.err or "no answer")[:90])
+            break
         if not r.ok:
-            n_err += 1
+            errs.append(f"{slug} HTTP {r.status}")
             continue
         rows, chart = _importkey_parse(r.text)
+        if not rows and not chart and any(m in r.text[:20000].lower() for m in BLOCK_MARKERS):
+            _host_stopped[host] = f"bot check page on {slug}"       # a bot check with HTTP 200: no more request in this run
+            stop = f"{slug}: HTTP {r.status} (bot check)"
+            break
+        n_read += 1
         cs = comp_state.setdefault(slug, {"seen": [], "chart": {}})
         first = first_run or not cs.get("init")
         seen = set(cs["seen"])
@@ -849,11 +1131,671 @@ def h_importkey(src: dict, run: Run) -> None:
                              url, c.get("note", ""), bonus=35 if role == "supplier" else 45)
         cs.update({"seen": sorted(seen), "chart": chart or old_chart, "init": True,
                    "last_month": list(chart)[-1] if chart else cs.get("last_month", "")})
+        if c.get("lane_watch"):         # round 50: the same answer, no second request
+            lane_n += 1
+            try:
+                lane_warn += lane_poll(src, run, c, url, r.text, rows, chart, prof)
+            except Exception as e:      # a fault of the lane watch must not stop the record check of the other pages
+                lane_warn.append(("fault", f"{slug}: {type(e).__name__}: {e}"[:100]))
     st.update({"companies": comp_state, "last_ok": run.ts})
     save_state(src["id"], st)
     correlate.write_report()
-    run.set_health(src, "ok" if not n_err else "error",
-                   f"{len(src['companies'])} company pages, {n_new} new shipment records, {n_err} page errors")
+    # The health note is short (300 characters): the warnings come first.
+    note = []
+    if stop:
+        note.append(f"STOPPED at {stop}; {n_read} of {len(src['companies'])} pages read, no more request to importkey.com in this run")
+    for kind, head in (("layout", "LAYOUT WARNING"), ("fault", "LANE WATCH FAULT"), ("state", "LANE STATE REPAIRED")):
+        texts = [t for k, t in lane_warn if k == kind]
+        if texts:
+            note.append(f"{head}: " + "; ".join(texts))
+    note.append(f"{len(src['companies'])} company pages, {n_new} new shipment records, {len(errs)} page errors"
+                + (" (" + ", ".join(errs[:4]) + (", ..." if len(errs) > 4 else "") + ")" if errs else "")
+                + (f"; lane watch (round 50): {lane_n} pages" if lane_n else ""))
+    run.set_health(src, "blocked" if stop else "error" if errs or lane_warn else "ok", "; ".join(note))
+
+
+# --------------------------------------------------------------------------
+# Round 50, lane rules 1 to 4: the rival lane from Taiwan. 3 ImportKey pages (sources.json: "lane_watch": true).
+#   lane rule 1: a new row with a Taiwan port of loading or a US west coast port of unlading, and the consignee is
+#                ASF GLOBAL, ANDYMARK, FIRST, or hidden.
+#   lane rule 2: a new row with a watch word in the goods text, or with one product word and a size in mm.
+#   lane rule 3: the chart count of the newest 2 months changes by 2 or more (NOTE).
+#   lane rule 4: the port panel count of a watched port rises (the ASF page).
+# h_importkey reads each page one time. The functions below get that answer. They make no request.
+# lane_parse(), lane_row_check() and lane_check() write no file: the tests call them with saved pages.
+# Keys of a company entry in sources.json:
+#   "lane_watch": true                  the page gets the checks of the lane rules (chart, port panel, visible rows)
+#   "lane_port_alert": ["Kaohsiung"]    lane rule 4: a rise of the panel count of these ports is an ALERT (the ASF page)
+#   "lane_port_min_rise": {"Los Angeles": 20}   optional, lane rule 4: a rise below this value is a NOTE. Default 1: each rise is an ALERT.
+#   "lane_us_ports": [...]              optional: the US ports of unlading of lane rule 1 for this page (default LANE_US_PORTS)
+#   "lane_west_level": "NOTE"           optional: the level of a row that agrees with lane rule 1 through its US port only
+#                                       (no Taiwan port, no watch word). Default "ALERT".
+# State: data/state/importkey_lane_<slug>.json (history of LANE_HISTORY polls at most).
+# --------------------------------------------------------------------------
+LANE_HISTORY = 60               # polls that one state file keeps
+LANE_SEEN_MAX = 4000            # row keys that one state file keeps
+LANE_BILLS_MAX = 2000           # bill numbers that one state file keeps
+LANE_MONTHS = 14                # months of the table "chart count and distinct visible bills"
+LANE_TEXT_MAX = 600             # characters of a goods text that the state file keeps. The rule check reads the full text.
+LANE_CHECK_MAX = 20000          # characters of a goods text that the rule check reads (the longest stored text has 7,060)
+LANE_PORT_READS = 10            # lane rule 4: a count must be above the highest count of this many last reads
+LANE_US_PORTS = ("los angeles", "long beach", "tacoma", "seattle", "oakland")
+LANE_TAIWAN_MORE = ("taiwan", "kaoshiung", "taoyuan", "tainan")     # more forms of a Taiwan port of loading (profile: taiwan_ports)
+LANE_PROFILE_POINTS = 40        # a game-piece word of andymark_profile.json with this many points or more is a watch word
+_NB, _NA = r"(?<![A-Za-z0-9])", r"(?![A-Za-z0-9])"      # no letter and no digit before, after
+
+
+def _spaced(word: str) -> str:
+    """The pattern of a word that the site cut with a space (line end) or wrote with a hyphen: 'ROUNDB ALL', 'BIO-CORE'."""
+    return "[ .-]?".join(re.escape(ch) for ch in word)
+
+
+# The watch words of round 50 (strong words: an ALERT for each buyer).
+# AM-5901, AM5901, AM 5901, AM-59, AM-59XX, AM#5901, AM.5901, AM - 5901. Not AM59050977-P (an item number of a different
+# buyer) and not "8 AM 5900 MAIN ST".
+AM59_RX = re.compile(_NB + r"AM(?:(?: ?[-#.] ?){1,2}|(?<!\d AM) ?)59(?:\d\d[A-Za-z]?|\dX|XX)?" + _NA, re.I)
+KKAM59_RX = re.compile(_NB + _spaced("KKAM59"), re.I)
+BIOCORE_RX = re.compile("BIOCORE|" + _NB + _spaced("BIOCORE"), re.I)
+LANE_STRONG = (("AM-59", AM59_RX), ("KK-AM59", KKAM59_RX), ("BIOCORE", BIOCORE_RX),
+               ("ROUNDBALL", re.compile("ROUNDBALL", re.I)), ("RUGBY", re.compile("RUGBY", re.I)))
+# KK-AM with X or with nothing in place of the digits: the site removed the digits of the part number.
+LANE_MASKED_RX = re.compile(_NB + r"KK[- ]?AM(?:[- ]?X{2,}|(?![- ]?\d)(?![A-Za-z]))", re.I)
+KKAM_NUMBER_RX = re.compile(_NB + r"K ?K[- ]?A ?M[- ]?(\d(?: ?\d){3})" + _NA, re.I)       # KK-AM6100, KK-AM24 99
+KKAM_ANY_RX = re.compile(_NB + r"K ?K[- ]?A ?M[- ]?(?:[\dX] ?){0,4}", re.I)
+AM_MASKED_RX = re.compile(_NB + r"AM ?[-#] ?X{2,4}" + _NA, re.I)       # AM-XXXX
+AM_BARE_RX = re.compile(_NB + r"AM-(?= |$)(?! ?\d)", re.I)             # "AM- INFLATABLE BALL": no digits after the hyphen
+ROUND_BALL_RX = re.compile(_NB + _spaced("ROUNDBALL") + "S?" + _NA, re.I)        # ROUND BALL, ROUNDB ALL
+# Known AndyMark freight that is not the game piece: the FTC floor tiles (FINDINGS.md, arrival 2026-11-05).
+KNOWN_FREIGHT_RX = re.compile(_NB + r"K ?K[- ]?A ?M[- ]?2 ?4 ?9 ?9" + _NA + "|" + _NB + _spaced("FTCSOFTTILE"), re.I)
+TILE_NAME_RX = re.compile(_NB + _spaced("FTCSOFTTILE") + "S?", re.I)
+# A bill with the tile text gets the NOTE only if the other text has none of these game-piece words.
+GAME_WORD_RX = re.compile(r"\bBALLS?\b|INFLATABLE|FOAM(?! ?(?:TILE|MAT|FLOOR))|RUGBY|GAME ?PIECE|SCORING ?ELEMENT", re.I)
+# A size in mm: "150MM", "(150 MM)", "( MM)" (the site removed the digits). Each part has a length limit: the time is linear.
+MM_RX = re.compile(r"\(?\s{0,3}(?:\d{1,6}(?:[.,]\d{1,4})?\s{0,3})?(?<![A-Za-z])MM(?![A-Za-z])\.?\s{0,3}\)?", re.I)
+# Words of a goods text that are not goods: packing units and bill words.
+NOT_GOODS = {"ctn", "ctns", "carton", "cartons", "plt", "plts", "pallet", "pallets", "pkg", "pkgs", "package", "packages",
+             "pcs", "pieces", "sets", "set", "box", "boxes", "bag", "bags", "case", "cases", "kgs", "cbm", "code", "scac",
+             "total", "only", "and", "the", "with", "for", "stc", "said", "contain", "nos", "inch", "inches",
+             "freight", "collect", "prepaid", "bullet", "acting", "agent", "behalf", "shipper", "shippers", "load", "count",
+             "dia", "diameter", "size", "each", "per", "approx"}
+# A reference in a goods text: "SC XXXXXXX", "S/C: XXXXXXXX", "NO:GCFL", "PO# 12345", "HS CODE 9506.62". The value is not a goods word.
+REF_RX = re.compile(r"(?<![A-Za-z])(?:S/?C|NO|NOS|NBR|CODE|PO|HTS|HS|REF|INV|INVOICE)\b\s?(?:[.:#]{1,3}\s?[A-Za-z0-9][\w./-]*|(?=X+\b|[A-Za-z./-]*\d)[\w./-]+)", re.I)
+# A word that tells the material or the form of the product. It does not count as a second goods word: "PU FOAM BALL 150MM".
+MATERIAL_WORDS = {"foam", "eva", "pvc", "rubber", "plastic", "vinyl", "polyurethane", "inflatable"}
+# A tool or hardware word (the profile list desc_routine has more). A named buyer with these goods gets no ALERT.
+TOOL_WORDS = ("socket", "wrench", "hose", "seal", "tool", "plier", "hammer", "drill", "nut", "washer", "valve", "knob", "handle",
+              "hinge", "clip", "rivet", "clamp", "grinder", "spanner", "screwdriver")
+TOOL_RX = re.compile(r"\b(?:" + "|".join(TOOL_WORDS) + r")(?:e?s)?\b", re.I)
+_MONTHS = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+_LEVELS = {"": 0, "NOTE": 1, "ALERT": 2}
+
+
+def _squash(s) -> str:
+    """"Kao Hsiung, China" -> "kaohsiungchina". The site and the profile write some port names with a space."""
+    return re.sub(r"[^a-z]", "", str(s or "").lower())
+
+
+def importkey_ports(doc: str, bad: list | None = None) -> dict | None:
+    """The port panel ("Top ports used by ...") of one ImportKey company page: {port name: count}. None if it is not found.
+    bad: a list that gets the items of the panel whose count is not a number."""
+    m = re.search(r"(?is)Top ports used by.{0,1500}?<ul\b[^>]*>(.*?)</ul>", doc)
+    if not m or "port name" not in m.group(1).lower():
+        return None
+    ports = {}
+    for li in re.findall(r'(?is)<li class="dwnnor">(.*?)</li>', m.group(1)):
+        cells = [strip_tags(c) for c in re.findall(r'(?is)<div class="dwncol[^"]*">(.*?)</div>', li)]
+        if len(cells) >= 2 and cells[0] and re.fullmatch(r"\d{1,3}(?:,\d{3})+|\d+", cells[1]):
+            ports[cells[0]] = int(cells[1].replace(",", ""))
+        elif bad is not None and cells and cells[0]:
+            bad.append(f"{cells[0][:40]} ('{cells[1][:20] if len(cells) > 1 else ''}')")
+    return ports or None
+
+
+def chart_months(chart: dict, bad: list | None = None) -> dict:
+    """{"Dec 2026": "223"} -> {"2026-12": 223}. An entry that is not a month and a count is dropped (and goes in `bad`)."""
+    out = {}
+    for label, val in (chart or {}).items():
+        m = re.fullmatch(r"\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{4})\s*", str(label))
+        if m and m.group(1).lower() in _MONTHS and re.fullmatch(r"\d+", str(val).strip()):
+            out[f"{m.group(2)}-{_MONTHS[m.group(1).lower()]:02d}"] = int(val)
+        elif bad is not None:
+            bad.append(f"'{str(label)[:20]}' = '{str(val)[:12]}'")
+    return out
+
+
+def lane_parse(doc: str, rows: list | None = None, chart: dict | None = None) -> dict:
+    """The month chart, the port panel and the visible rows of one page, and the layout problems.
+    rows, chart: the result of _importkey_parse(), if the caller has it.
+    A part that is read in part is a layout problem too: a row item with no date, a chart with more labels than values,
+    a month label or a panel count with a different form."""
+    if rows is None or chart is None:
+        rows, chart = _importkey_parse(doc)
+    bad_months, bad_ports = [], []
+    months, ports = chart_months(chart, bad_months), importkey_ports(doc, bad_ports)
+    labels, vals = _importkey_chart(doc)
+    problems = []
+    if not months:
+        problems.append("month chart not found")
+    elif len(labels) != len(vals):
+        problems.append(f"month chart has {len(labels)} labels and {len(vals)} values (no chart comparison)")
+        months = {}
+    elif bad_months:
+        problems.append("month chart entry not read: " + ", ".join(bad_months[:3]))
+    if not ports:
+        problems.append("port panel not found")
+    if bad_ports:
+        problems.append("port panel count not read: " + ", ".join(bad_ports[:3]))
+    # Row items of the page (not the script template, which starts with a quote) that the row parser did not read.
+    items = 0
+    for li in re.findall(r'<li class="dwnnor">(.*?)</li>', doc, re.S):
+        cells = re.findall(r'<div class="dwncol ship[^"]*">(.*?)</div>', li, re.S)
+        if len(cells) >= 7 and "_source" not in cells[0] and not strip_tags(cells[0]).startswith(("'", '"')):
+            items += 1
+    if not rows:
+        problems.append("no visible rows found")
+    elif items > len(rows):
+        problems.append(f"{items - len(rows)} row items not read (the first cell is not a date of the form YYYY-MM-DD)")
+    return {"rows": rows, "chart": months or None, "ports": ports, "problems": problems}
+
+
+def lane_short(problems: list) -> str:
+    """The parts of the page with a layout problem, as a short text for the health note: "chart, panel, rows"."""
+    parts = []
+    for p in problems or []:
+        part = "chart" if p.startswith("month chart") else "panel" if p.startswith("port panel") else "rows"
+        if part not in parts:
+            parts.append(part)
+    return ", ".join(parts)
+
+
+def lane_buyer(consignee, prof: dict) -> str:
+    """The class of a consignee name: asf, andymark, first, hidden, forwarder (a forwarder of the profile),
+    or other (a different named buyer). The comparison ignores case, punctuation and extra spaces."""
+    c = re.sub(r"[^a-z0-9*]+", " ", str(consignee or "").lower()).strip()
+    hidden = {re.sub(r"[^a-z0-9*]+", " ", str(h).lower()).strip() for h in prof.get("hidden_markers", [""])} | {""}
+    if c in hidden or re.fullmatch(r"[x* ]+", c):
+        return "hidden"
+    if re.search(r"(?:^| )a?a ?s ?f ?g(?:lo?|o)b", c):           # ASF GLOBAL, A.S.F. GLOBAL, ASF-GLOBAL, AASF GLOBAL, ASF GLBL, ASF GLOBA
+        return "asf"
+    if re.search(r"(?:^| )andy ?mark", c) or any(re.search(r"(?:^| )" + re.escape(str(n).lower()), c) for n in prof.get("consignee_names", [])):
+        return "andymark"
+    if re.search(r"for inspiration|(?:^| )(?:us|u s|united states) first(?: |$)|(?:^| )first robotics|(?:^| )f i r s t(?: |$)"
+                 r"|^first(?: (?:law|inspires|hq|inc|c o)(?: .*)?)?$", c):
+        return "first"
+    m = re.match(r"to (?:the )?order(?: of)?(?: the)?(?: (.*))?$", c)
+    if m:           # "TO ORDER", "TO THE ORDER OF SHIPPER", "TO THE ORDER OF ... BANK": the buyer is hidden
+        rest = (m.group(1) or "").strip()
+        if rest in ("", "shipper", "holder", "bearer") or re.search(r"\bbank\b", rest):
+            return "hidden"
+        return lane_buyer(rest, prof)
+    if any(f in c for f in prof.get("forwarders", {})):
+        return "forwarder"
+    return "other"
+
+
+def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
+    """The watch words in a goods text: a list of (kind, label, position). The first entry of each label only.
+    strong: the list of round 50 (AM-59, KK-AM59, BIOCORE, ROUNDBALL, RUGBY) and KK-AM with hidden digits.
+    part:   a different AndyMark part number (KK-AM + 4 digits, not 2499), or AM- with X in place of the digits.
+    plain:  ROUND BALL, and the strong game-piece words of the profile (not in the list of round 50).
+    weak:   AM- with no digits."""
+    hits: list[tuple[str, str, int]] = []
+    for label, rx in LANE_STRONG:
+        m = rx.search(text)
+        if m:
+            found = one_line(m.group(0)).upper()
+            hits.append(("strong", found if label == "AM-59" else label, m.start()))
+    numbers = [(re.sub(r"\D", "", m.group(1)), m.start()) for m in KKAM_NUMBER_RX.finditer(text)]
+    # A KK-AM with hidden digits next to the tile name is the tile number, if the text does not have KK-AM2499 for that name.
+    tiles = max(0, len(TILE_NAME_RX.findall(text)) - sum(num == "2499" for num, _ in numbers))
+    masked = list(LANE_MASKED_RX.finditer(text))
+    if len(masked) > tiles:
+        hits.append(("strong", "KK-AM (the digits are hidden)", masked[tiles].start()))
+    for num, pos in numbers:
+        if not num.startswith("59") and num != "2499":
+            hits.append(("part", "KK-AM" + num, pos))
+    rest = KKAM_ANY_RX.sub(lambda m: " " * len(m.group(0)), text)       # same length: the positions stay
+    m = AM_MASKED_RX.search(rest)
+    if m:
+        hits.append(("part", "AM-XXXX (the digits are hidden)", m.start()))
+    m = AM_BARE_RX.search(rest)
+    if m:
+        hits.append(("weak", "AM- (no digits)", m.start()))
+    if "ROUNDBALL" not in text.upper():
+        m = ROUND_BALL_RX.search(text)
+        if m:
+            hits.append(("plain", "ROUND BALL", m.start()))
+    known = {"ROUNDBALL", "ROUND BALL", "BIOCORE", "RUGBY"}
+    for w, pts in (prof.get("desc_game_piece") or {}).items():
+        if pts < LANE_PROFILE_POINTS or w.startswith("re:") or w.upper() in known:
+            continue
+        for m in re.finditer(_NB + _spaced(re.sub(r"\s+", "", w)), text, re.I):
+            if w.lower() == "game piece" and text[max(0, m.start() - 6):m.start()].upper() == "BOARD ":
+                continue        # "BOARD GAME PIECES" is a toy, not a game piece of the competition
+            hits.append(("plain", w.upper(), m.start()))
+            break
+    out, labels = [], set()
+    for h in hits:
+        if h[1] not in labels:
+            labels.add(h[1])
+            out.append(h)
+    return out
+
+
+def is_tool_word(word: str, prof: dict) -> bool:
+    w = word.lower()
+    return bool(TOOL_RX.fullmatch(w)) or any(r in w for r in (prof.get("desc_routine") or {}))
+
+
+def one_word_mm(text: str, prof: dict) -> str:
+    """The pattern of the 2026 piece ('( MM) ROUNDBALL'): one product word and a size in mm, and no other goods word.
+    Returns the product word, or "". A routine part word of the profile (desc_routine) is not a product word.
+    Packing words, bill words, references ("SC XXXXXXX") and words of X are not goods words.
+    A material word before the product word ("PU FOAM BALL") is not a second goods word."""
+    text = one_line(str(text or ""))[:LANE_CHECK_MAX]
+    if not MM_RX.search(text):
+        return ""
+    rest = REF_RX.sub(" ", MM_RX.sub(" ", text))
+    words = [w.strip("-'") for w in re.findall(r"[A-Za-z][A-Za-z'-]{2,}", rest)]
+    words = [w for w in words if len(re.sub(r"[^A-Za-z]", "", w)) >= 3 and w.lower() not in NOT_GOODS
+             and not re.fullmatch(r"[Xx-]+", w)]
+    core = [w for w in words if w.lower() not in MATERIAL_WORDS]
+    if len(core) == 0 and len(words) == 1:
+        core = words
+    if len(core) != 1:
+        return ""
+    w = core[0].lower()
+    return "" if any(r in w for r in (prof.get("desc_routine") or {})) else core[0].upper()
+
+
+def _lane_text(row: dict) -> str:
+    return one_line(str(row.get("description") or ""))
+
+
+def lane_row_key(row: dict) -> str:
+    """The key of a visible row: bill number, consignee and goods text (hash of the full text).
+    A row with no bill number has the date and the shipper in place of the bill number."""
+    tail = f"{sha(str(row.get('consignee') or ''))[:6]}|{sha(_lane_text(row))[:10]}"
+    if row.get("bol"):
+        return f"{row['bol']}|{tail}"
+    return f"|{row.get('arrival_date', '')}|{sha(str(row.get('shipper') or ''))[:6]}|{tail}"
+
+
+def lane_content_key(row: dict) -> str:
+    """The key of a row without its bill number. It finds a row again when the site adds the bill number later."""
+    return lane_row_key(dict(row, bol=""))
+
+
+def lane_row_check(row: dict, prof: dict, us_ports: tuple = LANE_US_PORTS, west_level: str = "ALERT") -> dict:
+    """Lane rules 1 and 2 of round 50 for one visible row. The check reads the full goods text.
+    Returns {level: ALERT, NOTE or "", why: [causes], buyer, words: [watch words], pos: place of the first watch word or None}.
+    us_ports: the US ports of unlading of lane rule 1 (sources.json can give a different list for one page: "lane_us_ports").
+    west_level: the level of a row that agrees with lane rule 1 through its US port only (sources.json: "lane_west_level")."""
+    text = _lane_text(row)[:LANE_CHECK_MAX]
+    buyer = lane_buyer(row.get("consignee"), prof)
+    origin, us = _squash(row.get("origin_port")), _squash(row.get("us_port"))
+    tw_ports = tuple(prof.get("taiwan_ports", ["kaohsiung", "keelung", "taipei", "taichung"])) + LANE_TAIWAN_MORE
+    taiwan = any(_squash(p) in origin for p in tw_ports)
+    west = any(_squash(p) in us for p in us_ports)
+    hits, product = lane_hits(text, prof), one_word_mm(text, prof)
+    known = bool(KNOWN_FREIGHT_RX.search(text))
+    other_text = KNOWN_FREIGHT_RX.sub(" ", TILE_NAME_RX.sub(" ", text)) if known else text
+    game_word = GAME_WORD_RX.search(other_text) if known else None
+    known_only = known and not hits and not product and not game_word      # the bill has the tile text and no other watched goods
+    watched = buyer in ("asf", "andymark", "first", "hidden")
+    who = {"asf": "ASF GLOBAL", "andymark": "ANDYMARK", "first": "FIRST", "hidden": "hidden or empty"}.get(buyer, "")
+    tools = bool(TOOL_RX.search(text)) or any(r in text.lower() for r in (prof.get("desc_routine") or {}))
+    why, level = [], ""
+
+    def up(new: str) -> str:
+        return new if _LEVELS.get(new, 0) > _LEVELS[level] else level
+
+    strong = [h[1] for h in hits if h[0] == "strong"]
+    general = [h[1] for h in hits if h[0] in ("part", "plain")]
+    weak = [h[1] for h in hits if h[0] == "weak"]
+    if strong:
+        level = "ALERT"
+        why.append("lane rule 2: the goods text has " + ", ".join(strong))
+    if general and (watched or buyer == "forwarder"):
+        level = "ALERT"
+        why.append("lane rule 2: the goods text has " + ", ".join(general))
+    elif general:
+        shown = [h[1] for h in hits if h[0] == "part" or (h[0] == "plain" and not tools)]
+        if shown:
+            level = up("NOTE")
+            why.append("the goods text has " + ", ".join(shown) + ", but the row names a different buyer")
+    if weak:
+        level = up("NOTE")
+        why.append("the goods text has " + ", ".join(weak))
+    if product and buyer in ("other", "forwarder") and is_tool_word(product, prof):
+        level = up("NOTE")
+        why.append(f"the goods text is one product word ({product}) and a size in mm, but {product} is a tool or hardware word "
+                   "and the row names a different buyer")
+    elif product:
+        level = "ALERT"
+        why.append(f"lane rule 2: the goods text is one product word ({product}) and a size in mm")
+    if (taiwan or west) and watched:
+        why.append("lane rule 1: " + " and ".join((["Taiwan port of loading"] if taiwan else []) + (["US west coast port of unlading"] if west else []))
+                   + f", and the consignee is {who}")
+        if known_only:
+            level = up("NOTE")
+        elif taiwan or level == "ALERT":
+            level = "ALERT"
+        else:
+            level = up(west_level if west_level in _LEVELS else "ALERT")
+    if known_only:
+        why.append("the goods text has KK-AM2499 or 'FTC soft tiles' and no other watched goods: known AndyMark freight (floor tiles), not the game piece")
+        level = up("NOTE")
+    elif known:
+        why.append("the goods text has KK-AM2499 or 'FTC soft tiles' (known AndyMark freight, floor tiles)"
+                   + (f" and other goods ({one_line(game_word.group(0)).upper()})" if game_word else " and a watch word"))
+        level = up("NOTE")
+    pos = min((h[2] for h in hits), default=None)
+    words = sorted({h[1] for h in hits if h[0] != "weak"} | ({f"{product} + mm"} if product else set()))
+    return {"level": level, "why": why, "buyer": buyer, "words": words, "pos": pos}
+
+
+def lane_row_text(row: dict) -> str:
+    return (f"{row.get('arrival_date', '')} {row.get('shipper', '')} > {row.get('consignee') or '(hidden)'}: "
+            f"{_lane_text(row)[:110]}; {row.get('origin_port', '')} > {row.get('us_port', '')}; bill {row.get('bol') or '(none)'}")
+
+
+def lane_goods_detail(row: dict, pos: int | None) -> str:
+    """The goods text for the detail of an event: the start of the text, and the part near the first watch word
+    if the word is not in the start."""
+    text = _lane_text(row)
+    out = "goods text" + (f" ({len(text)} characters, the start)" if len(text) > 360 else "") + ": " + text[:360]
+    if pos is not None and pos > 300:
+        a = max(0, pos - 100)
+        out += f"\ngoods text near the watch word (character {pos + 1}): " + ("..." if a else "") + text[a:pos + 200]
+    return out
+
+
+def port_count(ports: dict | None, name: str) -> int | None:
+    """The count of a port in a panel, or None if the panel does not show the port."""
+    hits = [n for p, n in (ports or {}).items() if _squash(name) in _squash(p)]
+    return sum(hits) if hits else None
+
+
+def panel_text(ports: dict | None) -> str:
+    """A port panel as text, the highest count first (the order of the page)."""
+    return "; ".join(f"{p} {n}" for p, n in sorted((ports or {}).items(), key=lambda kv: (-kv[1], kv[0])))
+
+
+def lane_state_clean(st) -> tuple[dict, list[str]]:
+    """A copy of the stored state with the right form, and the names of the parts that had a wrong form.
+    A part with a wrong form becomes an empty value. If the list of seen rows is lost, the next read is a first read."""
+    bad: list[str] = []
+    try:
+        st = json.loads(json.dumps(st)) if isinstance(st, dict) else {}
+    except Exception:
+        st, bad = {}, ["file"]
+
+    def is_count_map(v) -> bool:
+        return isinstance(v, dict) and all(isinstance(n, int) and not isinstance(n, bool) for n in v.values())
+
+    def is_marks(v, key: str) -> bool:
+        return isinstance(v, list) and all(isinstance(x, dict) and isinstance(x.get(key), str) and x.get("level", "") in _LEVELS
+                                           and isinstance(x.get("words", []), list) for x in v)
+
+    checks = (("seen", lambda v: isinstance(v, list) and all(isinstance(x, str) for x in v), []),
+              ("bills", lambda v: is_marks(v, "bol"), []), ("nobill", lambda v: is_marks(v, "key"), []),
+              ("months", lambda v: isinstance(v, dict) and all(isinstance(m, dict) and isinstance(m.get("bills"), list)
+                                                               and isinstance(m.get("rows"), list) for m in v.values()), {}),
+              ("port_seen", is_count_map, {}))
+    for key, ok, empty in checks:
+        if key in st and not ok(st[key]):
+            bad.append(key)
+            st[key] = empty
+        st.setdefault(key, empty)
+    hist = st.get("history", [])
+    good = []
+    if not isinstance(hist, list):
+        hist = []
+        bad.append("history")
+    for h in hist:
+        if (isinstance(h, dict) and (h.get("chart") is None or is_count_map(h["chart"])) and (h.get("ports") is None or is_count_map(h["ports"]))
+                and isinstance(h.get("rows", []), list) and all(isinstance(r, dict) for r in h.get("rows", []))):
+            good.append(h)
+        elif "history" not in bad:
+            bad.append("history")
+    st["history"] = good
+    if {"seen", "bills", "nobill", "file"} & set(bad):
+        st["rows_init"] = False
+    return st, bad
+
+
+def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, port_alert: tuple = (),
+               us_ports: tuple = LANE_US_PORTS, port_min_rise: dict | None = None, west_level: str = "ALERT") -> tuple[dict, list[dict]]:
+    """Round 50, lane rules 1 to 4. Compares one read of a page (lane_parse) with the stored state of the page.
+    Returns (new state, list of {level, kind, title, detail}). The function writes nothing.
+    port_alert: the ports of lane rule 4. port_min_rise: {port: value}, a rise below the value is a NOTE (default: each rise is an ALERT).
+    us_ports, west_level: see lane_row_check().
+    The first read of the rows stores them and gives a NOTE at most. A part that was not found gives no comparison.
+    One bill gives one line in one poll. A bill that the tracker saw before gives a line again only if a new row of the
+    bill has a higher level or a watch word that the rows before did not have."""
+    st, repaired = lane_state_clean(st)         # a copy: the caller keeps its state
+    hist = st["history"]
+    flags = []
+    if repaired:
+        text = (f"lane watch {slug}: the stored state had a wrong form ({', '.join(repaired)}). The tracker repaired it."
+                + ("" if st.get("rows_init") else " The next read of the rows is a first read."))
+        flags.append({"level": "NOTE", "kind": "lane_state", "title": text, "detail": text})
+    rows, keys = [], set()
+    for r in parsed.get("rows") or []:
+        if isinstance(r, dict) and lane_row_key(r) not in keys:
+            keys.add(lane_row_key(r))
+            rows.append(r)
+
+    # Lane rules 1 and 2: new visible rows, one group for each bill.
+    known_keys = set(st["seen"])
+    first = not st.get("rows_init")
+    new_rows = [r for r in rows if lane_row_key(r) not in known_keys]
+    checks = [(r, lane_row_check(r, prof, us_ports, west_level)) for r in new_rows]
+    bills = {b["bol"]: b for b in st["bills"]}
+    nobill = {b["key"]: b for b in st["nobill"]}
+    groups: dict[str, list] = {}
+    for r, c in checks:
+        groups.setdefault(str(r.get("bol") or "") or "|" + lane_row_key(r), []).append((r, c))
+    if first and rows:
+        match = [(r, c) for r, c in checks if c["level"]]
+        text = (f"lane watch {slug}: first read. The tracker stored {len(rows)} visible rows. "
+                + (f"{len(match)} rows agree with lane rule 1 or lane rule 2 (no alert on the first read): "
+                   + " // ".join(lane_row_text(r) + " (" + "; ".join(c["why"]) + ")" for r, c in match[:5]) if match
+                   else "No row agrees with lane rule 1 or lane rule 2."))
+        flags.append({"level": "NOTE", "kind": "lane_first_read", "title": text, "detail": text, "baseline": True})
+    for gid, items in groups.items():
+        bol = "" if gid.startswith("|") else gid
+        level = max((c["level"] for _, c in items), key=lambda x: _LEVELS[x])
+        words = sorted({w for _, c in items for w in c["words"]})
+        before = bills.get(bol) if bol else None
+        if bol and before is None:      # the same rows were on the page with no bill number
+            old = [nobill[lane_content_key(r)] for r, _ in items if lane_content_key(r) in nobill]
+            if len(old) == len(items):
+                before = {"level": max((o.get("level", "") for o in old), key=lambda x: _LEVELS[x]),
+                          "words": sorted({w for o in old for w in o.get("words", [])})}
+        again = before is not None and (_LEVELS[level] > _LEVELS[before.get("level", "")] or not set(words) <= set(before.get("words", [])))
+        if not first and level and (before is None or again):
+            r, c = max(items, key=lambda rc: _LEVELS[rc[1]["level"]])
+            causes = list(dict.fromkeys(w for _, x in items for w in x["why"]))
+            if before is not None:
+                causes.append("the tracker saw this bill before; the new row has a higher level or a new watch word")
+            sc = None
+            try:
+                import correlate
+                sc = correlate.score(dict(r, source="importkey"), prof)
+            except Exception:
+                pass
+            head = (f"new row {lane_row_text(r)}" if len(items) == 1
+                    else f"{len(items)} new rows of bill {bol}. First row with a cause: {lane_row_text(r)}")
+            flags.append({"level": level, "kind": "lane_row" if level == "ALERT" else "lane_row_note",
+                          "title": f"lane watch {slug}: {head}. Cause: " + "; ".join(causes) + ".",
+                          "detail": f"page: {slug}\n" + lane_goods_detail(r, c["pos"]) + "\n"
+                                    f"route: {r.get('origin_port', '')} > {r.get('us_port', '')}\nbill: {r.get('bol', '')}\n"
+                                    + "\n".join(causes)
+                                    + (f"\ncorrelation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
+                                       f"game piece {sc['game_piece']}" if sc else "")
+                                    + ("\nall new rows of the bill:\n" + "\n".join(lane_row_text(x) for x, _ in items[:8]) if len(items) > 1 else "")})
+        # the state of the bill: the highest level and all watch words of its rows
+        if before is not None:
+            level = max(level, before.get("level", ""), key=lambda x: _LEVELS[x])
+            words = sorted(set(words) | set(before.get("words", [])))
+        if bol:
+            bills.pop(bol, None)
+            bills[bol] = {"bol": bol, "level": level, "words": words}
+        else:
+            for r, c in items:
+                nobill[lane_content_key(r)] = {"key": lane_content_key(r), "level": c["level"], "words": c["words"]}
+    if rows:
+        st["rows_init"] = True
+        st["seen"] = (st["seen"] + [lane_row_key(r) for r in new_rows])[-LANE_SEEN_MAX:]
+        st["bills"] = list(bills.values())[-LANE_BILLS_MAX:]
+        st["nobill"] = list(nobill.values())[-LANE_BILLS_MAX:]
+        months = st["months"]
+        for r in rows:
+            m = months.setdefault(str(r.get("arrival_date", ""))[:7], {"bills": [], "rows": []})
+            if r.get("bol") and r["bol"] not in m["bills"]:
+                m["bills"].append(r["bol"])
+            if lane_row_key(r) not in m["rows"]:
+                m["rows"].append(lane_row_key(r))
+        st["months"] = {k: months[k] for k in sorted(months)[-LANE_MONTHS:]}
+
+    # Lane rule 3: the chart count of the newest 2 months (information).
+    chart = parsed.get("chart")
+    old_chart = next((h["chart"] for h in reversed(hist) if h.get("chart")), None)
+    if chart and old_chart:
+        for m in sorted(chart)[-2:]:
+            was = old_chart.get(m, 0)
+            if abs(chart[m] - was) >= 2:
+                text = (f"lane watch {slug}: the chart count of {m} changed from {was} to {chart[m]} "
+                        f"({chart[m] - was:+d}) between 2 polls.")
+                flags.append({"level": "NOTE", "kind": "lane_chart", "title": text, "detail": text})
+
+    # Lane rule 4: a rise of the count of a watched port in the port panel (the ASF page).
+    # The count must be above the highest count of the last LANE_PORT_READS reads. A port that leaves the panel
+    # (the panel shows 5 ports) and comes back with a count that is not higher gives nothing.
+    ports = parsed.get("ports")
+    past_panels = [h["ports"] for h in hist if h.get("ports")][-LANE_PORT_READS:]
+    if ports:
+        for name in port_alert:
+            n = port_count(ports, name)
+            if n is None:
+                continue
+            past = [c for c in (port_count(p, name) for p in past_panels) if c is not None]
+            base = max(past) if past else st["port_seen"].get(name)
+            text = ""
+            if past_panels and base is None:
+                text, level = f"lane watch {slug}: {name} is new in the port panel with a count of {n}.", "ALERT"
+            elif past_panels and n > base:
+                level = "ALERT" if n - base >= int((port_min_rise or {}).get(name, 1)) else "NOTE"
+                text = f"lane watch {slug}: the port panel count of {name} rose from {base} to {n} ({n - base:+d})."
+            if text:
+                flags.append({"level": level, "kind": "lane_port" if level == "ALERT" else "lane_port_note", "title": text,
+                              "detail": text + "\npanel now: " + panel_text(ports) + "\npanel before: " + panel_text(past_panels[-1])})
+            st["port_seen"][name] = n
+
+    hist.append({"ts": ts, "chart": chart, "ports": ports, "problems": parsed.get("problems") or [],
+                 "rows": [dict(r, description=_lane_text(r)[:LANE_TEXT_MAX]) for r in rows]})
+    st.update({"slug": slug, "history": hist[-LANE_HISTORY:], "last_ok": ts})
+    st.setdefault("first_ok", ts)
+    return st, flags
+
+
+def lane_state_id(slug: str) -> str:
+    return "importkey_lane_" + re.sub(r"[^a-z0-9-]", "_", slug.lower())
+
+
+def lane_poll(src: dict, run: Run, c: dict, url: str, doc: str, rows: list, chart: dict, prof: dict) -> list[tuple[str, str]]:
+    """Round 50, lane rules, for one page that h_importkey read. Stores data/state/importkey_lane_<slug>.json,
+    writes the events and prints the lines. Returns the warnings for the health table: (kind, short text),
+    kind "layout" (the page) or "state" (the state file was repaired)."""
+    slug = c["slug"]
+    parsed = lane_parse(doc, rows, chart)
+    min_rise = c.get("lane_port_min_rise") if isinstance(c.get("lane_port_min_rise"), dict) else None
+    st, flags = lane_check(slug, parsed, load_state(lane_state_id(slug)), prof, run.ts, tuple(c.get("lane_port_alert", ())),
+                           tuple(c.get("lane_us_ports", LANE_US_PORTS)), min_rise, str(c.get("lane_west_level", "ALERT")))
+    save_state(lane_state_id(slug), st)
+    for f in flags:
+        run.flag(src, f["level"], f["kind"], f["title"], url, f["detail"], baseline=f.get("baseline", False))
+    warn = [("state", slug)] if any(f["kind"] == "lane_state" for f in flags) else []
+    if parsed["problems"]:
+        print(f"NOTE lane watch {slug}: the page layout is not as expected ({', '.join(parsed['problems'])}). "
+              "The tracker made no comparison for this part.", flush=True)
+        warn.append(("layout", f"{slug} ({lane_short(parsed['problems'])})"))
+    return warn
+
+
+def lane_report(slug: str, st: dict, port_alert: tuple = ()) -> list[str]:
+    """The lines of data/REPORT.md for one page of the lane watch: chart, port panel, visible rows, month table."""
+    st = lane_state_clean(st)[0]
+    hist = st["history"]
+    if not hist:
+        return [f"### ImportKey page `{slug}`", "", "No stored read.", ""]
+    last = hist[-1]
+    chart = next((h["chart"] for h in reversed(hist) if h.get("chart")), None) or {}
+    ports = next((h["ports"] for h in reversed(hist) if h.get("ports")), None) or {}
+    L = [f"### ImportKey page `{slug}`", "",
+         f"Last read: {last.get('ts', '')}. Stored reads: {len(hist)} (the file keeps {LANE_HISTORY} at most).",
+         "- Layout problems of the last read: " + (", ".join(last.get("problems") or []) or "none") + ".",
+         "- Month chart (shipments for each month): " + ("; ".join(f"{m} {n}" for m, n in sorted(chart.items())) or "not found") + ".",
+         "- Port panel (the highest count first): " + (panel_text(ports) or "not found") + "."]
+    hidden = [p for p in port_alert if ports and port_count(ports, p) is None]
+    if hidden:
+        L.append(f"- Watched ports that the panel does not show: {', '.join(hidden)}. The panel shows {len(ports)} ports. The tracker cannot read "
+                 "the count of a port below them: lane rule 4 gives a line for such a port only when the port comes into the panel.")
+    L += ["", "| Date | Shipper | Consignee | Goods text | Ports | Bill |", "|---|---|---|---|---|---|"]
+    cell = lambda s, n: str(s or "").replace("|", "/")[:n]
+    for r in last.get("rows") or []:
+        L.append(f"| {cell(r.get('arrival_date'), 10)} | {cell(r.get('shipper'), 34)} | {cell(r.get('consignee'), 26) or '(hidden)'} | "
+                 f"{cell(r.get('description'), 90)} | {cell(r.get('origin_port'), 22)} > {cell(r.get('us_port'), 26)} | {cell(r.get('bol'), 20)} |")
+    if not last.get("rows"):
+        L.append("| - | - | - | no visible row in the last read | - | - |")
+    months = st["months"]
+    L += ["", "| Month | Chart count | Distinct bills in the rows that the tracker saw | Distinct rows that the tracker saw |", "|---|---|---|---|"]
+    more_rows = more_bills = False
+    for m in sorted(set(months) | set(sorted(chart)[-3:])):
+        b, r = len(months.get(m, {}).get("bills", [])), len(months.get(m, {}).get("rows", []))
+        L.append(f"| {m} | {chart.get(m, '-')} | {b} | {r} |")
+        more_rows |= m in chart and r > chart[m]
+        more_bills |= m in chart and b > chart[m]
+    L += ["", "Reading: the page shows the newest rows only, thus the counts of the tracker are a lower limit. "
+          + ("The tracker saw more distinct bills than the chart count of a month: the chart does not count bills. " if more_bills
+             else "The tracker saw more distinct rows than the chart count of a month: the chart does not count rows. " if more_rows
+             else "No month has more seen rows or bills than its chart count: no conclusion at this time. ")
+          + "If the chart count stays equal to the count of distinct bills while one bill has many rows, the chart counts bills, not rows.", ""]
+    return L
+
+
+def round50_lines(cfg: dict) -> list[str]:
+    """The section "Round 50 watch rules" of data/REPORT.md. It reads the stored state only."""
+    L = ["", "## 7. Round 50 watch rules", "",
+         "Lane rules 1 to 4: the rival lane from Taiwan (3 ImportKey pages). Product rule: the typed weight of the product am-5901. "
+         "The tracker prints a line that starts with ALERT or NOTE when a rule applies.", ""]
+    for s in cfg.get("sources", []):
+        if s.get("disabled"):
+            continue
+        for c in s.get("companies", []) if s.get("type") == "importkey" else []:
+            if isinstance(c, dict) and c.get("lane_watch"):
+                L += lane_report(c["slug"], load_state(lane_state_id(c["slug"])), tuple(c.get("lane_port_alert", ())))
+        if s.get("product_watch"):
+            st = load_state(s["id"])
+            parts = product_parts(st.get("product_flat") if isinstance(st.get("product_flat"), dict) else st.get("flat") or {})
+            L += [f"### Product data `{s['id']}`", ""]
+            if st.get("product_missing") and parts["variants"]:
+                L.append(f"- The answers have no product data since {st['product_missing']}. The lines below show the last stored product data.")
+            for vid, v in parts["variants"].items():
+                g = v.get("grams")
+                num = to_number(g) is not None
+                L.append(f"- Variant {v.get('sku') or vid} ('{v.get('title')}'): weight " + ("none" if g is None else f"{g} g")
+                         + (" (placeholder, no typed weight)" if is_placeholder(g) else
+                            f" (the value can be a second placeholder: {odd_weight(g)})" if num and odd_weight(g) else
+                            f" = {g / 1000:.2f} kg; with the padding factor of approximately {PADDING_FACTOR:g} (GUESS) the true mass can be "
+                            f"approximately {g / 1000 / PADDING_FACTOR:.2f} kg" if num and g > 0 else "")
+                         + f"; barcode {v.get('barcode') or 'none'}.")
+            L += [f"- Options: {'; '.join(parts['options']) or 'none'}.", f"- Count of images: {len(parts['images'])}.", ""]
+            if not parts["variants"]:
+                L[-3:] = ["No stored read.", ""]
+    return L
 
 
 def _vessel_parse(doc: str) -> dict:
@@ -1581,6 +2523,10 @@ def write_report(cfg: dict, run_ts: str, health: dict) -> None:
                  f"  \n  Cause: {h.get('note', '')}")
     if not man:
         L.append("None.")
+    try:
+        L += round50_lines(cfg)
+    except Exception as e:      # a fault of this section must not stop the report
+        L += ["", "## 7. Round 50 watch rules", "", f"This section was not made: {type(e).__name__}: {e}"]
     REPORT.write_text("\n".join(L) + "\n")
 
 
