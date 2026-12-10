@@ -95,6 +95,17 @@ The live page has the same moves and times. It adds the terminal names that the 
 - The file confirms one known fact: India sends approximately Rs. 2.6 crore of rugby balls to the USA in September 2026 (`data/INDIA_STATS.md`), which is approximately 16% of the Punjab total of that month. Most Punjab rugby balls go to other countries.
 - A selection with more value (if the site has it): country USA, code 95066940, district Jalandhar, months July to November 2026, with the count of pieces.
 
+### F2. Second try on the public portal (a person, 2026-12-10): the selection with more value is not possible
+
+- Selection: code 95066940, state Punjab, country U S A, months September to November 2026.
+- Result: 1 row. Country "World", state Punjab, September 2026: Rs. 16.188 crore, 1.696 million USD. This is the same value as in the table above (16.19).
+- The page ignores the country when a state is selected. Thus the value is Punjab to all countries.
+- The page has no district filter and no district column. Jalandhar cannot be separated.
+- The page gives values only. It gives no count of pieces and no count of shipments.
+- October and November 2026 gave no columns. LIKELY: the portal has data to September 2026 only. This agrees with `data/INDIA_STATS.md` (October is not published).
+- Not tested: the version of the portal behind the "Login" button, and a data request to DGCI&S. It is not known if one of them gives district by country.
+- Result: the public state page cannot show the lot. Likelihood ratio 1.0. A and B do not change. Step 7 of `HUMAN_STEPS.md` is closed.
+
 ## G. Adani Mundra terminal container page (a person, 2026-12-10)
 
 - Terminal CT04. Container FSCU8311034. Status EXPORT, FULL, general cargo. Line CMA. ISO code 4510. POD USORF.

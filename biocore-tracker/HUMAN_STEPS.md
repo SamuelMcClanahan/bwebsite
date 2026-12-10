@@ -42,7 +42,7 @@ Do the steps in this sequence. Step 1 has the largest effect.
 | 4 | Taiwan customs statistics | 20 minutes | free | Medium (shows a competing lot from Taiwan) |
 | 5 | Onshape public search | 5 minutes | free | **Done 2026-12-10** (do it again in the last week before kickoff) |
 | 6 | USPTO trademark search | 10 minutes | free | **Done 2026-12-10** |
-| 7 | India trade statistics by district | 10 minutes | free | **Done in part 2026-12-10** (the file has no buyer and no weight) |
+| 7 | India trade statistics by district | 10 minutes | free | **Closed 2026-12-10** (the public page has no district, no country with a state, no count) |
 | 8 | Container search in India | 10 minutes | free | **Done 2026-12-10** |
 | 9 | Trade-data sites with an account | 30 minutes | free to paid | Medium, if the site shows the bill |
 | 10 | Census files by hand | 10 minutes | free | Only on 2027-01-07, and only if the script is refused |
@@ -353,7 +353,7 @@ Why: the container came on 2026-11-09 and left the rail ramp on 2026-11-16. If t
 | Step 3, India manifest search | Done 2026-12-09: 681 cartons, 7,831.5 kg (11.50 kg for each carton), destination Chicago. No buyer name. Approximately 16,500 balls of normal mass, or approximately 32,000 light balls. Step 20 (invoice value) or step 12 (count) decides between the two. |
 | Step 5, Onshape public search | Done 2026-12-10: 27 team documents. None of FIRST or AndyMark. |
 | Step 6, USPTO trademark search | Done 2026-12-10: 3 searches. No filing for a game piece. |
-| Step 7, India statistics | Done in part 2026-12-10: the state file gives values for each month only. It cannot show the lot. |
+| Step 7, India statistics | Closed 2026-12-10: the public page gives Punjab to all countries only (September 2026: Rs. 16.188 crore). It ignores the country USA when a state is selected. It has no district, no count, and no data after September 2026. It cannot show the lot. |
 | Step 8, container search in India | Done 2026-12-10: 12.25 t gross at the Mundra terminal. The box was filled between 2026-09-15 and 2026-09-19. The vessel left 8 days late. |
 | ImportInfo page of AndyMark (no account) | Done 2026-12-10: no visible bill after 2026-02-03. Step 18 (with an account) is still open. |
 | ONE tracking of the Sporting King bill | Done 2026-12-09: Columbus, Ohio. This lot is not AndyMark's. |
