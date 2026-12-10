@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 and 40 are new). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 to 41 are new). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -372,6 +372,7 @@ Present state: A = approximately 76%, B = approximately 64%. Three things are mi
 | 38 | Zauba: free search in the goods text | carton marks, order numbers, the Norfolk lot | 15 minutes, again each week | Medium to large |
 | 39 | Read and save the tile bill ONEYTPEG82101300 | the text "rail to Joliet" that the estimate for B uses | 10 minutes | Medium (protects B; without the text B goes toward 50 to 55%) |
 | 40 | Size and weight of the Systemcore package | a correct reading of the kit box post of approximately 2027-01-06 | 10 minutes | Small to medium |
+| 41 | Team code repositories with the game name | a constant with a piece size (not probable) | 5 minutes | Very small |
 
 ### Step 26. Label of a 2026 kit box
 
@@ -486,6 +487,16 @@ Why: FIRST gives the size and weight of the "Season Specific" kit box 2 to 3 day
 3. Give back: the values, the page address and a screenshot. If no page gives them: "not found".
 
 How I use the result: I subtract the Systemcore package from the box of 2027 before I compare it with the boxes of 2025 and 2026.
+
+
+### Step 41. Team code repositories with the game name (added 2026-12-10, round 52)
+
+Value: very small. Teams do not know the piece before kickoff. Do this only if you have 5 minutes.
+
+1. Open `github.com/TripleHelixProgramming/Biocore` in a browser.
+2. Look in the README and in the files with constants for a size, a mass or a shape of a game piece.
+3. Search github.com for `3658-BIOCORE-2027`. Do the same if the repository exists.
+4. Send me the lines that you find, or the words "nothing".
 
 ## Steps that are done or closed
 

@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 51 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.55). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 52 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.56). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -999,7 +999,7 @@ Limits (GUESS for all 2027 counts): if the US customs value of the India ball is
 | Import records of other countries (ImportKey) | End dates of the data: India 2026-02-28, Mexico 2026-09-30, Philippines 2026-09-30, Turkey 2024-09-30. Thus no record of a 2027 kit can show before kickoff. AndyMark's newest row in Mexico is of 2023-12-14 and in the Philippines of 2025-01-26. | CONFIRMED |
 | Sellers in other countries | Giga Robotics (Mexico): MXN 3,100 and 6,500, no weight, shipping from 2027-01-11. stemOS (Brazil): 1/5 field R$2,520, on backorder. Studica (Canada): refuses scripts. No seller shows a weight, a box size, a tariff code or a country of origin. | CONFIRMED |
 | Typed weights at AndyMark | The Sydney listing of the FTC piece (Pollen) has 159 g; the US listing has 27 g. The US FUEL kit of 10 balls has exactly 7 lb. Thus AndyMark types rounded freight weights. The Sydney BIOCORE weights (6,804 g and 31,751 g) cannot give a count of pieces. | CONFIRMED (weights); LIKELY (conclusion) |
-| New posts, 2026-11-25 to 2026-12-09 | No shipping notice, no box weight, no leak, no post of a field supplier. The FIRST posts of the period (Systemcore shipping, a short video about the match start) do not show the piece. The post "Counting Down to Kickoff" is not out (in 2025 it came on 12-02). Forum users guess: field 40, 1/5 field 8, kit 3, holding limit 2 (no data). | CONFIRMED (posts); GUESS (content) |
+| New posts, 2026-11-25 to 2026-12-09 | No shipping notice, no box weight, no leak, no post of a field supplier. The FIRST posts of the period (Systemcore shipping, a short video about the match start) do not show the piece. The post "Counting Down to Kickoff" is not out (in 2025 it came on 12-02). One forum user guesses: field 40, 1/5 field 8, kit 3, holding limit 2 (no data; corrected in round 52: this is the guess of one user in post 593, and post 605 disputes the field total). | CONFIRMED (posts); GUESS (content) |
 | A web post with "holding limit 3 for 2027" | It is the own practice game of an FRC team with FUEL balls. It is not a number from FIRST. | CONFIRMED |
 
 **Census code of the Norfolk lot (GUESS):** 9506624040 (footballs) approximately 60%; 9506624080 (soccer balls) 10%; 9506628060 (other inflatable balls) 10%; a toy line 9503.00 approximately 20%.
@@ -3703,6 +3703,32 @@ This section is about the tools. It has no new fact about the piece. The estimat
 - One refusal or one timeout now loses all later sources of that host in the run (Chief Delphi 16 sources, FIRST 13, AndyMark 6, ImportKey 5). The next run tries again. Read the health table after each run.
 - An ImportKey page shows only the 5 newest rows. A row that comes and goes between 2 polls is not seen.
 - The first read of a page gives no alert. The first read was the poll of 2026-12-10 10:44 UTC: no row agreed with a rule.
+
+### 0.56 Round 52: new public mentions since 2026-11-25 and the FIRST pages of December (2026-12-10)
+
+2 search lanes, each with a skeptic, and a judge. **No new fact about the piece. No change: 76% and 64% (likelihood ratio 1.0).**
+
+**Part 1. New public mentions (approximately 35 searches in 6 languages, 5 pages read).**
+
+- No public content from 2026-11-25 to 2026-12-10 gives the shape, material, size, weight, count or inflation of the piece. No leak. No post of a field builder or a sponsor. These searches have low power. (LIKELY)
+- 3 sources are new to the tracker. None has piece data. (CONFIRMED)
+  - `learnfrc.com/blog/frc-2027-biocore`: a third-party article. Its text says that it was refreshed on 2026-12-06 and 2026-12-09. On the piece it repeats the words of FIRST only.
+  - `learnfrc.org/2027/`: a season preview with Systemcore facts only.
+  - The plan of the Taipei City Regional (a school document of 2026-09-03): the event is 2027-03-11 to 03-14. Kickoff is 2027-01-10 01:00 Taiwan time. Nothing about the piece.
+- 2 team code repositories with the game name are possible (seen in search results only; not read). Teams do not know the piece, thus the value is low. A person can look (new step 41).
+
+**Part 2. FIRST pages (8 pages read on 2026-12-10 at 12:04 UTC).**
+
+- The Team Blast archive is equal to the copy of the morning. The newest email is that of 2026-12-03. An email of 2026-12-10 can come later in the day. (CONFIRMED)
+- The Kit of Parts page is equal to the copy of the morning. The Season Specific box still has "size and weight tbd". (CONFIRMED)
+- FIRST post of 2026-12-02 ("Systemcore Shipping Details"): "All Systemcore, including those in the Kickoff Kit, will ship with power input cables in the box." Thus the Season Specific box holds the piece or pieces, the Systemcore controller and its cable. The post gives no package size or weight. The box rule of section 0.40 Part 2 stays "Systemcore not corrected". (CONFIRMED for the words)
+- FIRST post of 2026-12-09 ("2027 KitBot Shopping List"): no item names, measures or inflates the piece. (CONFIRMED)
+- The calendar has no date before kickoff for the manual, the field drawings or the CAD models. Kickoff is 2027-01-09 12:00 ET. The page names the "Release of the BIOCORE Game Manual Encryption Code" at kickoff. An encrypted manual file before kickoff is a practice of past seasons; no 2027 page confirms it. (CONFIRMED for the calendar)
+- The playing field page shows only the 2026 field. (CONFIRMED)
+
+**Part 3. Corrections.** Section 0.21: the count guess (field 40, 1/5 field 8, kit 3, holding limit 2) is from one forum user, and a second user disputes it. The line is corrected.
+
+**Part 4. Next.** The tracker gets a reader for each new Team Blast email (in work). The next dated inputs: a Team Blast email (each Thursday), the box post (approximately 2027-01-06), the Census files (2027-01-07), kickoff (2027-01-09).
 
 ## 1. Facts about the piece
 

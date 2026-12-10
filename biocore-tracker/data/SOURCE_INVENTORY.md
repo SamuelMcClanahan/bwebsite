@@ -1,6 +1,6 @@
 # Source inventory (round 33, 2026-12-09)
 
-Rows: 121. Status counts (2026-12-10, after round 51): READ 61, READ BY A PERSON 5, BLOCKED 33, NOT PUBLISHED YET 13, NEEDS A PERSON 7, NOT TRIED 2 (the 2 are skipped on purpose)
+Rows: 124. Status counts (2026-12-10, after round 52): READ 63, READ BY A PERSON 5, BLOCKED 33, NOT PUBLISHED YET 13, NEEDS A PERSON 8, NOT TRIED 2 (the 2 are skipped on purpose)
 
 | # | Group | Class | Example | Link it can give | Status | Result | FINDINGS section | Round 33 |
 |---|---|---|---|---|---|---|---|---|
@@ -125,6 +125,9 @@ Rows: 121. Status counts (2026-12-10, after round 51): READ 61, READ BY A PERSON
 | 119 | a trade records | Zauba free search in the goods text of US sea bills | `zauba.com` | carton marks (AM-5901), invoice and order numbers, the Norfolk lot | READ BY A PERSON | refuses scripts; a person read it on 2026-12-10: data to 2026-10-30; names are locked; second lot of the maker Mundra to Norfolk (other buyer); step 38 of HUMAN_STEPS.md has the next searches | 0.50 |  |
 | 120 | f official statistics | Import statistics of other kit countries (Canada and others), ball codes by origin India and month | `-` | a small lot of the piece to a partner shop | READ (Canada, Brazil); not read: Australia, Mexico, Turkey, Israel | round 51: Canada open data files (to 2026-10) and Brazil Comex Stat (to 2026-11) show no new India ball row in a province or state with no India history; Australia gave 403, Mexico and Turkey gave no answer, Israel has a page with no data file; a lot of 100 to 5,000 balls does not show in Ontario, Quebec or Sao Paulo; read again in January 2027 (Brazil 2026-12, Canada 2026-11) | 0.54 |  |
 | 121 | f FIRST side | FIRST Team Blast emails (one page for each weekly email) | `info.firstinspires.org` | a word about the piece, a pump, a needle, the kit box | READ | round 51: all 18 emails from 2026-06-25 to 2026-12-03 read; nothing about the piece; the tracker read only the archive list before; read the newest email each day through kickoff week | 0.54 |  |
+| 122 | f FIRST side | Third-party season articles (`learnfrc.com/blog/frc-2027-biocore`, `learnfrc.org/2027/`) | `learnfrc.com`, `learnfrc.org` | a new word about the piece | READ | round 52: read 2026-12-10; they repeat the words of FIRST; no piece data | 0.56 |  |
+| 123 | f FIRST side | Plan of the Taipei City Regional 2027 (school document of 2026-09-03) | `www.mlsh.tp.edu.tw` | early data for a regional partner | READ | round 52: event dates only; nothing about the piece | 0.56 |  |
+| 124 | f FIRST side | Team code repositories with the game name (2 seen in search results) | `github.com` | a constant with a piece size | NEEDS A PERSON | round 52: not readable from this session; low value (teams do not know the piece); person step 41 | 0.56 |  |
 
 ## Answer to the question "have we read every free source type?"
 
