@@ -2492,6 +2492,7 @@ Arithmetic for E1: prior odds of A $= 0.56 / 0.44 = 1.27$. $1.27 \times 1.2 = 1.
 | Tracking | The container number was typed into the forms of findteu.com and shipsgo.com. This is a known number, not a guessed number. shipsgo then sent a register page and a bot check, and the lane stopped. | Grey area |
 | Tracking | "11 of 12 hosts" is wrong: 12 host names (10 domains) were contacted. Norfolk Southern was counted but not contacted. The limit was not exceeded. | Count error |
 | Critic | The request count was 12 requests and 3 searches, not 16. | Count error |
+| Registers | The US trademark data came from direct script calls to the data service behind the official gazette application (tm-eog-service.uspto.gov, approximately 150 POST requests, 6 seconds apart, no key, no login). My standing rule says: a script does not call the internal data service of a site. The lane prompt did not repeat this rule. The main session found this after the judge. The data is public gazette data and stays in this file, but no poll will use this route. | Breach of a standing rule (my error) |
 
 No lane opened a site of the do-not-try list, logged in, solved a captcha, or opened cma-cgm.com, chiefdelphi.com or andymark.com. New sites on the do-not-try list: trademarks.justia.com (HTTP 403), patents.google.com (HTTP 503), shipsgo.com (bot check), www.intermodal.com (HTTP 403), ldb.co.in container search and adaniports.com container tracking (reCAPTCHA), niryat.gov.in (TLS error), trade-analytics.commerce.gov.in data extraction (captcha).
 
@@ -2500,7 +2501,7 @@ No lane opened a site of the do-not-try list, logged in, solved a captcha, or op
 1. Add the Census state export file to `census_watch.py`: read `STHS6M2611.ZIP` on 2027-01-07. Report E1 (code 950662 only) and E2 (New Hampshire 950300 to Australia, 1,000 kg or more). Information only; no alert for 950669.
 2. Poll the KoP page for a change of "size and weight tbd" and the kickoff topic page for a new post, 2 times each day (plan in `round40/signals/poll_plan.md`).
 3. Read the India design journal issues 28, 29 and 35/2026 ("4th docx" part) and issues 46/2025 to 21/2026, one file at a time, in later rounds. Keep the 150 MB limit.
-4. Add the eTMOG search (owner FIRST, owner AndyMark, mark BIOCORE) to a weekly poll. The new weekly issue comes each Tuesday.
+4. (Withdrawn by the main session.) A weekly poll of the gazette data service is not added, because that route is a direct call to the data service of an application. A person can use the USPTO trademark search in a browser.
 5. Do not repeat the container tracking by script. The public sources are used up.
 
 **Steps for a person:**
