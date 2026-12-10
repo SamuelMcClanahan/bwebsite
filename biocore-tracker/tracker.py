@@ -1359,6 +1359,16 @@ def lane_buyer(consignee, prof: dict) -> str:
     return "other"
 
 
+def _touching(text: str, m) -> str:
+    """The text of a match, with the letters and digits that touch it (10 on each side at most): 'PO12345AM-5901', 'AM-5901KOP'."""
+    a, b = m.start(), m.end()
+    while a > 0 and m.start() - a < 10 and text[a - 1].isalnum():
+        a -= 1
+    while b < len(text) and b - m.end() < 10 and text[b].isalnum():
+        b += 1
+    return one_line(text[a:b]).upper()
+
+
 def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     """The watch words in a goods text: a list of (kind, label, position). The first entry of each label only.
     strong: the list of round 50 (AM-59, KK-AM59, BIOCORE, ROUNDBALL, RUGBY) and KK-AM with hidden digits.
@@ -1391,10 +1401,10 @@ def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     if not any(h[0] == "strong" and h[1].startswith("AM") for h in hits):       # the exact form AM-59 is not in the text
         m = AM59_LOOSE_RX.search(rest)
         if m:
-            hits.append(("part", f"AM-59 in an uncertain form ('{one_line(m.group(0)).upper()}')", m.start()))
+            hits.append(("part", f"AM-59 in an uncertain form ('{_touching(rest, m)}')", m.start()))
         m = None if m else AM59_LONG_RX.search(rest)
         if m:
-            hits.append(("weak", f"AM-59 and a fifth digit ('{one_line(m.group(0)).upper()}')", m.start()))
+            hits.append(("weak", f"AM-59 and a fifth digit ('{_touching(rest, m)}')", m.start()))
     if "ROUNDBALL" not in text.upper():
         m = ROUND_BALL_RX.search(text)
         if m:
