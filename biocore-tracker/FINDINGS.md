@@ -1,8 +1,8 @@
 # BIOCORE game piece: findings
 
-Status date: 2026-12-09. Kickoff: 2027-01-09.
+Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 38 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.39). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 39 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.40). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -24,7 +24,7 @@ Each line has a level:
 | 8 | An inflatable ball ships without air. This agrees with the very low shipping prices (section 2.1). Teams made the same guess in June 2026. | LIKELY | shipping quotes |
 | 9 | "Similar items may be available from other sources": FIRST used the same sentence in 2025 and 2026. It is standard text. It gives no support for a rugby ball. It only does not disagree. | NO SUPPORT | FIRST blog texts |
 | 10 | The time agrees: record by air in December 2025, invoice on 2026-09-15, arrival on 2026-11-09, shipping to teams from 2027-01-11. FIRST gets samples 6 to 12 months before pre-orders. Limit: this maker sends many lots by air, so the air record is not by itself a sample. The text "ANDYMARK/FIRST CUSTOMSIED" is the reason to read it as a sample. Round 13: the public record has no quantity and no value, and the maker puts a client label at the same place in other rows ("EV TITANS"). Thus "sample" is a GUESS. | LIKELY (time), GUESS (sample) | records above |
-| 11 | 10-digit Census file, control: each AndyMark FUEL lot of 2025 shows as 1 entry line (Taiwan, code 9503.00.00.71, entry Chicago, unlading Los Angeles, 39,480 balls, $78,960, 9,870 kg). Thus the Norfolk lot must show in the November or December 2026 file as a line from India, code 9506.62 (**corrected in round 21: "must" is too strong; AndyMark's broker used toy codes 9503 for the 2026 foam ball, thus read the India toy lines 9503.00 too, approximately 20%, GUESS**), unlading district Norfolk (14), with the number of balls and the value. The November file comes on 2027-01-07. | CONFIRMED (control); the 2026 line is not published yet | Census IMDB files |
+| 11 | 10-digit Census file, control (note of round 39: only 3 of the 6 Los Angeles lots show as a clean line with 1 entry; see section 0.40): each AndyMark FUEL lot of 2025 shows as 1 entry line (Taiwan, code 9503.00.00.71, entry Chicago, unlading Los Angeles, 39,480 balls, $78,960, 9,870 kg). Thus the Norfolk lot must show in the November or December 2026 file as a line from India, code 9506.62 (**corrected in round 21: "must" is too strong; AndyMark's broker used toy codes 9503 for the 2026 foam ball, thus read the India toy lines 9503.00 too, approximately 20%, GUESS**), unlading district Norfolk (14), with the number of balls and the value. The November file comes on 2027-01-07. | CONFIRMED (control); the 2026 line is not published yet | Census IMDB files |
 
 ### 0.1 Results of round 4 (2026-12-08, 8 search agents, each with a skeptic)
 
@@ -162,7 +162,7 @@ Corrections after round 6:
 - Count in the container: approximately 13,600 balls (range 8,000 to 20,000) is now the best estimate. With approximately 3,700 teams this gives 2 to 5 balls for each team from this container, if the container is the only one. Thus: the kit count is small, or FIRST's kit lot came in a different shipment that is not visible.
 - The port Norfolk is not a sign of a buyer in the Midwest.
 
-The test that can decide before kickoff: the Census 10-digit file for November 2026 (publication 2027-01-07). `census_detail.py` reads it automatically. Reading rule:
+The test that can decide before kickoff: the Census 10-digit file for November 2026 (publication 2027-01-07). `census_detail.py` reads it automatically. **This reading rule is replaced by section 0.40, Part 1 (round 39): the entry district does not separate the buyers; only the state row does. Do not apply the two rules together.** Old reading rule:
 
 | Line in the file (India, unlading Norfolk) | Meaning |
 |---|---|
@@ -230,7 +230,7 @@ State of the search: the judges of rounds 6 and 7 say that the public trade data
 - No record of a new company names AndyMark, Kokomo or ASF Global as buyer (other than the known rows of the freight agent Solitaire). (CONFIRMED)
 - Records with a hidden buyer from August 2026: cricket equipment (Sanspareils Greenlands, India), a baseball set (Dongguan Guangfa), table tennis and pool tables (Huizhou Double Star), Amazon goods (Hangzhou Tianyuan), toys (Just Play). None is a game piece. (CONFIRMED)
 - Other makers in Jalandhar that sent rugby balls to the USA in autumn 2026, all with a named buyer: Wintex Exports to Net World Sports (Norfolk, 2026-09-08 and 2026-11-07), R K Mahajan Exports to Ruggers Inc (2026-09-20), Savi International to World Rugby Shop (Savannah, 736 cartons on 2026-08-22 and 731 cartons on 2026-11-19), Monilex Sports (2026-08-04). (CONFIRMED)
-- New fact for the Census test: the small monthly India line with entry Norfolk and unlading Norfolk (400 to 1,142 balls for each month; corrected in round 16) is most likely Net World Sports. Its lot of 2026-11-07 will be in the November file too. It is small and has entry Norfolk, so it is not the same as the Norfolk lot of 2026-11-09 (681 cartons). (LIKELY)
+- New fact for the Census test: the small monthly India line with entry Norfolk and unlading Norfolk (400 to 1,142 balls for each month; corrected in round 16; round 39: the upper value is weak, because the line of 1,142 pieces has 1.65 kg for each piece) is most likely Net World Sports. Its lot of 2026-11-07 will be in the November file too. It is small and has entry Norfolk, so it is not the same as the Norfolk lot of 2026-11-09 (681 cartons). (LIKELY)
 
 **Round 9: is the Norfolk container for a retail client of ASF Global?** 3 search agents, 3 skeptics, 1 final judge. (The round was stopped one time and then continued.) The table below is the first, partial result. The final result and the corrections are after the table.
 
@@ -1218,13 +1218,13 @@ Estimate: a second sports lot of the Norfolk buyer is in the USA now among hidde
 | 2018 | A screenshot of the field model was passed around 30 to 60 minutes before the broadcast. FIRST wrote on 2018-08-03: "there has been a persistent issue with the system: game leaks". It ended the field builder program for kickoff sites. | CONFIRMED (blog); LIKELY (screenshot) |
 | 2016, 2019, 2020, 2024 | No leak of the piece found. | LIKELY |
 | 2025 | FIRST said on purpose, 100 days before kickoff: 2 pieces; piece 2 is "manufactured overseas with properties specific to REEFSCAPE". That piece was ALGAE, an inflatable ball of 16 in. | CONFIRMED |
-| 2026 | FIRST opened pre-orders 185 days before kickoff ("custom item manufactured overseas"). Users found the maker in import records 73 days before kickoff. | CONFIRMED |
+| 2026 | FIRST opened pre-orders 185 days before kickoff ("custom item manufactured overseas"). (Corrected in round 39: the earlier text "users found the maker in import records 73 days before kickoff" was wrong. 73 days before kickoff is the arrival date of the first lot. The first stored public post that names the maker is from 2026-01-21, after kickoff.) | CONFIRMED (pre-orders) |
 
 What this means for 2027:
 
 - **No public sign before approximately 2027-01-05 is the usual condition. It is not evidence against the lead.** (LIKELY)
 - The words "manufactured overseas with properties specific to" were used for an inflatable ball (2025) and for a foam ball (2026). The words do not tell the material. (CONFIRMED)
-- The inflatable ALGAE of 2025 came in the kit box deflated (LIKELY: a 16 in ball does not go into a box of 8 in height). No kit checklist of 2023 to 2026 had a pump or a needle line. Thus "no pump in the store" is not evidence against an inflatable piece.
+- The inflatable ALGAE of 2025 came in the kit box deflated (LIKELY: a 16 in ball does not go into a box of 8 in height). No kit checklist of 2023 to 2026 had a pump or a needle line (GUESS: no checklist was read; marked in round 39). Thus "no pump in the store" is not evidence against an inflatable piece.
 - The size and weight of the Season Specific box is a weak test. FIRST gave it 2 to 3 days before kickoff: 2025 approximately $23 \times 11 \times 8$ in, 8 lb (2 ALGAE deflated, 2 CORAL, a radio); 2026 approximately $18.25 \times 12 \times 11$ in, 8 lb (10 FUEL). The 2027 box also holds a new controller (Systemcore). A box of 8 lb agrees with foam and with deflated balls.
 - The supplier field of the kit checklist never named the factory (2023 Flaghouse, 2024 and 2025 FIRST, 2026 AndyMark).
 - AndyMark made the single-piece variant and the field-part variant of the 2026 piece at 12:01 Eastern time on kickoff day.
@@ -2209,7 +2209,7 @@ Question: three items were open. (1) Can a script read Taiwan exports to the USA
 |---|---|---|---|---|---|
 | iyp.com.tw, rubber products | pages 41 to 187 (1,439 firms) | Yes | 1 (Ho Tong Rubber Ball Works) | 1 | 0 (1 borderline balloon maker) |
 | iyp.com.tw, gift makers | pages 41 to 58 | Yes | 0 | | |
-| iyp.com.tw, plastic products | page 41 only | **No.** The category has 7,651 results (approximately 766 pages). Round 39 reads the rest. | | | |
+| iyp.com.tw, plastic products | page 41 only | **No.** The category has 7,648 results (approximately 765 pages). Round 39 read pages 42 to 136 and stopped at a timeout (section 0.40). | | | |
 | Mega Show Hong Kong 2026 | the full lists (2,122 entries); 123 new detail pages, selected by name | List: yes. Detail pages: approximately 152 of 2,122 in rounds 36 and 38. | 16 | 4 (6 with 2 firms of listed groups) | 10 to 12 |
 | Spielwarenmesse Nuremberg 2027 | all product groups for balls, inflatables, foam toys, soft toys | Yes | 0 new relevant among the entries without text | | |
 
@@ -2257,6 +2257,96 @@ The China broad class went down because the full Mega Show reading found 16 rele
 
 **Rule breaches and grey areas of the lanes:** no breach. Grey areas: `robots.txt` was read on the host of the closed trade statistics application (no page was opened); 2 links of the customs web site answered with a redirect to the closed portal (not followed); list pages of iyp.com.tw by direct page number (same as rounds 34 and 36); 1 detail page of an exhibitor from a country outside the task; 1 page loaded twice; 3 search queries not in the log; menu clicks 3 seconds apart (no data load). New sites on the do-not-try list: data.gov.tw (`robots.txt` HTTP 500), publicinfo.trade.gov.tw (disallows this agent), nstatdb.dgbas.gov.tw (firewall refusal), ftddp.dgciskol.gov.in (login with captcha).
 
+### 0.40 Round 39: reading rules for the two dated tests, indexed documents, and the rest of one list (2026-12-10)
+
+Question: the critic of round 38 found 3 tests that no round did. One supplier list was not complete. 4 lanes, 4 skeptics, 1 judge. Full result: scratchpad file `round39_result.json` (not in the repository).
+
+**Result: no lane gave direct evidence about the piece or about the buyer of the Norfolk container.** The estimates do not change (A = 56%, B = approximately 32%, GUESS). The value of this round is that the rules for the two dated tests are written before the data comes.
+
+A = the piece is the rugby-shape ball of Sporting Syndicate International. B = the Norfolk container is AndyMark's.
+
+**Part 1: rule for the US Census file of November 2026 (publication 2027-01-07). This rule replaces the reading rule of section 0.4.**
+
+Calibration with the 2026 piece (FUEL), from the stored Census data:
+
+- The Indiana state row for Taiwan toys by sea is exactly a whole number of FUEL lots (78,960 US dollars and 9,870 kg each) plus one other line: November 2025 = 2 lots, December = 0, January 2026 = 2, February = 2. (CONFIRMED arithmetic)
+- Thus AndyMark's lots were counted under Indiana, although the master bills named the forwarder ASF as consignee. The state follows the importer of record. (LIKELY)
+- Only 3 of the 6 Los Angeles lots show as a clean line with 1 entry. The delay between arrival and customs entry was not constant: at most 6 days for one lot and at least 12 days for another. (CONFIRMED counts)
+- Indiana and New Hampshire had almost no ball imports from India by sea: 1 of 22 months for Indiana (1,954 kg), 0 of 22 for New Hampshire. Thus a new row there is a clear signal. (CONFIRMED)
+- A normal commercial container gives many entry cards (the Savi lot of August 2026: 15 cards). The card count and the price for each piece are information only. They are not conditions. The 2026 piece cost 2.00 US dollars each in the Census data.
+- The entry district does not separate B from not-B. Only the state row does.
+
+Chance that the Norfolk lot is in the November file, if B is true: approximately 0.85 (0.75 to 0.95, GUESS).
+
+Model: three states with the present values, B (0.32), A and not B (0.24), not A (0.44). For an outcome $O$:
+
+$$Z = 0.32\,P(O \mid B) + 0.24\,P(O \mid A\neg B) + 0.44\,P(O \mid \neg A),\qquad B' = \frac{0.32\,P(O \mid B)}{Z},\qquad A' = \frac{0.32\,P(O \mid B) + 0.24\,P(O \mid A\neg B)}{Z}$$
+
+| Outcome on 2027-01-07 | Chance of this outcome | Likelihood ratio for B | B after | A after |
+|---|---|---|---|---|
+| O1: a lot-size line of balls from India with unlading Norfolk, AND a row for Indiana or New Hampshire (India, balls, by sea) that agrees with it | approximately 0.20 | 10.4 (7.4 to 11.6) | 0.83 | 0.94 |
+| O1b: such a row for Indiana or New Hampshire, but no lot-size line at Norfolk | approximately 0.10 | 1.1 (0.7 to 1.4) | 0.34 | 0.94 |
+| O2: a lot-size line at Norfolk, but no row for Indiana or New Hampshire | approximately 0.47 | 0.25 (0.15 to 0.49) | 0.10 | 0.35 |
+| O3: no lot-size line (only the regular importers, or nothing) | approximately 0.23 | 0.93 (0.74 to 1.07) | 0.31 | 0.49 |
+| O0: the file does not come before kickoff, or the control fails | | 1 | 0.32 | 0.56 |
+
+Worked arithmetic for O1: $Z = 0.32 \times 0.518 + 0.24 \times 0.092 + 0.44 \times 0.027 = 0.1658 + 0.0221 + 0.0119 = 0.1998$. $B' = 0.1658 / 0.1998 = 0.83$. $A' = (0.1658 + 0.0221) / 0.1998 = 0.94$.
+
+Notes for the reading:
+
+- O2 is the most probable outcome. It is a strong minus for B, not a refutation: the inputs are GUESS.
+- In O3, A goes down because no row came for a second lot of AndyMark.
+- Control: the Savi lot that arrived at Savannah on 2026-11-19 must show in the same file. If it is missing, read the file as O0.
+- Net World Sports (Ohio) had a lot at Norfolk on 2026-11-07. A small Norfolk line or an Ohio row from it is a regular importer, not the lot.
+- A lot with a toy code (9503) cannot be separated at Norfolk: India toys there have 55 to 932 t each month. Then only the state row can show it.
+
+The scripts `census_watch.py` and `census_detail.py` had gaps against this rule (for example: no alert for an Indiana ball lot below 7,816 kg; a lot with more than 2 cards was read as "not a container lot"). A workflow corrects them now; the result is in the commit after this one.
+
+**Part 2: rule for the size of the Season Specific box (FIRST post, approximately 2027-01-06).**
+
+Earlier boxes (from FIRST posts): 2026: 18.25 x 12 x 11 in = 1.39 cubic feet, 8 lb, with 10 FUEL balls (approximately 60% of the weight). 2025: 23 x 11 x 8 in = 1.17 cubic feet, 8 lb. 2023: 9 x 14 x 9 in, 5 lb (LIKELY, snippets). FIRST gives whole pounds only and says that the numbers are "deliberately vague". A FIRST post of 2026-11-12 says that the 2027 box contains the BIOCORE scoring elements and the new Systemcore controller (LIKELY, snippet).
+
+Box evidence is about the type of the piece. B implies A, thus B moves by the same factor as A. Posterior odds = prior odds × likelihood ratio; prior odds of A = $0.56 / 0.44 = 1.27$.
+
+| Observation | Likelihood ratio for A | A after | B after |
+|---|---|---|---|
+| Volume 0.9 cubic feet or less | 1.85 | 0.70 | 0.40 |
+| Volume 0.9 to 1.3 cubic feet | 0.57 | 0.42 | 0.24 |
+| Volume 1.3 cubic feet or more | 0.52 | 0.40 | 0.23 |
+| Weight 5 to 9 lb | 0.8 to 1.2 | no clear change | |
+| Weight 10 lb or more | 0.36 | 0.31 | 0.18 |
+| The post or the kit list names a pump, a needle or inflation | approximately 2.2 | 0.74 | 0.42 |
+
+Example: $1.27 \times 1.85 = 2.35$, thus $A = 2.35 / 3.35 = 0.70$ and $B = 0.70 \times \frac{0.32}{0.56} = 0.40$.
+
+Limits of this rule (all values are GUESS):
+
+- The volume does not separate a rugby-shape ball from a round inflatable ball. It separates inflatable pieces (small box, shipped without air) from foam and rigid pieces (large box).
+- Exception: a large box with sides of 11.5 to 12.5 in and a smallest side of 7.5 in or more can hold rugby balls with air. Then use 1 to 1.5 in place of 0.52.
+- Use only the strongest of the volume and shape readings, not their product. The shipping quotes of section 2.1 already used a part of this evidence; the values above are reduced for that.
+- Assumptions: 4 balls in a kit (3 to 5) for the rugby ball, 10 (6 to 12) for foam; other contents approximately 3.8 lb.
+- Sequence: apply the box rule first, then the Census rule from the new values.
+
+**Part 3: documents of the 2027 season that search engines show. No document names, shows or measures the piece** (62 queries; 7 pages of FIRST read; CONFIRMED for the pages, LIKELY for the snippets).
+
+- The Kit of Parts page of FIRST says "size and weight tbd" for the 2027 boxes. The newest kickoff post is the KitBot list of 2026-12-09.
+- Fact that was not in this file: the volunteer role "Official Scorer" is "not available for FIRST Robotics Competition events in the 2027 season" (CONFIRMED, FIRST role page; the tracker held the forum thread of 2026-08-28). A possible meaning is that sensors count the pieces (GUESS). It does not separate a rugby ball from a round ball or a foam piece. No change of the estimates.
+- Back-test: in 0 of 5 seasons (2022 to 2026) did a public channel name the shape of the piece before kickoff (LIKELY).
+
+**Part 4: the plastic products category of iyp.com.tw is still not complete.** Pages 42 to 136 were read (931 firms). Relevant firms: 0. Page 137 answered HTTP 504 (a timeout). The rule is one try and no retry, thus the crawl stopped. Approximately 629 pages are not read. The order of the list moved during the crawl, so approximately 19 firms in the pages that were read were probably missed. Estimate for the pages that are not read: 0 to 5 relevant firms (GUESS, from 0 in 95 pages and few in pages 1 to 41). iyp.com.tw is now on the do-not-try list (timeout).
+
+**Corrections of earlier text (my errors):**
+
+- Section 0.24 said, as CONFIRMED: "Users found the maker in import records 73 days before kickoff." That is wrong. 73 days before the kickoff of 2026 is 2025-10-29, the arrival date of the first FUEL lot. The first stored public post that names the maker is from 2026-01-21, after kickoff. The row is corrected.
+- Section 0.24 said: "No kit checklist of 2023 to 2026 had a pump or a needle line." This had no source. It is now marked GUESS.
+- Section 0, row 11 said that each FUEL lot shows as 1 entry line. Only 3 of the 6 Los Angeles lots do (4 of 8 lots in all). The row has a note.
+- Section 0.4: the rule "entry at Chicago or Cleveland = most likely AndyMark" is replaced by Part 1 of this section. Do not apply the two rules together.
+- Section 0.6: the range "400 to 1,142 balls" for the small monthly Norfolk line is weak. The line of 1,142 pieces has 1.65 kg for each piece, which is not the weight of a ball.
+- Section 0.39: the plastic products category has 7,648 results (approximately 765 pages), not 7,651.
+- `suppliers.json`: the city of Wei Hsiung Plastic Technology ("Yunlin, LIKELY") had no support. The yellow pages show the name at Hualien and at New Taipei. The row is corrected.
+
+**Rule breaches and grey areas of the lanes (I gave the rules; the breaches are my responsibility):** 2 pairs of requests to firstinspires.org were 5 and 4 seconds apart (rule: 6 seconds; small breach). Grey areas: 5 requests in a row to old page addresses of FIRST that answered 404; `curl -L` (no redirect to another host occurred); scripts and downloads of one lane in the same folder (nothing was executed).
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -2270,6 +2360,7 @@ The China broad class went down because the full Mega Show reading found 16 rele
 | The listing was made on 2026-06-03. Pre-orders ship from 2027-01-11. Until 2026-12-09 the page said that orders after 11/30 ship in the week of 2027-01-18; AndyMark removed this sentence on 2026-12-09 (section 0.37). | CONFIRMED | AndyMark product data |
 | The listing weight (999 lb) is a placeholder. | CONFIRMED | AndyMark product data |
 | Part numbers am-5902 to am-5938 are not in use. | CONFIRMED | AndyMark catalog |
+| The volunteer role "Official Scorer" is not available for FRC events in the 2027 season. Possible meaning: sensors count the pieces (GUESS). | CONFIRMED (text) | FIRST role page (round 39) |
 
 ## 2. Size and weight logic
 
@@ -2376,9 +2467,10 @@ Result of the Census work to October 2026: no line of the game piece is in the p
 
 1. **ImportKey pages `asf-global` and `solitaire-logistic-private-limited`**: more containers with `SSI/`, `ABDCS2600K` or `95066940`. The tracker reads them 2 times each day.
 2. **India export pages** (`importkey.com/countries/india/andymark-inc` and the page of the maker): new rows that name AndyMark. The ImportKey India data stops at 2026-02-28 at this time.
-3. **Census file for November 2026** (publication 2027-01-07, 2 days before kickoff): Indiana or New Hampshire from India, code 950662 or 950669. See `data/CENSUS.md`. Round 24: Ohio rows are in the data too (an Ohio row points to Net World Sports, not to AndyMark). Round 25: the India code 95066940 on the bill is not the US code; the US line will most likely be 9506.62.40.40 or a toy code (9503).
+3. **Census file for November 2026** (publication 2027-01-07, 2 days before kickoff; **the reading rule with the likelihood ratios is in section 0.40, Part 1**): Indiana or New Hampshire from India, code 950662 or 950669. See `data/CENSUS.md`. Round 24: Ohio rows are in the data too (an Ohio row points to Net World Sports, not to AndyMark). Round 25: the India code 95066940 on the bill is not the US code; the US line will most likely be 9506.62.40.40 or a toy code (9503).
 4. **Taiwan lane** (page `international-freight-services`, ships in `data/VESSELS.md`): the tracker continues to read it, in case the lead is wrong.
 5. **AndyMark product page**: in 2026 the specification tab and the count variants came at 12:01 on kickoff day.
+7. **FIRST post with the size and weight of the Season Specific box** (approximately 2027-01-06; the Kit of Parts page says "size and weight tbd" now): the reading rule is in section 0.40, Part 2. Apply it before the Census rule.
 6. **Chief Delphi**: carton photos and tracking data from teams. Rule (round 21): the forum's robots.txt disallows `/search` for all user agents. Scripts and agents read topic pages (`/t/<id>.json`) and `/latest.json` only.
 
 ## 9. Manual steps (a person must do these)
