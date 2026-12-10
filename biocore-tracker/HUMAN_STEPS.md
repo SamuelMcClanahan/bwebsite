@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 12 to 37 (step 7 is closed). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 13 to 38 (step 7 is closed; step 12 is done without an account). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -447,6 +447,17 @@ A customer can ask a normal question by the contact form or by telephone: "For a
 2. Look for: a size 5 rugby ball with a low weight (0.2 to 0.3 kg), a ball without panels or laces in one plain colour (yellow, green), the words "custom", "promotional", "robot", "STEM".
 3. Give back: the page address and a screenshot.
 
+### Step 38. Zauba: free search in the goods text (added 2026-12-10, after the result of step 12)
+
+Zauba (`zauba.com`) now has US sea bills, and its search in the goods text works without an account. The Norfolk lot of 2026-11-09 was not in the data on 2026-12-10 (the data stopped near 2026-10-30). Do this step now, and do parts 3 and 4 again each week.
+
+1. **Control search.** Search the goods text for `AM-5801` and for `ROUNDBALL`. These are the marks of the 2026 piece (FUEL). If bills of October 2025 to February 2026 come (940 cartons, 9,870 kg, Kaohsiung to Los Angeles), the carton marks are in the text. If nothing comes, the site does not search the marks: then parts 2 and 4 have less power.
+2. **The 2027 piece.** Search the goods text for: `AM-5901`, `AM5901`, `ANDYMARK`, `ANDYMARK ITEM`, `BIOCORE`, `KOKOMO`. Give back each row of June 2026 or later: date, goods, route, weight, packages, bill number.
+3. **The Norfolk lot.** Search the goods text for: `EX5464`, `T32636`, `FSCU8311034`, `SSI 26-27`. Give back each row. When the lot shows, look for a second row with the same container and a different bill number (the house bill) and read each field of it.
+4. **The order number form.** Open result pages 2 and 3 of the search `SSI 26-27`, and the search `SSI 25-26`. Look in the goods text for an order number of the form "PO T" plus 5 digits (as in `PO T32636`). Give back each such row. Why: if an earlier lot with a "T" order number has a named buyer or a different port, the owner of this number form is known. That can name the buyer of the 681-carton lot.
+5. **Rugby balls of November.** When the data reach November 2026: search the goods text for `RUGBY BALL` with the port Norfolk, and for `SOLITAIRE`. Give back the rows of 2026-11.
+6. Do not make an account unless you decide to. If you make one, read the names on the rows of parts 2 to 4.
+
 ## Steps that are done or closed
 
 | Step | Result |
@@ -458,6 +469,7 @@ A customer can ask a normal question by the contact form or by telephone: "For a
 | Step 7, India statistics | Closed 2026-12-10: the public page gives Punjab to all countries only (September 2026: Rs. 16.188 crore). It ignores the country USA when a state is selected. It has no district, no count, and no data after September 2026. It cannot show the lot. |
 | Step 8, container search in India | Done 2026-12-10: 12.25 t gross at the Mundra terminal. The box was filled on 2026-09-19. The vessel left approximately 8.5 days late. |
 | PortExaminer search form | Closed 2026-12-10: records from 2012 to 2015 only. No bill of 2026. The 2 mark searches gave nothing and mean nothing. |
+| Step 12, India export data sites | Done 2026-12-10 without an account: Volza, Seair, Eximpedia, Cybex and Export Genius show nothing of use. Zauba has US sea bills to 2026-10-30 and a free search in the goods text. New fact: a second lot of the maker on the route Mundra to Norfolk (2026-09-25, a different forwarder and a different order number form). The buyer of the 681-carton lot is still hidden. Step 38 follows from this. |
 | ImportInfo page of AndyMark (no account) | Done 2026-12-10: no visible bill after 2026-02-03. Step 18 (with an account) is still open. |
 | ONE tracking of the Sporting King bill | Done 2026-12-09: Columbus, Ohio. This lot is not AndyMark's. |
 | ICEGATE search by shipping bill `6932765` | Done 2026-12-09: "No Record Available" at 5 locations. |

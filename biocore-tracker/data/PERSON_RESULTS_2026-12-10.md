@@ -165,3 +165,43 @@ Reading with the carrier's page (section A2):
 - The "sample bill" on the page (arrival Long Beach 2026-08-04, "MARINE SEATS", 1 piece, 3 kg) has the consignee "ANDY PARK", a private person in New Jersey. The site merged this name with AndyMark by error. This explains the search snippet of section 6 of `FINDINGS.md` ("a ROUNDBALL row with arrival 2026-08-04"): there is no such row. The date belongs to the bill of the other person.
 - No record names AndyMark from 2026-09-15 to 2026-12-10. This agrees with the manifest confidentiality of AndyMark (section 4 of `FINDINGS.md`). It is not new evidence. Likelihood ratio 1.0.
 - Open detail: the records of 2026-08-24 (Nansha) and 2026-09-14 (Shanghai to Los Angeles). They are possibly bills of a different name that the site merged, or bills with a spelling of AndyMark that the confidentiality list does not have. A person with an account can open them and read the goods text.
+
+## K. India export data sites and Zauba (a person in a browser, 2026-12-10; step 12 of `HUMAN_STEPS.md`)
+
+No site showed the target row (shipping bill of 2026-09-17, 681 cartons) with a buyer name. On each site the buyer, the price and the value are behind an account.
+
+| Site | What a person sees without an account |
+|---|---|
+| Volza | A locked "sample preview" of Sporting Syndicate International. All numbers are hidden. |
+| Seair | The free search has US imports only. Exporter search: 1 row (2026-06-27, croquet goods, 67 packages, buyer "The Croquet Store and Oakley Woods"). AndyMark search: 7 rows, all from Taiwan, the newest of February 2026. India data only through an enquiry form. |
+| Eximpedia | India is not in its list of countries. Code 95066940 shows 3 rows from Pakistan to France only. |
+| Cybex | Sample rows of 2016 with hidden values only. |
+| Export Genius | The free search has no India option. |
+| Zauba | **It now has US sea bills, with data to 2026-10-30 at least. The search in the goods text is free.** The names of the importer and the exporter are locked; the site says that a free account shows them (not tested). |
+
+Zauba, exporter contains "SPORTING SYNDICATE": 321 records. Page 1 (newest first):
+
+| Arrival | Goods | Route | Weight | Packages | Bill |
+|---|---|---|---|---|---|
+| 2026-09-30 | Inflatable rugby ball, synthetic rubber | Nhava Sheva to New York | 2,026 kg | 195 | CUIASPD130926224 |
+| 2026-09-29 | Training cones (codes 95069190, 42021290, 95069990) | Nhava Sheva to Newark | 3,541 kg | 279 | MFSRUS025887 |
+| 2026-06-27 | Croquet sets, flags | Colombo to New York | 685 kg | 67 | SIFKFMT042600649 |
+
+Zauba, goods text contains "SSI 26-27" (3 result pages; page 1 was read):
+
+- **Arrival 2026-09-25. Training ladder, marker cone set, football. Invoice SSI/26-27/EX5354 of 2026-08-07. Order numbers POUS00018384, POUS00018458, POUS00018315. Mundra to Norfolk, Virginia. 2,511 cartons, 6,480 kg. Bill OIAGS02200812.** The exporter search did not show this bill, thus its shipper field has a different name (LIKELY a forwarder).
+
+Other Zauba searches:
+
+- Goods text contains "ABDCS2600K": 5 bills, the newest of 2025-06-05. None of 2026.
+- Goods text contains "6932765": 1 handbag bill of 2015, not related.
+- Importer "ANDYMARK": nothing. "ANDY MARK": a different firm (printing machine parts).
+
+Reading:
+
+- **New fact: Sporting Syndicate sent a second lot of 2026 by the route Mundra to Norfolk.** This bill is not in `data/shipments.jsonl`. The bill prefix OIAG is a different forwarder (LIKELY OIA Global). The order numbers have the form "POUS" plus 8 digits. The Norfolk lot of 681 cartons has "PO T32636" and the forwarder ASF Global. Thus the two lots have different buyers (LIKELY).
+- GUESS: the buyer of the lot of 2026-09-25 is Net World Sports (a British firm with a US unit in Ohio; "football" is the British word; ladders and cones are its products; "POUS" can mean "purchase order US"; it gets rugby balls at Norfolk from a different Jalandhar maker). Not verified.
+- Thus the sentence "the maker's other US buyers use the port Nhava Sheva" (section 0, row 5 of `FINDINGS.md`) is not fully true. The route Mundra to Norfolk alone does not point to AndyMark. The forwarder (ASF Global), the order number form and the delivery at Chicago still separate the 681-carton lot from this buyer: a box for Ohio does not go to a Chicago ramp.
+- Effect on B: a small minus for the route term, less than the precision of the estimate (LR approximately 0.95, GUESS). A = 76% and B = 64% do not change.
+- The Norfolk lot of 2026-11-09 is not in Zauba yet (its data stop near 2026-10-30).
+- The 195-package lot of 2026-09-30 is the known Indesco Rhino lot (10.4 kg for each carton).
