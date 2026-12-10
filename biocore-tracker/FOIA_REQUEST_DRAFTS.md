@@ -78,12 +78,16 @@ confidential treatment.
 
 > Under 5 U.S.C. 552 and 19 U.S.C. 1431 / 19 CFR 103.31, I request, in electronic form,
 > the inward vessel manifest (ACE/AMS) records, master and all house bills of lading,
-> for: bill of lading CMDUCEI0349988, container FSCU8311034, port of unlading Norfolk,
-> Virginia, arrival on or about 2026-11-09, NVOCC SCAC code ASFN.
+> for: bill of lading CMDUCEI0349988, container FSCU8311034, vessel APL ANTWERP
+> (IMO 9532795), port of unlading Norfolk, Virginia, arrival 2026-11-09, 681 cartons,
+> gross weight 7,831.5 kg, NVOCC SCAC code ASFN. The container moved in bond by rail to
+> Chicago, Illinois (arrival 2026-11-14, release to the consignee 2026-11-16). I also
+> request the in-bond record (immediate transportation entry) for this container.
 >
 > Fields requested: bill-of-lading numbers (master and house), shipper, consignee,
 > notify party, quantity and units, weight, goods description, marks and numbers,
-> in-bond destination port if any.
+> in-bond number, in-bond destination port, and the port and date of the consumption
+> entry.
 >
 > If any party has confidential treatment under 19 CFR 103.31(d), release all other
 > fields. Release all reasonably segregable portions. I am an "all other" requester and
@@ -91,8 +95,12 @@ confidential treatment.
 >
 > [YOUR NAME], [YOUR EMAIL]
 
-What the answer can show: the buyer name (proof), or "withheld" with the in-bond
-destination and the weight (the weight divided by 681 cartons gives the ball class).
+What the answer can show: the buyer name (proof), or "withheld" with the goods text.
+
+Update of 2026-12-10: the weight (7,831.5 kg) and the in-bond destination (Chicago) are
+now known from the carrier tracking and from the India manifest. The request above has
+these data. They help CBP to find the record. The only field that is still missing is
+the buyer name on the house bill.
 
 ## Faster official channel
 
