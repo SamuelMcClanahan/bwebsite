@@ -3029,6 +3029,10 @@ This section is about the scripts. It gives no new fact about the piece. The est
 - Tests: 51 of 51, 51 of 51, 18 of 18, 11 of 11, 9 of 9 and 7 of 7 (date guard and local files) pass. (CONFIRMED)
 - Not verified: the reviewer note that country code 4279 in the export file is France and not the Netherlands. The export test does not use this code.
 
+**Part 7. One more source that is closed**
+
+- Onshape (a CAD site) has a search of public documents. A public model with the word BIOCORE or am-5901 would show the piece. I made 1 request through the connected Onshape account on 2026-12-10. The answer was HTTP 402 "API limit exceeded". I stopped. (CONFIRMED) A person can do this search in a browser: open cad.onshape.com, select "Public", and search for `BIOCORE`, `am-5901` and `2027 FRC`.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |

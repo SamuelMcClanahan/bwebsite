@@ -120,6 +120,7 @@ Rows: 116. Status counts: BLOCKED 33, NEEDS A PERSON 11, NOT PUBLISHED YET 13, N
 | 114 | i accidental sources | ZIP file name lists (ScoringElements.zip) | `firstinspires blob` | number of drawings, sizes | NOT PUBLISHED YET | tracker reads names only; never a password | 0.24 |  |
 | 115 | i accidental sources | Package tracking screenshots and shipping notices | `Chief Delphi topic 521731` | box weight | NOT PUBLISHED YET | 2027-01-07 to 01-09 | 0.24 |  |
 | 116 | i accidental sources | Shopify oEmbed / .js variants of the listing | `andymark.com/products/...oembed` | same data as JSON | READ | same as product JSON (search snippet shows it exists) | - | round 33: seen in search results only |
+| 117 | i accidental sources | Onshape public document search (words BIOCORE, am-5901) through the connected Onshape account | `cad.onshape.com/api/documents` | a public CAD model of the piece or of a field part | BLOCKED | 2026-12-10: 1 request, answer HTTP 402 "API limit exceeded"; stopped, no second request | 0.44 |  |
 
 ## Answer to the question "have we read every free source type?"
 
