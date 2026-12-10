@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 41 search rounds and 1 analysis panel, each with skeptic checks: approximately 57% that this is the BIOCORE piece (band 38 to 70%), and approximately 35% that the container of 2026-11-09 is for AndyMark (band 18 to 50%; sections 0.6 to 0.43). The pair moved 3 times on 2026-12-10 (56% and 32%, then 53% and 29% after round 41, then 57% and 35% after round 43). These moves are smaller than the precision of the estimates. The largest open term is the meaning of the empty container at Omaha (section 0.43). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 41 search rounds and 1 analysis panel, each with skeptic checks: approximately 57% that this is the BIOCORE piece (band 38 to 70%), and approximately 35% that the container of 2026-11-09 is for AndyMark (band 18 to 50%; sections 0.6 to 0.44). The pair moved 3 times on 2026-12-10 (56% and 32%, then 53% and 29% after round 41, then 57% and 35% after round 43). These moves are smaller than the precision of the estimates. The largest open term is the meaning of the empty container at Omaha (section 0.43). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -2775,7 +2775,7 @@ Apply the rules of section 0.40 first. Do not multiply 2 signs that show the sam
 | Sign | Date | LR for B | Note |
 |---|---|---|---|
 | Census November file: outcomes O1, O1b, O2, O3 | 2027-01-07 | 10.4, 1.1, 0.25, 0.93 | Section 0.40 Part 1. Start from A = 0.53 and B = 0.29: the states are B 0.29, A and not B 0.24, not A 0.47. |
-| Same file: a lot-size row of India balls for Nebraska, Iowa, South Dakota or Minnesota in `data/census/state_india.csv.gz` | 2027-01-07 | approximately 0.05 to 0.1 | The buyer is near Omaha. B goes near 0.03. A goes to approximately 0.36. |
+| Same file: a lot-size row of India balls for Nebraska, Iowa or South Dakota in `data/census/state_india.csv.gz` (corrected in round 43: Minnesota is removed, because one Minnesota importer brings India balls each month) | 2027-01-07 | approximately 0.05 to 0.1 | The buyer is near Omaha. B goes near 0.03. A goes to approximately 0.36. |
 | CMA CGM tracking by a person (bill CEI0349988): place of delivery Omaha, Council Bluffs, Lincoln or Sioux Falls | any time | approximately 0.05 | Section 0.41, step 1 for a person. |
 | Same: Indianapolis, Kokomo or Chicago | any time | approximately 3 | B goes to approximately 0.55 to 0.6. |
 | Same: a place near the east coast | any time | approximately 0.05 | |
@@ -2983,6 +2983,52 @@ No lane opened chiefdelphi.com, andymark.com, a CMA CGM host, api.importkey.com,
 - The state of destination in Census data is the state that the entry filer declares. A forwarder or a coastal importer of record can hide an Omaha buyer.
 - The judge made no web request.
 
+### 0.44 Round 42: new scripts for the dated tests (2026-12-10)
+
+This section is about the scripts. It gives no new fact about the piece. The estimates do not change.
+
+**Part 1. What the tracker reads now (2 times each day)**
+
+| Poll | Page | What gives an event |
+|---|---|---|
+| A | FIRST Kit of Parts page | The count of the words "size and weight tbd" changes (it is 8 now). Or the text of the Kickoff Kit section changes. Or a box size or weight comes. |
+| B | FIRST blog topic pages | A new post about the kickoff kit boxes. FIRST gave the box post approximately 2027-01-04 to 01-08 in earlier years. |
+| C | FIRST volunteer role pages (list of roles, Official Scorer, Field Resetter, Field Supervisor) | A new role, or new words (for example pump, inflate, ball). |
+| D | FIRST emcee training page | A new file link (20 links now). |
+
+- The script waits 7 seconds between requests to FIRST hosts. It does not follow a redirect to a different host. It stops the FIRST polls after 90 seconds.
+- First result (2026-12-10): 7 sources read, 0 events. The start values are 8 "tbd", 75 role names, 20 files. (CONFIRMED)
+
+**Part 2. The box rule in the script**
+
+- When a box size or weight comes, the script calculates the volume and gives the likelihood ratio (LR) for A from section 0.40 Part 2, with the round 41 change (11 lb or more: 0.36; exactly 10 lb: approximately 0.6).
+- The script uses one reading only: the reading with the strongest effect. It does not multiply volume and weight.
+- An exception applies only if 2 sides of the box are 11.5 to 12.5 inches. With this decision the 2026 box gives LR 0.52.
+- The script gives the new A and B from two start pairs: the present estimates (0.57 and 0.35) and the table values of section 0.40 (0.56 and 0.32). All values are GUESS.
+
+**Part 3. The export test in the script**
+
+- `census_watch.py` reads the Census state export file and applies test E1, E2, E3 (section 0.41). The result is in `data/CENSUS.md`, section "Export test".
+- The export store has the months 2025-11, 2025-12 and 2026-10. The months 2026-01 to 2026-09 are not in the store. The year-to-date columns of the newest file give their sum. (CONFIRMED)
+- All 3 stored months give E3 (no signal). This is the expected result before November. (CONFIRMED)
+
+**Part 4. Census rate limit**
+
+- www.census.gov gave HTTP 429 (too many requests) 2 times on 2026-12-10. The scripts made no second try. (CONFIRMED)
+- Change: the scripts make no Census request for a month before its publication day (November 2026 file: 2027-01-07; December 2026 file: 2027-02-04). Thus the 2 polls each day do not use up the limit.
+- If census.gov refuses the script on 2027-01-07, a person must download the 3 November files (section 9, step 10). The scripts can read these local files: set the variable `CENSUS_LOCAL_DIR` to the folder. Then the scripts make no request.
+
+**Part 5. More lines in the reports**
+
+- `data/CENSUS.md` section 1d has a new paragraph "Omaha truck area". It shows India ball rows of Nebraska, Iowa and South Dakota, and Nebraska toy rows, for months from November 2026 (reason: section 0.43).
+- The ImportKey poll has 3 new pages: 2 pages of Weisser Distributing (Sioux Falls) and 1 page of MindWare (Omaha). They are alternative buyers near the Omaha rail yard (section 0.43).
+
+**Part 6. Checks**
+
+- 2 reviewers found 19 defects in the first version of the code. All 19 are corrected. (CONFIRMED)
+- Tests: 51 of 51, 51 of 51, 18 of 18, 11 of 11, 9 of 9 and 7 of 7 (date guard and local files) pass. (CONFIRMED)
+- Not verified: the reviewer note that country code 4279 in the export file is France and not the Netherlands. The export test does not use this code.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -3124,6 +3170,7 @@ The 3 steps in section 0 come first. Then:
 6. **Carrier tracking of the Sporting King bill**: open the Cargo Tracking page of Ocean Network Express (one-line.com) in a browser, bill `ONEYTPEG87645700`. Read the final place of delivery and the weight (section 0.24). **Done by the user on 2026-12-09: Columbus, Ohio; 20,667.89 kg in 2 containers (section 0.33).**
 7. **ImportDoor (the user tried it on 2026-12-09: the bill details are in a paid plan, and the data stops at October 2026; section 0.33), PortExaminer search form, USPTO trademark search**: 3 optional steps of round 25. The details are at the end of section 0.25.
 9. **Container search in India (added in round 40)**: the Adani Mundra container tracking (adaniports.com, port Mundra CT4, container `FSCU8311034`) and the Logistics Data Bank container search (ldb.co.in). Read the gate-in date and the stuffing place of September 2026. Each page has a captcha, thus a person must do this. The result does not name the buyer; the value is small.
+10. **Census files by hand (added in round 42; only if the script is refused on 2027-01-07)**: open `https://www.census.gov/foreign-trade/data/` in a browser and download the November 2026 files: State Imports by HS6 (`ISTHSM2611.ZIP`), State Exports by HS6 (`STHS6M2611.ZIP`) and the port-level import file (`IMDB2611.ZIP`, "Merchandise Trade Imports"). Put the 3 files in one folder. Then run `CENSUS_LOCAL_DIR=<folder> python3 census_watch.py` and `CENSUS_LOCAL_DIR=<folder> python3 census_detail.py`. With this variable the scripts read the local files and make no request. Reason: www.census.gov gave HTTP 429 to the script 2 times on 2026-12-10 (section 0.44).
 5. **CBP FOIA**: the text is ready in `FOIA_REQUEST_DRAFTS.md`. Request D (the Norfolk bill) is the most useful one. The chance of an answer before kickoff is less than 10%.
 
 ## 10. Limits

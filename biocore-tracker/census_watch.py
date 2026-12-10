@@ -43,6 +43,7 @@ import argparse
 import collections
 import datetime as dt
 import gzip
+import os
 import subprocess
 import sys
 import tempfile
@@ -172,18 +173,22 @@ def parse_line(raw: bytes):
 def ingest(month: str, only: str = "") -> str:
     """Download one monthly file. Return 'ok', 'not published' or an error text.
     only: "extra" or "india" = fill only that store (to read an old month again for a store that started later)."""
-    if detail.before_release(month):
-        return "not published"
     url = URL.format(yy=month[2:4], mm=month[4:6])
+    local = detail.local_copy(url)      # a file that a person downloaded (variable CENSUS_LOCAL_DIR)
+    if local is False:
+        return "no local copy"
+    if local is None and detail.before_release(month):
+        return "not published"
     with tempfile.TemporaryDirectory() as tmp:
-        z = Path(tmp) / "m.zip"
-        p = subprocess.run(["curl", "-sS", "-L", "-m", "900", "-A", UA, "-o", str(z), "-w", "%{http_code}", url],
-                           capture_output=True, text=True)
-        code = p.stdout.strip()
-        if code == "404":
-            return "not published"
-        if code != "200" or not z.exists() or z.stat().st_size < 1_000_000:
-            return f"HTTP {code} {p.stderr.strip()[:100]}"
+        z = local or Path(tmp) / "m.zip"
+        if not local:
+            p = subprocess.run(["curl", "-sS", "-L", "-m", "900", "-A", UA, "-o", str(z), "-w", "%{http_code}", url],
+                               capture_output=True, text=True)
+            code = p.stdout.strip()
+            if code == "404":
+                return "not published"
+            if code != "200" or not z.exists() or z.stat().st_size < 1_000_000:
+                return f"HTTP {code} {p.stderr.strip()[:100]}"
         un = subprocess.Popen(["unzip", "-p", str(z)], stdout=subprocess.PIPE)
         rows, extra, india = [], [], []
         for raw in un.stdout:
@@ -269,6 +274,8 @@ def ingest_export(month: str, folder: Path | None = None) -> str:
     """Read one monthly state export file into the export store. Return 'ok', 'not published' or an error text.
     folder: read the local copy STHS6M<yymm>.ZIP in this folder and make no request. The function makes one request at most."""
     name = f"STHS6M{month[2:4]}{month[4:6]}.ZIP"
+    if folder is None and os.environ.get("CENSUS_LOCAL_DIR"):
+        folder = Path(os.environ["CENSUS_LOCAL_DIR"])       # a file that a person downloaded
     if folder is None and detail.before_release(month):
         return "not published"
     with tempfile.TemporaryDirectory() as tmp:
@@ -573,6 +580,18 @@ def write_report(d: dict, state: tuple | None = None) -> list[dict]:
     big = [(k, v) for k, v in d.items() if k[1] == "5330" and k[2] in detail.BALL6 and k[3] in im and v["ves_kg"] >= 1000]
     for (s, _c, h, m), v in sorted(big, key=lambda kv: (kv[0][3], -kv[1]["ves_kg"], kv[0])):
         L.append(f"| {m[:4]}-{m[4:]} | {s} | {h} | {v['ves_kg']:,} | {v['ves_val']:,} | {v['val']:,} |")
+    # Round 43: the container went out of the BNSF Omaha rail yard by truck. Nebraska, Iowa and South Dakota had 0 India ball rows in 33 months.
+    near = [(k, v) for k, v in d.items() if k[1] == "5330" and k[3] in im and k[3] >= detail.RULE_MONTH
+            and ((k[0] in ("NE", "IA", "SD") and k[2] in detail.BALL6) or (k[0] == "NE" and k[2] == detail.TOY6))]
+    L += ["", "Omaha truck area (FINDINGS.md section 0.43): India rows of Nebraska, Iowa and South Dakota with a ball code, and Nebraska rows with code 950300 (toys), "
+          "for months from November 2026. These 3 states had no India ball row in 33 months. A ball row of 2,000 kg or more by sea here is evidence that the "
+          "Norfolk container went to a buyer near Omaha, and not to AndyMark (B goes down). A Nebraska toy row is information only: Nebraska imports India toys in container lots. "
+          "A Minnesota row is information only: one Minnesota importer brings India balls each month.", ""]
+    if near:
+        L += ["| Month | State | Code | kg by sea | USD by sea | USD all modes |", "|---|---|---|---|---|---|"]
+        L += [f"| {m[:4]}-{m[4:]} | {s_} | {h} | {v['ves_kg']:,} | {v['ves_val']:,} | {v['val']:,} |" for (s_, _c, h, m), v in sorted(near, key=lambda kv: (kv[0][3], kv[0]))]
+    else:
+        L.append("No such row (no month from November 2026 is in the store, or the 3 states have no row).")
     new = find_new_lines(d, months)
     L += ["", f"## 2. Lines that are new from {FIRST_NEW_MONTH[:4]}-{FIRST_NEW_MONTH[4:]}", "",
           "Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlier month or more. "

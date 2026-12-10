@@ -1,6 +1,6 @@
 # Census watch: hidden imports in US trade statistics
 
-Made (UTC): 2026-12-10 03:03
+Made (UTC): 2026-12-10 03:06
 
 Data: US Census Bureau, State Imports by HS6, months 202501 to 202610. The next file (202611) comes approximately 5 weeks after the end of that month.
 
@@ -128,6 +128,10 @@ India rows of all states with a ball code and 1,000 kg or more by sea. Months in
 | 2026-10 | WA | 950662 | 2,713 | 15,429 | 15,429 |
 | 2026-10 | TN | 950669 | 1,447 | 18,436 | 18,436 |
 | 2026-10 | MN | 950669 | 1,018 | 10,744 | 10,744 |
+
+Omaha truck area (FINDINGS.md section 0.43): India rows of Nebraska, Iowa and South Dakota with a ball code, and Nebraska rows with code 950300 (toys), for months from November 2026. These 3 states had no India ball row in 33 months. A ball row of 2,000 kg or more by sea here is evidence that the Norfolk container went to a buyer near Omaha, and not to AndyMark (B goes down). A Nebraska toy row is information only: Nebraska imports India toys in container lots. A Minnesota row is information only: one Minnesota importer brings India balls each month.
+
+No such row (no month from November 2026 is in the store, or the 3 states have no row).
 
 ## 2. Lines that are new from 2026-07
 

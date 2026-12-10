@@ -35,6 +35,7 @@ import datetime as dt
 import gzip
 import itertools
 import statistics
+import os
 import subprocess
 import sys
 import tempfile
@@ -149,19 +150,34 @@ def before_release(month: str) -> bool:
     return bool(day) and dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d") < day
 
 
+def local_copy(url: str) -> Path | None | bool:
+    """A file that a person downloaded. Set the variable CENSUS_LOCAL_DIR to the folder with the ZIP files.
+    Return the path of the local copy, False if the variable is set and the file is not there (then make no request),
+    or None if the variable is not set."""
+    folder = os.environ.get("CENSUS_LOCAL_DIR")
+    if not folder:
+        return None
+    z = Path(folder) / url.rsplit("/", 1)[1]
+    return z if z.is_file() else False
+
+
 def ingest(month: str) -> str:
-    if before_release(month):
-        return "not published"
     url = URL.format(yy=month[2:4], mm=month[4:6])
+    local = local_copy(url)
+    if local is False:
+        return "no local copy"
+    if local is None and before_release(month):
+        return "not published"
     with tempfile.TemporaryDirectory() as tmp:
-        z = Path(tmp) / "m.zip"
-        p = subprocess.run(["curl", "-sS", "-L", "-m", "1800", "-A", UA, "-o", str(z), "-w", "%{http_code}", url],
-                           capture_output=True, text=True)
-        code = p.stdout.strip()
-        if code == "404":
-            return "not published"
-        if code != "200" or not z.exists() or z.stat().st_size < 1_000_000:
-            return f"HTTP {code} {p.stderr.strip()[:100]}"
+        z = local or Path(tmp) / "m.zip"
+        if not local:
+            p = subprocess.run(["curl", "-sS", "-L", "-m", "1800", "-A", UA, "-o", str(z), "-w", "%{http_code}", url],
+                               capture_output=True, text=True)
+            code = p.stdout.strip()
+            if code == "404":
+                return "not published"
+            if code != "200" or not z.exists() or z.stat().st_size < 1_000_000:
+                return f"HTTP {code} {p.stderr.strip()[:100]}"
         names = subprocess.run(["unzip", "-Z1", str(z)], capture_output=True, text=True).stdout.split()
         inner = next((n for n in names if n.lower().endswith("imp_detl.txt")), None)
         if not inner:
