@@ -11,6 +11,8 @@ Date: 2026-12-09. No network request was made in this lane. The sources are loca
 - Missing term: the KitBot shopping list (LR approximately 1.05 for A).
 - q: mid 0.45 in place of 0.35 (FIRST's 2026 process text; n = 1). G7: 0.65 in place of 0.72 (FIRST called a smooth surface a "must have" for a piece that robots hold in quantity).
 - Result of the round 38 audit with these changes: A = 0.56 (0.53 to 0.62), B = 0.32 (0.30 to 0.35). These are the values in FINDINGS.md. See FINDINGS section 0.39.
+- Round 41 (FINDINGS section 0.42) changed these inputs: F4 (empty container at Omaha) 0.45 / 0.80 / 1.20 in place of 0.7 / 0.9 / 1.05 (the sign is not sure); G9 1.10 in place of 1.15 (item E48 has no force before the November Census file); G8 0.85 / 0.94 / 1.0; G7 0.66; a new term 0.96 for "only 1 India row to AndyMark in the 81 days after the sample". Result: A = 0.53, B = 0.29.
+- Round 41, corrections of text in this file: the 2023 CUBE was inflatable, thus FIRST used inflatable pieces in 5 seasons from 2014 to 2025 (2014, 2019, 2022, 2023, 2025), not 4 (LIKELY). The FUEL request for proposals did not "fix the shape"; it described the wanted properties "without locking into a single option" (LIKELY, snippet). G4 reason: the logo showed the true piece in 0 to 1 of 11 seasons (possible case: 2017).
 - The rule to read the Census file of 2027-01-07 is in FINDINGS section 0.40 Part 1. If a line of this file gives a different rule for that file, FINDINGS 0.40 replaces it.
 
 - **A**: the BIOCORE scoring element is a custom rugby-shape inflatable ball made by Sporting Syndicate International (SSI).

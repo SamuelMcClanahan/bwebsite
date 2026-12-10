@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 40 search rounds with skeptic checks: approximately 56% that this is the BIOCORE piece (band 35 to 70%), and approximately 32% that the container of 2026-11-09 is for AndyMark (band 20 to 50%; sections 0.6 to 0.41). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 40 search rounds and 1 analysis panel (round 41), each with skeptic checks: approximately 53% that this is the BIOCORE piece (band 35 to 68%), and approximately 29% that the container of 2026-11-09 is for AndyMark (band 15 to 45%; sections 0.6 to 0.42). Before round 41 the pair was 56% and 32%; the change is smaller than the precision of the estimates. **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -152,7 +152,7 @@ Question of round 6: is the Norfolk container (681 cartons, arrival 2026-11-09) 
 | Regular importers | The rugby ball lots at Savannah are World Rugby Shop (Alabama): maker Savi International, approximately 730 cartons and 14,500 to 16,900 balls for each lot, own name on the bills. The soccer ball lot at Norfolk with entry at Chicago (September 2026, $2.75 each) is most likely Champro Sports (Illinois): maker Soccer International, own name on the bill. | CONFIRMED (bills), LIKELY (match with Census) | These 2 are not the owner. But 681 cartons is a usual size for a commercial rugby lot: approximately 20 balls in each carton, thus approximately 13,600 balls. My range of 17,000 to 34,000 balls was too high. |
 | Route | Solitaire Logistic is the general agent of ASF Global in India (179 of 195 visible rows go to ASF). (Added in round 17: 6 of the 15 different saved Solitaire bills go to Uber Freight International. Solitaire is a general consolidator with more than one US partner.) 30 Solitaire rows go to Norfolk (yarn, cotton fabric). ASF Global LLC had 13,653 shipments in 12 months. | CONFIRMED | Minus: the route and the port do not point to AndyMark. Earlier rounds gave them too much weight. |
 | House bill test | The data site shows no house bill for the sports lot. But it shows no house bill for the other lots of this route. No control lot is available. | CONFIRMED | Neutral. |
-| Empty container at Omaha | A delivery to Indiana returns the empty container at Indianapolis or Chicago. Carriers move empty containers from Chicago to Omaha for farm exports in the autumn. A buyer near Omaha is also possible. No buyer near Omaha with a link to this maker or to ASF was found. | LIKELY | Small minus (approximately 5 points). |
+| Empty container at Omaha | A delivery to Indiana returns the empty container at Indianapolis or Chicago. Carriers move empty containers from Chicago to Omaha for farm exports in the autumn. A buyer near Omaha is also possible. No buyer near Omaha with a link to ASF was found. (Corrected in round 41: the saved data has 1 row of 2024 from shipper "SPORTING SYNDICATE" to Weisser Distributing in South Dakota, to Long Beach; the link is weak. See section 0.42 Part 6.) | LIKELY | Small minus (approximately 5 points). |
 | Other buyers | No public record gives a different buyer. Candidates and estimates: unknown ASF client with hidden name 30%; unknown buyer near Omaha, Kansas City or Minneapolis 7%; US Rugby Foundation (a buyer of this maker, school kits, ships through Los Angeles) 4%; FIRST itself 2%; Champro 2%; World Rugby Shop 1%; other rugby importers 1%. | GUESS | AndyMark stays the best single candidate (53%). |
 | Other data sites | Trademo, Flexport Atlas, 52wmb, TradeAtlas and the CMA CGM schedule refuse scripts. No second lot of the maker is on the allowed pages (newest rows 2026-11-22 to 2026-12-04). | CONFIRMED | Neutral. |
 | Time pattern | The first AndyMark sea lot of the 2026 piece arrived 2025-11-24. The Norfolk lot arrived 2026-11-09. The two dates are 6 to 9 weeks before the kickoff of each season. | CONFIRMED | Small plus. |
@@ -433,7 +433,7 @@ Size class, if the lead is correct (round 11 judge, before the India statistics;
 
 | Class | Estimate |
 |---|---|
-| Size 5 | 45% |
+| Size 5 (note of round 41: section 0.15 replaced this table: size 5 52%, size 4 25%, size 3 11%, midi 9%, mini 3%) | 45% |
 | Size 4 | 15% |
 | Size 3 | 8% |
 | Midi | 24% |
@@ -935,7 +935,7 @@ This rule is the same for each candidate. It does not give the size of the piece
 
 | Candidate | Arithmetic | Kit count | Result |
 |---|---|---|---|
-| A: India ball, export value approximately $5.8 | $70 / ((2.6\text{ to }3.05) \times 5.8) \approx 4.0$ to $4.6$ | 4 (range 3 to 5); 1/5 field 10; field 50; approximately $17.50 each | Agrees. 10 flat balls of 0.45 kg with a box are 11 to 12 lb, inside the checkout range of 11 to 19 lb. 3,700 teams with 4 balls each need 14,800 balls: one container. |
+| A: India ball, export value approximately $5.8 | $70 / ((2.6\text{ to }3.05) \times 5.8) \approx 4.0$ to $4.6$ | 4 (range 3 to 5); 1/5 field 10; field 50; approximately $17.50 each | Agrees. 10 flat balls of 0.45 kg with a box are 11 to 12 lb, inside the checkout range of 11 to 19 lb. 3,700 teams with 4 balls each need 14,800 balls: one container. (Corrected in round 41: "one container" is true only with 22 balls or more in a carton; with 20 in a carton the container has 13,620 balls.) |
 | B: Taiwan ball, customs value $14.60 | $70 / ((2.6\text{ to }3.05) \times 14.6) \approx 1.6$ to $1.8$ | less than 2 | Does not agree. A kit of 3 needs a markup of 1.31 on landed cost; 2026 had 2.2 to 2.3. |
 | C: foam ball, $2.00 as in 2026 | $70 / ((2.9\text{ to }3.05) \times 2) \approx 11.5$ to $12$ | 12; 1/5 field 30; field 150; approximately $5.83 each | Agrees too. But no foam lot is visible. |
 
@@ -2314,7 +2314,7 @@ Box evidence is about the type of the piece. B implies A, thus B moves by the sa
 | Volume 0.9 to 1.3 cubic feet | 0.57 | 0.42 | 0.24 |
 | Volume 1.3 cubic feet or more | 0.52 | 0.40 | 0.23 |
 | Weight 5 to 9 lb | 0.8 to 1.2 | no clear change | |
-| Weight 10 lb or more | 0.36 | 0.31 | 0.18 |
+| Weight 10 lb or more (corrected in round 41: use 0.36 for 11 lb or more; use approximately 0.6 for exactly 10 lb) | 0.36 | 0.31 | 0.18 |
 | The post or the kit list names a pump, a needle or inflation | approximately 2.2 | 0.74 | 0.42 |
 
 Example: $1.27 \times 1.85 = 2.35$, thus $A = 2.35 / 3.35 = 0.70$ and $B = 0.70 \times \frac{0.32}{0.56} = 0.40$.
@@ -2510,6 +2510,287 @@ No lane opened a site of the do-not-try list, logged in, solved a captcha, or op
 2. Adani Mundra container tracking (adaniports.com, port Mundra CT4, container `FSCU8311034`) and the LDB container search (ldb.co.in): read the gate-in date and the stuffing place in September 2026. Both have a captcha.
 3. USPTO trademark search (tmsearch) in a browser: owner FIRST and owner AndyMark, filings of 2026 that are not published yet.
 
+### 0.42 Round 41: a panel on game design, event operations, theme and the rival case (2026-12-10)
+
+Question: does the choice of an inflatable rugby-shape ball agree with FRC game design, with event operations and with the season theme? What is the best case against the lead? 4 lenses (mechanics, operations, theme, rival), 4 skeptics, 1 judge. The lenses used local files, memory of public FRC history and web search snippets. No lens opened a web page. This section uses only the claims that the skeptics did not refute, with the corrected values.
+
+A = the piece is the rugby-shape ball of Sporting Syndicate International (SSI). B = the Norfolk container is AndyMark's.
+
+**Result: no lens gave direct evidence about the piece. Three lenses (mechanics, operations, theme) give no change. The rival lens gives a small minus. New estimates: A = 53% (band 35 to 68%), B = approximately 29% (band 15 to 45%). All numbers are GUESS.**
+
+The change is smaller than the precision of the estimates. The value of the round is in three results:
+
+- A size 5 rugby ball is a workable piece for a holding limit of 2 to 4. No number excludes it. (GUESS)
+- Design, operations and theme do not separate the rugby ball from a round inflatable ball or from a foam oval. (GUESS)
+- After the Omaha fact, the main rival of "AndyMark" as the buyer of the container is "a buyer in the Omaha rail area". Earlier sections gave this class only 5 to 7%. (GUESS)
+
+**Part 1: net likelihood ratio (LR) of each lens for A. Only the part that is new (not inside G4 to G8 of `data/PROBABILITY_MODEL.md`).**
+
+| Lens | Analyst (mid) | Skeptic (mid) | Judge: low / mid / high | Where the rest is |
+|---|---|---|---|---|
+| Mechanics | 1.05 | 1.00 | 0.93 / 1.00 / 1.09 | G5, G6, G7, the KitBot term and the prior hold all of it |
+| Operations | 1.06 | 0.98 | 0.93 / 1.00 / 1.05 | G5, G7, G8 and the prior hold all of it |
+| Theme | 1.04 | 1.00 | 0.90 / 1.00 / 1.10 | G4 holds all of it |
+| Rival | 0.52 | 0.85 | 0.60 / 0.87 / 1.15 | No overlap with G4 to G8. It changes inputs of G1, G2 (feature F4) and G9. |
+
+Notes of the judge:
+
+- Operations: the skeptic gave 0.98. The only minus is "an oval ball is worse than a round ball in chutes" (0.90 against a round ball). The skeptic said that 50% of this minus is already in the prior (no earlier piece was oval). Without that half the net is $44 / 44.2 = 1.00$.
+- Theme: the lens gives a theme total of 1.11 to 1.22. Group G4 has 1.15. These are 2 guesses about the same evidence. G4 stays 1.15.
+- Two changes are inside old groups and are not new factors. G7 goes from 0.65 to approximately 0.66 (ratio 1.00 / 1.02 / 1.08). G8 goes from 0.92 to 0.94 (ratio 1.00 / 1.02 / 1.04). Reasons are in Parts 3 and 4.
+
+**Part 2: how the judge combined the lenses.**
+
+The lenses are not independent. The judge used 4 rules:
+
+1. One argument in 2 lenses counts one time. Examples: the G7 correction (mechanics and operations), the KitBot term (mechanics and rival), the missing Official Scorer role (mechanics and operations), the count of balls in one container (operations and rival).
+2. A change of a GUESS input counts only if a new fact or a found error supports it. For this reason the judge did not use the rival value for E (0.98; the skeptic said that no new fact supports it) and did not change q.
+3. Terms about "what FIRST prefers" (G7, G8, q, the new parts of mechanics and operations) have one common cause. The judge added their ranges in a linear way for the band. The other ranges were added as squares.
+4. An argument that changes B directly goes into the container term, not into the other groups.
+
+Arithmetic, with the structure of `data/PROBABILITY_MODEL.md` (present values: $P(A \mid \neg B) = 0.355$, $b = P(B \mid A) = 0.566$, $P(B \mid \neg A) = 0.01$):
+
+| Step | Term | Value | Level |
+|---|---|---|---|
+| 1 | Single India row to AndyMark in the 81 days after the sample (new) | 0.96 | GUESS |
+| 2 | G9 from 1.15 to 1.10: Census item E48 has no force before the November file | 0.96 | GUESS |
+| 3 | G7 from 0.65 to 0.66 | 1.02 | GUESS |
+| 4 | G8 from 0.92 to 0.94 | 1.02 | GUESS |
+| 5 | Product for the odds of A if not B | $0.96 \times 0.96 \times 1.02 \times 1.02 = 0.959$ | arithmetic |
+| 6 | New $c = P(A \mid \neg B)$ | odds $0.550 \times 0.959 = 0.528$, thus $c = 0.345$ | arithmetic |
+| 7 | Feature F4 (empty container at Omaha) from 0.90 to 0.80 | odds of $b$: $1.304 \times 0.80 / 0.90 = 1.159$, thus $b = 0.537$ | GUESS |
+| 8 | Odds of A | $0.528 / (1 - 0.537) = 1.139$ | arithmetic |
+
+$$P(A) = \frac{1.139}{2.139} = 0.533,\qquad P(B) = 0.533 \times 0.537 + 0.467 \times 0.01 = 0.291$$
+
+Check of consistency: $c = \frac{0.533 - 0.291}{1 - 0.291} = 0.341$. This is inside the range 0.30 to 0.36. Net LR of the round for A: $1.139 / 1.268 = 0.90$ (band 0.63 to 1.24).
+
+Step 7 changes B directly. Steps 1 to 4 change $c$. For this reason B goes down more than A in relative terms.
+
+| Case | A | B |
+|---|---|---|
+| Before round 41 | 0.56 | 0.32 |
+| All skeptic values with no judge rule | 0.525 | 0.287 |
+| **Judge** | **0.53** | **0.29** |
+| Judge, but F4 = 0.85 | 0.54 | 0.30 |
+| Judge, but F4 stays 0.90 | 0.55 | 0.32 |
+
+**Part 3: game design (lens mechanics). What holds.**
+
+| Fact or result | Level |
+|---|---|
+| A size 5 ball has approximately 5.1 L. The 2020 ball had 2.9 L and the 2022 ball had 7.4 L. | Arithmetic; ball sizes LIKELY |
+| A robot of the 2026 size (110 in perimeter, 30 in height) holds 2 to 4 size 5 balls. The 2027 robot rules are not published. | LIKELY (2026 rules from snippets); GUESS (fit) |
+| A size 5 ball passes the KitBot shaft (17.5 in) at each angle. Its largest width is 11.4 in. | Arithmetic; shaft length LIKELY (section 0.36) |
+| Energy at 7.5 m/s: size 5 ball (440 g) 12.4 J; 2022 ball (270 g) 7.6 J; 2026 ball (215 g) 6.0 J. At equal speed the size 5 ball has 2.05 times the energy of the 2026 ball. | Arithmetic; masses LIKELY |
+| Price model: kit 4 and field 50 for the India ball; kit 8 to 13 for a foam oval; kit 9 to 22 for a rigid seed. | GUESS (section 0.20; not new) |
+| An oval ball is harder to feed one by one than a round ball. The single-file window is 300 to 364 mm (ratio 1.21). For a sphere the ratio is 2.0. | Arithmetic; meaning GUESS |
+
+What does not hold:
+
+- The "held volume rule" (14.7 L in 2020 and in 2022) is not a rule. It agrees with 3 of 7 games only. The holding limit is a game design choice.
+- "Kit 4, limit 3, field 50 agree with each other" is not evidence. The kit count comes from the India export value. That value is already in F7 and G6. A foam piece gives a consistent set too.
+- The step "billed weight of 19 lb, thus a box of 43 L or smaller" is not safe. AndyMark types weights (section 0.21: the kit of 10 FUEL has exactly 7 lb; the box has a dimensional weight of 17.3 lb). By mass, 30 foam balls of 215 g (14.2 lb) fit the band of 11 to 19 lb.
+- "Rollers turn an oval ball until its long axis is parallel to the roller" has no source. A ball that moves can tumble.
+- "The 2027 list has no hopper walls, thus a large piece" is too strong. Section 0.36 says that the meaning is not known.
+
+G7: the analyst proposed 0.75. Reason: with a limit of 2 to 4, each ball has its own place, and FIRST's "must have" for a smooth surface was for a robot that holds many pieces. The skeptic gave 3 points against this. FIRST's sentence about the grippy coating is about 2020 and 2021, and those games had a holding limit of 5 (LIKELY). G7 also holds the mass item. Round 38 judged the same text. Decision: G7 = 0.66 at most. Read it as "0.65, no real change".
+
+**Part 4: event operations (lens operations). What holds.**
+
+| Fact or result | Level |
+|---|---|
+| FIRST used inflatable pieces in 5 seasons from 2014 to 2025: 2014, 2019, 2022, 2023 (the CUBE) and 2025. | LIKELY (memory and snippets) |
+| Each inflatable piece came to teams without air. Teams used their own pump. | CONFIRMED for 2022 (section 0.17); LIKELY for the others |
+| 2025 rule for ALGAE: 16 in plus or minus 0.5 in, checked with a jig. 2022: a pressure value (3.5 psi). | LIKELY (snippet); CONFIRMED for 3.5 psi (section 0.17) |
+| A size 5 rugby ball has 9.5 to 10 psi. A size jig does not work for it. FIRST would give a pressure value. | CONFIRMED (pressure, `models/DIMENSIONS.md`); GUESS (rule) |
+| All 5 catalog rugby balls of the maker have a latex bladder. Latex loses air in days. Field staff must add air often, or FIRST must order a butyl bladder. | CONFIRMED (section 0.6); LIKELY (air loss) |
+| The text "custom item ... with properties specific to BIOCORE" fits each candidate. FIRST used it for an inflatable ball (2025) and for a foam ball (2026). | CONFIRMED (section 0.24) |
+| No pump, needle or inflation text for BIOCORE is public. This is the usual condition before kickoff. | LIKELY (1 search); usual condition CONFIRMED (section 0.17) |
+| 2026 week 0: sensors counted the balls; 5 double counts, 0.074%. | LIKELY (snippet) |
+| The Official Scorer role existed for FRC in 2025 for a count by hand. Its 2026 status was not found. | LIKELY (snippet) |
+
+What does not hold:
+
+- "A stitched ball has no mould, thus the ALGAE failure cannot occur" is too strong. The panels get their surface in a press mould. The maker also has moulded balls (section 0.7). Law 2 permits plus or minus 3.4% on the length. The 2025 rule permitted plus or minus 3.1%.
+- "The 2026 foam ball was not a reaction to ALGAE, because the request went out in October 2024" is too strong. The request described the properties "without locking into a single option" (LIKELY, snippet). The better reason for foam in 2026 is the count of 504 balls.
+- The energy parity (440 g at 8.4 m/s equals 215 g at 12 m/s) compares 2 different speeds. The game sets the speed.
+- The new factors "size stability", "durability" and "automatic scoring" are guesses about what FIRST prefers. Their corrected product is 1.00.
+
+G8: a small change holds. FIRST ordered the rugby sample 11 months after the ALGAE problem (CONFIRMED dates, section 0). FIRST also used inflatable pieces again after the problems of 2022 and 2023 (LIKELY). Thus the ALGAE lesson did not stop FIRST at the sample stage. G8 = 0.94 (was 0.92).
+
+**Part 5: theme (lens theme). What holds.**
+
+| Fact or result | Level |
+|---|---|
+| In 11 seasons (2015 to 2026, without 2021) the logo showed the true shape of the piece 0 to 1 times. The possible case is 2017 (gears in the logo, and a GEAR was a piece). | LIKELY (memory); 2025 and 2026 CONFIRMED (section 0.12) |
+| The logo often shows a field element or the game idea. A forum user reads the 2027 logo as "a seed on an island with a moat and 4 bridges". Thus the oval is possibly the centre goal. | CONFIRMED as a post (`events.jsonl` row 303); GUESS (meaning) |
+| FIRST gives theme names to simple objects (BOULDER, POWER CUBE, NOTE, CORAL, ALGAE). The name does not give the shape. | LIKELY |
+| One word in 2 programs of one season is normal ("coral" in 2024-25). Thus the FLL "Seeds" do not block the name SEED for FRC. | LIKELY (snippets) |
+| The word CORE is a place or a brand word in most readings. It is neutral for the piece. | GUESS |
+| Theme cannot separate an inflatable oval from a foam oval. | GUESS |
+
+Corrected chances of the logo model: a logo shows the true piece shape with 0.06 / 0.10 / 0.20. Pure theme art gives a seed oval with 0.60 / 0.50 / 0.35, because the season video names "safeguarding seeds". Then
+
+$$LR(\text{oval against not oval}) = 1 + \frac{d}{(1-d)\,s} = 1.10 \;/\; 1.22 \;/\; 1.70$$
+
+Corrected theme factors for A against each rival: round inflatable 1.09, foam oval 1.00, rigid plastic 1.05, fabric 1.30, other 1.21. Mixture: 1.11 (band 0.93 to 1.43). This replaces nothing: G4 = 1.15 stays.
+
+What does not hold: "the logo ratio fits a rugby ball better than an American football" (section 0.12 already says that the ratio does not separate them). The 2 pointed ends of the icon fit a seed symbol better than a blunt rugby ball.
+
+Piece name (GUESS): SEED approximately 36%. If only the name leaks, read it with the table in Part 9.
+
+**Part 6: the rival case. The Omaha fact, other buyers, and the count in one container.**
+
+The rival lens gave A = 40% and B = 20%. The skeptic corrected this to A = 52% and B = 28%. The arithmetic of the lens was correct. 4 of its 6 changes had no new fact or were double counts.
+
+| Claim of the rival lens | Verdict | Value that the judge used |
+|---|---|---|
+| R1: the empty container at BNSF Omaha is a minus for B (F4 = 0.65) | Weakened. The sign depends on one GUESS. | F4 = 0.80 (0.45 to 1.20) |
+| R2: buyers in the Omaha rail area exist in the saved data | Holds as a fact. Weak link. | Inside R1 |
+| R3: q = 0.40 because the sample is 13 months before kickoff | Double count inside G1. Round 38 already used this reason. | No change (q = 0.45) |
+| R4: more causes of the record that are not BIOCORE | No new fact. | No change |
+| R5: only 1 India row to AndyMark to 2026-02-28 | Weakened. The window is 81 days. The second sample round of the 2026 process came approximately 7 months before kickoff. | 0.96 |
+| R6: one container is not sufficient, and no other lot is visible | Refuted as a ratio. The facts hold. See below. | 1.00 |
+| R7: a foam piece from Taiwan is not excluded | Weakened. One part holds: item E48 has no force. | G9 = 1.10 |
+| R8: KitBot term 1.00 | The 2027 layout is not the 2026 layout (5 wheels and 2.965 in against 4 wheels and 3.5 in). | No change (1.05) |
+
+The Omaha fact (CONFIRMED event, section 0.41): on 2026-12-04 the box left BNSF Omaha empty by truck. That is 25 days after the Norfolk arrival.
+
+- A box that a buyer near Omaha empties shows at this ramp in most cases (approximately 60 to 70%, GUESS).
+- A box that a buyer in Indiana empties shows at Omaha in 25 days in approximately 1 to 6% of cases (GUESS). Carriers move empty boxes from Chicago to Omaha for farm exports (LIKELY).
+- A box that a buyer near a coast empties shows at Omaha in very few cases (approximately 0.3 to 2%, GUESS).
+- Thus the fact is a plus for AndyMark against coast buyers and a minus against buyers near Omaha. The net value depends on the share of Omaha-area buyers among the other possible buyers: 2% gives 1.0 to 1.5, 3% gives 0.9 to 1.2, 4.5% gives 0.65 to 0.9 (GUESS inputs).
+- The forwarder ASF has no office in the Midwest (CONFIRMED, section 0.10). This is against a large share.
+
+Buyers in the Omaha rail area:
+
+| Buyer | Fact | Level |
+|---|---|---|
+| Weisser Distributing (Tea, South Dakota) | 1 saved row: shipper "SPORTING SYNDICATE", bill MEDUE7049095, 2024-03-13, Nhava Sheva to Long Beach, "SPORTS GOODS". Weak: 1 row, 2.7 years old, west coast port, own name on the bill, no rugby text, no link to ASF. The short name is possibly a sister company. | CONFIRMED (row, `data/NETWORK.md`); LIKELY (place) |
+| Oriental Trading (Omaha) | In the supplier list from round 8. The scan shows 0 rows in the season. No link to ASF or to the maker. | CONFIRMED (`data/SUPPLIER_SCAN.md`) |
+| A buyer in the Minneapolis Census district | Entered 1,011 India inflatable balls through Norfolk in September 2026. Small lot. Already in F4. | CONFIRMED (section 0.10) |
+
+Buyer of the Norfolk container after round 41 (GUESS; the 3 classes that are not AndyMark depend on inputs that no source gives):
+
+| Buyer | Estimate |
+|---|---|
+| AndyMark (or FIRST) | 29% |
+| A buyer in the Omaha rail area (Nebraska, Iowa, South Dakota) | 25% (15 to 40%) |
+| A different buyer in the Midwest | 20% |
+| A buyer near a coast; the carrier moved the empty box | 26% |
+
+Against the Omaha-area class: the high India export value of September 2026 (approximately Rs. 561 for each ball of the rest) does not agree with a low-price lot for a general retail seller. F7 stays 1.4.
+
+**Is one container sufficient?**
+
+| Packing | Balls in 1 carton | Balls in 681 cartons | Base |
+|---|---|---|---|
+| Usual commercial | 20 | 13,620 | Savi reference lot: 19.85 (CONFIRMED, section 0.9) |
+| Middle | 30 | 20,430 | GUESS |
+| Dense, full container | 47 | 32,007 | GUESS (section 0.15, scenario A) |
+
+| Kit count $k$ | Kits ($3{,}700 \times k$) | Season (approximately $15{,}000 \times k$, section 0.9) | Containers for the season (20 / 30 / 47 in a carton) |
+|---|---|---|---|
+| 3 | 11,100 | 45,000 | 3.3 / 2.2 / 1.4 |
+| 4 | 14,800 | 60,000 | 4.4 / 2.9 / 1.9 |
+| 5 | 18,500 | 75,000 | 5.5 / 3.7 / 2.3 |
+
+Answer:
+
+- No. One container is not sufficient for a season in any case of the table. (GUESS for the need; arithmetic for the counts)
+- One container is sufficient for the kits alone if $k = 3$, or if $k = 4$ and a carton holds 22 balls or more, or with dense packing.
+- One container is sufficient for the kits and the pre-orders together only with dense packing and $k = 3$ or $4$ (GUESS: 40% of the team sales are pre-orders).
+- Thus, if A is true, 1 to 3 more lots exist or will come. This agrees with section 0.15 (scenario B: approximately 18,000 high-value balls of September are in lots that are not visible).
+
+What follows:
+
+- No change of A or B now. The argument "more lots are necessary and none is visible" is true for each piece type. If A is false, the true piece also needs lots, and 0 are visible. The model already has F9 (0.93), the factor 0.85 for a hidden AndyMark lot, and G10.
+- The comparison with 2026 (5 FUEL bills before kickoff, 1 bill now) is not fair. AndyMark has manifest confidentiality from 2026-02-01 (section 4). 2 of the 7 FUEL bills came after kickoff.
+- The count gives 3 tests with a date: the India statistics for October and November 2026, the poll for a second SSI lot, and the Census state rows. Their values are in Part 9.
+- The line of section 0.7 stays: no second lot before the end of January 2027 is a minus for the lead.
+- The count does not separate B from not-B.
+
+**Part 7: probability split of the piece after round 41 (all GUESS).**
+
+| Piece | Before | After |
+|---|---|---|
+| Rugby-shape inflatable ball from SSI | 56% | 53% |
+| Round inflatable ball from a different maker | 12% | 13% |
+| Foam oval or seed | 10% | 11% |
+| Rigid plastic | 7% | 8% |
+| Fabric | 4% | 4% |
+| Other | 11% | 11% |
+
+"Other" (11%) now has 3 lines: a rugby-shape inflatable ball from a different maker 2%; a foam sphere of the FUEL type 4%; all other shapes 5%. The first line is new. The rival lens found that the split had no place for it.
+
+Reasons: the 3 points go to the rivals in proportion. The G9 correction gives a little more to foam and plastic, because those pieces can come on the lanes that the scans do not see. Fabric gets no more, because rollers and sensors are less good with fabric (GUESS).
+
+**Part 8: corrections of earlier text and of `data/PROBABILITY_MODEL.md` (found by the panel).**
+
+| Place | Present text | Correction | Level |
+|---|---|---|---|
+| Section 0.4, row "Empty container at Omaha" | "No buyer near Omaha with a link to this maker or to ASF was found." | The saved data has 1 row from shipper "SPORTING SYNDICATE" to Weisser Distributing (South Dakota), 2024, to Long Beach. The link is weak. No Omaha-area buyer has a link to ASF. | CONFIRMED (row) |
+| Sections 0.4 and 0.6, buyer tables | "Buyer near Omaha" 7% and 5% | After the Omaha fact this class is approximately 25% (15 to 40%). See Part 6. | GUESS |
+| Section 0.1, container row | "empty and in a new export cycle on 2026-12-04 (Omaha)" | Add the event text of section 0.41: "Gate out empty by Truck" at BNSF Omaha, then "Gate out full by Inland transport", booked to General Santos. | CONFIRMED |
+| Section 0.20 B, row A | "3,700 teams with 4 balls each need 14,800 balls: one container." | True only with 22 balls or more in a carton. With 20 in a carton the container has 13,620 balls. | Arithmetic |
+| Section 0.9, size class table (round 11) | Size 5 45%, midi 24% | Section 0.15 replaced this table (size 5 52%, size 4 25%, size 3 11%, midi 9%, mini 3%). The old table has no note. One skeptic of this round used the old table. | CONFIRMED (both tables) |
+| Section 2.2 | "a robot could hold more than 1 piece only when the piece was 9.5 in or smaller" | Read this for balls only. The 2013 discs were approximately 11 in and robots held 4. The 2012 ball (8 in) had a limit of 3. | LIKELY (memory) |
+| Section 0.40 Part 2, row "Weight 10 lb or more" | LR 0.36 | Under A a box of 10 lb has approximately 12% chance (6 balls, or heavier other contents). Use 0.36 for 11 lb or more. Use approximately 0.6 for exactly 10 lb. | GUESS |
+| Section 0.40 Part 3 and section 1, Official Scorer | "Possible meaning: sensors count the pieces" | Add: the role existed in 2025 for a count by hand (LIKELY). Its 2026 status is not known. If the role was not used in 2026, its absence in 2027 is the normal condition. | LIKELY |
+| `data/SUPPLIER_SCAN.md` row T LITZEN SPORTS | type "us_importer" | The firm is at Dundas, Ontario, Canada. | LIKELY (snippet) |
+| `PROBABILITY_MODEL.md` section 3, base rate table | 2023: "cone, cube" | The 2023 CUBE was inflatable. FIRST used inflatable pieces in 2014, 2019, 2022, 2023 and 2025. | LIKELY |
+| `PROBABILITY_MODEL.md` section 3, text for q | The FUEL request "fixed the shape" | The request described the wanted properties "without locking into a single option". | LIKELY (snippet) |
+| `PROBABILITY_MODEL.md` G9, item E48 | Census Indiana, Taiwan toys by sea: 0 kg from August to October 2026 | The item has no force. The first FUEL lot showed only in the November 2025 file. Use G9 = 1.10. | LIKELY |
+| `PROBABILITY_MODEL.md` F4 | 0.7 / 0.9 / 1.05 | 0.45 / 0.80 / 1.20. The sign is not sure. | GUESS |
+| `PROBABILITY_MODEL.md` G4, reason | "past logos did not show the piece" | 0 to 1 of 11 seasons; the possible case is 2017. | LIKELY (memory) |
+| `PROBABILITY_MODEL.md` G8 | 0.8 / 0.92 / 1.0 | 0.85 / 0.94 / 1.0 | GUESS |
+| Split of not-A (section 0.41) | No line for a rugby-shape inflatable ball from a different maker | New line, 2%, inside "other". | GUESS |
+| Section 0.17 | The value 3.5 psi came in Team Update 02 of 2022 | 2 lenses did not see the value in snippets of that update. The snippets show a link to a gauge. A person can check the update number. | Open |
+
+Numbers of the lens reports that are wrong (do not copy them): "50 balls in a carton, CONFIRMED" (it is a GUESS; the reference is 19.85); "16,000 balls inflated at events" and "230 event fields" (field sets move from event to event, LIKELY); "the field idea shows in 6.5 of 11 logos" (the table sums to 7.5); "when FTC had balls, FRC had a ball in 5 of 5 seasons" (correct: 5 of 6, and 2 of 5 if FTC had no balls); "kit count 3 to 5: 85% if A, 15% if not A" (see Part 9).
+
+**Part 9: signs to watch before kickoff, with their LR (all GUESS).**
+
+Apply the rules of section 0.40 first. Do not multiply 2 signs that show the same fact.
+
+| Sign | Date | LR for A | Note |
+|---|---|---|---|
+| Kit count 3 to 5 (kit checklist, or AndyMark variant title "N (Qty in Kit of Parts)") | 2027-01-05 to 01-09 | approximately 3.0 (2.0 to 4.0) | Chance approximately 65% if A and 22% if not A. A round inflatable ball gives the same count. |
+| Kit count 6 to 9 | same | approximately 0.6 | |
+| Kit count 10 or more | same | approximately 0.15 | The pair "12" and "30" is the foam pair. |
+| Season Specific box, volume 0.9 cubic feet or less | approximately 2027-01-06 | 1.85 | Rule of section 0.40 Part 2. |
+| Box volume 0.9 to 1.3, or 1.3 cubic feet or more | same | 0.57, or 0.52 | Exception for a box with sides of 11.5 to 12.5 in. |
+| Box weight 11 lb or more; exactly 10 lb | same | 0.36; approximately 0.6 | Changed in Part 8. |
+| The words "inflate", "pump", "needle" or "psi" in a FIRST or AndyMark text | to kickoff | approximately 2.2 | Silence has approximately 75% chance if A. Silence is LR 1.0. |
+| A pump, needle or gauge as a new AndyMark product | to kickoff | approximately 2.5 | Chance 4% if A. |
+| India statistics for October or November 2026: 10,000 rugby balls or more to the USA at more than Rs. 480 | from the middle of December | approximately 3.0; if not: approximately 0.75 | A second lot. |
+| A second SSI lot to ASF Global or AndyMark in the poll | to kickoff | approximately 3.3; if not: approximately 0.9 | |
+| A piece name leaks: SEED, POD, KERNEL, NUT, ACORN or CONE | to kickoff | approximately 1.3 | A after approximately 62%. |
+| A piece name leaks: FRUIT, BERRY, CELL, SPORE or EGG | to kickoff | approximately 0.65 | A after approximately 45%. |
+| A new official image shows a hand or a robot with a round object | approximately 2027-01-06 | approximately 0.3 | An oval object: approximately 1.5, for A and the foam oval together. |
+| Census state export file, outcome E1 or E2 | 2027-01-07 | 1.2 or 0.7 | Section 0.41. |
+| A ball lot with FIRST's name on a bill to New York or Boston | to kickoff | decides | It shows the maker and the type. |
+
+| Sign | Date | LR for B | Note |
+|---|---|---|---|
+| Census November file: outcomes O1, O1b, O2, O3 | 2027-01-07 | 10.4, 1.1, 0.25, 0.93 | Section 0.40 Part 1. Start from A = 0.53 and B = 0.29: the states are B 0.29, A and not B 0.24, not A 0.47. |
+| Same file: a lot-size row of India balls for Nebraska, Iowa, South Dakota or Minnesota in `data/census/state_india.csv.gz` | 2027-01-07 | approximately 0.05 to 0.1 | The buyer is near Omaha. B goes near 0.03. A goes to approximately 0.36. |
+| CMA CGM tracking by a person (bill CEI0349988): place of delivery Omaha, Council Bluffs, Lincoln or Sioux Falls | any time | approximately 0.05 | Section 0.41, step 1 for a person. |
+| Same: Indianapolis, Kokomo or Chicago | any time | approximately 3 | B goes to approximately 0.55 to 0.6. |
+| Same: a place near the east coast | any time | approximately 0.05 | |
+| A new row from SSI or Solitaire on the record page of Weisser Distributing or Oriental Trading | to kickoff | approximately 0.1 | The 2 pages are not in the poll at this time. |
+
+Signs that the panel removed: "the KitBot has no hopper" and "a goal opening of 300 to 364 mm". They fit each piece with a low holding limit.
+
+**Limits of this round:**
+
+- No ball was measured. The holding limits, the masses of old pieces and the logos of old seasons are from memory (LIKELY).
+- All LR values are GUESS. The largest term (F4, Omaha) has a band of 0.45 to 1.20, and its sign is not sure.
+- The judge made no web search.
+
+**Rules:** searches (snippets only): mechanics 10, operations 12, theme 12, rival 12; skeptics 9, 10, 6 and 3; judge 0. No lens opened a web page. No lens changed a file in the repository. The Write tool refused the report file of each analyst; the lenses did not go around this block and gave the full text in their result.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
@@ -2548,7 +2829,7 @@ Meaning: the piece is light. Foam, thin plastic, or an item that ships flat, nes
 
 ### 2.2 Size limit from the holding rule
 
-In past games, a robot could hold more than 1 piece only when the piece was 9.5 in or smaller. Thus: a piece of approximately 10 in or smaller is preferred. (GUESS; corrected in round 10: this rule comes from only 4 games and the limits were not read again in the manuals. A size 5 rugby ball is 7.3 in wide and has less volume than the 2022 ball. The rule does not exclude it.)
+In past games, a robot could hold more than 1 piece only when the piece was 9.5 in or smaller (note of round 41: read this for balls only; the discs of 2013 were approximately 11 in and robots held 4). Thus: a piece of approximately 10 in or smaller is preferred. (GUESS; corrected in round 10: this rule comes from only 4 games and the limits were not read again in the manuals. A size 5 rugby ball is 7.3 in wide and has less volume than the 2022 ball. The rule does not exclude it.)
 
 ## 3. How the 2026 piece (FUEL) came to the USA
 
