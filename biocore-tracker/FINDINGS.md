@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 52 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.57). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 52 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.57 and 2.1.1). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -294,7 +294,7 @@ Corrections of the table above (the skeptics found 2 errors in it):
 - The products "Kids Foam Rugby Ball" (added 2026-01-08) are foam footballs with "MADE IN CHINA" on the photo. The maker resells them. They are not the lead. (CONFIRMED)
 - The sample record of 2025-12-09 says "SIZE: 5". The catalog shows that the maker also has 2 smaller classes. The production ball can be a different class than the sample. (GUESS)
 
-Number of balls that agree with the billed box weights of the US checkout (section 2.1), for each size class. I used a box weight of 1 lb. (GUESS)
+Number of balls that agree with the billed box weights of the US checkout (section 2.1), for each size class. I used a box weight of 1 lb. (GUESS) **Corrected in round 53 (section 2.1.1): the billed weights are exactly 5 lb (kit) and 11 lb (1/5 field). The ranges of this table (5 to 10 lb, 11 to 19 lb) are too wide at the upper end. New counts: size 5 kit 3 to 4 and 1/5 field 9 to 11; midi 5 to 10 and 19 to 23; mini 8 to 17 and 31 to 39.**
 
 | Class | Mass of 1 ball | Kit box (5 to 10 lb) | 1/5 field box (11 to 19 lb) | Price of 1 ball at $169 for 1/5 field |
 |---|---|---|---|---|
@@ -3808,6 +3808,32 @@ Result of the price analysis (the rate tables were compared with the quotes; a s
 - One piece with its packing: approximately 0.4 to 2.4 lb, if a 1/5 field has 8 to 27 pieces. (GUESS)
 
 Meaning: the piece is light. Foam, thin plastic, or an item that ships flat, nested or without air agrees with the prices. A heavy item does not agree.
+
+### 2.1.1 Round 53 (2026-12-10): kit pack and 1/5 field pack in the same zone
+
+Data: checkout page read by a person on 2026-12-10, one pack in the cart, ship to a home address on the US West Coast (zone 8). Kit pack (70 USD): FedEx Ground Home Delivery 30.85, USPS Ground Advantage 24.87, FedEx Express Saver 81.69. 1/5 field pack (169 USD): equal to the read of 2026-12-08, plus FedEx 2 Day Saturday 166.14. Method: 2 solvers, 1 skeptic, 1 judge. This section corrects the table and points 1, 2 and 4 of section 2.1.
+
+| Cart | Billed weight (FedEx Express) | Level |
+|---|---|---|
+| 1 kit | 5 lb (zone 5 and zone 8) | CONFIRMED |
+| 1/5 field | 11 lb | CONFIRMED |
+| 2 kits, one box | 12 lb | CONFIRMED |
+| 5 kits, one box | 54 lb | CONFIRMED |
+
+- Overnight services: $Q = (L(w) + x) \times 1.29$. $L$ = FedEx Standard List Rates, effective 2026-01-05, no discount. Fuel 29.00%. $x = 7.00$ (zone 5 cart) or $16.10$ (zone 8 home). 8 quotes agree within 0.01 USD. Each cart has one solution in all 7 zone columns. (CONFIRMED)
+- Express Saver and 2 Day: $Q = (0.6804 \times L(w) + x) \times 1.29$, $x = 6.80$ or $15.90$. 6 quotes agree within 0.01 USD. Not explained: 1 kit, 2 Day, zone 5 (quote 59.15, model 57.11). (CONFIRMED fit; the rule behind the factor is not known)
+- FedEx Ground and USPS Ground Advantage are not plain table prices (discount, floor or markup). They give no weight. The upper ends of the old ranges (10 lb, 19 lb) came from the USPS commercial table and are withdrawn. (LIKELY)
+- Ratio of the billed weights: $11/5 = 2.20$, range 2.00 to 2.75. The price ratio $169/70 = 2.41$ is inside. An equal price for each piece in the 2 packs is possible. (LIKELY)
+- The weights do not add (5, 12, 54 lb for 1, 2, 5 kits). Thus the store rates each cart with box rules. The feed weight of the US variants is the placeholder 999 lb (section 0.2), thus 5 lb and 11 lb come from a second data set that was not seen. (LIKELY)
+- Typed weight or box size: not decided. All FedEx services use the divisor 139 and give the same billed weight in the 2 cases. The values are upper limits: true weight 5 lb or less and 11 lb or less; if the box data are real, kit box $695\ \text{in}^3$ (11.4 L) or less and 1/5 field box $1{,}529\ \text{in}^3$ (25.1 L) or less. (LIKELY)
+- Counts with a tare of 0.5 to 2 lb, if the weights are true (GUESS): size 5 ball (0.42 to 0.45 kg) $k = 3$ to 4 and $n = 9$ to 11, best pair (4, 10) at 17.50 and 16.90 USD; midi $k = 5$ to 10, $n = 19$ to 23; mini $k = 8$ to 17, $n = 31$ to 39; foam piece of 0.22 kg $k = 5$ to 9, $n = 17$ to 21. The old pair (5, 12) for size 5 needs a ball of 0.40 kg or less, or a pack lighter than 0.4 lb.
+- With the padding of the FUEL kit (7 lb typed for 4.74 lb of balls) the size 5 counts go down to $k = 2$ to 3 and $n = 7$ to 9. (GUESS)
+- Full field: approximately 55 lb billed, only if the store ships it as 5 separate packs. (GUESS)
+- Likelihood ratio for "inflatable rugby-shape ball, size 5 class" against all other candidates: 1.0 (range 0.8 to 1.4). The estimate of 76% does not change. (GUESS)
+- Test for a person (step 50 in `HUMAN_STEPS.md`): read the checkout prices of the 2026 FUEL kit (am-5801). A billed weight of 7 or 8 lb means typed weights; 18 lb means box sizes.
+- Tables: FedEx list rates from 2 equal third-party copies (fedex.com refused the script); USPS Notice 123, effective 2026-10-04. The zone is CONFIRMED by the fit for FedEx and LIKELY from distance for USPS; no zone chart was read.
+- Note on the method: one solver read 2 static third-party pages with the word "calculator" or "lookup" in the address, one time each, with no input and no ZIP code. The result does not depend on these 2 pages.
+- The pair (4, 10) for a size 5 ball is equal to the prediction of round 20 (section 0.20: kit 4, 1/5 field 10, field 50, approximately 17.50 USD each). The prediction was made before the billed weights were known. This agreement is weak evidence, because other classes agree too with free counts.
 
 ### 2.2 Size limit from the holding rule
 

@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 to 41 are of rounds 50 to 52; steps 42 to 49 are new, see the third list). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 40 (step 7 is closed; step 12 is done without an account; steps 13 and 22 are done; steps 39 to 41 are of rounds 50 to 52; steps 42 to 50 are new, see the third list). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -741,12 +741,26 @@ Chance of a hit: approximately 1% (GUESS). AndyMark has 0 rulings and FIRST has 
 
 State of the evidence: CONFIRMED: the site is public and has a keyword search; it gave HTTP 403 to the script (source list row 40). CONFIRMED (search snippets): rulings of 2026 about sports balls are in the database (N361634 of 2026-06-05). GUESS: that a ruling for the piece exists.
 
+### Step 50. Control test: checkout prices of the 2026 kit of FUEL balls (added 2026-12-10, round 53)
+
+Value: small to medium. Time: 5 minutes. Cost: free. Needs: the checkout page of the store (your decision; no order, no payment). A script does not do this.
+
+Why: the checkout prices of item am-5901 give exact billed weights: 5 lb for the kit pack and 11 lb for the 1/5 field pack. It is not known if these are weights that the store typed, or weights from the box size. The 2026 kit of FUEL balls is a known case: 4.74 lb of balls, a typed weight of 7 lb, and a box that bills as 17.3 lb by its size.
+
+1. Put 1 kit of the 2026 FUEL balls (item am-5801, the kit quantity) in the cart. Use the same destination as for your screenshots of am-5901.
+2. Go to the page with the shipping methods. Do not pay.
+3. Write down or make a screenshot of each shipping method and its price. The most useful ones are FedEx Standard Overnight and FedEx Priority Overnight.
+4. Remove the item from the cart.
+
+How to read the result: I calculate the billed weight from the 2 overnight prices. 7 or 8 lb means that the store uses typed weights. Then 5 lb and 11 lb are near the true weights of the 2027 packs, and a size 5 ball agrees with a kit of 3 or 4 balls. 17 or 18 lb means that the store uses box sizes. Then the 2027 kit box is 11.4 liters or smaller and the 1/5 field box is 25.1 liters or smaller. A large foam ball does not fit such boxes, and a ball without air does.
+
 ## Steps that are done or closed
 
 | Step | Result |
 |---|---|
 | Step 1, CMA CGM tracking | Done 2026-12-10: Norfolk, then train to Chicago. A truck took the box on 2026-11-16 at 06:59 and brought it back empty at 16:33. No consignee name. B went from 35% to 64%. |
 | Step 3, India manifest search | Done 2026-12-09: 681 cartons, 7,831.5 kg (11.50 kg for each carton), destination Chicago. No buyer name. Approximately 16,500 balls of normal mass, or approximately 32,000 light balls. Step 20 (invoice value) or step 12 (count) decides between the two. |
+| Step 17, shipping prices in the AndyMark cart | Done 2026-12-10 (a person read the 2 packs for one destination): the billed weights are exactly 5 lb (kit pack) and 11 lb (1/5 field pack). No change of the estimates. `FINDINGS.md` section 2.1.1. Step 50 follows from it. |
 | Step 5, Onshape public search | Done 2026-12-10: 27 team documents. None of FIRST or AndyMark. |
 | Step 6, USPTO trademark search | Done 2026-12-10: 3 searches. No filing for a game piece. |
 | Step 7, India statistics | Closed 2026-12-10: the public page gives Punjab to all countries only (September 2026: Rs. 16.188 crore). It ignores the country USA when a state is selected. It has no district, no count, and no data after September 2026. It cannot show the lot. |
