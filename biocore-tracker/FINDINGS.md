@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 42 search rounds and 1 analysis panel, each with skeptic checks: approximately 57% that this is the BIOCORE piece (band 38 to 70%), and approximately 35% that the container of 2026-11-09 is for AndyMark (band 18 to 50%; sections 0.6 to 0.45). The pair moved 3 times on 2026-12-10 (56% and 32%, then 53% and 29% after round 41, then 57% and 35% after round 43). These moves are smaller than the precision of the estimates. The largest open term is the meaning of the empty container at Omaha (section 0.43). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 43 search rounds and 1 analysis panel, each with skeptic checks: approximately 57% that this is the BIOCORE piece (band 38 to 70%), and approximately 35% that the container of 2026-11-09 is for AndyMark (band 18 to 50%; sections 0.6 to 0.46). The pair moved 3 times on 2026-12-10 (56% and 32%, then 53% and 29% after round 41, then 57% and 35% after round 43). These moves are smaller than the precision of the estimates. The largest open term is the meaning of the empty container at Omaha (section 0.43). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -2226,6 +2226,7 @@ Question: three items were open. (1) Can a script read Taiwan exports to the USA
 | Promotional and inflatable traders (part of the broad class) | approximately 25 to 35% | | approximately 25% |
 | Taiwan, broad class | approximately 55% | 40 to 70% | no change |
 | Taiwan, narrow class | approximately 70% | 55 to 85% | no change |
+| (Added in round 45) China broad class, with the firms that show only at domestic toy fairs | approximately 10 to 30% | | new row; the 50% above is for sellers that export through trade directories and export fairs (section 0.46) |
 
 The China broad class went down because the full Mega Show reading found 16 relevant firms and the list held only 4 to 6 of them.
 
@@ -3080,7 +3081,7 @@ Other results:
 
 **Part 4. What decides now**
 
-No open source that a script can read is left on the lists of the 3 critics, other than the dated ones. The dated tests are:
+No open source that a script can read is left on the lists of the 3 critics, other than the dated ones. (Corrected in round 45: this was too strong for supplier names. Round 45 found one more public list of makers, section 0.46. It gave names only, and no evidence about the piece.) The dated tests are:
 
 1. The FIRST post about the kit boxes (approximately 2027-01-04 to 01-08): box rule.
 2. The Census files of November 2026 (2027-01-07): import rule and export test.
@@ -3088,6 +3089,65 @@ No open source that a script can read is left on the lists of the 3 critics, oth
 4. New rows on the forwarder pages (ASF Global, Solitaire Logistic), 2 polls each day.
 
 The strongest step is still a step for a person: the CMA CGM tracking of bill `CEI0349988` in a browser (section 9, step 8).
+
+### 0.46 Round 45: more makers in Taiwan and China from sources that no round used (2026-12-10)
+
+Reason: the goal check said again that the supplier list is not complete. 2 lanes, a skeptic for each, 1 judge.
+
+**Result: 27 new relevant names (24 China, 3 Taiwan). No name has a link to AndyMark, FIRST, BIOCORE, a robot competition, or a custom ball for a US buyer. A and B do not change.** (CONFIRMED for the names and the missing link; GUESS for A and B)
+
+**Part 1. Taiwan**
+
+| Source (new) | Rows | Relevant | Relevant and in the list before |
+|---|---|---|---|
+| Taiwan Stock Exchange and Taipei Exchange lists (plastics, rubber, sports and leisure) | 63 | 0 | 0 |
+| Taiwan Excellence award list, recreation and sports | 54 | 2 | 1 |
+| Nuremberg toy fair 2026, Taiwan pavilion page (not independent: round 31 used the stand list) | 14 | 6 | 6 |
+| adidas supplier list of July 2026, Taiwan rows | 8 | 1 | 1 |
+| Interzoo 2026 (pet fair), exhibitors from Taiwan | 42 | 2 | 1 |
+| 24 new search queries (snippets) | 15 | 13 | 12 |
+| Wikipedia category | 4 | 0 | 0 |
+
+- Total: 200 rows, 24 relevant, 21 in the list before (the lane said 27 and 22; the skeptic corrected this). (CONFIRMED)
+- New Taiwan names: Taiwan Powco (Taipei; plastic toys for other brands; its trademarks include sport balls), BSM Enterprise (New Taipei; pet toys), Perseidas Enterprise (foam exercise mats). All 3 fit weakly. (CONFIRMED listings, GUESS fit)
+- Coverage of the Taiwan narrow class: approximately 70% (60 to 85%). No change. The independent sources gave 15 of 18. (GUESS)
+
+**Part 2. China and Hong Kong**
+
+- New source: the exhibitor list of the China Toy Expo 2026 in Shanghai (china-toy-expo.com; 77 pages; 1,537 exhibitors; robots.txt permits). (CONFIRMED)
+- 19 exhibitors name balls or inflatable goods. 2 were in the list. 17 are new. Approximately 6 or 7 of the 17 are real ball or inflatable makers: Luyi Jianjia, Wen'an Tenghong, Dongguan YongnKids, Shuyang Zhongding, Taizhou Cario, Jinhua Sanzhiniu, Zhejiang Barebones. The others are general toy firms. (CONFIRMED counts, GUESS for "real maker")
+- No exhibitor text names rugby shapes, American football shapes, PU foam balls or custom game pieces. (CONFIRMED by text search)
+- Search snippets gave 7 more new names. 3 of them sell oval shapes: GOLTY (Jiangsu; American football and rugby ball), Starryballs (custom American footballs; possibly the same group as Hebei Starry, which is in the list), Yiwu Feide Sports Goods (American football). Each comes from 1 snippet only. (CONFIRMED snippets)
+- 7 names from the adidas list have no stated product. They are not in the supplier list. 74 exhibitors that sell only pet toys or stress toys are not in the supplier list. The two files are in the session work folder.
+
+**Part 3. Coverage after round 45 (GUESS)**
+
+| Class | Coverage of the list | Range |
+|---|---|---|
+| Taiwan, narrow class | approximately 70% | 60 to 85% |
+| Taiwan, broad class | approximately 55% | 40 to 70% |
+| China and Hong Kong sellers of rugby and American football shapes | approximately 50% | 30 to 70% |
+| China and Hong Kong broad class, sellers that export through trade directories and export fairs | approximately 50% | 30 to 70% |
+| China broad class, with the firms that show only at domestic toy fairs | approximately 10 to 30% | |
+
+- The last row is new. The domestic fair had 19 ball or inflatable firms and the list held only 2. Thus many more Chinese makers are possible outside the list.
+- This does not change A or B. A longer list of names is not evidence. No source shows a second lot or a buyer.
+- A complete list of all makers in China is not possible with public sources. The complete source for shipments is a different one: the US Census files show each lot by state, with or without a name (sections 0.40 and 0.44).
+
+**Part 4. Scan of the new names**
+
+- The 27 names are in `suppliers.json` (`"added": "round 45"`). The list has 6,854 companies.
+- The shipment scan was started on 2026-12-10 at approximately 04:15 UTC. It reads the public import-record page of each company. The result comes into `data/SUPPLIER_SCAN.md`.
+
+**Part 5. Hosts that refused in round 45 (do not try again)**
+
+opensupplyhub.org (HTTP 403; thus the Disney factory list is closed), ethicalsupplychain.org (robots.txt disallows the crawler), china.org.ru (403), chanchao.com.tw (403), kindundjugend.com (robots.txt disallows the crawler), www.adidas.com (403; company.adidas.com works), cbjia.cn and ctjpa.org.cn (no answer), chinaimportal.com (404), the Wikidata query service (robots.txt disallows it).
+
+**Part 6. Process notes**
+
+- The China lane opened the Nike factory map a second time after a wait in its own browser ended. The rule says: no second request after a timeout. This was a wait on the client side and not a refusal of the server. I record it as a borderline breach. (CONFIRMED)
+- The Taiwan lane made 2 requests outside its log tool. Both are in the request log. (CONFIRMED)
+- The judge advises: stop more rounds of supplier names. Each round adds approximately 1 to 2% of the relevant Taiwan names, and no round gave a link to a buyer.
 
 ## 1. Facts about the piece
 
@@ -3173,7 +3233,7 @@ Thus the 2027 piece will most likely show as a master bill "International Freigh
 
 ## 6. Mass scan of suppliers
 
-- `suppliers.json`: 6,827 companies after round 38 (merged 2026-12-09; 6,813 after round 36; 6,791 after round 34; 6,731 after round 32; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 34 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
+- `suppliers.json`: 6,854 companies after round 45 (merged 2026-12-10; 6,827 after round 38, merged 2026-12-09; 6,813 after round 36; 6,791 after round 34; 6,731 after round 32; 6,517 after round 31; 6,226 after round 29 and its follow-up job; 6,181 before the follow-up job; 4,833 after round 28; 4,006 after round 27; 2,224 after round 26; 1,235 after round 24; 1,213 after round 23; 1,046 after round 18; 997 after round 8; the first list had 241). 933 of the first 1,235 have a public record page, and 670 of the 989 names of round 26 (scans of 2026-12-09). The names of rounds 26 to 34 have a field `class` ("ball, foam or soft plastic", "other", "us_importer", "forwarder"). `scan_suppliers.py` reads the public ImportKey page of each company and gives each record a score. (793 had a page after the first scans.) The result of the newest scan is in section 0.6.
 - Highest score: 38 of 100. No clear game piece shipment.
 - Companies with a hidden buyer in the season window:
 

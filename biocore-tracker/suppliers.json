@@ -58924,6 +58924,222 @@
    "products": "latex balloons for events and advertising. Chinese name: 皇球企業股份有限公司",
    "added": "round 38",
    "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "LUYI JIANJIA SPORTING GOODS CO LTD",
+   "country": "China, Luyi (Zhoukou), Henan",
+   "role": "maker",
+   "products": "balls; outdoor and sports goods (CTE scope 球类). Chinese name: 鹿邑县健佳体育用品有限公司. Note: real ball maker (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "WEN'AN TENGHONG SPORT EQUIPMENT CO LTD",
+   "country": "China, Wen'an (Langfang), Hebei",
+   "role": "maker",
+   "products": "inflatable outdoor toys, surfboards, beach toys. Chinese name: 文安县腾鸿体育器材有限公司. Note: real inflatable maker (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "inflatable"
+  },
+  {
+   "name": "DONGGUAN YONGNKIDS TOYS TECHNOLOGY CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker",
+   "products": "inflatable toys, inflatable outdoor toys, balls, kites, design service. Chinese name: 东莞市永奇玩具科技有限公司. Note: real inflatable or ball maker (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "inflatable"
+  },
+  {
+   "name": "SHUYANG ZHONGDING PLASTIC TOYS CO LTD",
+   "country": "China, Shuyang (Suqian), Jiangsu",
+   "role": "maker",
+   "products": "pools, inflatable toys, inflatable outdoor toys, beach toys. Chinese name: 沭阳中鼎塑胶玩具有限公司. Note: real inflatable maker (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "inflatable"
+  },
+  {
+   "name": "TAIZHOU CARIO TOYS CO LTD",
+   "country": "China, Taizhou, Zhejiang",
+   "role": "maker",
+   "products": "balls, stress toys, other toys. Chinese name: 台州市卡力澳玩具有限公司. Note: real ball maker (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "JINHUA SANZHINIU INDUSTRY AND TRADE CO LTD",
+   "country": "China, Jinhua, Zhejiang",
+   "role": "maker",
+   "products": "balls, bubble toys, scooters. Chinese name: 金华市三只牛工贸有限公司. Note: maker or trader (GUESS). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "ZHEJIANG BAREBONES OUTDOOR CO LTD",
+   "country": "China, city not given, Zhejiang",
+   "role": "maker",
+   "products": "outdoor goods, pools, camping goods, balls, pet toys. Chinese name: 浙江北邦户外用品有限公司. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "SHANDONG CHUANGYI TOYS CO LTD",
+   "country": "China, city not given, Shandong",
+   "role": "maker",
+   "products": "puzzles and games, board games, balls, sports accessories, darts. Chinese name: 山东创亿玩具有限公司. Note: CTE English name is a pinyin spelling (SHANDONG CHAUNGYIWANJU YOUXIANGONGSI). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "LINYI LUOZHUANG XINHUA TOY FACTORY",
+   "country": "China, Linyi, Shandong",
+   "role": "maker",
+   "products": "general toys; scope includes inflatable outdoor toys and pet toys among many. Chinese name: 临沂市罗庄区鑫华玩具厂. Note: general toy firm (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "BEIPOO ARTS CRAFTS CO LTD",
+   "country": "China, Ningbo, Zhejiang",
+   "role": "trader",
+   "products": "wooden toys; inflatable toys and balls among many. Chinese name: 宁波市贝堡进出口有限公司. Note: import-export company. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "SHANTOU MAXLAND TRADING CO LTD",
+   "country": "China, Shantou, Guangdong",
+   "role": "trader",
+   "products": "general toys; inflatables, balls, stress toys among many. Chinese name: 汕头万基贸易有限公司. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "DONGGUAN TESIMAI ELECTRONIC TECHNOLOGY CO LTD",
+   "country": "China, Dongguan, Guangdong",
+   "role": "maker",
+   "products": "RC and electronic toys; balls among many. Chinese name: 东莞市特斯迈电子科技有限公司. Note: general toy firm (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "SHANTOU QY INTELLIGENT CO LTD",
+   "country": "China, Shantou, Guangdong",
+   "role": "maker",
+   "products": "AI and STEM toys; balls among many. Chinese name: 汕头市谦佑智造科技有限公司. Note: general toy firm (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "SHANTOU CHENGHAI HUAYUANTAI TOYS CO LTD",
+   "country": "China, Shantou (Chenghai), Guangdong",
+   "role": "maker",
+   "products": "collectible and general toys; balls among many tick boxes. Chinese name: 汕头市澄海区桦源泰玩具有限公司. Note: collectible toy firm (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "GUANGDONG BAOLI CULTURE DEVELOPMENT CO LTD",
+   "country": "China, city not given, Guangdong",
+   "role": "maker",
+   "products": "plush, baby and electronic toys; balls among many. Chinese name: 广东宝丽文化发展有限公司. Note: listed twice on CTE (one entry with suffix -1); merged. Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "PEG BAR LIMITED",
+   "country": "China (Hong Kong?), city not given",
+   "role": "trader",
+   "products": "collectible toys and models; balls among many tick boxes. Note: collectible toy firm (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "NINGBO MIDEER CREATIVE TECHNOLOGY CO LTD",
+   "country": "China, Ningbo, Zhejiang",
+   "role": "maker",
+   "products": "educational toys, puzzles, STEM toys; balls among many. Chinese name: 宁波弥鹿创意科技有限公司. Note: educational toy brand (LIKELY). Source: CTE China Toy Expo 2026 exhibitor list (china-toy-expo.com)",
+   "added": "round 45",
+   "class": "other"
+  },
+  {
+   "name": "GOLTY",
+   "country": "China, city not given, Jiangsu",
+   "role": "maker",
+   "products": "balls including American football and rugby ball. Note: oval shapes; snippet from made-in-china.com. Source: search engine snippet (china lane)",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "STARRYBALLS",
+   "country": "China, city not given",
+   "role": "maker",
+   "products": "custom footballs, American footballs, mini balls. Note: oval shapes; possible link to HEBEI STARRY SPORTS GOODS (in list), not shown. Source: search engine snippet (china lane)",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "YIWU FEIDE SPORTS GOODS CO LTD",
+   "country": "China, Yiwu, Zhejiang",
+   "role": "maker",
+   "products": "sports balls, American football. Note: oval shapes. Source: search engine snippet (china lane)",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "CHIBE TOYS",
+   "country": "China, city not given",
+   "role": "maker",
+   "products": "PVC rotational-molded inflatable products, balls. Chinese name: 池贝玩具. Source: search engine snippet (china lane)",
+   "added": "round 45",
+   "class": "inflatable"
+  },
+  {
+   "name": "TAIZHOU NIZHEN TOYS CO LTD",
+   "country": "China, Taizhou, Zhejiang",
+   "role": "maker",
+   "products": "inflatable toys, OEM. Chinese name: 台州妮臻玩具有限公司. Source: search engine snippet (china lane)",
+   "added": "round 45",
+   "class": "inflatable"
+  },
+  {
+   "name": "INTEX INDUSTRIES (XIAMEN) CO LTD",
+   "country": "China, Xiamen, Fujian",
+   "role": "maker",
+   "products": "PVC inflatables (Intex group). Note: the Intex group is in the list (INTEX RECREATION CORP, factories China); only the legal entity is new. Source: search engine snippet (china lane)",
+   "added": "round 45",
+   "class": "inflatable"
+  },
+  {
+   "name": "INTEX (CHINA) INVESTMENT CO LTD",
+   "country": "China, Xiamen, Fujian",
+   "role": "maker",
+   "products": "PVC inflatables (Intex group). Note: the Intex group is in the list; only the legal entity is new. Source: search engine snippet (china lane)",
+   "added": "round 45",
+   "class": "inflatable"
+  },
+  {
+   "name": "TAIWAN POWCO LTD",
+   "country": "Taiwan, Taipei",
+   "role": "maker",
+   "products": "OEM and private-label plastic and wooden toys; trademarks TEAM POWER and MAX SPORTS cover sport and novelty balls (snippet). Note: maker or trader (GUESS). Source: search engine snippet (Taiwan lane)",
+   "added": "round 45",
+   "class": "rigid plastic"
+  },
+  {
+   "name": "BSM ENTERPRISE LTD",
+   "country": "Taiwan, New Taipei",
+   "role": "maker",
+   "products": "pet toys, pet travel goods, accessories. Note: not the same as BSM SPORTS (Sialkot) in the list. Source: Interzoo 2026 exhibitor page",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
+  },
+  {
+   "name": "PERSEIDAS ENTERPRISE CO LTD",
+   "country": "Taiwan, city not given",
+   "role": "maker",
+   "products": "foam exercise mat with low vibration. Note: weak fit. Source: Taiwan Excellence award list",
+   "added": "round 45",
+   "class": "ball, foam or soft plastic"
   }
  ]
 }
