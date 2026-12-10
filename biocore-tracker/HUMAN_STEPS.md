@@ -203,7 +203,7 @@ Present state: the container went to Chicago by train. A truck took it on 2026-1
 | 20 | India shipping bill status at the correct depot | 10 minutes | Medium (invoice value, thus the count of balls) |
 | 21 | Screenshots of the teaser video and of the product page | 10 minutes | Small to medium |
 | 22 | China customs statistics | 20 minutes | Small |
-| 23 | CMA CGM list of inland points: rail from Norfolk to Indianapolis | 5 minutes | Small (changes the weight of the Chicago fact a little) |
+| 23 | CMA CGM list of inland points: rail from Norfolk to Indianapolis | 5 minutes | Medium (B can go from 64% to approximately 70%) |
 | 24 | A rugby ball on AndyMark or FIRST pages that is not a game piece | 10 minutes | Medium (a hit is a minus for A) |
 | 25 | Census rule for the month of an import record | 10 minutes | Small (tells which file has the lot) |
 
@@ -324,6 +324,8 @@ How to read the result: this step only tests the rival idea "a maker in China". 
 1. Open `cma-cgm.com` in a browser. Look for the page that lists inland services or rail ramps for the port of Norfolk (words: "intermodal", "inland", "rail ramps", "Norfolk").
 2. Read whether Indianapolis is in the list for Norfolk.
 3. Give back: yes or no, and a screenshot.
+
+Effect (round 49): if CMA CGM does not sell it, B goes from approximately 64% to approximately 70%. If CMA CGM sells it, B stays near 64%. This is now the largest open term that a person can read.
 
 Why: a rail service from Norfolk to Indianapolis exists since August 2026. If CMA CGM sells it, AndyMark could have used it in place of Chicago, and the Chicago fact is a little weaker. If CMA CGM does not sell it, Chicago is the normal ramp for Kokomo.
 

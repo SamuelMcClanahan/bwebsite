@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 48 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 87%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 80%; sections 0.6 to 0.48). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 49 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.49). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -3188,7 +3188,7 @@ Round 47: 4 lanes (route, rivals, content, census), each with a skeptic, 1 judge
 | India: empty box out of the Ludhiana depot 2026-09-16; full box in at the Chawa rail ramp 2026-09-19; at Mundra 2026-09-28; on board APL ANTWERP 2026-10-14; departure 2026-10-15. | CONFIRMED | same page |
 | USA: arrival Norfolk 2026-11-09 05:00; discharged 19:18; on a train 2026-11-10 17:09; train arrival Chicago 2026-11-14 15:49; at the Chicago ramp 2026-11-15 01:20. | CONFIRMED | same page |
 | **"Gate out to consignee", Chicago, Monday 2026-11-16 06:59. "Gate in empty at depot", Chicago, 2026-11-16 16:33.** The time between the two is 9 hours 34 minutes. | CONFIRMED | same page |
-| **The rail ramp is "NS - LANDERS" (Norfolk Southern, Landers yard, south side of Chicago). The empty box went back to "LOGISTIC PARK CHICAGO".** This is most likely the BNSF Logistics Park Chicago area at Elwood, near Joliet (approximately 45 road miles from Landers; distance not measured). The first export of the page did not have these names. | CONFIRMED (names); LIKELY (place of the depot) | live tracking page, saved 2026-12-10 05:32 |
+| **The rail ramp is "NS - LANDERS" (Norfolk Southern, Landers yard, south side of Chicago). The empty box went back to "LOGISTIC PARK CHICAGO".** This is most likely the BNSF Logistics Park Chicago area at Elwood, near Joliet (32 miles in a straight line, approximately 40 to 45 road miles from Landers; computed from coordinates in round 49). The first export of the page did not have these names. | CONFIRMED (names); LIKELY (place of the depot) | live tracking page, saved 2026-12-10 05:32 |
 | The page names no consignee. | CONFIRMED | same page |
 | The India ramp is Pristine Mega Logistics Park, Chawa (Ludhiana). | CONFIRMED | same page |
 | India customs manifest (Mundra, line 118): bill CEI0349988 of 2026-10-15, house bill "N.A.", next port USORF (Norfolk), **destination port USCHI (Chicago)**, cargo movement TC, **gross weight 7,831.5 kg, 681 cartons**, 1 full container (FCL). | CONFIRMED | ICEGATE "Manifest Details" page, read 2026-12-09 |
@@ -3241,7 +3241,7 @@ T = P(delivery Chicago with a truck turn of 9 h 34 min | B) / P(the same | not B
 
 Why T is not larger:
 
-- A buyer in the Chicago area fits the fact as well as AndyMark does. A same-day drop and pick or a queue at a depot also gives a turn of 8 to 10 hours.
+- A buyer in the Chicago area fits the fact as well as AndyMark does. A same-day drop and pick or a queue at a depot also gives a turn of 8 to 10 hours. The time is the time of the box, not of one truck job: 06:59 to 16:33 is one day shift, and a local truck firm can keep the empty box and bring it back at the end of the shift (round 49).
 - A lot that is unloaded at a warehouse near Chicago (a transload, an Amazon or other fulfillment inbound) fits too. Cartons of 11.5 kg fit such a lot.
 - The chance that AndyMark's Norfolk freight goes to the Chicago ramp is not measured. It rests on the Los Angeles lane. A direct rail service to Indianapolis exists since August 2026.
 
@@ -3411,7 +3411,7 @@ Errors of the judge that the critic found, all corrected above: 2 numbers of a "
 **Limits of this round:**
 
 - T is a guess. No measured data exist for truck turn times, for the share of hidden ASF clients near Chicago, or for the ramp that AndyMark's Norfolk freight would use.
-- The lanes of round 47 did not know the names of the ramp and of the depot. The live page gives them (Part 1): ramp NS Landers, empty return at Logistic Park Chicago. A truck route Landers, then Kokomo, then Elwood is approximately 300 road miles (GUESS from memory). With an unload of 2 to 3 hours, that is approximately 9 hours. The observed time is 9 h 34 min. Round 49 checks the distances, the gate hours and what this means for T. Until then T does not change.
+- The lanes of round 47 did not know the names of the ramp and of the depot. The live page gives them (Part 1): ramp NS Landers, empty return at Logistic Park Chicago. A truck route Landers, then Kokomo, then Elwood is approximately 300 road miles (GUESS from memory). With an unload of 2 to 3 hours, that is approximately 9 hours. The observed time is 9 h 34 min. Round 49 checked the distances and what this means for T: section 0.49. T stays 3.5.
 - All class shares of Part 6 are guesses that agree with B = 0.64. They are not measured.
 
 ### 0.48 Round 48: the forwarder's sites near Chicago, and the packing of the balls (2026-12-10)
@@ -3470,6 +3470,67 @@ Notes:
 **Part 4. Steps for a person (added to `HUMAN_STEPS.md`)**
 
 The value or the count of the lot decides between case 1 and case 2. The India shipping bill page (step 20 of `HUMAN_STEPS.md`) can show the invoice value. A trade-data site with an account (step 12) can show the count.
+
+### 0.49 Round 49: the truck route from the named ramp, and the choice of the Chicago ramp (2026-12-10)
+
+Question: the live tracking page names the ramp (NS Landers) and the place of the empty return (Logistic Park Chicago). Do the distances and the rail network change T?
+
+**Result: T stays 3.5. The band is wider at the top (1.3 to 10). A = 76% and B = 64% do not change. The two lanes pull in opposite directions and almost cancel. All numbers are GUESS.**
+
+2 lanes, each with a skeptic, and 1 judge. No rule breach. The judge made no web request.
+
+**Part 1. Facts**
+
+| Fact | Level |
+|---|---|
+| The gate of the NS Landers ramp is at 7540 S. Western Ave, Chicago. BNSF Logistics Park Chicago is at Elwood, Illinois. A directory of terminals lists an empty depot for "APL/CMA" inside the Elwood complex (Lot 16). It lists other CMA CGM depots near Chicago too, one of them approximately 1 mile from Landers. | CONFIRMED (directory text, no date) |
+| The carrier names the place of the empty return. Thus Elwood does not show where the buyer is. | LIKELY |
+| Gate hours of the two places: 24 hours, 7 days. | LIKELY (third-party pages) |
+| After a "drop" (the truck leaves the full box at the buyer), the empty box is normally collected 48 to 72 hours later. An empty return on the same day thus points to a live unload, or to a drop and collect on one day. | CONFIRMED (forwarder help page) |
+| Unload by hand: 30 to 120 cartons for each person in one hour. 681 cartons with 3 persons: approximately 2 to 4 hours. On pallets with a lift truck: less than 1 hour. | CONFIRMED (2 pages; one publisher sells unload service) |
+| Route Landers, Kokomo, Elwood: approximately 290 to 325 road miles, approximately 5.5 to 6.5 hours of driving. One driver can do it inside the US hours rules (11 hours of driving, 14 hours on duty). | GUESS (computed from coordinates, not from a route planner) |
+| Kokomo: 9 h 34 min minus approximately 6.1 h of driving and 0.5 h of check-in leaves approximately 3.0 h for the unload and the waits. The computed turn for Kokomo is approximately 9.2 h (7.5 to 11.5 h). | GUESS (arithmetic) |
+| The observed time fits a round trip of approximately 325 road miles best. Kokomo (approximately 305) and Madison, Wisconsin (approximately 310) are near the centre. Indianapolis, Fort Wayne and Grand Rapids are at the top limit or above it. Lafayette and Milwaukee are below it. The unload time changes by approximately 1.5 h, thus these differences are not sharp. | GUESS |
+| A warehouse in the Chicago area with a live unload has a normal turn of 3.5 to 7.5 h. The observed time then needs a slow unload, a wait, or a truck that keeps the empty box to the end of the shift. | GUESS |
+| The real rail run was approximately 2.5 days: out of the Norfolk ramp on 2026-11-12 at 03:43, train arrival in Chicago on 2026-11-14 at 15:49. | CONFIRMED |
+| A CSX rail service from Norfolk to Indianapolis exists since 2026-08-05 (5 days). No source shows that CMA CGM sells it. No source shows a Norfolk Southern ramp at Indianapolis. From Kokomo, the Norfolk Southern ramp at Cincinnati is as far as Landers (approximately 120 miles in a straight line). The CSX ramp at Indianapolis is approximately 52 miles. | CONFIRMED (article); LIKELY (the rest) |
+| Census store, India lines with unlading Norfolk, by entry district: Norfolk 67.6%, Chicago 14.1%, Cleveland district (Ohio, Indiana, Kentucky) 13.9%. India balls: Chicago 11%, Cleveland district 7%. An entry district is not a rail ramp. | CONFIRMED |
+| An article that calls Chicago the "traditional" ramp for Indiana is approximately 9 years old and is about West Coast freight. It says nothing about Norfolk. | CONFIRMED |
+
+**Part 2. T by buyer class (judge; all GUESS)**
+
+P(fact given class) = P(the box goes to a Chicago ramp given class) x P(turn of 8.8 to 10.3 h given class).
+
+| Class | P(Chicago ramp) | P(turn) | Product | Share inside "not B" before the fact |
+|---|---|---|---|---|
+| AndyMark, Kokomo (B) | 0.65 (0.45 to 0.8) | 0.28 (0.20 to 0.35) | 0.182 | |
+| Client in the Chicago area | 0.9 | 0.15 | 0.135 | 0.23 |
+| Warehouse near Chicago that sends the cartons on | 0.9 | 0.09 | 0.081 | 0.07 |
+| Midwest buyer 120 to 200 miles from Chicago | 0.5 | 0.18 | 0.090 | 0.07 |
+| All others | | | 0.003 | 0.63 |
+
+$$P(\text{fact} \mid \neg B) = 0.23 \times 0.135 + 0.07 \times 0.081 + 0.07 \times 0.090 + 0.63 \times 0.003 = 0.045,\qquad T = \frac{0.182}{0.045} = 4.05$$
+
+If the share of clients in the Chicago area is 0.15, T is 5.9. If it is 0.5, T is 3.5. Low case 1.5, high case 10.
+
+**Part 3. Decision**
+
+| Who | T |
+|---|---|
+| Round 47, value in use | 3.5 (1.3 to 8) |
+| Skeptic of the turn lane | 3.5; do not go up |
+| Skeptic of the ramp lane | 2.8 to 3.0 (the box of AndyMark could go to Indianapolis by CSX) |
+| Judge of round 49 | 4.0 (1.5 to 10); A 0.78, B 0.67 |
+| **Value in use** | **3.5 (1.3 to 10)** |
+
+The 3 values are between 2.8 and 4.0. The difference is 2 to 4 points of A and B. That is less than the precision of the estimates. Thus I do not move the estimates: A = 0.76 (band 54 to 89%), B = 0.64 (band 38 to 83%).
+
+The class "warehouse near Chicago that sends the cartons on": round 48 gave 9%, the judge of round 49 gives 4% (an empty return on the same day fits a transload less well). Value in use: 6%. The class "unknown client of ASF Global in the Chicago area": 18%. "Midwest buyer inside one truck day": 5.5%. The other rows of section 0.47 Part 6 do not change.
+
+**Part 4. What decides T now**
+
+1. Does CMA CGM sell rail from Norfolk to Indianapolis? A person can read this (step 23 of `HUMAN_STEPS.md`). If no: P(Chicago ramp given AndyMark) goes to approximately 0.75 to 0.8 and T to approximately 4.5 to 5 (A approximately 0.80, B approximately 0.70). If yes: T is approximately 3.3 to 3.5.
+2. The judge: no more rounds on truck times or ramps. No public measured data exist. More guesses do not make T better.
 
 ## 1. Facts about the piece
 
