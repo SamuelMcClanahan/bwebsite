@@ -78,6 +78,8 @@ BLOCK_MARKERS = (
 )
 # A bot check page with HTTP 200 (see bot_check_page). A real small page can have the words "captcha" (a form with a
 # check box) or "access denied" (a sentence) in its text: these 2 words count only in the title or in a heading of level 1.
+# The hosts of STRICT_HOSTS and ONE_TRY_HOSTS get the wide test (the test of round 42): each text of BLOCK_MARKERS counts
+# in each part of a small HTML page. For these hosts a wrong stop is better than one more request.
 BOT_PAGE_MAX = 20000            # bytes. A larger answer is not a bot check page.
 BOT_PAGE_TEXTS = tuple(m.encode() for m in BLOCK_MARKERS if m not in ("captcha", "access denied"))
 BOT_TITLE_WORDS = (b"captcha", b"access denied")
@@ -131,14 +133,18 @@ class Fetched:
         return 200 <= self.status < 300 and bool(self.body)
 
 
-def bot_check_page(body: bytes) -> bool:
+def bot_check_page(body: bytes, wide: bool = False) -> bool:
     """True if an answer with HTTP 200 is a small HTML page with a bot check.
     The answer must start with "<" and must have an <html> tag: a JSON answer or a text answer is not a bot check page,
     also if a text in it has these words. A text of a challenge page (BOT_PAGE_TEXTS) counts in each part of the page.
-    The words "captcha" and "access denied" count only in the title or in a heading of level 1 (h1)."""
+    The words "captcha" and "access denied" count only in the title or in a heading of level 1 (h1).
+    wide: the test for the hosts of STRICT_HOSTS and ONE_TRY_HOSTS. The answer must have an <html> tag, and each text of
+    BLOCK_MARKERS counts in each part of the answer (also "captcha" and "access denied" in a paragraph or in an attribute)."""
     if not body or len(body) >= BOT_PAGE_MAX:
         return False
     doc = body.lower()
+    if wide:
+        return b"<html" in doc and any(m.encode() in doc for m in BLOCK_MARKERS)
     if doc.startswith(b"\xef\xbb\xbf"):
         doc = doc[3:]
     doc = doc.lstrip()
@@ -218,7 +224,7 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
                 continue        # the second request waits for the host delay, as each request does
             return Fetched(last.status, b"", "redirect not followed (rule: one redirect, same host only): "
                            + (t.geturl()[:200] if t else "no address"))
-        if last.status == 200 and bot_check_page(last.body):
+        if last.status == 200 and bot_check_page(last.body, wide=one_try):
             last.bot_check = True
         if last.blocked or last.status == 0:    # the stop rule: a refusal or no answer. No second try.
             _host_stopped[host] = f"HTTP {last.status}" + (" bot check" if last.bot_check else "") if last.status \
@@ -303,6 +309,25 @@ def sha(s: str) -> str:
     return hashlib.sha256(s.encode("utf-8", "replace")).hexdigest()[:16]
 
 
+VALUE_MAX = 200                 # characters of one value (a name, a title, a bill number) in a line that the tracker prints
+LINE_MAX = 1000                 # characters of one line that starts with ALERT or NOTE
+LONG_NUMBER = "number too long"
+
+
+def as_text(v) -> str:
+    """A value as text. An integer with more digits than the text conversion accepts (4,300) gives a fixed text, not an exception."""
+    try:
+        return str(v)
+    except ValueError:
+        return LONG_NUMBER
+
+
+def cut(v, n: int = VALUE_MAX) -> str:
+    """A value as text of n characters at most. A longer text ends with "..."."""
+    t = as_text(v)
+    return t if len(t) <= n else t[:max(0, n - 3)] + "..."
+
+
 def score_text(text: str, cfg: dict) -> tuple[int, list[str]]:
     """Sum the weights of the watch words found in the text."""
     low = text.lower()
@@ -358,12 +383,13 @@ class Run:
     def flag(self, src: dict, level: str, kind: str, title: str, url: str = "", detail: str = "",
              baseline: bool = False) -> None:
         """Round 50: one output line that starts with ALERT or NOTE, and one event.
-        An ALERT event goes in the alert list of the report. A NOTE event stays below the alert score."""
+        An ALERT event goes in the alert list of the report. A NOTE event stays below the alert score.
+        The line has LINE_MAX characters at most. The detail of the event has the long text."""
         if level == "ALERT":
             self.emit(src, kind, title, url, detail, baseline=baseline, bonus=high_bonus(self))
         else:
             self.emit(src, kind, title, url, detail, baseline=baseline, cap=int(self.cfg.get("alert_score", 40)) - 1)
-        print(f"{level} {title}", flush=True)
+        print(cut(f"{level} {title}", LINE_MAX), flush=True)
 
     def set_health(self, src: dict, status: str, note: str = "") -> None:
         self.health[src["id"]] = {"status": status, "note": note[:300], "ts": self.ts,
@@ -748,7 +774,7 @@ COUNT_TEXT_RX = re.compile(r"(?<![\d,./$-])\b(\d{1,3})\s+(?:[A-Za-z™®-]+\s+){
 
 def title_count(title) -> int | None:
     """The count of pieces at the start of a variant title (1 to TITLE_COUNT_MAX), or None."""
-    m = COUNT_TITLE_RX.match(str(title or ""))
+    m = COUNT_TITLE_RX.match(as_text(title or ""))
     return int(m.group(1)) if m and len(m.group(1)) <= MAX_DIGITS and 0 < int(m.group(1)) <= TITLE_COUNT_MAX else None
 
 
@@ -798,22 +824,28 @@ def odd_weight(grams) -> str:
 
 def product_parts(flat: dict) -> dict:
     """The watched parts of the stored product data (the flat form of h_json):
-    variants by variant id (by sku if the id is absent), option texts, image addresses, description."""
+    variants by variant id (by sku if the id is absent), option texts, image addresses, description.
+    An integer that has no text form (more than 4,300 digits) becomes the text LONG_NUMBER. The weight value "grams" stays
+    as it is: grams_text() and to_number() read it."""
     variants: dict[str, dict] = {}
     options: dict[int, dict] = {}
     images: dict[int, dict] = {}
+
+    def clean(v):
+        return as_text(v) if isinstance(v, int) and not isinstance(v, bool) and v.bit_length() > 10000 else v
+
     for k, v in (flat if isinstance(flat, dict) else {}).items():
         m = re.match(r"product\.variants\[(\d{1,9})\]\.([a-z_0-9]+)$", k)
         if m:
-            variants.setdefault(m.group(1), {})[m.group(2)] = v
+            variants.setdefault(m.group(1), {})[m.group(2)] = v if m.group(2) == "grams" else clean(v)
             continue
         m = re.match(r"product\.options\[(\d{1,9})\]\.(name|values\[\d{1,9}\])$", k)
         if m:
-            options.setdefault(int(m.group(1)), {})[m.group(2)] = v
+            options.setdefault(int(m.group(1)), {})[m.group(2)] = clean(v)
             continue
         m = re.match(r"product\.images\[(\d{1,9})\]\.(id|src)$", k)
         if m:
-            images.setdefault(int(m.group(1)), {})[m.group(2)] = v
+            images.setdefault(int(m.group(1)), {})[m.group(2)] = clean(v)
     by_id = {}
     for idx, v in sorted(variants.items(), key=lambda kv: int(kv[0])):
         if to_number(v.get("grams")) is not None:
@@ -822,15 +854,19 @@ def product_parts(flat: dict) -> dict:
             unit = {"g": 1, "kg": 1000, "lb": GRAMS_FOR_1_LB, "oz": 28.349523}.get(str(v.get("weight_unit")), None)
             if unit:
                 v["grams"] = round(to_number(v["weight"]) * unit)
-        by_id[str(v.get("id") or v.get("sku") or f"index {idx}")] = v
-    opt = [f"{o.get('name')}: " + " / ".join(str(o[k]) for k in sorted(o, key=lambda x: (len(x), x)) if k != "name")
+        by_id[as_text(v.get("id") or v.get("sku") or f"index {idx}")] = v
+    opt = [f"{as_text(o.get('name'))}: " + " / ".join(as_text(o[k]) for k in sorted(o, key=lambda x: (len(x), x)) if k != "name")
            for _, o in sorted(options.items())]
-    return {"variants": by_id, "options": opt, "images": [str(i.get("src") or i.get("id")) for _, i in sorted(images.items())],
-            "body": str((flat if isinstance(flat, dict) else {}).get("product.body_html") or "")}
+    return {"variants": by_id, "options": opt, "images": [as_text(i.get("src") or i.get("id")) for _, i in sorted(images.items())],
+            "body": as_text((flat if isinstance(flat, dict) else {}).get("product.body_html") or "")}
 
 
 def weight_text(grams, title, body: str) -> str:
-    """The text for a typed weight: kg, the reading with the padding factor, and the mass for each piece if a count is known."""
+    """The text for a typed weight: kg, the reading with the padding factor, and the mass for each piece if a count is known.
+    Empty text if the value is not a number that to_number() reads."""
+    grams = to_number(grams)
+    if grams is None:
+        return ""
     kg = grams / 1000
     t = (f"The weight is {kg:.2f} kg; the listing weight of the 2026 piece had a padding factor of approximately {PADDING_FACTOR:g} (GUESS): "
          f"the true mass can be approximately {kg / PADDING_FACTOR:.2f} kg.")
@@ -882,7 +918,7 @@ def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list
 
     text_lines = []         # index in `out` of the first ALERT for a title or option change of a variant
     for vid, v in new["variants"].items():
-        label = f"variant {v.get('sku') or vid} ('{v.get('title')}')"
+        label = f"variant {cut(v.get('sku') or vid, 80)} ('{cut(v.get('title'), 120)}')"
         ovid = stored(vid, v)
         g = v.get("grams")
         num = to_number(g) is not None
@@ -891,7 +927,7 @@ def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list
             add("ALERT", "product_variant", f"new {label}. Weight: " + grams_text(g) + (" (placeholder)." if is_placeholder(g) else ".")
                 + (f" The value can be a second placeholder: {odd_weight(g)}." if typed and odd_weight(g) else
                    " " + weight_text(g, v.get("title"), new["body"]) if typed else "")
-                + (f" Barcode: {v.get('barcode')}." if v.get("barcode") else ""))
+                + (f" Barcode: {cut(v.get('barcode'), 80)}." if v.get("barcode") else ""))
             continue
         used.add(ovid)
         o = old["variants"][ovid]
@@ -899,7 +935,7 @@ def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list
         if g != og:
             was = grams_text(og) + (" (placeholder)" if is_placeholder(og) else "")
             now_ = (grams_text(g) if g is None or num or (isinstance(g, int) and not isinstance(g, bool))
-                    else "'" + str(g)[:60] + ("..." if len(str(g)) > 60 else "") + "'")
+                    else "'" + as_text(g)[:60] + ("..." if len(as_text(g)) > 60 else "") + "'")
             if is_placeholder(g) and is_placeholder(og):
                 add("NOTE", "product_weight", f"the weight of {label} is a placeholder value: old value {was}, new value {now_} (placeholder).")
             elif is_placeholder(g):
@@ -914,24 +950,26 @@ def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list
                 add("ALERT", "product_weight", f"weight of {label} changed: old value {was}, new value {now_}. This is not a typed weight.")
         ob, nb = o.get("barcode"), v.get("barcode")
         if nb not in (None, "") and nb != ob:
-            add("ALERT", "product_barcode", f"barcode of {label}: old value {ob if ob not in (None, '') else 'none'}, new value {nb}.")
+            add("ALERT", "product_barcode", f"barcode of {label}: old value {cut(ob, 80) if ob not in (None, '') else 'none'}, new value {cut(nb, 80)}.")
         pairs: dict[tuple, list[str]] = {}
         for f in VARIANT_TEXT:
             if o.get(f) != v.get(f):
-                pairs.setdefault((str(o.get(f)), str(v.get(f))), []).append("title" if f == "title" else f"option {f[-1]}")
+                pairs.setdefault((cut(o.get(f), 120), cut(v.get(f), 120)), []).append("title" if f == "title" else f"option {f[-1]}")
         if pairs:
             n = title_count(v.get("title")) if o.get("title") != v.get("title") else None
             text_lines.append(len(out))
-            add("ALERT", "product_variant", f"text of variant {v.get('sku') or vid} changed: "
+            add("ALERT", "product_variant", f"text of variant {cut(v.get('sku') or vid, 80)} changed: "
                 + "; ".join(f"{' and '.join(names)}: old value '{a}', new value '{b}'" for (a, b), names in pairs.items()) + "."
                 + (f" The title names {n} pieces." if n else ""))
         if o.get("image_id") != v.get("image_id"):
-            add("ALERT", "product_variant", f"image of variant {v.get('sku') or vid} changed: old value '{o.get('image_id')}', new value '{v.get('image_id')}'.")
+            add("ALERT", "product_variant", f"image of variant {cut(v.get('sku') or vid, 80)} changed: old value '{cut(o.get('image_id'), 80)}', "
+                f"new value '{cut(v.get('image_id'), 80)}'.")
     for ovid, o in old["variants"].items():
         if ovid not in used:
-            add("ALERT", "product_variant", f"variant {o.get('sku') or ovid} ('{o.get('title')}') is gone.")
+            add("ALERT", "product_variant", f"variant {cut(o.get('sku') or ovid, 80)} ('{cut(o.get('title'), 120)}') is gone.")
     if old["options"] != new["options"]:
-        text = f"old value [{'; '.join(old['options'])}], new value [{'; '.join(new['options'])}]."
+        text = (f"old value [{cut('; '.join(cut(o, 120) for o in old['options']), 400)}], "
+                f"new value [{cut('; '.join(cut(o, 120) for o in new['options']), 400)}].")
         if text_lines:      # the same edit as the title or option change of a variant: one line
             i = text_lines[0]
             out[i]["detail"] += " Product options: " + text
@@ -940,9 +978,9 @@ def product_check(old_flat: dict, new_flat: dict, name: str = "am-5901") -> list
             add("ALERT", "product_variant", "options changed: " + text)
     if len(old["images"]) != len(new["images"]):
         add("ALERT", "product_images", f"count of images changed: old value {len(old['images'])}, new value {len(new['images'])}. "
-            "Images now: " + " ".join(new["images"][:8]))
+            "Images now: " + " ".join(cut(i, 160) for i in new["images"][:8]))
     elif old["images"] != new["images"]:
-        ch = [f"old value {a}, new value {b}" for a, b in zip(old["images"], new["images"]) if a != b]
+        ch = [f"old value {cut(a, 160)}, new value {cut(b, 160)}" for a, b in zip(old["images"], new["images"]) if a != b]
         n = len(new["images"])
         add("ALERT", "product_images", f"image changed ({n} {'image' if n == 1 else 'images'}): " + "; ".join(ch[:4]) + ".")
     return out
@@ -1245,6 +1283,9 @@ def h_importkey(src: dict, run: Run) -> None:
 # One run, one bill: one line that starts with ALERT or NOTE, and one event, also if 2 of the pages show the bill (round 51).
 # One bill in 2 runs: if page B shows a bill in a later poll than page A, page B gives one NOTE that names page A, not a
 # second ALERT. The full line comes again only for a higher level or a new watch word.
+# A row with a bill number on one page and with no bill number on a different page is one row: the tracker compares the
+# content key (date, shipper, consignee, goods text) when one side has no bill number (round 51, pass 3).
+# A bill that page A stored at its first read has no line. If page B shows it in a later poll, page B gives the full line.
 # Keys of a company entry in sources.json:
 #   "lane_watch": true                  the page gets the checks of the lane rules (chart, port panel, visible rows)
 #   "lane_port_alert": ["Kaohsiung"]    lane rule 4: a rise of the panel count of these ports is an ALERT (the ASF page)
@@ -1257,6 +1298,7 @@ def h_importkey(src: dict, run: Run) -> None:
 LANE_HISTORY = 60               # polls that one state file keeps
 LANE_SEEN_MAX = 4000            # row keys that one state file keeps
 LANE_BILLS_MAX = 2000           # bill numbers that one state file keeps
+LANE_BILL_KEYS = 20             # content keys of rows that the state keeps for one bill
 LANE_MONTHS = 14                # months of the table "chart count and distinct visible bills"
 LANE_TEXT_MAX = 600             # characters of a goods text that the state file keeps. The rule check reads the full text.
 LANE_CHECK_MAX = 20000          # characters of a goods text that the rule check reads (the longest stored text has 7,060)
@@ -1284,10 +1326,19 @@ AM59_RX = re.compile(_NB + r"AM(?:(?: ?[-#.] ?){1,2}|(?<!\d AM) ?)59(?:\d\d[A-Za
 #   one space in the 4 digits: AM-5 901, AM-590 1, and with no sign AM5 901, AM 5 901, AM590 1 (a letter or the text end follows)
 #   a space in AM: A M-5901
 # These forms give the same level as AM-XXXX: an ALERT for a watched or hidden buyer, a NOTE for a different named buyer.
-# A fifth digit (AM-59010, AM59010) is not the part number: a NOTE. A number of 3 digits (AM-590) gives nothing.
+# A fifth digit (AM-59010, AM59010) is not the part number: a NOTE.
 # No sign and more digits (AM59050977-P) is a different number: nothing.
-# A time or a radio band before AM is not a part number (see am_not_a_part): "9:15 AM:5901 PCS", "11AM-5901 CTNS",
-# "10 AM. 5901 CTNS", "FM/AM 5901 RADIO".
+# A time with minutes or a radio band before AM is not a part number (see am_not_a_part): "9:15 AM:5901 PCS",
+# "FM/AM 5901 RADIO". An hour and the end of a sentence is not a part number: "10 AM. 5901 CTNS".
+# An hour of 1 to 12 with no minutes before an uncertain form can be a time or a quantity: the hit is weak, a NOTE
+# ("QTY 10AM-5901", "5AM-5901", "2 AM_5901", "11AM-5901 CTNS"). A number above 12 is not an hour ("13AM-5901", "20 AM-5901KOP").
+# AM-59 in a weak form (round 51, pass 3) gives a NOTE for each buyer (see AM59_WEAK_RX):
+#   3 signs, or one of the signs ; ( between AM and the number: AM---5901, AM;5901, AM(5901)
+#   a space between each digit, with a sign: AM-5 9 0 1
+#   the word NO between AM and the number: AM NO 5901, AM NO. 5901
+#   the reference word NO, PN or P/N directly before AM: NOAM-5901, PNAM5901, P/NAM-5901
+#   no sign, one space in the 4 digits, and a different word after the number: AM 5 901 CTNS, AM5 901 CTNS
+# A bracket that closes after AM is not a sign: "(8 AM) 5901 MAIN ST". A number of 3 digits (AM-590) gives nothing.
 _DASHES = "\u2010\u2011\u2012\u2013\u2014\u2015\u2212"
 _AM_SIGN = r"(?:(?: ?[-#._/:" + _DASHES + r"] ?){1,2}|[=+*~|,'\\])"
 # No letter before AM, or one of these reference words directly before AM.
@@ -1299,9 +1350,14 @@ AM59_LOOSE_RX = re.compile(_AM_START + _AM_SIGN + r"(?:59\d\d|5 9\d\d|59\d \d)(?
                            "|" + _NB + r"AM(?<!\d AM) ?(?:5 9\d\d|59\d \d)(?=[A-Za-z]|" + _TEXT_END + ")"
                            r"|(?<=\d)AM59\d\d" + _NA + "|" + _AM_WORD + r"AM59\d\d(?!\d)", re.I)
 AM59_LONG_RX = re.compile(_AM_START + _AM_SIGN + r"59\d{3}(?!\d)|" + _NB + r"AM(?<!\d AM) ?59\d{3}" + _NA, re.I)
-# The text before AM: a time ("9:15 ", "11", "10 "), a time with minutes ("9:15 "), a radio band ("FM/").
-AM_HOUR_RX = re.compile(r"(?<![\dA-Za-z])\d{1,2}(?:[:.]\d\d)? ?$")
-AM_CLOCK_RX = re.compile(r"(?<![\dA-Za-z])\d{1,2}[:.]\d\d ?$")
+AM59_WEAK_RX = re.compile(_AM_START + r"(?: ?[-#._/:;(" + _DASHES + r"] ?){1,3}5 ?9 ?\d ?\d(?!\d)\)?"
+                          "|" + _NB + r"AM(?<!\d AM) ?(?:NO|NR|NBR)(?![A-Za-z])[.:#]? ?59\d\d(?!\d)"
+                          "|" + _NB + r"(?:NO|PN|P/N|NR|NBR)AM(?: ?[-#._/:])? ?59\d\d(?!\d)"
+                          "|" + _NB + r"AM(?<!\d AM) ?(?:5 9\d\d|59\d \d)(?!\d)", re.I)
+# The text before AM: an hour of 1 to 12 with no minutes ("11", "10 "), a time with minutes ("9:15 "), a radio band ("FM/").
+# A number above 12 is not an hour, and a number such as "13.50 " or "9.75 " is not a time.
+AM_HOUR_RX = re.compile(r"(?<![\dA-Za-z])(?:0?[1-9]|1[0-2]) ?$")
+AM_CLOCK_RX = re.compile(r"(?<![\dA-Za-z])(?:0?\d|1[0-2])[:.][0-5]\d ?$")
 AM_BAND_RX = re.compile(r"(?<![A-Za-z])FM ?[/&-] ?$", re.I)
 KKAM59_RX = re.compile(_NB + _spaced("KKAM59"), re.I)
 BIOCORE_RX = re.compile("BIOCORE|" + _NB + _spaced("BIOCORE"), re.I)
@@ -1457,18 +1513,24 @@ def _touching(text: str, m) -> str:
     return one_line(text[a:b]).upper()
 
 
+def am_after_hour(text: str, m) -> str:
+    """The hour, if an hour of 1 to 12 with no minutes stands directly before a match of an AM-59 pattern: "10" for
+    "10AM-5901", "2" for "2 AM_5901". Empty text if not."""
+    h = AM_HOUR_RX.search(text[max(0, m.start() - 12):m.start()])
+    return h.group(0).strip() if h else ""
+
+
 def am_not_a_part(text: str, m, exact: bool) -> bool:
     """True if the text before a match of an AM-59 pattern shows that AM is not a part number: AM is a time of day
-    or a radio band. exact: the match is of AM59_RX (the exact form).
-    Exact form: a time with minutes ("9:15 AM-5901"), a radio band ("FM/AM 5901"), or an hour and the end of a sentence
-    ("10 AM. 5901 CTNS"). The text "8 AM-5901" stays a watch word.
-    Uncertain form: each time ("11AM-5901", "9:15 AM:5901") and a radio band."""
+    or a radio band. exact: the match is of AM59_RX (the exact form). The result is the same for each form.
+    Each form: a time with minutes ("9:15 AM-5901", "9:15 AM:5901"), a radio band ("FM/AM 5901"), and an hour with the
+    end of a sentence ("10 AM. 5901 CTNS": a full stop and a space after AM).
+    The exact form after an hour stays a watch word ("8 AM-5901"). For an uncertain form after an hour the function
+    gives False: the caller makes the hit weak (see am_after_hour)."""
     before = text[max(0, m.start() - 12):m.start()]
     if AM_BAND_RX.search(before) or AM_CLOCK_RX.search(before):
         return True
-    if not AM_HOUR_RX.search(before):
-        return False
-    return not exact or bool(re.match(r"A ?M ?\. ", m.group(0), re.I))
+    return bool(am_after_hour(text, m)) and bool(re.match(r"A ?M ?\. ", m.group(0), re.I))
 
 
 def _first(rx, text: str, exact: bool = False):
@@ -1482,8 +1544,9 @@ def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     part:   a different AndyMark part number (KK-AM + 4 digits, not 2499), AM- with X in place of the digits,
             or AM-59 in an uncertain form (AM-5901KOP, AM_5901, AM-5 901: see AM59_LOOSE_RX).
     plain:  ROUND BALL, and the strong game-piece words of the profile (not in the list of round 50).
-    weak:   AM- with no digits, or AM-59 with a fifth digit (AM-59010).
-    AM after a time of day or a radio band is not a watch word (am_not_a_part)."""
+    weak:   AM- with no digits, AM-59 with a fifth digit (AM-59010), AM-59 in an uncertain form after an hour of 1 to 12
+            (10AM-5901), or AM-59 in a weak form (AM---5901, AM NO 5901, NOAM-5901, AM 5 901 CTNS: see AM59_WEAK_RX).
+    AM after a time with minutes or after a radio band is not a watch word (am_not_a_part)."""
     hits: list[tuple[str, str, int]] = []
     for label, rx in LANE_STRONG:
         m = _first(rx, text, exact=True) if label == "AM-59" else rx.search(text)
@@ -1507,12 +1570,21 @@ def lane_hits(text: str, prof: dict) -> list[tuple[str, str, int]]:
     if m:
         hits.append(("weak", "AM- (no digits)", m.start()))
     if not any(h[0] == "strong" and h[1].startswith("AM") for h in hits):       # the exact form AM-59 is not in the text
-        loose = _first(AM59_LOOSE_RX, rest)
+        found = [m for m in AM59_LOOSE_RX.finditer(rest) if not am_not_a_part(rest, m, False)]
+        loose = next((m for m in found if not am_after_hour(rest, m)), None)        # a form with no hour before it comes first
         if loose:
             hits.append(("part", f"AM-59 in an uncertain form ('{_touching(rest, loose)}')", loose.start()))
-        m = None if loose else _first(AM59_LONG_RX, rest)
+        elif found:
+            shown = _touching(rest, found[0])
+            if not shown[:1].isdigit():
+                shown = am_after_hour(rest, found[0]) + " " + shown
+            hits.append(("weak", f"AM-59 in an uncertain form after a number that can be an hour ('{shown}')", found[0].start()))
+        m = None if found else _first(AM59_LONG_RX, rest)
         if m:
             hits.append(("weak", f"AM-59 and a fifth digit ('{_touching(rest, m)}')", m.start()))
+        m = None if found or m else _first(AM59_WEAK_RX, rest)
+        if m:
+            hits.append(("weak", f"AM-59 in a weak form ('{_touching(rest, m)}')", m.start()))
     if "ROUNDBALL" not in text.upper():
         m = ROUND_BALL_RX.search(text)
         if m:
@@ -1675,8 +1747,10 @@ def lane_row_check(row: dict, prof: dict, us_ports: tuple = LANE_US_PORTS, west_
 
 
 def lane_row_text(row: dict) -> str:
-    return (f"{row.get('arrival_date', '')} {row.get('shipper', '')} > {row.get('consignee') or '(hidden)'}: "
-            f"{_lane_text(row)[:110]}; {row.get('origin_port', '')} > {row.get('us_port', '')}; bill {row.get('bol') or '(none)'}")
+    """One row as text for a line. Each value has a length limit."""
+    return (f"{cut(row.get('arrival_date', ''), 12)} {cut(row.get('shipper', ''), 80)} > {cut(row.get('consignee') or '(hidden)', 80)}: "
+            f"{_lane_text(row)[:110]}; {cut(row.get('origin_port', ''), 50)} > {cut(row.get('us_port', ''), 50)}; "
+            f"bill {cut(row.get('bol') or '(none)', 60)}")
 
 
 def lane_goods_detail(row: dict, pos: int | None) -> str:
@@ -1694,13 +1768,15 @@ def lane_row_flag(row: dict) -> dict:
     """The flag (one line and one event) of one bill, or of one row with no bill number.
     row: {group: the bill number, or "|" and the row key; pages: each page that showed it in this poll; level; head; causes;
     top and tail: the parts of the detail text before and after the causes;
+    keys: the content keys of the rows (lane_join() compares them when one page shows the row with no bill number);
+    nobill_pages (optional): the pages that show the row with no bill number, when a different page shows the bill number;
     also (optional): {pages, level}: the tracker saw the bill in an earlier poll on these other pages, with this level.
     A row with "also" gives a NOTE that names the earlier pages (round 51: no second ALERT for one bill in a later poll)}."""
     pages, bill = row["pages"], not row["group"].startswith("|")
     what = "bill" if bill else "row"
     if row.get("also"):
         also = row["also"]
-        title = (f"lane watch {' and '.join(pages)}: " + (f"bill {row['group']}" if bill else "a row with no bill number")
+        title = (f"lane watch {' and '.join(pages)}: " + (f"bill {cut(row['group'], 60)}" if bill else "a row with no bill number")
                  + f" is now on {'this page' if len(pages) == 1 else 'these pages'} also. The tracker saw this {what} in an earlier poll on page "
                  f"{' and '.join(also['pages'])} (level {also['level']}). The level is not higher and the row has no new watch word: "
                  f"this line is information only. Row: {row['head']}.")
@@ -1708,6 +1784,8 @@ def lane_row_flag(row: dict) -> dict:
         title = f"lane watch {' and '.join(pages)}: {row['head']}. Cause: " + "; ".join(row["causes"]) + "."
         if len(pages) > 1:
             title += f" {len(pages)} pages show this {what} in this poll: it is one {what}."
+        if bill and row.get("nobill_pages"):
+            title += f" Page {' and '.join(row['nobill_pages'])} shows the row with no bill number."
     return {"level": row["level"], "kind": "lane_row" if row["level"] == "ALERT" else "lane_row_note", "title": title,
             "detail": ("page: " if len(pages) == 1 else "pages: ") + ", ".join(pages) + "\n" + row["top"] + "\n"
                       + "\n".join(row["causes"]) + row["tail"], "row": row}
@@ -1716,26 +1794,56 @@ def lane_row_flag(row: dict) -> dict:
 def lane_join(reads: list[dict]) -> list[tuple[str, dict]]:
     """Round 51: the flags of all pages of one run, as (page address, flag), in the sequence of the pages.
     reads: one {slug, url, flags} for each page (lane_poll). One bill that 2 or more pages show in this run gives one flag:
-    the same bill number, or the same row key if the row has no bill number. The flag has the highest level of the pages
-    and the causes of all pages, and its text names each page. Each other flag stays as it is."""
+    the same bill number, or the same row key if the row has no bill number. A row with a bill number on one page and with
+    no bill number on a different page is one row too: the same content key (date, shipper, consignee, goods text).
+    The flag has the highest level of the pages and the causes of all pages, and its text names each page.
+    Each other flag stays as it is."""
     out: list[list] = []
-    place: dict[str, int] = {}
+    place: dict[str, int] = {}          # group -> index in out
+    by_key: dict[str, list[int]] = {}   # content key of a row -> indexes in out
     for rd in reads:
         for f in rd.get("flags") or []:
             row = f.get("row")
-            if not row or row["group"] not in place:
-                if row:
-                    place[row["group"]] = len(out)
+            if not row:
                 out.append([rd["url"], f])
                 continue
-            url, first = out[place[row["group"]]]
-            a = first["row"]
-            # the text of the page with the highest level. With the same level: a full line before a line for an earlier poll.
-            higher = _LEVELS[row["level"]] - _LEVELS[a["level"]]
-            best = row if higher > 0 or (higher == 0 and a.get("also") and not row.get("also")) else a
-            pages = a["pages"] + [p for p in row["pages"] if p not in a["pages"]]
-            causes = list(dict.fromkeys(a["causes"] + row["causes"]))
-            out[place[row["group"]]] = [rd["url"] if best is row else url, lane_row_flag(dict(best, pages=pages, causes=causes))]
+            bill = not row["group"].startswith("|")
+            i = place.get(row["group"])
+            if i is None:       # one side has the bill number and the other side has not: compare the content keys
+                i = next((j for k in row.get("keys") or [] for j in by_key.get(k, [])
+                          if out[j][1]["row"]["group"].startswith("|") == bill and rd.get("slug") not in out[j][1]["row"]["pages"]), None)
+            if i is None:
+                i = len(out)
+                out.append([rd["url"], f])
+            else:
+                url, first = out[i]
+                a = first["row"]
+                a_bill = not a["group"].startswith("|")
+                # the text of the page with the highest level. With the same level: a full line before a line for an earlier
+                # poll, and a row with its bill number before a row with no bill number.
+                higher = _LEVELS[row["level"]] - _LEVELS[a["level"]]
+                rank = lambda x: (not x.get("also"), not x["group"].startswith("|"))
+                best = row if higher > 0 or (higher == 0 and rank(row) > rank(a)) else a
+                pages = a["pages"] + [p for p in row["pages"] if p not in a["pages"]]
+                causes = list(dict.fromkeys(a["causes"] + row["causes"]))
+                nobill = list(a.get("nobill_pages") or [])
+                if a_bill != bill:
+                    nobill += [p for p in (a if bill else row)["pages"] if p not in nobill]
+                group = a["group"] if a_bill or not bill else row["group"]
+                top, head = best["top"], best["head"]
+                if a_bill != bill and best["group"].startswith("|"):       # the text names the bill number that the other page shows
+                    if top.endswith("\nbill: "):
+                        top += cut(group, 60)
+                    if head.endswith("bill (none)"):
+                        head = head[:-len("(none)")] + cut(group, 60)
+                keys = list(dict.fromkeys((a.get("keys") or []) + (row.get("keys") or [])))
+                out[i] = [rd["url"] if best is row else url,
+                          lane_row_flag(dict(best, group=group, pages=pages, causes=causes, keys=keys, top=top, head=head, nobill_pages=nobill))]
+            place.setdefault(row["group"], i)
+            place.setdefault(out[i][1]["row"]["group"], i)
+            for k in row.get("keys") or []:
+                if i not in by_key.setdefault(k, []):
+                    by_key[k].append(i)
     return [(url, f) for url, f in out]
 
 
@@ -1752,7 +1860,9 @@ def panel_text(ports: dict | None) -> str:
 
 def lane_state_clean(st) -> tuple[dict, list[str]]:
     """A copy of the stored state with the right form, and the names of the parts that had a wrong form.
-    A part with a wrong form becomes an empty value. If the list of seen rows is lost, the next read is a first read."""
+    A part with a wrong form becomes an empty value. If the list of seen rows is lost, the next read is a first read.
+    The lists of bill marks ("bills", "nobill"): a mark with a wrong form (example: an entry of "words" that is not text) is
+    dropped, and the other marks stay. The next read is a first read only if the part is not a list."""
     bad: list[str] = []
     try:
         st = json.loads(json.dumps(st)) if isinstance(st, dict) else {}
@@ -1762,17 +1872,31 @@ def lane_state_clean(st) -> tuple[dict, list[str]]:
     def is_count_map(v) -> bool:
         return isinstance(v, dict) and all(isinstance(n, int) and not isinstance(n, bool) for n in v.values())
 
-    def is_marks(v, key: str) -> bool:
-        return isinstance(v, list) and all(isinstance(x, dict) and isinstance(x.get(key), str) and x.get("level", "") in _LEVELS
-                                           and isinstance(x.get("words", []), list) for x in v)
+    def is_texts(v) -> bool:
+        return isinstance(v, list) and all(isinstance(w, str) for w in v)
 
-    checks = (("seen", lambda v: isinstance(v, list) and all(isinstance(x, str) for x in v), []),
-              ("bills", lambda v: is_marks(v, "bol"), []), ("nobill", lambda v: is_marks(v, "key"), []),
+    def is_mark(x, key: str) -> bool:
+        return (isinstance(x, dict) and isinstance(x.get(key), str) and isinstance(x.get("level", ""), str) and x.get("level", "") in _LEVELS
+                and is_texts(x.get("words", [])) and is_texts(x.get("keys", [])))
+
+    lost: list[str] = []            # lists of bill marks that are lost in full
+    checks = (("seen", is_texts, []),
+              ("bills", "bol", []), ("nobill", "key", []),
               ("months", lambda v: isinstance(v, dict) and all(isinstance(m, dict) and isinstance(m.get("bills"), list)
                                                                and isinstance(m.get("rows"), list) for m in v.values()), {}),
               ("port_seen", is_count_map, {}))
     for key, ok, empty in checks:
-        if key in st and not ok(st[key]):
+        if key in st and isinstance(ok, str):           # a list of bill marks: drop each mark with a wrong form
+            if isinstance(st[key], list):
+                good = [x for x in st[key] if is_mark(x, ok)]
+                if len(good) != len(st[key]):
+                    bad.append(key)
+                st[key] = good
+            else:
+                bad.append(key)
+                lost.append(key)
+                st[key] = empty
+        elif key in st and not ok(st[key]):
             bad.append(key)
             st[key] = empty
         st.setdefault(key, empty)
@@ -1788,16 +1912,18 @@ def lane_state_clean(st) -> tuple[dict, list[str]]:
         elif "history" not in bad:
             bad.append("history")
     st["history"] = good
-    if {"seen", "bills", "nobill", "file"} & set(bad):
+    if {"seen", "file"} & set(bad) or lost:
         st["rows_init"] = False
     return st, bad
 
 
 def lane_other_marks(slugs) -> dict:
     """Round 51: the bills, and the rows with no bill number, in the stored state of other lane pages (the polls before this run).
-    Returns {"bills": {bill number: mark}, "nobill": {row key: mark}}, mark = {level, words, pages}: the highest level,
-    all watch words, and the pages that have the bill. The function reads the state files. It makes no request and writes no file."""
-    out: dict[str, dict] = {"bills": {}, "nobill": {}}
+    Returns {"bills": {bill number: mark}, "nobill": {row key: mark}, "keys": {content key of a row: bill number}},
+    mark = {level, words, pages, line}: the highest level, all watch words, the pages that have the bill, and line: True if
+    one of the pages printed a line for the bill (False: each page stored the bill at its first read, with no line).
+    The function reads the state files. It makes no request and writes no file."""
+    out: dict[str, dict] = {"bills": {}, "nobill": {}, "keys": {}}
     for slug in slugs:
         try:
             st = lane_state_clean(load_state(lane_state_id(slug)))[0]
@@ -1805,26 +1931,37 @@ def lane_other_marks(slugs) -> dict:
             continue
         for part, key in (("bills", "bol"), ("nobill", "key")):
             for b in st[part]:
-                m = out[part].setdefault(b[key], {"level": "", "words": [], "pages": []})
+                m = out[part].setdefault(b[key], {"level": "", "words": [], "pages": [], "line": False})
                 m["level"] = max(m["level"], b.get("level", ""), key=lambda x: _LEVELS.get(x, 0))
                 m["words"] = sorted(set(m["words"]) | {w for w in b.get("words", []) if isinstance(w, str)})
+                m["line"] = m["line"] or b.get("line", True) is not False      # a mark of an older state has no "line": a line was printed
                 if slug not in m["pages"]:
                     m["pages"].append(slug)
+                for k in b.get("keys", []) if part == "bills" else []:
+                    out["keys"].setdefault(k, b[key])
     return out
 
 
 def lane_other_mark(other: dict | None, bol: str, items: list) -> dict | None:
-    """The mark of one bill (or of its rows with no bill number) in the marks of the other pages, or None."""
+    """The mark of one bill (or of its rows with no bill number) in the marks of the other pages, or None.
+    A row with no bill number on one side is found by its content key: the other page can have the row with no bill number,
+    or (if this page has no bill number) with a bill number."""
     if not other:
         return None
     if bol and bol in other.get("bills", {}):
         return other["bills"][bol]
-    found = [other["nobill"][k] for k in (lane_content_key(r) for r, _ in items) if k in other.get("nobill", {})]
+    found = []
+    for k in (lane_content_key(r) for r, _ in items):
+        if k in other.get("nobill", {}):
+            found.append(other["nobill"][k])
+        elif not bol and other.get("keys", {}).get(k) in other.get("bills", {}):
+            found.append(other["bills"][other["keys"][k]])
     if not found or len(found) != len(items):
         return None
     return {"level": max((f.get("level", "") for f in found), key=lambda x: _LEVELS.get(x, 0)),
             "words": sorted({w for f in found for w in f.get("words", [])}),
-            "pages": list(dict.fromkeys(pg for f in found for pg in f.get("pages", [])))}
+            "pages": list(dict.fromkeys(pg for f in found for pg in f.get("pages", []))),
+            "line": any(f.get("line", True) is not False for f in found)}
 
 
 def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, port_alert: tuple = (),
@@ -1839,7 +1976,9 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
     bill has a higher level or a watch word that the rows before did not have.
     other: the marks of the other lane pages from the polls before this run (lane_other_marks()). A bill that is new on this
     page, but that a different page showed in an earlier poll, gives one NOTE that names the earlier page, not a second ALERT.
-    It gives the full line only for a higher level or a new watch word.
+    It gives the full line only for a higher level or a new watch word, or if the other page stored the bill at its first
+    read (then no line exists for the bill).
+    A row with no bill number is the same row as a row with a bill number, if the content key is the same.
     A flag of a row has the key "row": the parts of its text. lane_join() uses them when 2 pages show one bill in one poll."""
     st, repaired = lane_state_clean(st)         # a copy: the caller keeps its state
     hist = st["history"]
@@ -1861,6 +2000,7 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
     checks = [(r, lane_row_check(r, prof, us_ports, west_level)) for r in new_rows]
     bills = {b["bol"]: b for b in st["bills"]}
     nobill = {b["key"]: b for b in st["nobill"]}
+    bill_of_key = {k: b["bol"] for b in st["bills"] for k in b.get("keys", [])}        # content key of a row -> its bill number
     groups: dict[str, list] = {}
     for r, c in checks:
         groups.setdefault(str(r.get("bol") or "") or "|" + lane_row_key(r), []).append((r, c))
@@ -1880,7 +2020,10 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
             old = [nobill[lane_content_key(r)] for r, _ in items if lane_content_key(r) in nobill]
             if len(old) == len(items):
                 before = {"level": max((o.get("level", "") for o in old), key=lambda x: _LEVELS[x]),
-                          "words": sorted({w for o in old for w in o.get("words", [])})}
+                          "words": sorted({w for o in old for w in o.get("words", [])}),
+                          "line": any(o.get("line", True) is not False for o in old)}
+        elif not bol:                   # the same row was on the page with a bill number
+            before = bills.get(bill_of_key.get(lane_content_key(items[0][0]), ""))
         # Round 51: the same bill in the stored state of a different lane page (an earlier poll).
         cross = lane_other_mark(other, bol, items)
         ref = before
@@ -1889,14 +2032,22 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
                    "words": sorted(set(cross.get("words", [])) | set((before or {}).get("words", [])))}
         again = ref is not None and (_LEVELS[level] > _LEVELS.get(ref.get("level", ""), 0) or not set(words) <= set(ref.get("words", [])))
         also = None             # the bill is new on this page only: a different page showed it in an earlier poll
+        quiet = False           # the bill is new on this page only: a different page stored it at its first read, with no line
         if before is None and cross is not None and not again:
-            also = {"pages": list(cross.get("pages", [])), "level": cross.get("level", "")}
-        if not first and level and (ref is None or again or also):
+            if cross.get("line", True) is not False:
+                also = {"pages": list(cross.get("pages", [])), "level": cross.get("level", "")}
+            else:
+                quiet = True
+        line = not first and bool(level) and (ref is None or again or bool(also) or quiet)
+        if line:
             r, c = max(items, key=lambda rc: _LEVELS[rc[1]["level"]])
             causes = list(dict.fromkeys(w for _, x in items for w in x["why"]))
             what = "bill" if bol else "row"
             if also:
                 causes.append(f"the tracker saw this {what} in an earlier poll on page {' and '.join(also['pages'])} (level {also['level']})")
+            elif quiet:
+                causes.append(f"page {' and '.join(cross.get('pages', []))} stored this {what} at its first read and printed no line for it: "
+                              "this is the first line for it")
             elif before is not None:
                 causes.append("the tracker saw this bill before; the new row has a higher level or a new watch word")
             elif cross is not None:
@@ -1909,25 +2060,29 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
             except Exception:
                 pass
             head = (f"new row {lane_row_text(r)}" if len(items) == 1
-                    else f"{len(items)} new rows of bill {bol}. First row with a cause: {lane_row_text(r)}")
+                    else f"{len(items)} new rows of bill {cut(bol, 60)}. First row with a cause: {lane_row_text(r)}")
             if also:
                 head = lane_row_text(r) + (f" ({len(items)} rows of the bill are new on the page)" if len(items) > 1 else "")
             flags.append(lane_row_flag({
                 "group": gid, "pages": [slug], "level": "NOTE" if also else level, "head": head, "causes": causes, "also": also,
-                "top": lane_goods_detail(r, c["pos"]) + f"\nroute: {r.get('origin_port', '')} > {r.get('us_port', '')}\nbill: {r.get('bol', '')}",
+                "keys": list(dict.fromkeys(lane_content_key(x) for x, _ in items))[:LANE_BILL_KEYS],
+                "top": lane_goods_detail(r, c["pos"]) + f"\nroute: {cut(r.get('origin_port', ''))} > {cut(r.get('us_port', ''))}\nbill: {cut(r.get('bol', ''), 60)}",
                 "tail": (f"\ncorrelation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
                          f"game piece {sc['game_piece']}" if sc else "")
                         + ("\nall new rows of the bill:\n" + "\n".join(lane_row_text(x) for x, _ in items[:8]) if len(items) > 1 else "")}))
-        # the state of the bill: the highest level and all watch words of its rows (also of the rows on a different page)
+        # the state of the bill: the highest level and all watch words of its rows (also of the rows on a different page),
+        # the content keys of its rows, and "line": True if this page printed a line for the bill (now or before)
         if ref is not None:
             level = max(level, ref.get("level", ""), key=lambda x: _LEVELS.get(x, 0))
             words = sorted(set(words) | set(ref.get("words", [])))
+        line = line or (before is not None and before.get("line", True) is not False)
         if bol:
+            keys = list(dict.fromkeys(list((bills.get(bol) or {}).get("keys", [])) + [lane_content_key(r) for r, _ in items]))[-LANE_BILL_KEYS:]
             bills.pop(bol, None)
-            bills[bol] = {"bol": bol, "level": level, "words": words}
+            bills[bol] = {"bol": bol, "level": level, "words": words, "keys": keys, "line": line}
         else:
             for r, c in items:
-                nobill[lane_content_key(r)] = {"key": lane_content_key(r), "level": c["level"], "words": c["words"]}
+                nobill[lane_content_key(r)] = {"key": lane_content_key(r), "level": c["level"], "words": c["words"], "line": line}
     if rows:
         st["rows_init"] = True
         st["seen"] = (st["seen"] + [lane_row_key(r) for r in new_rows])[-LANE_SEEN_MAX:]
@@ -2019,8 +2174,8 @@ def lane_finish(src: dict, run: Run, reads: list[dict]) -> list[tuple[str, str]]
         run.flag(src, f["level"], f["kind"], f["title"], url, f["detail"], baseline=f.get("baseline", False))
     for rd in reads:
         if rd["problems"]:
-            print(f"NOTE lane watch {rd['slug']}: the page layout is not as expected ({', '.join(rd['problems'])}). "
-                  "The tracker made no comparison for this part.", flush=True)
+            print(cut(f"NOTE lane watch {rd['slug']}: the page layout is not as expected ({', '.join(rd['problems'])}). "
+                      "The tracker made no comparison for this part.", LINE_MAX), flush=True)
             warn.append(("layout", f"{rd['slug']} ({lane_short(rd['problems'])})"))
     return warn
 
