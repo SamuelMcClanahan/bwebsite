@@ -183,6 +183,136 @@ CBP sells the daily manifest data "at production cost". Contact: CBP National Fi
 
 ---
 
+## More steps for a person (added 2026-12-10, after the first results)
+
+Present state: the container went to Chicago by train. A truck took it on 2026-11-16 and brought it back empty the same day. The buyer is within one truck day of Chicago. Kokomo (AndyMark) is in this area. The name of the buyer is still not known. The steps below look for the name, or for a picture of the piece.
+
+| Step | Task | Time | Effect |
+|---|---|---|---|
+| 12 | India export data sites (they show the buyer name) | 20 minutes | Very large: can give the proof |
+| 13 | Social pages of the maker and of the India forwarder | 15 minutes | Large, if a picture shows the ball |
+| 14 | Social pages and videos of AndyMark, FIRST and kit packing volunteers | 20 minutes | Large, if a picture shows cartons or the piece |
+| 15 | Search of Chief Delphi, Reddit and Discord | 15 minutes | Medium |
+| 16 | Job posts of AndyMark | 5 minutes | Small to medium |
+| 17 | Shipping price of the piece in the AndyMark cart | 5 minutes | Medium (weight and size class) |
+| 18 | ImportInfo with a free account: the 2 masked records of the Norfolk bill | 10 minutes | Medium |
+| 19 | Tracking pages of the 2 forwarders | 5 minutes | Small chance, but a hit gives the delivery address |
+| 20 | India shipping bill status at the correct depot | 10 minutes | Medium (invoice value, thus the count of balls) |
+| 21 | Screenshots of the teaser video and of the product page | 10 minutes | Small to medium |
+| 22 | China customs statistics | 20 minutes | Small |
+
+### Step 12. India export data sites
+
+Why: India does not hide the names on export records. The sample record of 2025-12-09 named AndyMark on such a site. The record of the container (shipping bill of 2026-09-17) will name the buyer in the same way. These sites load new months with a delay of 1 to 3 months. Scripts are refused there.
+
+1. Open these sites one after the other: `volza.com`, `seair.co.in`, `eximpedia.app`, `cybex.in`, `exportgenius.in`, `zauba.com`.
+2. Search (India export data) for each of these keys:
+   - exporter `SPORTING SYNDICATE INTERNATIONAL`
+   - buyer `ANDYMARK`
+   - shipping bill `6932765`
+   - product code `95066940` with destination United States, September 2026
+3. Look for a row with the date 2026-09-17 (or 15 to 19 September 2026), 681 cartons, port Mundra or ICD Ludhiana, destination Norfolk or Chicago.
+4. Write down: buyer name, quantity, unit, unit price, total value, port of discharge, goods text.
+5. Also write down each row of this exporter to the USA from June 2026 to December 2026.
+
+How to read the result: buyer ANDYMARK = proof for A and B. A different buyer name = B is false; give me the name.
+
+### Step 13. Social pages of the maker and of the India forwarder
+
+Why: makers show their production and their shipments in pictures.
+
+1. Open the Instagram, Facebook and LinkedIn pages of Sporting Syndicate International (Jalandhar; trade names Indesco and Rhino).
+2. Read the posts from July 2026 to October 2026. Look for an oval ball with a special color, a special surface or a print that is not a sports brand. Look for the words FIRST, BIOCORE, AndyMark, USA, robot.
+3. Do the same for Solitaire Logistic (the forwarder in India). Look for a post about a container to the USA in September 2026.
+4. Make a screenshot of each possible picture.
+
+### Step 14. Social pages and videos of AndyMark, FIRST and volunteers
+
+Why: the container came to the buyer on 2026-11-16. The kits are packed in December.
+
+1. Open the Instagram, Facebook, LinkedIn, TikTok and YouTube pages of AndyMark. Read the posts from 2026-11-14 to today.
+2. Look for pictures of the warehouse: cartons, pallets, the text "MADE IN INDIA", a carton mark with "SSI", many equal brown cartons of approximately 60 x 40 x 35 cm.
+3. Search Facebook and Instagram for `kit of parts packing`, `KoP packing`, `AndyMark volunteer`, `Kokomo kit packing`, for December 2026. Persons who help with the packing put pictures there.
+4. Open the YouTube channel of FIRST. Look at the newest "FIRST Updates Now" videos and the BIOCORE videos. Look at the background.
+5. Make a screenshot of each possible picture.
+
+### Step 15. Search of Chief Delphi, Reddit and Discord
+
+Why: scripts may not use the search of these sites.
+
+1. Chief Delphi search (`chiefdelphi.com/search`), newest first, from 2026-11-01. Keys: `rugby`, `football 2027`, `inflatable 2027`, `am-5901`, `game piece leak`, `BIOCORE game piece`, `Sporting Syndicate`, `scoring element shape`.
+2. Reddit, community `r/FRC`: the same keys.
+3. The FRC Discord server, if you are a member: the same keys.
+4. Write down each post that says something specific about the shape, with its link.
+
+### Step 16. Job posts of AndyMark
+
+1. Search Indeed, LinkedIn and ZipRecruiter for `AndyMark` in Kokomo, Indiana.
+2. Read the posts of October to December 2026. Look for the words inflate, pump, balls, kit packing, seasonal.
+
+How to read the result: the word "inflate" or "pump" is a plus for an inflatable ball.
+
+### Step 17. Shipping price in the AndyMark cart
+
+Why: the shipping price depends on the weight and the size of the box. Scripts do not touch the cart. Do not buy.
+
+1. Open the BIOCORE piece page of AndyMark (am-5901).
+2. Put 1 x `am-5901_kop` (70 USD) into the cart. Go to the checkout page until the shipping methods show. Use your postal code.
+3. Write down each shipping method and its price. If the page shows a weight, write it down.
+4. Empty the cart. Do the same with 1 x `am-5901_partial` (169 USD).
+5. For comparison, do the same with one product that has a known weight on its page (write down the product and its weight).
+6. Leave the checkout. Do not pay.
+
+How to read the result: I compare the prices with the carrier price tables. A low price for the 169 USD set is a sign of deflated balls (small, light box).
+
+### Step 18. ImportInfo with a free account
+
+1. Open `importinfo.com`. Make a free account, if you agree to that.
+2. Search for the master bill `CMDUCEI0349988`. On 2026-12-09 the site showed 2 records, the two masked.
+3. Open the 2 records. Write down for each: bill type (master or house), house bill number, shipper, consignee, notify party, weight, quantity, goods text, in-bond data.
+4. Also open the 2 AndyMark records of 2026-08-24 (from Nansha) and 2026-09-14 (Shanghai to Los Angeles). Write down the goods text.
+
+How to read the result: a house bill with an empty consignee field is a sign of a buyer with confidential treatment. AndyMark has that. The regular Illinois ball importer does not have it.
+
+### Step 19. Tracking pages of the 2 forwarders
+
+1. Open the web site of ASF Global (the forwarder in the USA). Look for "Track" or "Tracking" that works without a login.
+2. Enter `CMDUCEI0349988`. Then `CEI0349988`. Then the container `FSCU8311034`. Then the order number `T32636`.
+3. Do the same on the web site of Solitaire Logistic (India).
+4. Write down each line. The important line is the place of delivery.
+
+Use only these known numbers. Do not try other numbers.
+
+### Step 20. India shipping bill status at the correct depot
+
+Why: on 2026-12-09 the search gave "No Record Available" at 5 locations. Now the depot is known: Pristine ICD Chawapail, near Ludhiana.
+
+1. Open `https://foservices.icegate.gov.in/#/public-enquiries/available-enquiries`. Select "Document Status", then "Shipping Bill".
+2. In the location list, select the entry with the name Chawa Payal or Chawapail (the code is possibly `INCPL6`; not verified).
+3. Enter shipping bill `6932765` and date `17-09-2026`. Enter the captcha. Search.
+4. If there is no record, try the other Ludhiana entries of the list that were not tried.
+5. Write down each field. The important fields are the value (FOB), the packages, the weight and the dates.
+
+How to read the result: the value divided by approximately Rs. 561 gives the count of balls (GUESS for the price).
+
+### Step 21. Screenshots
+
+I can read pictures.
+
+1. The BIOCORE teaser video: make a screenshot of each frame that shows an object that an animal or a machine carries or drops.
+2. The AndyMark page of am-5901: a screenshot of the full page with the picture.
+3. The FIRST season page (FIRST CANOPY): a screenshot of the game art.
+
+### Step 22. China customs statistics
+
+1. Open `http://stats.customs.gov.cn/indexEn` (it has a captcha).
+2. Select: export, partner United States, months August to November 2026, codes `95066210`, `95066290`, `95030089`.
+3. Write down quantity and value for each month. Do the same months of 2025 for comparison.
+
+How to read the result: this step only tests the rival idea "a maker in China". A step up in late 2026 is a small minus for A.
+
+---
+
 ## Steps that are done or closed
 
 | Step | Result |
