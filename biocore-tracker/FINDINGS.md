@@ -2,7 +2,7 @@
 
 Status date: 2026-12-10. Kickoff: 2027-01-09.
 
-**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 52 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.57 and 2.1.1). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
+**Lead (found 2026-12-08): the piece is most likely a custom inflatable rugby-shape ball from India.** No record gives a final proof. The chain of evidence is in section 0. Estimate after 54 search rounds and 1 analysis panel, each with skeptic checks, and after the pages that a person read on 2026-12-09 and 2026-12-10: approximately 76% that this is the BIOCORE piece (band 54 to 89%), and approximately 64% that the container of 2026-11-09 is for AndyMark (band 38 to 83%; sections 0.6 to 0.58 and 2.1.1). **The estimates went up on 2026-12-10 (before: 57% and 35%). The reason is one new fact: the carrier's tracking page shows that the container went by train from Norfolk to Chicago, and a truck took it from the rail ramp and brought it back empty in one day (2026-11-16). Chicago is the ramp that AndyMark's freight uses. The theory of a buyer near Omaha is closed (section 0.47).** The largest open term is now the share of other buyers near Chicago that use the same forwarder. The container holds 681 cartons (7,831.5 kg): approximately 16,500 balls of normal size 5 mass, or approximately 32,000 balls if the custom ball is light (section 0.48). **Corrected in round 33: the earlier pair "56% and 50%" was not consistent (section 0.32).** My first estimate (80%) was too high. (GUESS for the numbers.)
 
 Each line has a level:
 
@@ -3319,7 +3319,7 @@ The Omaha class goes from 30% to less than 1%. Weisser Distributing, Oriental Tr
 | Balls in the container | approximately 17,000 (14,500 to 19,500; **corrected in round 51: the inputs 0.42 to 0.54 kg give 14,503 to 18,646, and 21 to 28 balls for each carton give 14,301 to 19,068**). With equal cartons the count is 681 times a whole number: 23 balls give 15,663; 24 give 16,344; 25 give 17,025; 26 give 17,706. | GUESS |
 | Balls for each carton | 21 to 28 **(round 48: this is case 1 only. Case 2 is a light custom ball, 44 to 50 for each carton, approximately 30,000 to 34,000 balls. See section 0.48. Round 51: for a ball of 0.19 to 0.30 kg, case 2 is 32 to 50 for each carton.)** | GUESS |
 | Dense packing (47 balls for each carton, 32,000 balls; scenario A of section 0.15) | excluded: it needs 17 to 22 kg for each carton | CONFIRMED (arithmetic) |
-| Mini balls | excluded by the September total | LIKELY |
+| Mini balls | not probable (corrected in round 54: "excluded by the September total" was too strong; the September rest of approximately 32,000 balls is a guess, and the main reason against mini is the text "SIZE: 5" of the sample record) | GUESS |
 | Foam balls | not likely: the bill has the code of inflatable rugby balls | LIKELY |
 
 Kit arithmetic (GUESS): approximately 17,000 balls are sufficient for the kits of all teams when each kit has 3 or 4 balls. At 5 balls for each kit the count is at the limit. One container is too small for a full season (fields, events, sales); that was already counted in section 0.42 Part 6. If B is true, more lots must come or have come under hidden names. The count separates neither size 5 from size 4, nor a custom ball from a commercial ball.
@@ -3780,6 +3780,32 @@ This section is about the tools. It has no new fact about the piece. The estimat
 - A bill with more than 20 rows on 2 pages still gives more than 1 line.
 - An alert word after the first 200,000 characters of an email is not found. The line says when the text was cut.
 - The slowest built email of 200,000 characters takes approximately 0.7 s (before: 0.4 s).
+
+### 0.58 Round 54: India news in 3 languages, Kokomo media, supply and demand balance (2026-12-10)
+
+3 lanes, each with a skeptic, and a judge. **No new fact about the piece or about the buyer of the container. No change: 76% and 64% (likelihood ratio 1.0 for the 2 estimates).**
+
+**Part 1. India news (30 searches: 15 English, 8 Hindi, 7 Punjabi; 2025-10-01 to 2026-12-10).**
+
+- No news names an order of Sporting Syndicate or of a different Jalandhar maker for a robot contest, a school contest, FIRST or AndyMark. No news names a new custom mould, a factory visit or an interview with the owners. (CONFIRMED as an absence; the power is low: the search engine gave almost no Hindi or Punjabi news sites, and makers in India do not usually name a buyer.)
+- A newspaper article of 2025-06-13: one Jalandhar exporter sent 25,000 rugby balls for the Women's Rugby World Cup 2025 in England. The maker is LIKELY Savi International. This lot is before the time window, the buyer was in England, and the maker is not Sporting Syndicate. It is not a rival lot.
+- "Sporting Syndicate Training & Aids" (Basti Road, Jalandhar; a listing on a trade site) is LIKELY a different firm from the exporter Sporting Syndicate (Sangal Sohal, Kapurthala Road). A family link is possible, but it is not shown. The note in `suppliers.json` is corrected.
+
+**Part 2. Kokomo media (38 searches, 5 pages read).**
+
+- No local news, podcast, live stream or job post from 2026-11-01 to 2026-12-10 shows the piece, a delivery, a new site or seasonal staff for kit packing. (CONFIRMED as an absence; low power)
+- The one local news item of 2026 about AndyMark is a front page of 2026-02-24 about import taxes: approximately one fifth of AndyMark's supplies come from other countries, and AndyMark paid approximately 250,000 USD of import taxes in one year. No data on the piece. (CONFIRMED from a search result; the page was not opened)
+
+**Part 3. Supply and demand balance with the new pack weights (section 2.1.1).**
+
+- Balls in the container, from the carton mass of 11.5 kg: size 5 class 21 to 25 for each carton, total approximately 15,700 (14,400 to 16,900). Midi class 45 to 53 for each carton, total approximately 33,400. Mini class 73 to 84 for each carton, total approximately 53,700. (LIKELY, arithmetic; the skeptic calculated it again)
+- Need of the kits: approximately 4,000 kits times the kit count. With the central counts of section 2.1.1 (4, 8, 13): 16,000, 32,000, 52,000.
+- Thus one container is approximately one set of kits for all teams in each size class (ratio 0.98, 1.04, 1.03 at the central counts; 0.84 to 1.68 for the full count ranges). The cause: the pack weights and the carton weight are masses, so the size class cancels. **The balance cannot tell the size class.**
+- Back-test: one lot of the 2026 piece (39,480 FUEL balls) was approximately 1.04 times the kit need of 2026. Thus "one first lot is approximately one set of kits" is the normal pattern. It agrees with AndyMark as the buyer, and it agrees equally with a different buyer of a normal container. Likelihood ratio for B: 1.0.
+- One container covers approximately 0.4 of the first need (kits, event fields, pre-orders) and approximately 0.25 of the season need. If the container is AndyMark's, a second lot must exist (a later container, air freight, or a separate lot for the event fields). The model already has this term.
+- **Test for the Census file of 2027-01-07:** the count of pieces divided by 681. Approximately 21 to 25 means size 5. Approximately 45 to 53 means midi. Approximately 73 to 84 means mini.
+
+**Part 4. Decisions.** No more news searches in Hindi or Punjabi with this search engine (the power is too low). No more Kokomo media search before kickoff. No more supply and demand model (it cannot separate the cases).
 
 ## 1. Facts about the piece
 
