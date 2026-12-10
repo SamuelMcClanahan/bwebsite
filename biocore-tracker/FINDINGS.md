@@ -3886,7 +3886,31 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 **Part 5. Host state.** 11 of approximately 1,090 requests got HTTP 525 or 520 (a fault between the content network and the server of the site; not a refusal). No address got a second request. At 21:29 UTC the reader got 2 such answers in 20 requests and stopped itself (stop file). The read starts again only after a scheduled poll shows that the host answers.
 
-**Part 6. Plan.** Taiwan (2,245 pages left), then Pakistan (46 with a sports word, 635 small firms with a date from 2026-09-01), India (128 with a sports, ball, toy, rubber or foam word; then 2,439 small firms with a date from 2026-10-01), the rest of Hong Kong, the United States letter A pages (to find other name forms of AndyMark), China (directory 2,417 pages, then firms by name words). Then an audit of all new rows by agents.
+**Part 6. Plan.** The 28 Taiwan pages with a class word in the name (Part 7), then Taiwan (2,245 pages left), then Pakistan (46 with a sports word, 635 small firms with a date from 2026-09-01), India (128 with a sports, ball, toy, rubber or foam word; then 2,439 small firms with a date from 2026-10-01), the rest of Hong Kong, the United States letter A pages (to find other name forms of AndyMark), China (directory 2,417 pages, then firms by name words). Then an audit of all new rows by agents.
+
+**Part 7. Audit of the first 660 pages (2026-12-10, 3 agents, offline; 2 auditors and 1 skeptic who tried to prove them wrong).**
+
+| Question | Result | Level |
+|---|---|---|
+| Counts | 660 pages, 649 with rows, 3,019 rows, 2,562 rows from 2026-07-01, 2,119 different bills. 228 rows (187 bills, 83 pages) have a hidden buyer: 165 "No Record", 35 a forwarder or broker, 23 "to the order of", 5 an Amazon warehouse form. The skeptic counted again with its own scripts: equal. | CONFIRMED |
+| Key texts in all rows | `SSI/`, `ABDCS2600K`, `95066940`, `PO T` and 5 digits, `T32636`, `EX5464`, the lead bill number, RUGBY, ANDYMARK, KOKOMO, ROBOTIC, SOLITAIRE, ASF GLOBAL, MACRO GIANT, FREIGHT SERVICES, COSMIC: 0 rows each. | CONFIRMED |
+| Second lot of the lead | None in these rows. | CONFIRMED |
+| Rival lot | None that is good. The sum of the chances of all hidden rows is approximately 1% (skeptic and auditor 1; auditor 2 said 3%, the skeptic called that too high). | GUESS |
+| Best weak rival | Bill MAEU271678220, Continental Chemical (Taiwan), 2026-07-26, Yantian to Los Angeles, buyer hidden, "SPORTING BALLS (BASKETBALL) HS 950662". Against: the text says basketball, the same text goes to Wilson on 2026-10-11, the bill has 4 rows, the date is 24 weeks before kickoff. Chance 0.3 to 0.4%. | GUESS |
+| Other weak rows | Keep Well Sports (Taiwan), 2026-11-27, New York, hidden buyer: weighted ball and fidget ball with a vest and a glove, 32 cartons (a therapy goods buyer). KD Sports (India): size 5 footballs with a brand code. Garg Sports (India): hurdle packs and a parachute. Each 0.1% or less. | GUESS |
+| Norfolk | Hidden rows to Norfolk: hydraulic equipment and a face mask. 2 more Norfolk bills have a warehouse name and toys (Omnia Toys to a warehouse of Ravensburger). No ball. | CONFIRMED |
+| Yarn bill ONEYJAIG09752300 | Same forwarder pair and lane as the lead, 10 days later, goods yarn. It shows that the lane also carries goods of other buyers. The skeptic: B moves down by 1 to 2 points at most. This fact was the assumption behind B already. I keep B = 0.64. | GUESS |
+
+**Limits that the skeptic found (all CONFIRMED). They make "no rival" a weak result:**
+
+- The reader stopped early. It read 530 of 2,775 selected Taiwan pages. All of them have 300 shipments or less and a directory date from 2026-11-24. A Taiwan maker with a last lot before 2026-11-24 was not read. 2,245 Taiwan pages stay.
+- 28 Taiwan pages with a class word in the name (foam, rubber, toys, sports, ball) were not read. Examples: Foam Molders, Way Cheng Foam, Lu Lu Sports, Yaki Leisure, Jason Toys Electronics, Chime Ball Technology, Fitek Fitness. These are first in the next run (`sel_taiwan_strong.json`).
+- 0 pages of the India, Pakistan, Hong Kong and China selection lists (3,620 pages) were read.
+- The month charts of the 649 pages count 12,694 rows for July to December 2026. The pages showed 2,562. Thus the read saw approximately 20% of the season rows of these firms. 347 pages have rows that are not shown.
+- 26 pages have season rows with a fully masked goods text. All 26 have a named buyer or a named warehouse.
+- 12 pages got no answer (server fault) and get no second try.
+
+**Result of Part 7: A = 0.76 and B = 0.64 do not change.**
 
 Scripts: `tools/importkey_directory/`. Data: `data/directory/`.
 
