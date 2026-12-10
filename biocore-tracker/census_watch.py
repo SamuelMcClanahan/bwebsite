@@ -612,9 +612,14 @@ def write_report(d: dict, state: tuple | None = None) -> list[dict]:
     # Round 47: the container went to Chicago by rail. The regular importer (Champro type) declares Illinois.
     near_chicago = [a for m in (detail.RULE_MONTH, detail.LATE_MONTH) for a in chicago_flags(st, im, lines, m)]
     L += ["", f"Flag from November 2026 (round 47): an Illinois or Wisconsin India ball row by sea that is {CHICAGO_STEP_KG[0]:,} to {CHICAGO_STEP_KG[1]:,} kg above the regular level. "
-          "The regular level of Illinois is the weight of the Champro-type 10-digit lines of the month (code 9506624080, entry Chicago). "
-          "If the 10-digit file is not in the store, and for Wisconsin, it is the median of the earlier stored months.", ""]
+          "The regular level of the Illinois row of code 950662 is the weight of the Champro-type 10-digit lines of the month (code 9506624080, entry Chicago). "
+          "If the 10-digit file is not in the store, and for the Illinois row of code 950669 and for Wisconsin, it is the median of the same state and code in the earlier stored months.", ""]
     L += ["- FLAG: " + a for a in near_chicago] or ["No flag (the all-states store does not have a month from November 2026, or no row is in this range)."]
+    # The median is an estimate: with few stored months it can hide the flag. census_detail.py writes this report again when it has the 10-digit file.
+    no_lines = [m for m in (detail.RULE_MONTH, detail.LATE_MONTH) if m in im and not any(r["ym"] == m for r in lines)]
+    if no_lines:
+        L += ["", f"Note: the 10-digit store does not have {' and '.join(no_lines)}. For a month that is not in the 10-digit store, the regular level of Illinois is an estimate (the median), "
+              "thus a flag can be missing or false. Run `python3 census_detail.py`: it writes this report again with the weight of the Champro-type lines, and it prints the flag."]
     L += ["", f"India rows of all states with a ball code and 1,000 kg or more by sea. Months in this store: {min(im) if im else 'none'} to {max(im) if im else 'none'}. "
           "With these rows the reading rule can name the state of a lot that is not Indiana's or New Hampshire's.", "",
           "| Month | State | Code | kg by sea | USD by sea | USD all modes |", "|---|---|---|---|---|---|"]

@@ -11,7 +11,7 @@ The scripts cannot do these steps. The sites refuse scripts, or they have a capt
 - A: is the piece the rugby-shape inflatable ball from Sporting Syndicate International (India)? Estimate now: approximately 76% (after the results of 2026-12-10; before: 57%).
 - B: is the container that came to Norfolk on 2026-11-09 for AndyMark? Estimate now: approximately 64% (before: 35%).
 
-**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 13 to 38 (step 7 is closed; step 12 is done without an account). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
+**State on 2026-12-10:** steps 1, 3, 5, 6 and 8 are done. Step 7 is done in part. The open steps are 2, 4, 9, 10, 11 and the new steps 14 to 38 (step 7 is closed; step 12 is done without an account; step 13 is done). The results are in the table "Steps that are done or closed" and in `FINDINGS.md` section 0.47.
 
 **Numbers that you need**
 
@@ -470,6 +470,7 @@ Zauba (`zauba.com`) now has US sea bills, and its search in the goods text works
 | Step 8, container search in India | Done 2026-12-10: 12.25 t gross at the Mundra terminal. The box was filled on 2026-09-19. The vessel left approximately 8.5 days late. |
 | PortExaminer search form | Closed 2026-12-10: records from 2012 to 2015 only. No bill of 2026. The 2 mark searches gave nothing and mean nothing. |
 | Step 12, India export data sites | Done 2026-12-10 without an account: Volza, Seair, Eximpedia, Cybex and Export Genius show nothing of use. Zauba has US sea bills to 2026-10-30 and a free search in the goods text. New fact: a second lot of the maker on the route Mundra to Norfolk (2026-09-25, a different forwarder and a different order number form). The buyer of the 681-carton lot is still hidden. Step 38 follows from this. |
+| Step 13, social pages of the maker and of the India forwarder | Done 2026-12-10: Facebook, Instagram and LinkedIn of Sporting Syndicate, Instagram of its brand Synco, LinkedIn of Solitaire Logistic. No oval ball, no word about FIRST or AndyMark, no post about a container to the USA. |
 | ImportInfo page of AndyMark (no account) | Done 2026-12-10: no visible bill after 2026-02-03. Step 18 (with an account) is still open. |
 | ONE tracking of the Sporting King bill | Done 2026-12-09: Columbus, Ohio. This lot is not AndyMark's. |
 | ICEGATE search by shipping bill `6932765` | Done 2026-12-09: "No Record Available" at 5 locations. |

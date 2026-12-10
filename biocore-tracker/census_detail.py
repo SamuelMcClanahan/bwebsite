@@ -98,6 +98,7 @@ RULE_TEXT = {  # outcome: what the file shows
 # ---- Round 39: values of the old rule and of the score in flags() (all values are GUESS, round 39 judge) ----
 BALL6, TOY6 = ("950662", "950669"), "950300"
 HOME = ("IN", "NH")              # Indiana = AndyMark, New Hampshire = FIRST
+UNKNOWN_STATE = "XX"             # a row of the state files with no known state: it is not "a different state"
 LOT_PIECES = 8000                # a container lot has 8,000 pieces or more
 JUMP_PIECES = 5000               # a second lot in a regular line shows as a jump of this size
 TOY_JUMP_MAX = 40000             # a lot (8,000 to 32,000 pieces) cannot be seen in a larger jump of a toy line
@@ -664,6 +665,17 @@ def champro(r: dict) -> bool:
     return r["hs"] == CHAMPRO_CODE and r["qty"] > 0 and unit(r) < KEY_USD
 
 
+def regular_name(r: dict) -> str:
+    """The name of the regular importer of the table REGULAR, if the line has its code and districts and its usual price (within 15%). Else ""."""
+    name, _pieces, price = REGULAR.get((r["hs"], r["de"], r["du"]), ("", 0, 0.0))
+    return name if price and r["qty"] and abs(unit(r) / price - 1) <= 0.15 else ""
+
+
+def holds_champro(s: dict) -> bool:
+    """The state row that normally holds the Champro-type lines: Illinois, code 9506.62 (the Champro-type lines have code 9506624080)."""
+    return s["state"] == "IL" and s["hs6"] == CHAMPRO_CODE[:6]
+
+
 def dist_text(code: str) -> str:
     """A district with its name, for example "39 Chicago". A district with no stored name shows as its number."""
     return f"{code} {DIST[code]}" if code in DIST else code
@@ -698,6 +710,8 @@ def find_keys(lines: list[dict]) -> tuple[list[dict], list[str]]:
             keys.append(make("weak merged", [r]))
         elif regular:
             ev.append("Regular importer (Champro type). It is not a key line: " + line_text(r) + ".")
+        elif regular_name(r):   # for example the small line of Net World Sports: it is not a part of the lot
+            ev.append(f"Regular importer ({regular_name(r)}) at its usual price. It is not a key line and not a part of a split key: " + line_text(r) + ".")
         else:
             parts.append(r)
     used = []
@@ -742,7 +756,7 @@ def key_text(k: dict) -> str:
 def key_agree(k: dict, s: dict, exact: list[dict], champ_kg: int) -> list[dict]:
     """The lines of key k that the state row s agrees with.
     exact: the lines that equal the row (match_lines). If the row equals lines, only these lines count: there is no weight test.
-    champ_kg: sea kg of the Champro-type lines of the month with entry Chicago. The Illinois row normally holds them."""
+    champ_kg: sea kg of the Champro-type lines of the month with entry Chicago. The Illinois row of code 9506.62 normally holds them."""
     if exact:
         return [r for r in k["lines"] if r in exact]
     same = [r for r in k["lines"] if r["hs"][:6] == s["hs6"]]
@@ -754,22 +768,32 @@ def key_agree(k: dict, s: dict, exact: list[dict], champ_kg: int) -> list[dict]:
         # Illinois has the regular lot too: its row must have the weight of the full line
         ok = abs(row - kg) <= 0.2 * hi if s["state"] == "IL" else 0.8 * lo <= row <= 1.2 * hi
     else:
-        ok = abs(row - (champ_kg if s["state"] == "IL" else 0) - kg) <= 0.2 * kg or row == kg
+        ok = abs(row - (champ_kg if holds_champro(s) else 0) - kg) <= 0.2 * kg or row == kg
     return same if ok else []
+
+
+def month_name(month: str) -> str:
+    """"202611" -> "November 2026"."""
+    return dt.date(int(month[:4]), int(month[4:]), 1).strftime("%B %Y")
+
+
+def no_result(month: str, outcome: str | None, top: str) -> dict:
+    """The result of classify_month() when the rule has no file to read. It has each key of a full result."""
+    return dict(outcome=outcome, pattern=None, control=None, mixed=False, top=top, evidence=[], keys=[], agree=[], note="", old_pattern=None, month=month)
 
 
 def classify_month(rows: list[dict], st: list[dict], months: set, all_months: set, month: str, today: dt.date | None = None) -> dict:
     """Round 47 reading rule for one month. See classify()."""
-    name = dt.date(int(month[:4]), int(month[4:]), 1).strftime("%B %Y") + " file"
+    name = month_name(month) + " file"
     india = [r for r in rows if r["cty"] == "5330" and r["ym"] == month]
     have_lines, have_state = any(r["ym"] == month for r in rows), month in months
     if not have_lines and not have_state:
         if (today or dt.date.today()) >= KICKOFF:
-            return dict(outcome="N0", top=f"{name}: not published before kickoff. Outcome N0: no change (A {NOW_A:.2f}, B {NOW_B:.2f}).", evidence=[])
-        return dict(outcome=None, top=f"{name}: not published yet", evidence=[])
+            return no_result(month, "N0", f"{name}: not published before kickoff. Outcome N0: no change (A {NOW_A:.2f}, B {NOW_B:.2f}).")
+        return no_result(month, None, f"{name}: not published yet")
     if not (have_lines and have_state):
-        return dict(outcome=None, evidence=[], top=f"{name}: only the {'10-digit' if have_lines else 'state'} file is in the store. No outcome yet. "
-                                                    f"Run `python3 census_watch.py` and `python3 census_detail.py` again.")
+        return no_result(month, None, f"{name}: only the {'10-digit' if have_lines else 'state'} file is in the store. No outcome yet. "
+                                      f"Run `python3 census_watch.py` and `python3 census_detail.py` again.")
     ev = []
     # Control: the Savi lot (arrival Savannah 2026-11-19, 14,510 pieces) must be in the file.
     # Only the football code counts: the earlier Savi lots have this code. Other codes at Savannah have other importers (volleyballs, February 2026).
@@ -787,8 +811,9 @@ def classify_month(rows: list[dict], st: list[dict], months: set, all_months: se
     ball_rows = [s for s in st if s["ym"] == month and s["hs6"] in BALL6 and s["ves_kg"]]
     exact = {(s["state"], s["hs6"]): [r for c in match_lines(s, rows) for r in c] for s in ball_rows}   # the lines that equal each row
     state_name = {"IN": "Indiana", "NH": "New Hampshire", "IL": "Illinois", "WI": "Wisconsin", "OH": "Ohio"}
+    names = lambda states: " and ".join(state_name.get(c) or f"state {c}" for c in sorted(states))
     row_text = lambda s: f"{state_name.get(s['state'], s['state'])} row India {s['hs6']} ({s['ves_kg']:,} kg by sea, {s['ves_val']:,} USD by sea)"
-    agree_lines, hit_rows, kinds = [], set(), {"IN": [], "NH": [], "other": []}
+    agree_lines, hit_rows, kinds, void, unknown = [], set(), {"IN": [], "NH": [], "other": []}, [], False
     for k in keys:
         text, got = key_text(k), {}
         for s in ball_rows:
@@ -796,23 +821,51 @@ def classify_month(rows: list[dict], st: list[dict], months: set, all_months: se
             lines = key_agree(k, s, ex, champ_kg)
             if lines:
                 got.setdefault(s["state"], []).append((s, lines, bool(ex)))
+        cover = lambda hits: sum(r["ves_kg"] for r in {id(r): r for _s, lines, _e in hits for r in lines}.values())
+        # a split key: the lines that agree with the rows of one state must have 80% or more of the weight of the key
+        full = {c for c, hits in got.items() if cover(hits) >= 0.8 * k["kg"]}
+        equal = {c for c, hits in got.items() if any(e for _s, _l, e in hits)}   # the states with a row that equals a line of the key by value
+        # A row that equals the key by value decides. A row of a different state that agrees by weight only (within 20%) does not count.
+        by_weight = full - equal if full & equal else set()
+        if by_weight:
+            text += (f" A row of {names(full & equal)} equals a line of this key by value. A row of {names(by_weight)} agrees with this key by weight only (within 20%). "
+                     "The row that equals the line decides: the agreement by weight does not count.")
+            got = {c: hits for c, hits in got.items() if c not in by_weight}
+        # A split key is one lot, and one lot goes to one state. If a line of the key equals a row of one state by value, and a row of a
+        # different state agrees with the key or equals a different line of it, the lines are not one lot.
+        # Indiana and New Hampshire together are the exception: a lot with AndyMark on the bill can be counted under New Hampshire.
+        states = ((full - by_weight) | equal) - {UNKNOWN_STATE}
+        if len(k["lines"]) > 1 and equal - {UNKNOWN_STATE} and len(states) >= 2 and not states <= set(HOME):
+            void.append(k)
+            by_value = equal - {UNKNOWN_STATE}
+            ev.append(text + f" Rows of {len(states)} states agree with lines of this key ({names(states)}). "
+                      + (f"The row of {names(by_value)} equals a line by value. " if len(by_value) == 1 else f"The rows of {names(by_value)} equal lines by value. ")
+                      + "One lot goes to one state. Thus the lines are not one lot: this key does not count.")
+            continue
+        no_state = False
         for state, hits in sorted(got.items(), key=lambda kv: (kv[0] not in HOME, kv[0])):
             covered = {id(r): r for _s, lines, _e in hits for r in lines}.values()
-            # a split key: the lines that agree with the rows of one state must have 80% or more of the weight of the key
-            if sum(r["ves_kg"] for r in covered) < 0.8 * k["kg"]:
-                text += f" A {state_name.get(state, state)} row agrees with a part of this key only. This does not count."
+            if state not in full:
+                text += f" The row of {names([state])} agrees with a part of this key only. This does not count."
+                continue
+            shown = "; ".join(
+                row_text(s) + (": the row equals the line, or a sum of lines with this line" if e else
+                               ": the sea kg agree within 20%" + (" (the part above a regular lot)" if k["kind"] == "weak merged" and state != "IL" else "")
+                               + (f" (the Illinois row minus the {champ_kg:,} kg of the Champro-type lines of the month)" if holds_champro(s) and champ_kg and k["kind"] != "weak merged" else ""))
+                for s, _l, e in hits)
+            if state == UNKNOWN_STATE:   # the state files have rows with no known state: this is not a row of a different state
+                unknown = no_state = True
+                text += f" A row with no known state agrees with this key: {shown}. The state of this row is not known: it does not count as a row of a different state."
                 continue
             kinds[state if state in HOME else "other"].append(k)
             hit_rows |= {(s["state"], s["hs6"]) for s, _l, _e in hits}
             agree_lines += [r for r in covered if r not in agree_lines] if state in HOME else []
-            text += " It agrees with the " + "; ".join(
-                row_text(s) + (": the row equals the line, or a sum of lines with this line" if e else
-                               ": the sea kg agree within 20%" + (" (the part above a regular lot)" if k["kind"] == "weak merged" and state != "IL" else "")
-                               + (f" (the Illinois row minus the {champ_kg:,} kg of the Champro-type lines of the month)" if state == "IL" and champ_kg and k["kind"] != "weak merged" else ""))
-                for s, _l, e in hits) + "."
+            text += " It agrees with the " + shown + "."
         if not any(k in v for v in kinds.values()):
-            text += " No state row agrees with this key."
+            text += " No row of a known state agrees with this key." if no_state else " No state row agrees with this key."
         ev.append(text)
+    split_lines = [r for k in keys if len(k["lines"]) > 1 for r in k["lines"]]   # with the lines of a split key that does not count
+    keys = [k for k in keys if k not in void]
     ev += notes
     if not keys:
         ev.append(f"No key line: no India ball line with unlading Norfolk has the weight of the lot ({WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg by sea, a ball weight, "
@@ -836,8 +889,10 @@ def classify_month(rows: list[dict], st: list[dict], months: set, all_months: se
             jump.append(s)
         if (s["state"], s["hs6"]) not in hit_rows:
             ex = exact[(s["state"], s["hs6"])]
+            part = any(r in split_lines for r in ex)
             ev.append(("Indiana jump (ball row of 2,000 kg or more): " if s["state"] == "IN" else "Information (a New Hampshire row alone does not give N4a): ") + text
-                      + ". It agrees with no key line" + (". It equals a line that is not a key: " + "; ".join(line_text(r) for r in ex) if ex else "") + ".")
+                      + ". It agrees with no key line" + ((". It equals a line that is only a part of a split key (a part alone does not count): " if part else
+                                                           ". It equals a line that is not a key: ") + "; ".join(line_text(r) for r in ex) if ex else "") + ".")
     if not jump:
         ev.append(f"No Indiana jump: no Indiana India ball row of {STATE_BALL_KG:,} kg or more by sea, and no Indiana toy row that is {STATE_TOY_STEP_N4A:,} kg or more above its median.")
     for s in ball_rows:
@@ -848,30 +903,43 @@ def classify_month(rows: list[dict], st: list[dict], months: set, all_months: se
     mixed = pattern == "N3" and bool(jump)
     if mixed:
         ev.append("Mixed case: a key line and an Indiana jump are there, but the Indiana row does not agree with the key line. The rule gives N3. Read the evidence by hand.")
+    top_notes = []   # the top line says "no key line" or "no state row agrees": these notes name what the evidence shows in addition
     if keys and not solid and pattern in ("N4a", "N4b"):
         ev.append("The merged key has no state row that confirms it. It does not give N3: it is information only.")
+        top_notes.append("a merged key is there (a line of the regular importer that can have the lot inside), but no state row confirms it: it does not count")
+    if void and pattern in ("N3", "N4a", "N4b"):
+        top_notes.append("the lines of a possible split key agree with rows of 2 or more states: this key does not count")
+    if unknown and pattern in ("N3", "N4a", "N4b"):
+        top_notes.append("a row with no known state (XX) agrees with a key line: read the evidence by hand")
     note = ""
     if month not in all_months and (pattern == "N3" or (keys and pattern in ("N4a", "N4b"))):
         note = "the all-states store does not have this month: the outcome can be N2. Run `python3 census_watch.py` again"
         ev.append("Note: " + note + ".")
+        top_notes.append(note)
     old = classify_old(rows, st, months, all_months, month, today)
+    # agree: the lines of the keys that agree with an Indiana or New Hampshire row. For a line that is not in a key, the list is
+    # as before round 47: the Norfolk lines that the rule of round 39 gives for these 2 states. flags() uses the list for section 1 of the report.
+    key_lines = [r for k in keys for r in k["lines"]]
+    agree_lines += [r for r in old.get("agree", []) if r not in agree_lines and r not in key_lines]
     if control:
         _p, b_new, a_new, lr = rule_now()[pattern]
         top = f"{name}: outcome {pattern} ({RULE_TEXT[pattern]}). Likelihood ratio for B: {lr:.2f}. B goes to {b_new:.2f}, A goes to {a_new:.2f}. GUESS"
     else:
         top = (f"{name}: outcome N0, because the control is missing (the Savi lot at Savannah). No change: B stays {NOW_B:.2f}, A stays {NOW_A:.2f}. "
                f"Without the control the lines show pattern {pattern}: read the evidence by hand")
-    top += f". Note: {note}." if note else "."
+    top += "".join(f". Note: {n}" for n in top_notes) + "."
     return dict(outcome=pattern if control else "N0", pattern=pattern, control=control, mixed=mixed, top=top, evidence=ev, keys=keys,
-                agree=agree_lines, note=note, old_pattern=old.get("pattern"))
+                agree=agree_lines, note=note, old_pattern=old.get("pattern"), month=month)
 
 
 def classify(rows: list[dict], st: list[dict], months: set, all_months: set, month: str = RULE_MONTH, today: dt.date | None = None) -> dict:
     """Round 47 reading rule. rows: 10-digit lines. st, months, all_months: as state_rows() gives them.
-    Return dict(outcome = "N1", "N1f", "N2", "N3", "N4a", "N4b", "N0" or None (no outcome yet), top = one line, evidence = lines).
-    With an outcome from the file there are also: pattern (the outcome without the control), control, keys (the key lines:
-    kind, lines, kg, pieces, per_ctn), agree (the lines of the keys that agree with an Indiana or New Hampshire row),
-    mixed (N3 with an Indiana jump that does not agree), note, old_pattern (the pattern of the old rule of round 39).
+    Return dict(outcome = "N1", "N1f", "N2", "N3", "N4a", "N4b", "N0" or None (no outcome yet), top = one line, evidence = lines,
+    pattern (the outcome without the control), control, keys (the key lines that count: kind, lines, kg, pieces, per_ctn),
+    agree (the lines of the keys that agree with an Indiana or New Hampshire row; for a line that is not in a key: the Norfolk lines
+    that the rule of round 39 gives for these 2 states, as before round 47. flags() uses the list), mixed (N3 with an Indiana jump that does not agree),
+    note (the all-states store does not have the month), old_pattern (the pattern of the old rule of round 39), month).
+    A result with no file to read (not published, or only 1 of the 2 files) has each key too: pattern, control and old_pattern are None, the lists are empty.
     For the month of the rule (202611) the result has the key "december" (the result for the December file) when that file is in the store."""
     res = classify_month(rows, st, months, all_months, month, today)
     if month == RULE_MONTH and (LATE_MONTH in months or any(r["ym"] == LATE_MONTH for r in rows)):
@@ -892,7 +960,8 @@ def rule_now(a: float = NOW_A, b: float = NOW_B) -> dict:
 
 
 def rule_lines(res: dict) -> list[str]:
-    """The report section for the reading rule (the same text in CENSUS.md and CENSUS_DETAIL.md)."""
+    """The report section for the reading rule (the same text in CENSUS.md and CENSUS_DETAIL.md).
+    res: the result of classify() for the month of the rule (202611). The heading names this month."""
     L = ["## Reading rule for the November 2026 file", "", f"**{res['top']}**", ""]
     L += ["- " + e for e in res["evidence"]] + ([""] if res["evidence"] else [])
     dec = res.get("december")
@@ -918,7 +987,8 @@ def rule_lines(res: dict) -> list[str]:
           f"the line minus a regular lot of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg is in the window. The price of such a line can be below or above {KEY_USD:.2f} USD for each piece "
           "(a regular lot at approximately 2.75 USD and the lot in one line). Only a state row can confirm this key. Without a state row it does not give N3.",
           f"- Ball weight: each line of a key has {BALL_KG[0]} to {BALL_KG[1]} kg for each piece. A line with no pieces or no sea weight is not a key.",
-          f"- Price filter: a line with code {CHAMPRO_CODE} is a key only if it has {KEY_USD:.2f} USD or more for each piece. A line with a different code is a key at any price. "
+          f"- Price filter: a line with code {CHAMPRO_CODE} is a strong key, a weak single key or a part of a split key only if it has {KEY_USD:.2f} USD or more for each piece. "
+          "The merged key is the exception: its price can be lower. A line with a different code is a key at any price. "
           f"Why: a regular importer (Champro type: code {CHAMPRO_CODE}, entry Chicago, {CHAMPRO_USD[0]:.2f} to {CHAMPRO_USD[1]:.2f} USD for each piece, Illinois) uses the same path "
           f"(unlading Norfolk, entry Chicago) with lines of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg. It had full containers of 7,797 kg, 8,071 kg and 8,404 kg before. "
           "The balls of the lot have approximately 5.5 USD for each piece. The price separates the two. "
@@ -928,7 +998,13 @@ def rule_lines(res: dict) -> list[str]:
           "A state row (India, code 9506.62 or 9506.69, by sea) agrees with a key if the row equals the line, or a sum of 2 to 4 lines with this line. "
           "If the row equals no line and no sum, it agrees if the sea kg are within 20% of the key (for a merged key: of the part above a regular lot). "
           "A row that equals a different line does not agree. For a split key, the lines that agree with the rows of one state must have 80% or more of the weight of the key.",
-          "- Illinois: the Illinois row normally holds the regular lot. The script subtracts the Champro-type lines of the month (entry Chicago) from the Illinois row before the 20% test.",
+          "- A row that equals a line of the key by value decides: then a row of a different state that agrees by weight only (within 20%) does not count. "
+          "One lot goes to one state. If a line of a split key equals a row of one state by value, and a row of a different state agrees with the key or equals a different line of it, "
+          "the lines are not one lot and the key does not count (Indiana with New Hampshire is the exception). "
+          "A regular importer at its usual price (for example the small Norfolk line of Net World Sports) is not a part of a split key. "
+          "A row with no known state (XX) does not count as a row of a different state.",
+          f"- Illinois: the Illinois row of code 9506.62 normally holds the regular lot. The script subtracts the Champro-type lines of the month (code {CHAMPRO_CODE}, entry Chicago) "
+          "from this row before the 20% test. It does not subtract them from the Illinois row of code 9506.69.",
           "- The entry district alone does not decide. Entry 39 (Chicago) is neutral: the regular importer uses it too. "
           "Entry 41 (Cleveland, with Indianapolis) points to Indiana (an Indiana India ball lot of 2025-12 had entry 41). This is information only.",
           f"- N4a: no key line, but an Indiana India ball row of {STATE_BALL_KG:,} kg or more by sea, or an Indiana toy row (code 9503.00) by sea that is {STATE_TOY_STEP_N4A:,} kg or more above the median of the earlier months. "
@@ -941,10 +1017,10 @@ def rule_lines(res: dict) -> list[str]:
           "- The Census weight equals the gross weight of the bill for the FUEL lot (1 case). A broker can declare net weight: then the line is near 7,100 to 7,200 kg.",
           "- The chance that the lot is in the November file, if B is true: 0.85 (0.75 to 0.95).",
           "- The lot can be in the December file if the entry date was late. When the December file is in the store, this section shows the result for it too.", ""]
-    old = res.get("old_pattern")
+    old, name = res.get("old_pattern"), month_name(res.get("month") or RULE_MONTH)
     L += ["### Old rule (round 39, replaced in round 47)", "",
           "Information only. Do not use these values. The old rule looked for a lot line of 8,000 pieces or more. The table has the start values of round 39 (A 0.56, B 0.32). "
-          + (f"The old rule gives pattern {old} for the November 2026 file." if old else "The old rule gives no pattern: the November 2026 file is not in the store.")
+          + (f"The old rule gives pattern {old} for the {name} file." if old else f"The old rule gives no pattern: there is no result for the {name} file.")
           + (f" For the December 2026 file it gives pattern {dec['old_pattern']}." if dec and dec.get("old_pattern") else ""), "",
           "| Outcome | What the file shows | Likelihood ratio for B | New B | New A |", "|---|---|---|---|---|"]
     L += [f"| {k} | {v[0]} | {v[1]} | {v[2]} | {v[3]} |" for k, v in OLD_RULE.items()] + [""]
@@ -998,6 +1074,12 @@ def main() -> int:
             print("  " + e)
     if got:   # the reading rule in data/CENSUS.md uses the 10-digit lines too: write that report again
         subprocess.run([sys.executable, str(ROOT / "census_watch.py"), "--report"], stdout=subprocess.DEVNULL)
+        # The flag for an Illinois or Wisconsin row needs the Champro-type lines of the new month. census_watch.py can run before this script
+        # has the month: then its level is the median of the earlier months, and the flag can be missing. Print the flag here with the lines.
+        import census_watch   # not at the top of the file: census_watch.py imports this module
+        for m in got:
+            for text in census_watch.chicago_flags(st, all_months, rows, m):
+                print(f"ALERT census: {text}. Read data/CENSUS.md section 1d.")
     print(f"Report: {REPORT}")
     return 0
 

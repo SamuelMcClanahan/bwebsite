@@ -205,3 +205,21 @@ Reading:
 - Effect on B: a small minus for the route term, less than the precision of the estimate (LR approximately 0.95, GUESS). A = 76% and B = 64% do not change.
 - The Norfolk lot of 2026-11-09 is not in Zauba yet (its data stop near 2026-10-30).
 - The 195-package lot of 2026-09-30 is the known Indesco Rhino lot (10.4 kg for each carton).
+
+## L. Social pages of the maker and of the India forwarder (a person in a browser, 2026-12-10; step 13 of `HUMAN_STEPS.md`)
+
+Result: no picture of an oval ball. No post with the words FIRST, BIOCORE, AndyMark, robot or rugby. No post of the forwarder about a container to the USA.
+
+| Page | Activity | July to October 2026 |
+|---|---|---|
+| Facebook "Sporting Syndicate pvt ltd" (Kapurthala Road) | The newest post is of 2019-12-31 | Nothing |
+| Instagram "sporting_syndicate" | The newest post is of 2021-11-04 | Nothing |
+| LinkedIn "Sporting Syndicate" (approximately 12,000 followers) | Active | 5 posts: a sports day video, an Independence Day activity, a text about the World Cup, a ceremony for staff, a job post. No ball picture. "USA" is only in a text about soccer. |
+| Instagram "syncosports" (Synco, the active brand of the firm) | Very active | Approximately 33 posts: soccer balls, carrom, basketball, cricket, pickleball. No oval ball. |
+| Indesco, Rhino | No page found on Facebook or Instagram | |
+| LinkedIn "Solitaire Logistic" (10 followers) | 1 post of approximately May 2026, an advertisement | Nothing of September |
+| Facebook, Instagram of Solitaire Logistic | No page | |
+
+Not read: the hidden pictures of 2 LinkedIn posts (the Independence Day post and the ceremony post). Indesco or Rhino pages with other names were not searched.
+
+Reading: a maker does not show a custom ball of a client before the client shows it. FIRST keeps the piece secret by contract. Thus "nothing" is the expected result in each case. Likelihood ratio 1.0. A and B do not change.
