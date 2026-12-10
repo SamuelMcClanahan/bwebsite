@@ -16,10 +16,15 @@ What this script does:
   2. It keeps the rows for Indiana and New Hampshire in data/census/state_in_nh.csv.gz.
   3. It writes data/CENSUS.md: the control lines, and the product lines that are
      new in the last months compared with all earlier months.
+  4. Round 39: it keeps the India rows of 3 codes (950662, 950669, 950300) for all
+     states in data/census/state_india.csv.gz, from month 202609. It gives an alert
+     for an India row of Indiana or New Hampshire by sea, and it writes the reading
+     rule for the November 2026 file (the rule is in census_detail.py).
 
 Usage:
-    python3 census_watch.py            # get new months, write the report
-    python3 census_watch.py --report   # write the report only
+    python3 census_watch.py                    # get new months, write the report
+    python3 census_watch.py --report           # write the report only
+    python3 census_watch.py --backfill-india   # read old months again for the all-states India store
 
 The data is approximately 5 weeks behind. Example: the November 2026 file
 comes in the first half of January 2027.
@@ -33,7 +38,10 @@ import gzip
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
+
+import census_detail as detail   # the reading rule and the 10-digit lines
 
 ROOT = Path(__file__).resolve().parent
 OUT_DIR = ROOT / "data" / "census"
@@ -48,6 +56,12 @@ STATE_NAME = {"IN": "Indiana (AndyMark)", "NH": "New Hampshire (FIRST)"}
 # Only the codes below are kept for Ohio, in a second store. Ohio lines are not in the "new lines" table.
 EXTRA_STORE = OUT_DIR / "state_oh.csv.gz"
 EXTRA_STATES = {"OH": ("9503", "9506", "5608")}
+# Round 39 (G6): India rows of the ball codes and the toy code for ALL states. With them the script can name the state
+# of a lot that is not Indiana's or New Hampshire's. The file is small (approximately 100 rows for each month).
+INDIA_STORE = OUT_DIR / "state_india.csv.gz"
+INDIA_CODES = (b"950662", b"950669", b"950300")
+INDIA_FIRST_MONTH = "202609"
+REQUEST_DELAY_S = 1.5   # wait between 2 requests to census.gov (the same value as HOST_DELAY_S in tracker.py)
 COUNTRY = {"5830": "Taiwan", "5700": "China", "5820": "Hong Kong", "5520": "Vietnam", "5490": "Thailand",
            "5570": "Malaysia", "5600": "Indonesia", "5350": "Pakistan", "5330": "India", "5800": "South Korea",
            "5880": "Japan", "5550": "Cambodia", "5650": "Philippines", "5380": "Bangladesh", "5420": "Sri Lanka"}
@@ -82,7 +96,7 @@ def month_add(m: str, n: int = 1) -> str:
 def load() -> dict:
     """{(state, country, hs6, yyyymm): {val, air_val, air_kg, ves_val, ves_kg}}"""
     d: dict = {}
-    for store in (STORE, EXTRA_STORE):
+    for store in (STORE, EXTRA_STORE, INDIA_STORE):
         if not store.exists():
             continue
         with gzip.open(store, "rt") as f:
@@ -95,24 +109,29 @@ def load() -> dict:
     return d
 
 
-def parse_line(raw: bytes):
-    """One fixed-width row of the Census file -> ("main" or "extra", csv text), or None."""
-    st = raw[10:12].decode("latin1")
-    extra = st in EXTRA_STATES and raw[0:4].decode("latin1") in EXTRA_STATES[st]
-    if st not in STATES and not extra:
-        return None
+def row_text(raw: bytes):
+    """One fixed-width row of the Census file -> csv text, or None if the row has year-to-date numbers only."""
     s = raw.decode("latin1")
     n = lambda a, b: int(s[a:b].strip() or 0)
     val, air_val, air_kg, ves_val, ves_kg = n(18, 33), n(48, 63), n(63, 78), n(78, 93), n(93, 108)
     if not (val or air_val or ves_val or ves_kg or air_kg):
-        return None   # the row has year-to-date numbers only
-    return ("extra" if extra else "main",
-            f"{s[0:6]},{s[6:10]},{s[10:12]},{s[12:18]},{val},{air_val},{air_kg},{ves_val},{ves_kg}\n")
+        return None
+    return f"{s[0:6]},{s[6:10]},{s[10:12]},{s[12:18]},{val},{air_val},{air_kg},{ves_val},{ves_kg}\n"
 
 
-def ingest(month: str, only_extra: bool = False) -> str:
+def parse_line(raw: bytes):
+    """One row of the Census file -> ("main" or "extra", csv text), or None."""
+    st = raw[10:12].decode("latin1")
+    extra = st in EXTRA_STATES and raw[0:4].decode("latin1") in EXTRA_STATES[st]
+    if st not in STATES and not extra:
+        return None
+    text = row_text(raw)
+    return ("extra" if extra else "main", text) if text else None
+
+
+def ingest(month: str, only: str = "") -> str:
     """Download one monthly file. Return 'ok', 'not published' or an error text.
-    only_extra: keep only the rows of the extra states (to fill the second store for old months)."""
+    only: "extra" or "india" = fill only that store (to read an old month again for a store that started later)."""
     url = URL.format(yy=month[2:4], mm=month[4:6])
     with tempfile.TemporaryDirectory() as tmp:
         z = Path(tmp) / "m.zip"
@@ -124,10 +143,12 @@ def ingest(month: str, only_extra: bool = False) -> str:
         if code != "200" or not z.exists() or z.stat().st_size < 1_000_000:
             return f"HTTP {code} {p.stderr.strip()[:100]}"
         un = subprocess.Popen(["unzip", "-p", str(z)], stdout=subprocess.PIPE)
-        rows, extra = [], []
+        rows, extra, india = [], [], []
         for raw in un.stdout:
             if raw[12:18].decode("latin1") != month:
                 continue
+            if raw[6:10] == b"5330" and raw[0:6] in INDIA_CODES:
+                india.append(row_text(raw) or "")
             r = parse_line(raw)
             if r:
                 (extra if r[0] == "extra" else rows).append(r[1])
@@ -135,18 +156,23 @@ def ingest(month: str, only_extra: bool = False) -> str:
     if not rows:
         return "no rows for this month in the file"
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    if not only_extra:
+    marker = f"hs6,cty,st,{month},0,0,0,0,0\n"   # the marker line says: this month was read
+    if not only:
         with gzip.open(STORE, "at") as f:   # a new gzip member for each month
             f.writelines(rows)
-    with gzip.open(EXTRA_STORE, "at") as f:
-        f.writelines(extra or [f"hs6,cty,st,{month},0,0,0,0,0\n"])   # the marker line says: this month was read
+    if only != "india":
+        with gzip.open(EXTRA_STORE, "at") as f:
+            f.writelines(extra or [marker])
+    if only != "extra" and month >= INDIA_FIRST_MONTH:
+        with gzip.open(INDIA_STORE, "at") as f:
+            f.writelines([marker] + india)
     return "ok"
 
 
-def extra_months() -> set:
+def extra_months(store: Path = EXTRA_STORE) -> set:
     out = set()
-    if EXTRA_STORE.exists():
-        with gzip.open(EXTRA_STORE, "rt") as f:
+    if store.exists():
+        with gzip.open(store, "rt") as f:
             for line in f:
                 p = line.split(",")
                 if len(p) == 9:
@@ -204,21 +230,34 @@ def find_new_lines(d: dict, months: list[str]) -> list[dict]:
                 score -= 40; why.append(KNOWN[(s, c, h)])
             out.append(dict(state=s, country=c, hs6=h, month=m, kg=kg, val=val, air_val=air_val, air_kg=air_kg,
                             best_old_kg=best_old_kg, score=max(0, min(score, 100)), why=why, mode="sea" if sea_new else ("air" if air_new else "other")))
-    out.sort(key=lambda r: (-r["score"], -r["kg"]))
+    out.sort(key=lambda r: (-r["score"], -r["kg"], r["state"], r["country"], r["hs6"], r["month"]))
     return out
 
 
-def write_report(d: dict) -> list[dict]:
+def india_alerts(st: list[dict], months: set, month: str) -> list[str]:
+    """Round 39 (G1): absolute alert for an India row of Indiana or New Hampshire by sea, for a month from 202611.
+    The old rule (4 times the largest earlier month) did not see a lot of approximately 6,000 kg. The limits are in census_detail.py."""
+    out = []
+    for s in detail.state_signals(st, months, month):
+        limit = "limit 2,000 kg" if s["ball"] else f"limit: the median of the earlier months ({s['base']:,.0f} kg) plus 4,000 kg; a toy row is information only"
+        out.append(f"{STATE_NAME[s['state']]}, India {s['hs6']}, month {month}: {s['ves_kg']:,} kg by sea, {s['ves_val']:,} USD by sea ({limit})")
+    return out
+
+
+def write_report(d: dict, state: tuple | None = None) -> list[dict]:
+    """state: what detail.state_rows() gives (India rows of the state stores, months, months of the all-states store)."""
     months = sorted({k[3] for k in d})
     if not months:
         REPORT.write_text("# Census watch\n\nNo data yet. Run `python3 census_watch.py`.\n")
         return []
     last12 = months[-14:]
+    st, st_months, im = state or detail.state_rows()
+    res = detail.classify(detail.load(), st, st_months, im)
     L = ["# Census watch: hidden imports in US trade statistics", "",
          f"Made (UTC): {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M}", "",
          f"Data: US Census Bureau, State Imports by HS6, months {months[0]} to {months[-1]}. "
          f"The next file ({month_add(months[-1])}) comes approximately 5 weeks after the end of that month.", "",
-         "Manifest confidentiality hides names on bills of lading. It does not hide these totals.", "",
+         "Manifest confidentiality hides names on bills of lading. It does not hide these totals.", ""] + detail.rule_lines(res) + [
          "## 1. Control lines: product code 950300 (toys) from Taiwan", "",
          "The 2026 FUEL ball used this code. A new weight of some thousand kg here is a new lot of a toy-class piece.", "",
          "| State | " + " | ".join(m[2:4] + "-" + m[4:] for m in last12) + " |", "|---|" + "---|" * len(last12)]
@@ -254,6 +293,17 @@ def write_report(d: dict) -> list[dict]:
             continue
         L.append(f"| OH from {COUNTRY[cty]} {h}, sea kg | " + " | ".join(f"{g(m, 'ves_kg'):,}" if m in xm else "?" for m in last12) + " |")
         L.append(f"| OH from {COUNTRY[cty]} {h}, all modes USD | " + " | ".join(f"{g(m, 'val'):,}" if m in xm else "?" for m in last12) + " |")
+    alerts = [a for m in months if m >= detail.RULE_MONTH for a in india_alerts(st, st_months, m)]
+    L += ["", "## 1d. India ball rows of all states, and the absolute alert for Indiana and New Hampshire", "",
+          "Alert rule from November 2026: an India row of Indiana or New Hampshire with code 950662 or 950669 and 2,000 kg or more by sea. "
+          "For code 950300 (toys): the median of the earlier months plus 4,000 kg, or more. The rule has no factor of an old maximum.", ""]
+    L += ["- ALERT: " + a for a in alerts] or ["No alert (no month from November 2026 is in the store, or no row is above the limit)."]
+    L += ["", f"India rows of all states with a ball code and 1,000 kg or more by sea. Months in this store: {min(im) if im else 'none'} to {max(im) if im else 'none'}. "
+          "With these rows the reading rule can name the state of a lot that is not Indiana's or New Hampshire's.", "",
+          "| Month | State | Code | kg by sea | USD by sea | USD all modes |", "|---|---|---|---|---|---|"]
+    big = [(k, v) for k, v in d.items() if k[1] == "5330" and k[2] in detail.BALL6 and k[3] in im and v["ves_kg"] >= 1000]
+    for (s, _c, h, m), v in sorted(big, key=lambda kv: (kv[0][3], -kv[1]["ves_kg"], kv[0])):
+        L.append(f"| {m[:4]}-{m[4:]} | {s} | {h} | {v['ves_kg']:,} | {v['ves_val']:,} | {v['val']:,} |")
     new = find_new_lines(d, months)
     L += ["", f"## 2. Lines that are new from {FIRST_NEW_MONTH[:4]}-{FIRST_NEW_MONTH[4:]}", "",
           "Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlier month or more. "
@@ -278,13 +328,22 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--report", action="store_true", help="write the report only")
     ap.add_argument("--backfill-extra", action="store_true", help="read the old months again for the extra states (Ohio)")
+    ap.add_argument("--backfill-india", action="store_true", help=f"read the months from {INDIA_FIRST_MONTH} again for the India rows of all states")
     a = ap.parse_args()
     d = load()
     got = []
     if a.backfill_extra:
         have = extra_months()
         for m in sorted({k[3] for k in d if k[0] in STATES} - have):
-            print(f"census {m} (Ohio rows): {ingest(m, only_extra=True)}", flush=True)
+            print(f"census {m} (Ohio rows): {ingest(m, only='extra')}", flush=True)
+        d = load()
+    if a.backfill_india:
+        for m in sorted({k[3] for k in d if k[0] in STATES and k[3] >= INDIA_FIRST_MONTH} - extra_months(INDIA_STORE)):
+            r = ingest(m, only="india")
+            print(f"census {m} (India rows of all states): {r}", flush=True)
+            if r != "ok":
+                break   # stop at the first refusal
+            time.sleep(REQUEST_DELAY_S)
         d = load()
     if not a.report:
         months = sorted({k[3] for k in d})
@@ -299,8 +358,12 @@ def main() -> int:
             nxt = month_add(nxt)
         if got:
             d = load()
-    new = write_report(d)
+    st, st_months, im = state = detail.state_rows()   # read the state stores one time, after the ingest
+    new = write_report(d, state)
+    res = detail.classify(detail.load(), st, st_months, im)
     for m in got:
+        for text in india_alerts(st, st_months, m):
+            print(f"ALERT census: {text}. Read the reading rule in data/CENSUS.md.")
         for cty, h in (("5330", "950662"), ("5330", "950669"), ("5830", "560811"), ("5830", "560819"), ("5830", "950699")):
             x = d.get(("OH", cty, h, m), {})
             old_kg = max([v["ves_kg"] for k, v in d.items() if k[:3] == ("OH", cty, h) and k[3] < m] or [0])
@@ -311,6 +374,9 @@ def main() -> int:
         print(f"ALERT census: new month {m} is in. {len(hits)} new lines with a score of 50 or more. Read data/CENSUS.md.")
         for r in hits[:10]:
             print(f"  {r['score']} {r['state']} {COUNTRY[r['country']]} {r['hs6']} {r['mode']} {r['kg'] or r['air_kg']} kg {r['val']} USD")
+    print(("ALERT census: reading rule: " if detail.RULE_MONTH in got else "Reading rule: ") + res["top"])
+    for e in res["evidence"]:
+        print("  " + e)
     print(f"Report: {REPORT}")
     return 0
 

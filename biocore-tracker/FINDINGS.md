@@ -2347,6 +2347,17 @@ Limits of this rule (all values are GUESS):
 
 **Rule breaches and grey areas of the lanes (I gave the rules; the breaches are my responsibility):** 2 pairs of requests to firstinspires.org were 5 and 4 seconds apart (rule: 6 seconds; small breach). Grey areas: 5 requests in a row to old page addresses of FIRST that answered 404; `curl -L` (no redirect to another host occurred); scripts and downloads of one lane in the same folder (nothing was executed).
 
+**Part 5. The scripts now apply the rules of Part 1 (code change of 2026-12-10).**
+
+- `census_watch.py` and `census_detail.py` now print the outcome (O1, O1b, O2, O3 or O0) at the top of `data/CENSUS.md` and `data/CENSUS_DETAIL.md`. At this time the two reports say: "November 2026 file: not published yet".
+- New alert: an Indiana or New Hampshire row for India ball codes (950662, 950669) with 2,000 kg or more by sea, from month 202611. Toy code 950300 is information only.
+- New store `data/census/state_india.csv.gz`: India rows of these codes for all states from September 2026. With it the script can name the state of a Norfolk lot that is not AndyMark's.
+- The script knows the regular importers (Champro type, Net World Sports type) and does not count them as the lot. A lot that is split over 2 codes or 2 entry districts is found. A state row that equals a line or a sum of 2 to 4 lines is matched.
+- Control in the script: the Savi lot (code 9506624040 at Savannah, 10,000 pieces or more). If it is missing, the outcome is O0.
+- Two independent reviews found 9 defects in the first version (examples: a lot at the usual price of a regular importer gave O1b in place of O1; a split lot gave O3 in place of O2). All 9 are corrected. Tests: 11 of 11 and 9 of 9 pass; 36 + 9 + 7 reviewer cases pass.
+- Limits that stay (a person must read these cases): the "mixed case" (a Norfolk lot line and an Indiana row that do not agree) has no value in the rule; a lot alone in the Champro key at 2.34 to 3.16 USD with no Indiana row reads as a regular importer; small Norfolk lines of different buyers that have 8,000 pieces together read as one lot; if the Savi lot has a different code, the script says O0. The limit of 8,000 pieces is a GUESS.
+- A back-test on the 15 stored months (August 2025 to October 2026) gave O3 in each month: no false O1, O1b or O2.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |

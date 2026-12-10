@@ -1,10 +1,34 @@
 # Census watch: hidden imports in US trade statistics
 
-Made (UTC): 2026-12-09 22:24
+Made (UTC): 2026-12-10 01:22
 
 Data: US Census Bureau, State Imports by HS6, months 202501 to 202610. The next file (202611) comes approximately 5 weeks after the end of that month.
 
 Manifest confidentiality hides names on bills of lading. It does not hide these totals.
+
+## Reading rule for the November 2026 file
+
+**November 2026 file: not published yet**
+
+The rule is from round 39 (judge). All values are GUESS. A = the piece is the rugby-shape ball of Sporting Syndicate International (start 0.56). B = the Norfolk container of 2026-11-09 is AndyMark's (start 0.32). Apply the rule one time. If A or B changed before (for example after the box post), use the likelihood ratio and not the new values.
+
+| Outcome | What the file shows | Likelihood ratio for B | New B | New A |
+|---|---|---|---|---|
+| O1 | an India ball lot line with unlading Norfolk, and an Indiana or New Hampshire India row by sea that agrees with it | 10.4 (7.4 to 11.6) | 0.83 | 0.94 |
+| O1b | an Indiana or New Hampshire India ball row by sea, and no Norfolk lot line | 1.1 (0.7 to 1.4) | 0.34 | 0.94 |
+| O2 | a Norfolk lot line, and no Indiana or New Hampshire row (a strong minus, not a refutation) | 0.25 (0.15 to 0.49) | 0.10 | 0.35 |
+| O3 | no lot line, or only lines at the level of the regular importers | 0.93 (0.74 to 1.07) | 0.31 | 0.49 |
+| O0 | the file is not published before kickoff, or the control fails | 1 | 0.32 (no change) | 0.56 (no change) |
+
+- Lot line: an India ball line (code 9506.62 or 9506.69) with unlading Norfolk and 8,000 pieces or more, or a jump of 5,000 pieces or more in a regular line at a different price. Small Norfolk lines that have 8,000 pieces or more together are one lot line (a lot split over codes or entry districts). A regular importer at its usual price is not a lot line (Champro type: 9506624080, entry Chicago, approximately 2.75 USD each; Net World Sports type: 9506624080, entry and unlading Norfolk, 400 to 2,000 pieces). Exception: a line of 8,000 pieces or more that equals an Indiana or New Hampshire row is a lot line at any price, because the state row decides.
+- State row: an India ball row of Indiana or New Hampshire with 2,000 kg or more by sea. It agrees with a Norfolk line if the row equals the line, or a sum of 2 to 4 lines with this line. If the row equals no line and no sum, it agrees if the sea kg are within 20% of the line (for a regular line with a jump: of the part above a regular lot). A row that equals a line at a different port does not agree. A Norfolk line of fewer than 8,000 pieces does not give O1.
+- Mixed case: a Norfolk lot line and an Indiana or New Hampshire row that does not agree with it. The report shows O1b with the words "mixed case". B is then between the O2 value and the O1b value.
+- Only the state row separates B from not-B. The entry district alone does not.
+- Control: the Savi lot that arrived at Savannah on 2026-11-19 (14,510 pieces) must show as an India 9506.62 line at Savannah. If it is missing, read the file as O0. The script counts the football code 9506624040 only: 10,000 pieces or more. The earlier Savi lots have this code (11,130 to 18,782 pieces in 4 stored months).
+- Net World Sports (Ohio) had a lot at Norfolk on 2026-11-07. A small Norfolk line or an Ohio row from it is a regular importer. It is not the lot.
+- The price for each piece and the number of entries are information only. They are never a pass or fail condition (FUEL was 2.00 USD for each piece; the Savi container had 15 entries).
+- Toy lines (code 9503) and toy rows are information only: regular toy imports hide a lot of this size. If the lot has a toy code, the outcome is most likely O3.
+- The chance that the lot is in the November file, if B is true: 0.85 (0.75 to 0.95).
 
 ## 1. Control lines: product code 950300 (toys) from Taiwan
 
@@ -53,6 +77,26 @@ Net World Sports (London, Ohio) brings rugby balls from India (maker Wintex) thr
 | OH from Taiwan 950300, sea kg | 13,507 | 5,417 | 17,228 | 270 | 1,343 | 35,831 | 26,568 | 7,353 | 13,913 | 38,588 | 13,291 | 20,365 | 47,528 | 10,317 |
 | OH from Taiwan 950300, all modes USD | 201,268 | 133,463 | 525,505 | 44,650 | 40,517 | 151,686 | 541,867 | 64,443 | 59,709 | 155,959 | 97,747 | 110,799 | 122,111 | 108,638 |
 
+## 1d. India ball rows of all states, and the absolute alert for Indiana and New Hampshire
+
+Alert rule from November 2026: an India row of Indiana or New Hampshire with code 950662 or 950669 and 2,000 kg or more by sea. For code 950300 (toys): the median of the earlier months plus 4,000 kg, or more. The rule has no factor of an old maximum.
+
+No alert (no month from November 2026 is in the store, or no row is above the limit).
+
+India rows of all states with a ball code and 1,000 kg or more by sea. Months in this store: 202609 to 202610. With these rows the reading rule can name the state of a lot that is not Indiana's or New Hampshire's.
+
+| Month | State | Code | kg by sea | USD by sea | USD all modes |
+|---|---|---|---|---|---|
+| 2026-09 | IL | 950662 | 5,209 | 36,300 | 36,300 |
+| 2026-09 | MN | 950662 | 3,681 | 40,913 | 40,913 |
+| 2026-09 | NC | 950662 | 1,880 | 5,927 | 5,927 |
+| 2026-09 | MN | 950669 | 1,612 | 18,143 | 20,568 |
+| 2026-09 | MA | 950662 | 1,479 | 13,615 | 13,615 |
+| 2026-10 | MN | 950662 | 2,832 | 29,898 | 29,898 |
+| 2026-10 | WA | 950662 | 2,713 | 15,429 | 15,429 |
+| 2026-10 | TN | 950669 | 1,447 | 18,436 | 18,436 |
+| 2026-10 | MN | 950669 | 1,018 | 10,744 | 10,744 |
+
 ## 2. Lines that are new from 2026-07
 
 Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlier month or more. Rule for air freight: 2,000 USD or more, 4 times the best earlier month, and a product code that agrees with a game piece. The score is a correlation. It is not a proof. Other importers in the same state can cause a line.
@@ -94,11 +138,11 @@ Rule for sea freight: 1,500 kg or more in one month, and 4 times the best earlie
 | 50 | IN | Taiwan | 761290 |  | 2026-08 | sea | 5,592 | 58,911 | 0 | origin Taiwan, as in 2026; the line did not exist before; value 10.5 USD per kg (FUEL: 8.7) |
 | 50 | NH | India | 482369 | other paper articles | 2026-10 | sea | 4,672 | 9,078 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | IN | Taiwan | 843691 |  | 2026-10 | sea | 3,891 | 43,616 | 0 | origin Taiwan, as in 2026; the line did not exist before; value 11.2 USD per kg (FUEL: 8.7) |
-| 50 | NH | Japan | 392390 | plastic packing articles | 2026-07 | air | 1 | 8,500 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | NH | Sri Lanka | 611691 | gloves | 2026-10 | air | 915 | 17,863 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
+| 50 | NH | Thailand | 950440 | game articles | 2026-10 | air | 1,328 | 5,854 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | NH | Cambodia | 420221 | bags and cases | 2026-07 | air | 249 | 9,740 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 50 | NH | Hong Kong | 392620 | other plastic articles (includes inflatable articles) | 2026-10 | air | 57 | 3,835 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
-| 50 | NH | Thailand | 950440 | game articles | 2026-10 | air | 1,328 | 5,854 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
+| 50 | NH | Japan | 392390 | plastic packing articles | 2026-07 | air | 1 | 8,500 | 0 | product code agrees with a light game piece; New Hampshire is a small state: few other importers; the line did not exist before |
 | 47 | NH | China | 840290 |  | 2026-08 | sea | 81,998 | 555,606 | 0 | origin China; New Hampshire is a small state: few other importers; the line did not exist before; value 6.8 USD per kg (FUEL: 8.7) |
 | 47 | NH | China | 853922 |  | 2026-09 | sea | 9,900 | 50,709 | 0 | origin China; New Hampshire is a small state: few other importers; value 5.1 USD per kg (FUEL: 8.7); weight is near a multiple of one FUEL container (4,935 kg) |
 | 47 | NH | China | 620899 |  | 2026-08 | sea | 9,742 | 193,106 | 0 | origin China; New Hampshire is a small state: few other importers; value 19.8 USD per kg (FUEL: 8.7); weight is near a multiple of one FUEL container (4,935 kg) |
