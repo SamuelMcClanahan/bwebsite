@@ -20,6 +20,8 @@ Round 47: classify() applies the reading rule for the November 2026 file
 (7,831.5 kg gross, 681 cartons). It uses the 10-digit lines of this script and
 the state rows of census_watch.py. The two reports show the result at the top.
 The rule of round 39 (outcomes O1, O1b, O2, O3, O0) is kept as classify_old(), for information only.
+Round 48: the lot can hold a light custom ball (0.23 to 0.25 kg gross for each piece, approximately 30,000 to 34,000 balls).
+A key line has 0.20 kg or more for each piece. A line in the merged window at the regular price is not a key.
 
 Access: public bulk files only. No key. No login.
   https://www.census.gov/trade/downloads/20YY/Merch/im_m/IMDBYYMM.ZIP
@@ -78,8 +80,13 @@ WEAK_KG = (6657, 8600)           # weak window: minus 15%, plus approximately 10
 KEY_USD = 4.0                    # a key line has 4 USD or more for each piece, or a code other than 9506624080
 CHAMPRO_CODE = "9506624080"      # the code of the regular importer (Champro type): entry Chicago, approximately 2.75 USD for each piece, Illinois
 CHAMPRO_KG, CHAMPRO_USD = (3700, 5300), (2.34, 3.16)   # the regular Champro-type lot that is subtracted from a merged line
+CHAMPRO_MIN_KG_EACH = 0.30       # round 48: the Champro type has 0.35 to 0.46 kg for each piece. A line of its code below this weight is not a regular importer
 MERGED_KG = (KEY_KG[0] + CHAMPRO_KG[0], KEY_KG[1] + CHAMPRO_KG[1])   # a line with the lot and a regular lot: 10,590 to 13,523 kg
-CTN_BALLS = (21, 28)             # expected balls for each carton: pieces / 681
+# Round 48 (FINDINGS.md section 0.48): the lot can hold a ball of normal mass (case 1: approximately 16,500 balls, 21 to 28 for each carton)
+# or a light custom ball of 0.23 to 0.25 kg gross (case 2: approximately 30,000 to 34,000 balls, 44 to 50 for each carton).
+CTN_BALLS = (21, 50)             # expected balls for each carton: pieces / 681
+CTN_NORMAL, CTN_LIGHT = (21, 28), (38, 50)   # balls for each carton: a ball of normal mass, a light custom ball
+KEY_BALL_KG = (0.20, 0.8)        # sea weight for each piece of a line of a key, kg (BALL_KG is for the old rule and the score)
 STATE_TOY_STEP_N4A = 6500        # N4a: an Indiana toy row is a signal from the median of the earlier months plus this weight
 NOW_A, NOW_B = 0.760, 0.638      # FINDINGS.md section 0.47 (the first paragraph gives 0.76 and 0.64)
 # The chance of each outcome in the 3 states (B; A and not B; not A). All values are GUESS
@@ -102,7 +109,7 @@ UNKNOWN_STATE = "XX"             # a row of the state files with no known state:
 LOT_PIECES = 8000                # a container lot has 8,000 pieces or more
 JUMP_PIECES = 5000               # a second lot in a regular line shows as a jump of this size
 TOY_JUMP_MAX = 40000             # a lot (8,000 to 32,000 pieces) cannot be seen in a larger jump of a toy line
-BALL_KG = (0.25, 0.8)            # shipping weight for each piece of a ball candidate, kg
+BALL_KG = (0.25, 0.8)            # shipping weight for each piece of a ball candidate, kg (old rule assess() and score flags(); the N-rule uses KEY_BALL_KG)
 STATE_BALL_KG = 2000             # G1: an India ball row of Indiana or New Hampshire by sea is a signal from this weight
 STATE_TOY_STEP_KG = 4000         # G1: a toy row is a signal from the median of the earlier months plus this weight (alert of census_watch.py)
 CONTROL_PIECES = 10000           # the Savi lot of 2026-11-19 at Savannah has 14,510 pieces on the bill
@@ -660,9 +667,21 @@ def sea_each(r: dict) -> float:
     return r["ves_kg"] / r["qty"] if r["qty"] else 0.0
 
 
-def champro(r: dict) -> bool:
-    """A line of the regular importer (Champro type): code 9506624080 and below 4 USD for each piece."""
+def low_price(r: dict) -> bool:
+    """A line with the code of the regular importer (9506624080) and below 4 USD for each piece."""
     return r["hs"] == CHAMPRO_CODE and r["qty"] > 0 and unit(r) < KEY_USD
+
+
+def champro(r: dict) -> bool:
+    """A line of the regular importer (Champro type): code 9506624080, below 4 USD for each piece, and 0.30 kg or more by sea for each piece
+    (round 48: the Champro type has 0.35 to 0.46 kg for each piece)."""
+    return low_price(r) and sea_each(r) >= CHAMPRO_MIN_KG_EACH
+
+
+def light_low(r: dict) -> bool:
+    """Round 48: a light ball at a low price. Code 9506624080 and below 4 USD for each piece, but less than 0.30 kg by sea for each piece.
+    This is not the regular importer (Champro type)."""
+    return low_price(r) and 0 < sea_each(r) < CHAMPRO_MIN_KG_EACH
 
 
 def regular_name(r: dict) -> str:
@@ -689,27 +708,40 @@ def key_line_text(r: dict) -> str:
 def find_keys(lines: list[dict]) -> tuple[list[dict], list[str]]:
     """The key lines among the India lines of one month. Only a ball line (code 9506.62 or 9506.69) with unlading Norfolk can be a key,
     at any entry district. A toy line is never a key. Return (keys, evidence lines). A key is dict(kind, lines, kg, pieces, per_ctn). kind: "strong", "weak single", "weak split" or "weak merged".
-    The price is unit(): the general value for each piece (for a line that is all by sea it equals the sea value for each piece)."""
+    The price is unit(): the general value for each piece (for a line that is all by sea it equals the sea value for each piece).
+    Round 48: the ball weight is KEY_BALL_KG. A line with code 9506624080 below 4 USD is the regular importer only with 0.30 kg or more for each piece;
+    a lighter line with the weight of the lot is a weak single key. A line in the merged window at the regular price is not a merged key."""
     keys, parts, ev = [], [], []
     make = lambda kind, c: dict(kind=kind, lines=list(c), kg=sum(r["ves_kg"] for r in c), pieces=sum(r["qty"] for r in c),
                                 per_ctn=sum(r["qty"] for r in c) / LOT_CTN)
     inside = lambda kg, win: win[0] <= kg <= win[1]
     for r in sorted((r for r in lines if r["du"] == "14" and r["hs"][:6] in BALL6), key=lambda r: -r["ves_kg"]):
-        kg, regular = r["ves_kg"], champro(r)
+        kg, regular, light = r["ves_kg"], champro(r), light_low(r)
         if not r["qty"] or not kg:
             ev.append("Norfolk ball line with no pieces or no sea weight. It is not a key: " + line_text(r) + ".")
         elif regular and inside(kg, WEAK_KG):
             ev.append("Regular importer (Champro type) with a full container. It is not the key line. Chance of this in a month: approximately 0.12 (GUESS): " + line_text(r) + ".")
-        elif not BALL_KG[0] <= sea_each(r) <= BALL_KG[1]:
-            ev.append(f"Norfolk ball line, not a key: the weight for each piece ({sea_each(r):.3f} kg) is not a ball weight ({BALL_KG[0]} to {BALL_KG[1]} kg): " + line_text(r) + ".")
-        elif not regular and inside(kg, KEY_KG):
-            keys.append(make("strong", [r]))
-        elif not regular and inside(kg, WEAK_KG):
+        elif not KEY_BALL_KG[0] <= sea_each(r) <= KEY_BALL_KG[1]:
+            ev.append(f"Norfolk ball line, not a key: the weight for each piece ({sea_each(r):.3f} kg) is not a ball weight ({KEY_BALL_KG[0]:.2f} to {KEY_BALL_KG[1]} kg): " + line_text(r) + ".")
+        elif light and inside(kg, WEAK_KG):   # round 48: a light ball at a low price is not the Champro type. The price cannot make it a strong key
             keys.append(make("weak single", [r]))
-        elif r["hs"] == CHAMPRO_CODE and inside(kg, MERGED_KG):
+        elif not regular and not light and inside(kg, KEY_KG):
+            keys.append(make("strong", [r]))
+        elif not regular and not light and inside(kg, WEAK_KG):
+            keys.append(make("weak single", [r]))
+        elif r["hs"] == CHAMPRO_CODE and inside(kg, MERGED_KG) and not CHAMPRO_USD[0] <= unit(r) <= CHAMPRO_USD[1]:
             keys.append(make("weak merged", [r]))
+        elif regular and inside(kg, MERGED_KG):   # the regular price shows that no lot is inside
+            ev.append("Regular importer (Champro type) with 2 or 3 regular lots at the regular price. It is not a key line: " + line_text(r)
+                      + ". A line that holds the lot (approximately 5.5 USD for each piece) and a regular lot has approximately 4.0 to 4.7 USD for each piece. "
+                      f"This line has the regular price ({CHAMPRO_USD[0]:.2f} to {CHAMPRO_USD[1]:.2f} USD): no lot is inside.")
         elif regular:
             ev.append("Regular importer (Champro type). It is not a key line: " + line_text(r) + ".")
+        elif light:   # not the Champro type, and not the weight of the lot. The price filter stays for the parts of a split key
+            ev.append(f"Norfolk ball line, not a key: a light ball at a low price (code {CHAMPRO_CODE}, below {KEY_USD:.2f} USD and less than {CHAMPRO_MIN_KG_EACH:.2f} kg for each piece) "
+                      f"is a key only with {WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg by sea. It is not a part of a split key: " + line_text(r) + "."
+                      + (f" The line has {MERGED_KG[0]:,} to {MERGED_KG[1]:,} kg at the regular price. If the lot is a light ball at a low price, a merged line cannot be found by the price; "
+                         "then only an Indiana state row shows it (outcome N4a)." if inside(kg, MERGED_KG) else ""))
         elif regular_name(r):   # for example the small line of Net World Sports: it is not a part of the lot
             ev.append(f"Regular importer ({regular_name(r)}) at its usual price. It is not a key line and not a part of a split key: " + line_text(r) + ".")
         else:
@@ -739,12 +771,18 @@ def key_text(k: dict) -> str:
         r = c[0]
         text += (f" The line minus a regular lot of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg is in the window "
                  f"({max(k['kg'] - CHAMPRO_KG[1], KEY_KG[0]):,} to {min(k['kg'] - CHAMPRO_KG[0], KEY_KG[1]):,} kg). Only a state row can confirm this key."
-                 + ("" if champro(r) else f" The price is {KEY_USD:.2f} USD or more for each piece: a regular lot at approximately 2.75 USD and a lot at a higher price in one line give such a price.")
+                 + f" The price ({unit(r):.2f} USD for each piece) is not the regular price ({CHAMPRO_USD[0]:.2f} to {CHAMPRO_USD[1]:.2f} USD): "
+                 "a regular lot at approximately 2.75 USD and the lot at approximately 5.5 USD in one line give approximately 4.0 to 4.7 USD for each piece."
                  + f" Pieces / {LOT_CTN} = {k['per_ctn']:.1f} (expected {CTN_BALLS[0]} to {CTN_BALLS[1]} for the lot alone; this line has a regular lot too).")
     else:
-        ok = CTN_BALLS[0] <= k["per_ctn"] <= CTN_BALLS[1]
-        text += (f" Pieces / {LOT_CTN} = {k['per_ctn']:.1f} balls for each carton (expected {CTN_BALLS[0]} to {CTN_BALLS[1]})"
-                 + ("." if ok else ": the value is not in the expected range."))
+        per, between = k["per_ctn"], lambda win: win[0] <= k["per_ctn"] <= win[1]
+        text += (f" Pieces / {LOT_CTN} = {per:.1f} balls for each carton (expected {CTN_BALLS[0]} to {CTN_BALLS[1]})"
+                 + (": normal ball mass (case 1 of FINDINGS.md section 0.48)." if between(CTN_NORMAL) else
+                    ": a light custom ball (case 2 of FINDINGS.md section 0.48); this is a small plus for B (likelihood ratio approximately 1.3, GUESS)." if between(CTN_LIGHT) else
+                    "." if between(CTN_BALLS) else ": the value is not in the expected range."))
+        if len(c) == 1 and light_low(c[0]):
+            text += (f" This line is a light ball at a low price: weak key. The line has code {CHAMPRO_CODE} and less than {KEY_USD:.2f} USD for each piece, but {sea_each(c[0]):.3f} kg for each piece "
+                     f"is below the {CHAMPRO_MIN_KG_EACH:.2f} kg of the regular importer (Champro type: 0.35 to 0.46 kg for each piece).")
     de = {r["de"] for r in c}
     if "41" in de:
         text += " Entry 41 points to Indiana (an Indiana India ball lot of 2025-12 had entry 41). This is information only: the state row decides."
@@ -869,7 +907,7 @@ def classify_month(rows: list[dict], st: list[dict], months: set, all_months: se
     ev += notes
     if not keys:
         ev.append(f"No key line: no India ball line with unlading Norfolk has the weight of the lot ({WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg by sea, a ball weight, "
-                  f"and {KEY_USD:.2f} USD or more for each piece or a code other than {CHAMPRO_CODE}).")
+                  f"and one of these: {KEY_USD:.2f} USD or more for each piece, a code other than {CHAMPRO_CODE}, or less than {CHAMPRO_MIN_KG_EACH:.2f} kg for each piece).")
     for r in sorted(norfolk, key=lambda r: -r["ves_kg"]):
         if r["hs"][:6] == TOY6 and WEAK_KG[0] <= r["ves_kg"] <= WEAK_KG[1]:
             ev.append("Information (toy code): a toy line has the weight of the lot. A toy line is never a key: " + line_text(r) + ".")
@@ -983,17 +1021,28 @@ def rule_lines(res: dict) -> list[str]:
           f"Strong key: one line with {KEY_KG[0]:,} to {KEY_KG[1]:,} kg (the gross weight minus 12% for a broker who declares the net weight, to the gross weight plus 5%). "
           f"Weak key: one line with {WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg that is not in the strong window.",
           f"- Split key (weak): 2 or 3 Norfolk ball lines that are not a key alone and have {KEY_KG[0]:,} to {KEY_KG[1]:,} kg together (one lot in 2 or 3 codes or entry districts).",
-          f"- Merged key (weak): a line with code {CHAMPRO_CODE} and {MERGED_KG[0]:,} to {MERGED_KG[1]:,} kg. The lot can be inside the line of the regular importer: "
-          f"the line minus a regular lot of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg is in the window. The price of such a line can be below or above {KEY_USD:.2f} USD for each piece "
-          "(a regular lot at approximately 2.75 USD and the lot in one line). Only a state row can confirm this key. Without a state row it does not give N3.",
-          f"- Ball weight: each line of a key has {BALL_KG[0]} to {BALL_KG[1]} kg for each piece. A line with no pieces or no sea weight is not a key.",
+          f"- Merged key (weak): a line with code {CHAMPRO_CODE} and {MERGED_KG[0]:,} to {MERGED_KG[1]:,} kg whose price is not the regular price "
+          f"({CHAMPRO_USD[0]:.2f} to {CHAMPRO_USD[1]:.2f} USD for each piece). The lot can be inside the line of the regular importer: "
+          f"the line minus a regular lot of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg is in the window. "
+          "A line that holds the lot (approximately 5.5 USD for each piece) and a regular lot has approximately 4.0 to 4.7 USD for each piece. "
+          f"Thus a merged key has a price above {CHAMPRO_USD[1]:.2f} USD for each piece. A line of this weight at the regular price has 2 or 3 regular lots and no lot inside: it is not a key. "
+          "Only a state row can confirm a merged key. Without a state row it does not give N3. "
+          "If the lot is a light ball at a low price, a merged line cannot be found by the price; then only an Indiana state row shows it (outcome N4a).",
+          f"- Ball weight: each line of a key has {KEY_BALL_KG[0]:.2f} to {KEY_BALL_KG[1]} kg for each piece (a light custom ball has 0.23 to 0.25 kg gross for each piece). "
+          "A line with no pieces or no sea weight is not a key.",
           f"- Price filter: a line with code {CHAMPRO_CODE} is a strong key, a weak single key or a part of a split key only if it has {KEY_USD:.2f} USD or more for each piece. "
-          "The merged key is the exception: its price can be lower. A line with a different code is a key at any price. "
-          f"Why: a regular importer (Champro type: code {CHAMPRO_CODE}, entry Chicago, {CHAMPRO_USD[0]:.2f} to {CHAMPRO_USD[1]:.2f} USD for each piece, Illinois) uses the same path "
-          f"(unlading Norfolk, entry Chicago) with lines of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg. It had full containers of 7,797 kg, 8,071 kg and 8,404 kg before. "
-          "The balls of the lot have approximately 5.5 USD for each piece. The price separates the two. "
+          f"Exception 1, the light line: a line with this code below {KEY_USD:.2f} USD and with less than {CHAMPRO_MIN_KG_EACH:.2f} kg for each piece is not the regular importer "
+          f"(the Champro type has 0.35 to 0.46 kg for each piece). With {WEAK_KG[0]:,} to {WEAK_KG[1]:,} kg it is a weak single key (a light ball at a low price). "
+          f"Exception 2, the merged key: its price can be below {KEY_USD:.2f} USD, but it is above {CHAMPRO_USD[1]:.2f} USD for each piece (not the regular price). "
+          "A line with a different code is a key at any price. "
+          f"Why: a regular importer (Champro type: code {CHAMPRO_CODE}, entry Chicago, {CHAMPRO_USD[0]:.2f} to {CHAMPRO_USD[1]:.2f} USD and {CHAMPRO_MIN_KG_EACH:.2f} kg or more for each piece, Illinois) "
+          f"uses the same path (unlading Norfolk, entry Chicago) with lines of {CHAMPRO_KG[0]:,} to {CHAMPRO_KG[1]:,} kg. It had full containers of 7,797 kg, 8,071 kg and 8,404 kg before. "
+          "A ball of normal mass of the lot has approximately 5.5 USD for each piece: the price separates the two. "
+          "A light custom ball can have a low price: then the weight for each piece separates the two. "
           "A Champro-type line with the weight of the lot is not a key (the chance of such a line in a month is approximately 0.12, GUESS).",
-          f"- Pieces divided by {LOT_CTN} cartons gives the balls for each carton. Expected: {CTN_BALLS[0]} to {CTN_BALLS[1]}. Value divided by pieces gives the price for each ball.",
+          f"- Pieces divided by {LOT_CTN} cartons gives the balls for each carton. Expected: {CTN_BALLS[0]} to {CTN_BALLS[1]}. "
+          f"{CTN_NORMAL[0]} to {CTN_NORMAL[1]} means a ball of normal mass (approximately 16,500 balls). "
+          f"{CTN_LIGHT[0]} to {CTN_LIGHT[1]} means a light custom ball (approximately 26,000 to 34,000 balls). Value divided by pieces gives the price for each ball.",
           "- The state row decides. An Indiana row gives N1, a New Hampshire row gives N1f, a row of a different state gives N2. "
           "A state row (India, code 9506.62 or 9506.69, by sea) agrees with a key if the row equals the line, or a sum of 2 to 4 lines with this line. "
           "If the row equals no line and no sum, it agrees if the sea kg are within 20% of the key (for a merged key: of the part above a regular lot). "

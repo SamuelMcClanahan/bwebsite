@@ -530,7 +530,7 @@ def chicago_flags(st: list[dict], all_months: set, lines: list[dict], month: str
     """Round 47: an Illinois or Wisconsin India ball row by sea that is 6,000 to 8,600 kg above the regular level, for the months 202611 and 202612.
     st, all_months: the state rows and the months of the all-states store (detail.state_rows()). lines: the 10-digit lines (detail.load()).
     Regular level of the Illinois row with code 950662: the sea kg of the Champro-type 10-digit lines of the month (code 9506624080,
-    entry Chicago, below 4 USD for each piece) when the 10-digit store has the month. In each other case: the median sea kg of the
+    entry Chicago, below 4 USD and 0.30 kg or more for each piece) when the 10-digit store has the month. In each other case: the median sea kg of the
     same state and code in the earlier months of the all-states store. If the store does not have the month, the function gives nothing."""
     if month not in all_months or month not in (detail.RULE_MONTH, detail.LATE_MONTH):
         return []
