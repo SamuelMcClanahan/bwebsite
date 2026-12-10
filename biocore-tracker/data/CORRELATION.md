@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-10 10:51
+Made (UTC): 2026-12-10 18:52
 
-Records compared: 11601
+Records compared: 11683
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
