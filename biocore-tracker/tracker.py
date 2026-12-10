@@ -87,11 +87,12 @@ BLOCK_MARKERS = (
 # Round 52: each white space sequence counts as one space ("Access" + line break + "Denied" is "access denied"). In the wide
 # test the word "captcha" does not count in the value of a src or href attribute: the address of a reCAPTCHA or hCaptcha
 # script alone is not a bot check. The word in the visible text, in the title, in a class or in an id counts.
+# A value in quotes has no "<" and no ">" sign: a quote with no end takes no visible text out of the test (pass 2).
 BOT_PAGE_MAX = 20000            # bytes. A larger answer is not a bot check page.
 BOT_PAGE_TEXTS = tuple(m.encode() for m in BLOCK_MARKERS if m not in ("captcha", "access denied"))
 BOT_TITLE_WORDS = (b"captcha", b"access denied")
 BOT_TITLE_RX = re.compile(rb"<(title|h1)\b[^>]*>(.{0,300}?)</\1\s*>", re.S)
-BOT_ADDRESS_RX = re.compile(rb"""(?<![\w-])(?:src|href)\s?=\s?(?:"[^"]*"|'[^']*'|[^\s>]*)""")
+BOT_ADDRESS_RX = re.compile(rb"""(?<![\w-])(?:src|href)\s?=\s?(?:"[^"<>]*"|'[^'<>]*'|[^\s>]*)""")
 
 _last_hit: dict[str, float] = {}
 _new_used = [0.0]                       # seconds that the FIRST checks of round 42 used in this run (see first_fetch)
@@ -1388,8 +1389,13 @@ def _spaced(word: str) -> str:
 # buyer) and not "8 AM 5900 MAIN ST".
 # A digit and a space before AM, and no sign after AM: AM is a time of day ("8 AM 5900 MAIN ST"). A decimal number with a
 # full stop is not a time of day (round 52): "CBM 1.25 AM 5901" and "G.W. 3.20 AM5901" keep the hit.
-_AM_GAP = r"(?:(?<!\d AM)|(?<=\d\.\d AM)|(?<=\d\.\d\d AM)|(?<=\d\.\d\d\d AM)) ?"
-AM59_RX = re.compile(_NB + r"AM(?:(?: ?[-#.] ?){1,2}|" + _AM_GAP + r")59(?:\d\d[A-Za-z]?|\dX|XX)?" + _NA, re.I)
+# Pass 2: a decimal number has 1 to AM_DECIMALS digits after its decimal sign, and the decimal sign is a full stop or a
+# comma ("7.1234 AM 5901", "3,20 AM 5901"). A decimal number that touches AM is not a different word before AM:
+# "4.50AM-5901" and "1.5AM 5901" give the level of "AM-5901" and "AM 5901".
+AM_DECIMALS = 6
+_AM_GAP = r"(?:(?<!\d AM)|" + "|".join(r"(?<=\d[.,]\d{%d} AM)" % n for n in range(1, AM_DECIMALS + 1)) + ") ?"
+_AM_NB = "(?:" + _NB + "|" + "|".join(r"(?<=\d[.,]\d{%d})" % n for n in range(1, AM_DECIMALS + 1)) + ")"      # before AM
+AM59_RX = re.compile(_AM_NB + r"AM(?:(?: ?[-#.] ?){1,2}|" + _AM_GAP + r")59(?:\d\d[A-Za-z]?|\dX|XX)?" + _NA, re.I)
 # AM-59 in an uncertain form (round 51). The site or the shipper changed the text near the number:
 #   more letters after the number, or a letter and a digit: AM-5901KOP, AM-5901PARTIAL, AM5901BALL, AM-5901X2
 #   a digit before AM: PO12345AM-5901, 12345AM5901        a reference word before AM: ITEMAM-5901, ITEMAM5901
@@ -1420,19 +1426,20 @@ _AM_WORD = r"(?:(?<=ITEM)|(?<=PART)|(?<=SKU)|(?<=MODEL)|(?<=STYLE)|(?<=CODE)|(?<
 _AM_START = r"(?:(?<![A-Za-z])|" + _AM_WORD + ")A ?M"
 _TEXT_END = r"[\s.,;)]*$"
 AM59_LOOSE_RX = re.compile(_AM_START + _AM_SIGN + r"(?:59\d\d|5 9\d\d|59\d \d)(?!\d)"
-                           "|" + _NB + "AM" + _AM_GAP + r"59\d\d(?=[A-Za-z])"
-                           "|" + _NB + "AM" + _AM_GAP + r"(?:5 9\d\d|59\d \d)(?=[A-Za-z]|" + _TEXT_END + ")"
+                           "|" + _AM_NB + "AM" + _AM_GAP + r"59\d\d(?=[A-Za-z])"
+                           "|" + _AM_NB + "AM" + _AM_GAP + r"(?:5 9\d\d|59\d \d)(?=[A-Za-z]|" + _TEXT_END + ")"
                            r"|(?<=\d)AM59\d\d" + _NA + "|" + _AM_WORD + r"AM59\d\d(?!\d)", re.I)
-AM59_LONG_RX = re.compile(_AM_START + _AM_SIGN + r"59\d{3}(?!\d)|" + _NB + "AM" + _AM_GAP + r"59\d{3}" + _NA, re.I)
+AM59_LONG_RX = re.compile(_AM_START + _AM_SIGN + r"59\d{3}(?!\d)|" + _AM_NB + "AM" + _AM_GAP + r"59\d{3}" + _NA, re.I)
 AM59_WEAK_RX = re.compile(_AM_START + r"(?: ?[-#._/:;(" + _DASHES + r"] ?){1,3}5 ?9 ?\d ?\d(?!\d)\)?"
-                          "|" + _NB + "AM" + _AM_GAP + r"(?:NO|NR|NBR)(?![A-Za-z])[.:#]? ?59\d\d(?!\d)"
+                          "|" + _AM_NB + "AM" + _AM_GAP + r"(?:NO|NR|NBR)(?![A-Za-z])[.:#]? ?59\d\d(?!\d)"
                           "|" + _NB + r"(?:NO|PN|P/N|NR|NBR)AM(?: ?[-#._/:])? ?59\d\d(?!\d)"
-                          "|" + _NB + "AM" + _AM_GAP + r"(?:5 9\d\d|59\d \d)(?!\d)", re.I)
+                          "|" + _AM_NB + "AM" + _AM_GAP + r"(?:5 9\d\d|59\d \d)(?!\d)", re.I)
 # The text before AM: an hour of 1 to 12 with no minutes ("11", "10 "), a time with minutes ("9:15 "), a radio band ("FM/").
 # A number above 12 is not an hour. Only a colon makes a time with minutes (round 52). A decimal number with a full stop
-# ("2.50 ", "9.15 ", "12.50 ") is not a time of day, and its decimal part is not an hour ("1.10 ").
-AM_HOUR_RX = re.compile(r"(?<![\dA-Za-z])(?<!\d\.)(?:0?[1-9]|1[0-2]) ?$")
-AM_CLOCK_RX = re.compile(r"(?<![\dA-Za-z])(?:0?\d|1[0-2]):[0-5]\d ?$")
+# ("2.50 ", "9.15 ", "12.50 ") is not a time of day, and its decimal part is not an hour ("1.10 ", "3,10 ").
+# A time with a colon can have seconds ("9:15:30 ", "9:15.30 ").
+AM_HOUR_RX = re.compile(r"(?<![\dA-Za-z])(?<!\d[.,])(?:0?[1-9]|1[0-2]) ?$")
+AM_CLOCK_RX = re.compile(r"(?<![\dA-Za-z])(?:0?\d|1[0-2]):[0-5]\d(?:[:.][0-5]?\d)? ?$")
 AM_BAND_RX = re.compile(r"(?<![A-Za-z])FM ?[/&-] ?$", re.I)
 KKAM59_RX = re.compile(_NB + _spaced("KKAM59"), re.I)
 BIOCORE_RX = re.compile("BIOCORE|" + _NB + _spaced("BIOCORE"), re.I)
@@ -1843,6 +1850,7 @@ def lane_goods_detail(row: dict, pos: int | None) -> str:
 def lane_row_flag(row: dict) -> dict:
     """The flag (one line and one event) of one bill, or of one row with no bill number.
     row: {group: the bill number, or "|" and the row key; pages: each page that showed it in this poll; level; head; causes;
+    count (optional): the count of the new rows of the group;
     top and tail: the parts of the detail text before and after the causes;
     keys: the content keys of the rows (lane_join() compares them when one page shows the row with no bill number);
     nobill_pages (optional): the pages that show the row with no bill number, when a different page shows the bill number;
@@ -1852,9 +1860,12 @@ def lane_row_flag(row: dict) -> dict:
     what = "bill" if bill else "row"
     if row.get("also"):
         also = row["also"]
-        title = (f"lane watch {' and '.join(pages)}: " + (f"bill {cut(row['group'], 60)}" if bill else "a row with no bill number")
-                 + f" is now on {'this page' if len(pages) == 1 else 'these pages'} also. The tracker saw this {what} in an earlier poll on page "
-                 f"{' and '.join(also['pages'])} (level {also['level']}). The level is not higher and the row has no new watch word: "
+        n = row.get("count", 1) if not bill else 1         # rows with no bill number of one bill of an earlier poll (round 52)
+        title = (f"lane watch {' and '.join(pages)}: " + (f"bill {cut(row['group'], 60)}" if bill else "a row with no bill number" if n < 2
+                                                           else f"{n} rows with no bill number")
+                 + f" {'is' if n < 2 else 'are'} now on {'this page' if len(pages) == 1 else 'these pages'} also. "
+                 + (f"The tracker saw this {what}" if n < 2 else "The tracker saw the bill of these rows") + " in an earlier poll on page "
+                 f"{' and '.join(also['pages'])} (level {also['level']}). The level is not higher and {'the row has' if n < 2 else 'the rows have'} no new watch word: "
                  f"this line is information only. Row: {row['head']}.")
     else:
         title = f"lane watch {' and '.join(pages)}: {row['head']}. Cause: " + "; ".join(row["causes"]) + "."
@@ -2095,8 +2106,17 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
     nobill = {b["key"]: b for b in st["nobill"]}
     bill_of_key = {k: b["bol"] for b in st["bills"] for k in b.get("keys", [])}        # content key of a row -> its bill number
     groups: dict[str, list] = {}
+    # Round 52, pass 2: the rows with no bill number that are rows of one bill of a different lane page (an earlier poll)
+    # are one group: they give one line, not one line for each row. Only a row that this page did not have before.
+    other_keys, other_bills, other_rows = ((other or {}).get(k) or {} for k in ("keys", "bills", "nobill"))
+    group_of_bill: dict[str, str] = {}
     for r, c in checks:
-        groups.setdefault(str(r.get("bol") or "") or "|" + lane_row_key(r), []).append((r, c))
+        gid = str(r.get("bol") or "")
+        if not gid:
+            gid, k = "|" + lane_row_key(r), lane_content_key(r)
+            if other_keys.get(k) in other_bills and k not in other_rows and k not in bill_of_key and k not in nobill:
+                gid = group_of_bill.setdefault(other_keys[k], gid)
+        groups.setdefault(gid, []).append((r, c))
     if first and rows:
         match = [(r, c) for r, c in checks if c["level"]]
         text = (f"lane watch {slug}: first read. The tracker stored {len(rows)} visible rows. "
@@ -2118,7 +2138,7 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
                           "words": sorted({w for o in old for w in o.get("words", [])}),
                           "line": any(o.get("line", True) is not False for o in old)}
         elif not bol:                   # the same row was on the page with a bill number
-            before = bills.get(bill_of_key.get(lane_content_key(items[0][0]), ""))
+            before = next((bills[bill_of_key[k]] for k in (lane_content_key(r) for r, _ in items) if bill_of_key.get(k) in bills), None)
         # Round 51: the same bill in the stored state of a different lane page (an earlier poll).
         cross = lane_other_mark(other, bol, items)
         ref = before
@@ -2155,11 +2175,13 @@ def lane_check(slug: str, parsed: dict, st: dict | None, prof: dict, ts: str, po
             except Exception:
                 pass
             head = (f"new row {lane_row_text(r)}" if len(items) == 1
-                    else f"{len(items)} new rows of bill {cut(bol, 60)}. First row with a cause: {lane_row_text(r)}")
+                    else f"{len(items)} new rows " + (f"of bill {cut(bol, 60)}" if bol else "with no bill number")
+                    + f". First row with a cause: {lane_row_text(r)}")
             if also:
                 head = lane_row_text(r) + (f" ({len(items)} rows of the bill are new on the page)" if len(items) > 1 else "")
             flags.append(lane_row_flag({
                 "group": gid, "pages": [slug], "level": "NOTE" if also else level, "head": head, "causes": causes, "also": also,
+                "count": len(items),
                 "keys": list(dict.fromkeys(lane_content_key(x) for x, _ in items)),
                 "top": lane_goods_detail(r, c["pos"]) + f"\nroute: {cut(r.get('origin_port', ''))} > {cut(r.get('us_port', ''))}\nbill: {cut(r.get('bol', ''), 60)}",
                 "tail": (f"\ncorrelation: combined {sc['combined']} ({sc['label']}), AndyMark {sc['andymark']}, "
@@ -3007,6 +3029,9 @@ def h_first_watch(src: dict, run: Run) -> None:
 # Access rules:
 #   * The tracker requests only an address that is on the archive page: https, host info.firstinspires.org, and a path of
 #     one segment of lower-case letters, digits and hyphens. It drops the query and the fragment. It follows no redirect.
+#     The address is the full value of the href attribute of a link (<a href="...">, the value in quotes). The tracker
+#     does not cut a value: a value with a quote sign, a space or a second segment gives no request. A link in a
+#     comment, in a script or in a text field (textarea) is not a link.
 #   * The robots.txt of the host (read on 2026-12-10) permits the email pages. It disallows /_hcms/preview/,
 #     /hs/manage-preferences/, /hs/preferences-center/ and each address with hs_preview or hsCacheBuster. The tracker
 #     drops each link that has one of the texts of BLAST_FORBIDDEN.
@@ -3016,6 +3041,11 @@ def h_first_watch(src: dict, run: Run) -> None:
 # Output: each email that the tracker read gives one line. ALERT: the text has an alert word (BLAST_ALERT_RX, or a strong
 # or part watch word of lane_hits(); BIOCORE alone is not an alert word, because each email has the game name).
 # NOTE: no alert word. The line shows the sentences with a note word (BLAST_NOTE_RX).
+# A word with a hyphen before or after it is a full word: "hand-pump", "re-inflate" and "inflation-adjusted" give an ALERT.
+# A tag in a word ("in<b>flation", "PU<b>MP</b>") and a tag between 2 words with no space ("hand<b>pump</b>"): the word
+# check reads the text with the 2 parts joined and with a space between the 2 parts. A wrong ALERT is better than no ALERT.
+# A page with no end mark (</html>) can be a part of the email: the tracker reads the email one more time in the next run.
+# The time of each text function is linear in the length of the page (a pattern stops at the next "<" sign or has a limit).
 # State: data/state/blast_watch.json. Text of each read email: data/snapshots/blast_watch/<name of the email>.txt.
 # --------------------------------------------------------------------------
 BLAST_HOST = "info.firstinspires.org"
@@ -3030,28 +3060,52 @@ BLAST_SENTENCES = 3             # sentences that one line shows
 BLAST_SENTENCE_MAX = 300        # characters of one sentence in a line
 BLAST_PATH_RX = re.compile(r"/[a-z0-9-]{3,80}")
 BLAST_FORBIDDEN = ("_hcms", "/hs/", "hs_preview", "hscachebuster")       # robots.txt of the host. The comparison ignores case.
-BLAST_STATUS = ("stored", "not read", "read", "stopped", "gone")
+BLAST_TITLE_DOC = 50000         # characters at the start of an email page that the title function reads
+BLAST_TITLE_MAX = 2000          # characters after <title> that the title function reads
+BLAST_STATUS = ("stored", "not read", "part", "read", "stopped", "gone")
 BLAST_STATUS_TEXT = {"stored": "stored at the first read, not read", "not read": "not read, waits", "read": "read",
+                     "part": "read in part (the page had no end mark), the next run reads it again",
                      "stopped": "not read, the tracker stopped the tries", "gone": "not read, the link left the archive page"}
 _NL, _NR = r"(?<![A-Za-z])", r"(?![A-Za-z])"        # no letter before, after: "pumped" and "pumpkin" are not "pump"
 BLAST_ALERT_RX = re.compile(_NL + r"(?:pumps?|needles?|inflate|inflated|inflation|inflatable|inflator|deflate|deflated|bladders?)" + _NR, re.I)
 BLAST_NOTE_RX = re.compile(_NL + r"(?:scoring elements?|game pieces?|kit of parts|kickoff kits?|season[ -]specific|black totes?|psi|valves?)" + _NR, re.I)
 BLAST_CORE_RX = re.compile(_NL + "systemcore" + _NR, re.I)
 BLAST_SIZE_RX = re.compile(_NL + r"(?:size|weight|dimension|dimensions|inches|lbs|pounds|kg)" + _NR, re.I)
-_BLAST_DROP_RX = re.compile(r"(?is)<(script|style|noscript|svg|template)\b[^<>]*>.*?(?:</\1\s*>|\Z)|<!--.*?(?:-->|\Z)")
-_BLAST_BLOCK_RX = re.compile(r"(?i)</?(?:p|div|br|li|ul|ol|tr|td|th|table|h[1-6]|title|section|article|header|footer|blockquote|hr)\b[^<>]*(?:>|\Z)")
-_BLAST_TAG_RX = re.compile(r"<[A-Za-z/!?][^<>]*(?:>|\Z)")
-_BLAST_SPLIT_RX = re.compile(r"(?<=[A-Za-z])(?:<[A-Za-z/][^<>]*>)+(?=[a-z])")     # a tag in a word: "V<span>eteran", "in<b>flation"
+# A block with no visible text (to its end tag, or to the end of the page if it has no end tag), and a comment.
+_BLAST_COMMENT = r"<!--(?:-?>|.*?(?:--!?>|\Z))"
+_BLAST_DROP_RX = re.compile(r"(?is)<(script|style|noscript|svg|template)\b[^<>]*>.*?(?:</\1\s*>|\Z)|" + _BLAST_COMMENT)
+# The link search drops more blocks: the text of a text field or of a title is not a link.
+_BLAST_NO_LINK_RX = re.compile(r"(?is)<(script|style|noscript|svg|template|textarea|title|xmp|iframe)\b[^<>]*>.*?(?:</\1\s*>|\Z)|" + _BLAST_COMMENT)
+# One <a> tag with its attributes. A value in quotes has no "<" and no ">" sign. One attribute: name, and a value in double
+# quotes, in single quotes or with no quotes.
+_BLAST_A_RX = re.compile(r"""(?is)<a\s((?:[^<>"']|"[^"<>]*"|'[^'<>]*')*)>""")
+_BLAST_ATTR_RX = re.compile(r"""(?s)[\s/]*([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|[^\s<>]+))?""")
+# A tag. The first form is a tag with attributes of the correct form: a value in quotes can have a ">" sign
+# (title='a > b'), and it has no "<" sign: a quote with no end takes no visible text. The second form ends at the first ">".
+_BLAST_TAG_RX = re.compile(r"""<(?:/?[A-Za-z][^\s<>/]*(?:\s+[^\s"'<>/=]+(?:\s*=\s*(?:"[^"<]*"|'[^'<]*'|[^\s"'<>=`]+))?)*\s*/?>"""
+                           r"""|[A-Za-z/!?][^<>]*(?:>|\Z))""")
+_BLAST_BLOCK = frozenset("p div br li ul ol tr td th table h1 h2 h3 h4 h5 h6 title section article header footer blockquote hr".split())
+# Marks in the text while the text function works. The page can not have them: the function removes these 2 characters first,
+# and a character reference does not give them.
+_BLAST_JOIN = "\x01"            # one or more tags between 2 letters or digits with no space: "in<b>flation", "hand<b>pump</b>"
+_BLAST_MARK = "\x02"            # a tag that is not a block tag
+_BLAST_IN_WORD_RX = re.compile(r"(?<=[^\W_])" + _BLAST_MARK + r"+(?=[^\W_])")
+_BLAST_SHOW_RX = re.compile(_BLAST_JOIN + "(?=[a-z])")
 _BLAST_HIDDEN_RX = re.compile("[\u00ad\u034f\u200b-\u200f\u2060\ufeff]")      # soft hyphen and characters with no width
 _BLAST_SENTENCE_RX = re.compile("(?<=[.!?])\\s+(?=[A-Z0-9\"'(\u201c])")
+_BLAST_BAD_ADDRESS_RX = re.compile(r"[\s\x00-\x20\x7f\\]")
 
 
 def blast_address(href) -> str:
     """The address of an email, or "" if the tracker must not request the link.
     The link must have https, the host BLAST_HOST and a path of one segment (BLAST_PATH_RX). The query and the fragment
-    are dropped. A link with a text of BLAST_FORBIDDEN (robots.txt) in each part gives "". The function builds no address."""
-    h = html.unescape(str(href or "")).strip()
-    if len(h) > 400 or any(f in h.lower() for f in BLAST_FORBIDDEN):
+    are dropped. A link with a text of BLAST_FORBIDDEN (robots.txt) in each part gives "". The function builds no address:
+    a value with a space, a line break, a control character or a backslash in it gives "" (the function removes nothing
+    from the middle of a value), and the result must be the start of the value as the page has it (a value with the
+    scheme in upper case, or with a character reference before the query, gives "")."""
+    raw = str(href or "").strip(" \t\r\n\f")
+    h = html.unescape(raw)
+    if len(h) > 400 or _BLAST_BAD_ADDRESS_RX.search(h) or any(f in h.lower() for f in BLAST_FORBIDDEN):
         return ""
     try:
         u = urllib.parse.urlsplit(h)
@@ -3059,15 +3113,27 @@ def blast_address(href) -> str:
         return ""
     if u.scheme != "https" or u.netloc != BLAST_HOST or not BLAST_PATH_RX.fullmatch(u.path):
         return ""
-    return f"https://{BLAST_HOST}{u.path}"
+    out = f"https://{BLAST_HOST}{u.path}"
+    return out if raw.startswith(out) and raw[len(out):len(out) + 1] in ("", "?", "#") else ""
 
 
 def blast_links(doc: str) -> list[str]:
     """The email addresses in the links of the archive page, in the sequence of the page (the newest email first), each
-    address one time. Only the links (<a href>) of the page: not a script, and not a text."""
+    address one time. Only the links of the page: an <a> tag with an attribute href that has its value in quotes. The
+    address is the full value (blast_address() drops the query and the fragment only). Not a link: a text, a comment, a
+    script, a text field (textarea), a different attribute (data-href), and the text in the value of a different attribute.
+    A tag with a quote sign that has no partner gives no link."""
     out: list[str] = []
-    for h in re.findall(r"""(?is)<a\b[^<>]*?\bhref\s*=\s*["']([^"'<>]{1,400})["']""", _NO_TEXT_RX.sub(" ", str(doc or "")[:BLAST_DOC_MAX])):
-        u = blast_address(h)
+    for tag in _BLAST_A_RX.findall(_BLAST_NO_LINK_RX.sub(" ", str(doc or "")[:BLAST_DOC_MAX])):
+        pos, href = 0, None
+        while href is None:             # the attributes in their sequence. The first href attribute is the address.
+            m = _BLAST_ATTR_RX.match(tag, pos)
+            if not m:
+                break
+            if m.group(1).lower() == "href":
+                href = m.group(2) if m.group(2) is not None else m.group(3) or ""
+            pos = m.end()
+        u = blast_address(href) if href else ""
         if u and u not in out:
             out.append(u)
             if len(out) >= BLAST_PAGE_LINKS:
@@ -3075,20 +3141,54 @@ def blast_links(doc: str) -> list[str]:
     return out
 
 
-def blast_text(doc) -> str:
-    """Plain text of an email page: no script, no style and no tag, and the character references as characters.
-    A block tag (p, div, br, li, td) ends a line. A different tag becomes a space, but a tag between a letter and a
-    lower-case letter is removed with no space (the editor of the email can put a tag in a word).
-    BLAST_TEXT_MAX characters at most. Odd HTML or cut HTML gives the text that the function can read: a script with no
-    end is dropped to the end of the page. The function raises no exception."""
+def _blast_tag(m) -> str:
+    """A line end for a block tag (p, div, br, li, td). The mark _BLAST_MARK for each other tag."""
+    name = re.match(r"</?([A-Za-z][A-Za-z0-9]*)", m.group(0))
+    return "\n" if name and name.group(1).lower() in _BLAST_BLOCK else _BLAST_MARK
+
+
+def blast_marked(doc) -> tuple[str, bool]:
+    """The text of an email page for the word check, and True if the function cut the page or the text.
+    The text has no script, no style, no comment and no tag, and the character references are characters. A block tag
+    (p, div, br, li, td) ends a line. A different tag is a space. One or more tags between 2 letters or digits with no
+    space ("in<b>flation", "hand<b>pump</b>") are the mark _BLAST_JOIN: blast_plain() and blast_words() read it.
+    BLAST_TEXT_MAX characters at most, from the first BLAST_DOC_MAX characters of the page. Odd HTML or cut HTML gives the
+    text that the function can read: a script with no end is dropped to the end of the page. No exception."""
     try:
-        t = _BLAST_DROP_RX.sub(" ", str(doc or "")[:BLAST_DOC_MAX])
-        t = _BLAST_TAG_RX.sub(" ", _BLAST_SPLIT_RX.sub("", _BLAST_BLOCK_RX.sub("\n", t)))
-        t = _BLAST_HIDDEN_RX.sub("", html.unescape(t))
+        t = str(doc or "")
+        was_cut = len(t) > BLAST_DOC_MAX
+        t = t[:BLAST_DOC_MAX].replace(_BLAST_JOIN, "").replace(_BLAST_MARK, "")
+        t = _BLAST_DROP_RX.sub(lambda m: "" if m.group(0).startswith("<!--") else " ", t)     # a comment in a word: "pu<!-- x -->mp"
+        t = _BLAST_HIDDEN_RX.sub("", html.unescape(_BLAST_TAG_RX.sub(_blast_tag, t)))
+        t = _BLAST_IN_WORD_RX.sub(_BLAST_JOIN, t).replace(_BLAST_MARK, " ")
         lines = [one_line(l) for l in t.split("\n")]
-        return "\n".join(l for l in lines if l)[:BLAST_TEXT_MAX]
+        t = "\n".join(l for l in lines if l)
+        return t[:BLAST_TEXT_MAX], was_cut or len(t) > BLAST_TEXT_MAX
     except Exception:
+        return "", False
+
+
+def blast_plain(marked: str) -> str:
+    """The text of blast_marked() with no mark, for a person: tags in a word are removed with no space if a lower-case
+    letter follows ("V<span>eteran", "in<b>flation"). If not, the tags are a space."""
+    return _BLAST_SHOW_RX.sub("", marked).replace(_BLAST_JOIN, " ")
+
+
+def blast_text(doc) -> str:
+    """Plain text of an email page (see blast_marked() and blast_plain()). BLAST_TEXT_MAX characters at most.
+    The function raises no exception."""
+    return blast_plain(blast_marked(doc)[0])
+
+
+def blast_title(doc) -> str:
+    """The title of an email page: the text of the first <title> in the first BLAST_TITLE_DOC characters, VALUE_MAX
+    characters at most. "" if that part of the page has no title or no end of the title. The time is linear."""
+    head = str(doc or "")[:BLAST_TITLE_DOC]
+    m = re.search(r"(?i)<title\b[^<>]*>", head)
+    j = head.lower().find("</title", m.end()) if m else -1
+    if j < 0:
         return ""
+    return one_line(html.unescape(head[m.end():min(j, m.end() + BLAST_TITLE_MAX)]))[:VALUE_MAX]
 
 
 def blast_part(s: str, pos: int = 0) -> str:
@@ -3101,44 +3201,58 @@ def blast_part(s: str, pos: int = 0) -> str:
 
 
 def blast_words(text: str, prof: dict | None = None) -> dict:
-    """The words of the blast watch in the plain text of one email (blast_text()).
+    """The words of the blast watch in the text of one email: the plain text (blast_text()) or the text with marks
+    (blast_marked()).
     Returns {"words": the alert words, "alert": one (words, sentence) for each sentence with an alert word,
     "notes": the sentences with a note word}. Each sentence has BLAST_SENTENCE_MAX characters at most.
     Alert words: the words of BLAST_ALERT_RX (full words, each letter case), and each strong or part watch word of lane_hits()
-    but not BIOCORE. Note words: BLAST_NOTE_RX, and "systemcore" together with a size or weight word in one sentence."""
-    sents = [s for line in str(text or "").split("\n") for s in _BLAST_SENTENCE_RX.split(line) if s]
-    found: dict[str, tuple[int, int]] = {}          # alert word -> (index of its first sentence, place in the sentence)
-    for i, s in enumerate(sents):
-        for m in BLAST_ALERT_RX.finditer(s):
-            found.setdefault(m.group(0).lower(), (i, m.start()))
-    try:
-        hits = lane_hits("\n".join(sents), prof if isinstance(prof, dict) else {})
-    except Exception:           # a fault of the lane patterns must not stop the word check
-        hits = []
-    starts, n = [], 0
-    for s in sents:
-        starts.append(n)
-        n += len(s) + 1
-    for kind, label, pos in hits:
-        if kind in ("strong", "part") and label != "BIOCORE":
-            i = max((k for k, a in enumerate(starts) if a <= pos), default=0)
-            found.setdefault(label, (i, pos - starts[i] if starts else 0))
-    groups: dict[int, list] = {}
-    for w, (i, pos) in found.items():
-        groups.setdefault(i, [[], pos])[0].append(w)
-    notes = []
+    but not BIOCORE. Note words: BLAST_NOTE_RX, and "systemcore" together with a size or weight word in one sentence.
+    Tags in a word or between 2 words with no space (the mark _BLAST_JOIN): the alert check reads the plain sentence, the
+    sentence with the 2 parts joined and the sentence with a space between the 2 parts ("PU<b>MP</b>", "hand<b>pump</b>").
+    The result shows the sentence in the first of these forms that has the alert word."""
+    marked = [s for line in str(text or "").split("\n") for s in _BLAST_SENTENCE_RX.split(line) if s]
+    sents = [blast_plain(s) for s in marked]
+    joined = [s.replace(_BLAST_JOIN, "") for s in marked]
+    found: dict[str, tuple[int, int, str]] = {}     # alert word -> (index of its first sentence, place in the sentence, the sentence)
+    for i, s in enumerate(marked):
+        forms = (sents[i], joined[i], s.replace(_BLAST_JOIN, " ")) if _BLAST_JOIN in s else (s,)
+        for form in forms:
+            for m in BLAST_ALERT_RX.finditer(form):
+                found.setdefault(m.group(0).lower(), (i, m.start(), form))
+    for form in ((sents, joined) if joined != sents else (sents,)):
+        try:
+            hits = lane_hits("\n".join(form), prof if isinstance(prof, dict) else {})
+        except Exception:           # a fault of the lane patterns must not stop the word check
+            hits = []
+        starts, n = [], 0
+        for s in form:
+            starts.append(n)
+            n += len(s) + 1
+        for kind, label, pos in hits:
+            # the joined form can give the word of the plain form again with no space ("AM 5901", "AM5901"): one word
+            if kind in ("strong", "part") and label != "BIOCORE" and re.sub(r"\s", "", label) not in {re.sub(r"\s", "", w) for w in found}:
+                i = max((k for k, a in enumerate(starts) if a <= pos), default=0)
+                found.setdefault(label, (i, pos - starts[i] if starts else 0, form[i] if form else ""))
+    groups: dict[int, list] = {}                    # sentence -> [its alert words, place and form of the first of them]
+    for w, (i, pos, shown) in found.items():
+        groups.setdefault(i, [[], pos, shown])[0].append(w)
+    notes, seen = [], set()
     for s in sents:
         m = BLAST_NOTE_RX.search(s) or (BLAST_SIZE_RX.search(s) and BLAST_CORE_RX.search(s))
-        if m and blast_part(s, m.start()) not in notes:
-            notes.append(blast_part(s, m.start()))
-    return {"words": list(found), "alert": [(ws, blast_part(sents[i], pos)) for i, (ws, pos) in sorted(groups.items())], "notes": notes}
+        part = blast_part(s, m.start()) if m else ""
+        if part and part not in seen:
+            seen.add(part)
+            notes.append(part)
+    return {"words": list(found), "alert": [(ws, blast_part(shown, pos)) for i, (ws, pos, shown) in sorted(groups.items())], "notes": notes}
 
 
 def blast_check(doc: str, prof: dict | None = None) -> dict:
-    """The check of one email page. It makes no request. Returns {title, text, words, alert, notes, complete}."""
-    text = blast_text(doc)
-    return dict(blast_words(text, prof), title=page_title(str(doc or "")[:BLAST_DOC_MAX])[:VALUE_MAX] or "(no title)", text=text,
-                complete=page_complete(str(doc or "")))
+    """The check of one email page. It makes no request. Returns {title, text, words, alert, notes, complete, cut}.
+    complete: the page has its end mark (</html>). cut: the function read only a part of the page or of the text."""
+    doc = str(doc or "")
+    marked, was_cut = blast_marked(doc)
+    return dict(blast_words(marked, prof), title=blast_title(doc) or "(no title)", text=blast_plain(marked),
+                complete=page_complete(doc), cut=was_cut)
 
 
 def blast_name(url: str) -> str:
@@ -3146,8 +3260,9 @@ def blast_name(url: str) -> str:
     return url.rsplit("/", 1)[-1]
 
 
-def blast_line(url: str, res: dict) -> tuple[str, str, str]:
-    """The line and the event detail for one email that the tracker read: (level, text, detail)."""
+def blast_line(url: str, res: dict, reads: int = 1) -> tuple[str, str, str]:
+    """The line and the event detail for one email that the tracker read: (level, text, detail).
+    reads: 1 for the first read of the email, 2 for the second read (after a read of a page with no end mark)."""
     words, alert, notes = res["words"], res["alert"], res["notes"]
     head = f"'{cut(res['title'], 120)}' ({url})"
     n = len(notes)
@@ -3162,8 +3277,14 @@ def blast_line(url: str, res: dict) -> tuple[str, str, str]:
         text = (f"the tracker read the email {head}. It has no alert word. "
                 + (f"{n} {'sentence has' if n == 1 else 'sentences have'} a note word: " + " // ".join(notes[:BLAST_SENTENCES])
                    + (f" // {n - BLAST_SENTENCES} more (see the snapshot)." if n > BLAST_SENTENCES else "") if n else "No sentence has a note word."))
+    if res.get("cut"):
+        text += f" The tracker read only the first {BLAST_TEXT_MAX:,} characters."
     if not res.get("complete", True):
-        text += " The page has no end mark (</html>): the text can be a part of the email."
+        text += (" The page has no end mark (</html>): the text can be a part of the email. The next run reads the email again." if reads < 2
+                 else " The page has no end mark (</html>) in 2 reads: the text can be a part of the email. The tracker does not read it again. "
+                      "A person must read the email.")
+    elif reads > 1:
+        text += " This is the second read of the email: the page of the first read had no end mark."
     detail = (f"email: {res['title']}\naddress: {url}\nalert words: {', '.join(words) or 'none'}\n"
               + "".join(f"sentence with an alert word [{', '.join(ws)}]: {s}\n" for ws, s in alert[:BLAST_SENTENCES])
               + f"sentences with a note word: {n}\n" + "".join(f"  {s}\n" for s in notes[:BLAST_SENTENCES])
@@ -3192,7 +3313,8 @@ def blast_state_clean(st) -> tuple[dict, list[str]]:
     good: dict[str, dict] = {}
     for u, e in links.items():
         ok = (isinstance(e, dict) and e.get("status") in BLAST_STATUS and count(e.get("tries", 0)) == e.get("tries", 0)
-              and count(e.get("notes", 0)) == e.get("notes", 0) and isinstance(e.get("words", []), list)
+              and count(e.get("notes", 0)) == e.get("notes", 0) and count(e.get("part", 0)) == e.get("part", 0)
+              and isinstance(e.get("words", []), list)
               and all(isinstance(w, str) for w in e.get("words", [])) and all(isinstance(e.get(k, ""), str) for k in ("first_seen", "title", "read_ts", "last")))
         if blast_address(u) != u or not ok:
             if "links" not in bad:
@@ -3201,6 +3323,7 @@ def blast_state_clean(st) -> tuple[dict, list[str]]:
                 continue
             e = {"first_seen": text(e.get("first_seen")) if isinstance(e, dict) else "", "status": "stored"}
         good[u] = {"first_seen": e.get("first_seen", "")[:40], "status": e["status"], "tries": count(e.get("tries", 0)), "notes": count(e.get("notes", 0)),
+                   "part": count(e.get("part", 0)),       # reads of a page with no end mark
                    "words": [w[:80] for w in e.get("words", [])[:20]], "title": e.get("title", "")[:VALUE_MAX], "read_ts": e.get("read_ts", "")[:40],
                    "last": e.get("last", "")[:VALUE_MAX]}
     order = st.get("order", [])
@@ -3216,7 +3339,9 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
     """Round 52: the blast watch for one answer of the archive page (h_page has the answer: no second request for it).
     Reads new emails (see the access rules above), prints the lines, writes the events and stores the state.
     Returns (health status, text for the health note). The status is "error" if a read failed, if the page has no email
-    link, or if the state file had a wrong form."""
+    link, if the state file had a wrong form or if the state file was not written.
+    An email page with no end mark (</html>) gives its line and the status "part": the next run reads it one more time.
+    A fault of the state file does not stop the lines: the result stays in the memory for this run."""
     raw = load_state(BLAST_STATE)
     st, bad = blast_state_clean(raw)
     if not raw and (STATE_DIR / f"{BLAST_STATE}.json").exists():        # load_state() gives {} for a file that is not JSON
@@ -3225,6 +3350,15 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
     first = not known
     links = blast_links(doc)
     warn: list[str] = []
+
+    def save() -> None:
+        try:
+            save_state(BLAST_STATE, st)
+        except Exception as x:      # the lines of the emails come also if the state file is not written (as in lane_finish)
+            text = f"BLAST STATE NOT SAVED ({type(x).__name__}): the next run can read an email again"
+            if text not in warn:
+                warn.append(text)
+
     if bad:
         warn.append("BLAST STATE REPAIRED")
         text = (f"blast watch: the stored state had a wrong form ({', '.join(bad)}). The tracker repaired it."
@@ -3232,31 +3366,35 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
         run.flag(src, "NOTE", "blast_state", text, src["url"], text)
     if not links:
         if bad:
-            save_state(BLAST_STATE, st)
+            save()
         print(cut("NOTE blast watch: the archive page has no email link of the expected form. The tracker made no request for an email.",
                   LINE_MAX), flush=True)
         return "error", "; ".join(warn + [f"blast watch: NO EMAIL LINK on the archive page ({len(known)} stored links), no request"])
     gone = []
+    new_entry = lambda status: {"first_seen": ts, "status": status, "tries": 0, "notes": 0, "part": 0, "words": [], "title": "", "read_ts": "", "last": ""}
     if first:
-        known.update((u, {"first_seen": ts, "status": "stored", "tries": 0, "notes": 0, "words": [], "title": "", "read_ts": "", "last": ""}) for u in links)
+        known.update((u, new_entry("stored")) for u in links)
         known[links[0]]["status"] = "not read"
         st["first_ok"] = ts
     else:
         for u in links:
             if u not in known:
-                known[u] = {"first_seen": ts, "status": "not read", "tries": 0, "notes": 0, "words": [], "title": "", "read_ts": "", "last": ""}
+                known[u] = new_entry("not read")
             elif known[u]["status"] == "gone":      # the link is on the page again. The count of failed runs stays.
                 known[u]["status"] = "not read"
         for u, e in known.items():
             if e["status"] == "not read" and u not in links:        # the tracker requests only an address that is on the page now
                 e["status"] = "gone"
                 gone.append(u)
+            elif e["status"] == "part" and u not in links:          # no second read: the result of the first read stays
+                e["status"] = "read"
     order = links + [u for u in st["order"] if u not in set(links)]
     for u in order[BLAST_LINKS_MAX:]:
         known.pop(u, None)
     st.update({"order": order[:BLAST_LINKS_MAX], "last_ok": ts})
-    save_state(BLAST_STATE, st)
-    todo = [u for u in links if known[u]["status"] == "not read"]
+    save()
+    # the emails with no read first (the newest first), then the second read of an email with a page that had no end mark
+    todo = [u for u in links if known[u]["status"] == "not read"] + [u for u in links if known[u]["status"] == "part"]
     prof: dict = {}
     if todo:
         try:
@@ -3266,6 +3404,7 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
             warn.append("BLAST WATCH WARNING: the profile was not read")
     n_read = tried = 0
     fails: list[str] = []
+    parts: list[str] = []           # emails with a page that had no end mark in this run
     first_text = (f" First read: the tracker stored {len(links)} {'link' if len(links) == 1 else 'links'} of the archive page "
                   "and read the newest email only.") if first else ""
     for u in todo:
@@ -3277,10 +3416,16 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
         if r.ok and not r.blocked:
             res = blast_check(r.text, prof)
             n_read += 1
+            reads = 2 if e["status"] == "part" else 1
             e.update({"status": "read", "read_ts": ts, "title": res["title"], "words": [w[:80] for w in res["words"][:20]],
-                      "notes": len(res["notes"]), "last": ""})
-            save_state(BLAST_STATE, st)         # an email is read one time, also if a later step fails
-            level, text, detail = blast_line(u, res)
+                      "notes": len(res["notes"]), "last": "", "part": 0})
+            if not res["complete"]:
+                e.update({"part": reads, "last": "the page had no end mark (</html>)" + (" in 2 reads" if reads > 1 else "")})
+                parts.append(blast_name(u) + (" (2 reads, no more read)" if reads > 1 else ""))
+                if reads < 2:
+                    e["status"] = "part"        # one more read in the next run
+            save()                              # an email is read one time, also if a later step fails
+            level, text, detail = blast_line(u, res, reads)
             try:
                 d = SNAP_DIR / BLAST_STATE
                 d.mkdir(parents=True, exist_ok=True)
@@ -3295,12 +3440,13 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
         e["last"] = cause
         fails.append(f"{blast_name(u)}: {cause}")
         if e["tries"] >= BLAST_MAX_TRIES:
-            e["status"] = "stopped"
+            e["status"] = "stopped" if e["status"] == "not read" else "read"       # a link with a read in part keeps that result
             text = (f"blast watch: the tracker did not read {u} in {e['tries']} runs. It stops the tries for this link. "
                     f"A person must read the email. Last cause: {cause}.")
             run.flag(src, "NOTE", "blast_not_read", text, u, text)
-        save_state(BLAST_STATE, st)
+        save()
     wait = [u for u in links if known[u]["status"] == "not read"]
+    stopped = [u for u in links if known[u]["status"] == "stopped"]
     if first and not n_read:
         text = (f"blast watch: first read. The tracker stored {len(links)} {'link' if len(links) == 1 else 'links'} of the archive page. "
                 f"It did not read the newest email ({fails[0] if fails else 'no request'})."
@@ -3314,8 +3460,13 @@ def blast_watch(src: dict, run: Run, doc: str) -> tuple[str, str]:
         run.flag(src, "NOTE", "blast_wait", text, src["url"], text)
     note = ("blast watch: " + (f"first read, {len(links)} links stored; " if first else "")
             + f"{n_read} new {'email' if n_read == 1 else 'emails'} read, {len(wait)} wait")
+    if parts:
+        note += f"; PAGE WITH NO END MARK (the text can be a part of the email): {', '.join(parts)}"
     if fails:
         note += f"; EMAIL NOT READ: {'; '.join(fails)}"
+    if stopped:
+        note += (f"; {len(stopped)} STOPPED {'LINK' if len(stopped) == 1 else 'LINKS'} (not read, a person must read): "
+                 + ", ".join(blast_name(u) for u in stopped[:3]) + (", ..." if len(stopped) > 3 else ""))
     if gone:
         note += f"; {len(gone)} {'link' if len(gone) == 1 else 'links'} left the archive page before a read"
     return ("error" if fails or warn else "ok"), "; ".join(warn + [note])
@@ -3340,10 +3491,11 @@ def blast_lines(cfg: dict) -> list[str]:
     cell = lambda s, n: str(s or "").replace("|", "/")[:n]
     for u in order[:3]:
         e = links[u]
-        status = BLAST_STATUS_TEXT[e["status"]] + (f" ({e['tries']} failed runs, last cause: {e['last']})" if e["tries"] and e["status"] != "read" else "")
+        status = BLAST_STATUS_TEXT[e["status"]] + (f" ({e['tries']} failed runs, last cause: {e['last']})" if e["tries"] and e["status"] != "read"
+                                                   else " (the page had no end mark: the text can be a part of the email)" if e["part"] and e["status"] == "read" else "")
         L.append(f"| [{cell(e['title'], 80) or blast_name(u)}]({u}) | {cell(e['first_seen'], 20)} | {cell(status, 160)} | "
-                 f"{cell(', '.join(e['words']), 160) or ('none' if e['status'] == 'read' else '-')} | {e['notes'] if e['status'] == 'read' else '-'} |")
-    wait = [u for u in order if links[u]["status"] == "not read"]
+                 f"{cell(', '.join(e['words']), 160) or ('none' if e['status'] in ('read', 'part') else '-')} | {e['notes'] if e['status'] in ('read', 'part') else '-'} |")
+    wait = [u for u in order if links[u]["status"] in ("not read", "part")]
     stopped = [u for u in order if links[u]["status"] in ("stopped", "gone")]
     L += ["", "Links that wait for a read: " + (", ".join(f"<{u}>" for u in wait[:20]) + (", ..." if len(wait) > 20 else "") if wait else "none") + "."]
     if stopped:
