@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-11, 03:50 UTC. The read is paused (stop file of 03:47 UTC, the second stop after a rest; Part 10). It can start again after 11:12 UTC if the poll of 10:17 UTC gets answers from the host. The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
+**State: 2026-12-11, 11:30 UTC. The read is paused (stop file of 11:24 UTC, the first stop after the poll; Part 10). It can start again after 13:24 UTC, after a rest of 2 hours. If it stops a second time in that cycle, it waits for the next poll (22:17 UTC). The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3942,6 +3942,9 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - Taiwan class pages tried to now: 1,680 of 2,775 after slice B.
 - Read slice C (03:28 to 03:47 UTC): a container restart stopped it at 03:31 UTC (the journal and the scan file agree; no request lost); I started it again at 03:32 UTC. The reader stopped itself at 03:47 UTC (HTTP 525, the second server fault in 20 requests). 210 pages, 747 rows, 432 of the season, 41 with a hidden buyer. Key texts: 0 hits. Hidden-buyer rows with a ball, foam, toy, sport, rubber or 9503/9506 word: 0. (CONFIRMED)
 - Taiwan class pages tried: 1,890 of 2,775; 885 are left. This was the second stop after a rest: no new start before the scheduled poll of 10:17 UTC (`HANDOFF.md` Part 3 step 5).
+- Poll of 2026-12-11 10:20 UTC: I could not find the scheduled poll task (the schedule service says it does not exist; it may have been deleted in the app). I did not make it again. I ran the poll steps one time by hand. `importkey_companies`: 48 pages, 0 errors, 0 new records. Thus the restart condition was met.
+- Read slice D (11:13 to 11:24 UTC): I removed the stop file at 11:13 UTC (NOTES line). The reader stopped itself at 11:24 UTC (HTTP 525, the second server fault in 20 requests; jetool-corporation and tomocross-international-co-ltd). 116 pages, 114 with records, 411 rows, 168 of the season, 3 with a hidden buyer. Key texts: 0 hits. Hidden-buyer rows of the season with a ball, foam, toy, sport, rubber or play word, or with an east or middle port: 0. (CONFIRMED)
+- Taiwan class pages tried: 2,006 of 2,775; 769 are left. This is the first stop after the poll: by the restart rule, a rest of 2 hours, then a new start after 13:24 UTC.
 
 **Result of Part 10: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
 
