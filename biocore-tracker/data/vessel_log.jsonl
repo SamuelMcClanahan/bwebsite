@@ -9,3 +9,4 @@
 {"destination": "Keelung (Chilung), Taiwan", "eta": "Dec 10, 06:00", "arrived": "", "last_port": "Kaohsiung, Taiwan", "last_port_atd": "Dec 9, 14:54", "area": "China Coast", "ts": "2026-12-09T22:17:38Z", "name": "YM UNIFORMITY", "imo": "9462691"}
 {"destination": "", "eta": "", "arrived": "Keelung (Chilung), Taiwan on Dec 10, 06:24", "last_port": "Kaohsiung, Taiwan", "last_port_atd": "Dec 9, 14:54", "area": "China Coast", "ts": "2026-12-10T10:44:51Z", "name": "YM UNIFORMITY", "imo": "9462691"}
 {"destination": "Oakland, United States (USA)", "eta": "Dec 11, 22:00", "arrived": "", "last_port": "", "last_port_atd": "", "area": "North America West Coast", "ts": "2026-12-10T10:44:51Z", "name": "YM UBIQUITY", "imo": "9462706"}
+{"destination": "Ningbo, China", "eta": "Dec 11, 22:30", "arrived": "", "last_port": "Keelung (Chilung), Taiwan", "last_port_atd": "Dec 11, 00:06", "area": "China Coast", "ts": "2026-12-11T10:20:02Z", "name": "YM UNIFORMITY", "imo": "9462691"}

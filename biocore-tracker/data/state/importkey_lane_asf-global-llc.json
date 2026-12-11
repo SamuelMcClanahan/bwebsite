@@ -178,9 +178,87 @@
     }
    ],
    "ts": "2026-12-10T22:17:24Z"
+  },
+  {
+   "chart": {
+    "2025-12": 1045,
+    "2026-01": 1607,
+    "2026-02": 1234,
+    "2026-03": 1387,
+    "2026-04": 975,
+    "2026-05": 1097,
+    "2026-06": 1061,
+    "2026-07": 944,
+    "2026-08": 1213,
+    "2026-09": 890,
+    "2026-10": 1052,
+    "2026-11": 925,
+    "2026-12": 223
+   },
+   "ports": {
+    "LOS ANGELES, CALIFORNIA": 2363,
+    "NEW YORK/NEWARK AREA, NEWARK, NEW JERSEY": 1895,
+    "SAVANNAH, GEORGIA": 3856,
+    "VUNG TAU, VIETNAM": 6188,
+    "YANTIAN, CHINA": 1597
+   },
+   "problems": [],
+   "rows": [
+    {
+     "arrival_date": "2026-12-04",
+     "bol": "CMDUNGP4316783",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "2PK 9OZ INS ACT C N 3PK 10OZ CLKT 2H GRL SC XXXXXXX BULLET NO:GCFL FREIGHT COLLECT -ACTING AS AN AGENT ON BEHALF OF XXXXXXXXXXXXXXX TCNU4017310 001 XXXXXXXXXXXXXXXX AVENUE -MOBILE, AL 36608",
+     "hs_code": "",
+     "origin_port": "Busan, South Korea",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "us_port": "Mobile, Alabama"
+    },
+    {
+     "arrival_date": "2026-12-04",
+     "bol": "CMDUNGP4316842",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PLASTIC CUP SNACK N' SIP CUP SMALL SILVER NIPPLE SHIELDS LARGE SILVER NIPPLE SHIELDS SQUEEZE FEEDER TEETHER SET SC XXXXXXX",
+     "hs_code": "",
+     "origin_port": "Busan, South Korea",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "us_port": "Mobile, Alabama"
+    },
+    {
+     "arrival_date": "2026-12-04",
+     "bol": "CMDUNGP4316794",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PLASTIC CUP TEETHER REPLACEMENT SPOUTS SNACK KEEPER SQUEEZE FEEDER SC XXXXXXX BULLET NO:GCFL",
+     "hs_code": "",
+     "origin_port": "Busan, South Korea",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "us_port": "Mobile, Alabama"
+    },
+    {
+     "arrival_date": "2026-12-04",
+     "bol": "CMDUNGP4316794",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PLASTIC CUP TEETHER REPLACEMENT SPOUTS SNACK KEEPER SQUEEZE FEEDER SC XXXXXXX BULLET NO:GCFL TEMU6481700 001 FREIGHT COLLECT -ACTING AS AN AGENT ON BEHALF OF XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX CAAU9822363 001 FREIGHT COLLECT -ACTING AS AN AGENT ON BEHALF OF XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX CMAU4235939 001 FREIGHT COLLECT -ACTING AS AN AGENT ON BEHALF OF XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+     "hs_code": "",
+     "origin_port": "Busan, South Korea",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "us_port": "Mobile, Alabama"
+    },
+    {
+     "arrival_date": "2026-12-04",
+     "bol": "CMDUSHZ8683117",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "BABY CARE PRODUCTS: 3PC TOOL TTH SET NEU S/C:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX FREIGHT COLLECT",
+     "hs_code": "",
+     "origin_port": "Shekou, China",
+     "shipper": "ASF ASIA SHANGHAI LIMITED SHENZHEN",
+     "us_port": "Mobile, Alabama"
+    }
+   ],
+   "ts": "2026-12-11T10:20:02Z"
   }
  ],
- "last_ok": "2026-12-10T22:17:24Z",
+ "last_ok": "2026-12-11T10:20:02Z",
  "months": {
   "2026-12": {
    "bills": [
