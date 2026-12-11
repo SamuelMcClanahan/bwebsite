@@ -55,9 +55,10 @@ The working folder of the last session was `/tmp/claude-0/s/702405430426/scratch
 **Next steps (in this order):**
 5. Wait for the scheduled poll of 10:17 UTC. If its `importkey_companies` line shows answers (no `blocked`, no
    refusal), remove the stop file (write a line in NOTES.txt first) and start after 11:12 UTC.
-6. Read 3 new name forms that the United States directory gave (one request each, by `sm_fetch.py`-style rules or
-   by adding them to a selection file for `dir_scan.py`): `andy-mark`, `asf-global-logistics`,
-   `asf-global-847-walt-miller-street`. If one has season rows of interest, add it to `sources.json`
+6. Read 3 new name forms that the United States directory gave (one request each): `andy-mark`,
+   `asf-global-logistics`, `asf-global-847-walt-miller-street`. The selection file is `sel_us_forms.json` (in
+   `selections.tar.gz` after the next save; else make it from the 3 directory rows) and the step is `us_forms` of
+   `slice.sh`. First step of the next slice: `bash slice.sh <deadline> us_forms taiwan`. If one has season rows of interest, add it to `sources.json`
    (`importkey_companies`) and change the guard test of `tests/test_round50.py` (the page count, now 52).
 7. `bash slice.sh <deadline> taiwan pakistan_a pakistan_b india_a hk_dir hk_a hk_b` in slices of 2 hours or less
    (the harness stops a background command after 2 hours). Each slice ends before 10:05 or 22:05 UTC.

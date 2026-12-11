@@ -1,13 +1,14 @@
 #!/bin/bash
 # One reader at a time. Each step runs only if the step before ended with exit code 0 (full list read).
 # Usage: slice.sh <deadline YYYY-MM-DDTHH:MMZ> <step> [<step> ...]
-# Steps: strong | us_a | taiwan | pakistan_a | pakistan_b | india_a | india_b | hk_dir | hk_a | hk_b | china_dir
+# Steps: strong | us_forms | us_a | taiwan | pakistan_a | pakistan_b | india_a | india_b | hk_dir | hk_a | hk_b | china_dir
 cd /tmp/claude-0/s/702405430426/scratchpad/round56 || exit 9
 D="$1"; shift
 for s in "$@"; do
   echo "=== step $s start $(date -u +%FT%TZ)"
   case "$s" in
     strong)     python3 -I -B dir_scan.py sel_taiwan_strong.json "$D" 60 ;;
+    us_forms)   python3 -I -B dir_scan.py sel_us_forms.json "$D" 5 ;;
     us_a)       python3 -I -B dir_fetch.py united-states "$D" 400 a ;;
     taiwan)     python3 -I -B dir_scan.py sel_taiwan.json "$D" 2400 ;;
     pakistan_a) python3 -I -B dir_scan.py sel_pakistan_a.json "$D" 100 ;;
