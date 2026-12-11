@@ -53,8 +53,12 @@ The working folder of the last session was `/tmp/claude-0/s/702405430426/scratch
    host as stopped until step 5 below.
 
 **Next steps (in this order):**
-5. Wait for the scheduled poll of 10:17 UTC. If its `importkey_companies` line shows answers (no `blocked`, no
-   refusal), remove the stop file (write a line in NOTES.txt first) and start after 11:12 UTC.
+5. Restart rule (changed 2026-12-11 01:40 UTC): after a stop for server faults (HTTP 5xx, not a refusal), rest
+   2 hours, write a line in NOTES.txt, remove the stop file and start again. If the reader stops a second time
+   in the same rest cycle, wait for the next scheduled poll; start after it only if its `importkey_companies`
+   line shows answers (no `blocked`, no refusal). A refusal (401, 403, 429, captcha) ends all reads of the host.
+   The session of 2026-12-11 reads from 02:05 UTC to 10:05 UTC in slices and commits the reader state after
+   each slice: a new session must pull the branch and use the newest `reader_state/` files.
 6. Read 3 new name forms that the United States directory gave (one request each): `andy-mark`,
    `asf-global-logistics`, `asf-global-847-walt-miller-street`. The selection file is `sel_us_forms.json` (in
    `selections.tar.gz` after the next save; else make it from the 3 directory rows) and the step is `us_forms` of
