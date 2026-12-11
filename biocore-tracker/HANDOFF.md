@@ -48,13 +48,12 @@ The working folder of the last session was `/tmp/claude-0/s/702405430426/scratch
    `tar xzf data/directory/reader_state/selections.tar.gz -C W`
 3. The journal `tried_addresses.txt` is required: each address gets one try only, also in a later run.
    Never start a reader without it.
-4. The stop file: the reader stopped itself at 2026-12-11 11:24:01 UTC (HTTP 525, the second server fault in 20
-   requests). This was the first stop after the start that followed the poll of 10:20 UTC (run by hand: the scheduled poll
-   task was not found and was not made again). Thus by step 5: rest 2 hours, then a start after 13:24 UTC. If it stops
-   a second time in that cycle, wait for the next poll (22:17 UTC) and start after 23:12 UTC only if its
-   `importkey_companies` line shows answers. The copy is `reader_state/importkey.STOP.active`; old stop files are
+4. The stop file: the reader stopped itself at 2026-12-11 14:26:02 UTC (HTTP 525, the second server fault in 20
+   requests). This was the second stop after the poll of 10:20 UTC (run by hand: the scheduled poll task was not found
+   and was not made again). Thus by step 5: no start before the poll of 22:17 UTC, and a start after 23:12 UTC only if
+   its `importkey_companies` line shows answers. The copy is `reader_state/importkey.STOP.active`; old stop files are
    `reader_state/importkey.STOP.<time>`. If W is new, it has no stop file; then treat the host as stopped until that
-   condition is met. Read the last lines of `reader_state/NOTES.txt` before a start. Taiwan: 769 pages are left.
+   condition is met. Read the last lines of `reader_state/NOTES.txt` before a start. Taiwan: 155 pages are left.
 
 **Next steps (in this order):**
 5. Restart rule (changed 2026-12-11 01:40 UTC): after a stop for server faults (HTTP 5xx, not a refusal), rest
