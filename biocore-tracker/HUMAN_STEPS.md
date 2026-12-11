@@ -795,3 +795,14 @@ How to read the result: a place of delivery at Chicago, Indianapolis or Kokomo m
 - FIRST post about the kit boxes: approximately 2027-01-04 to 01-08.
 - US Census files of November 2026: 2027-01-07.
 - India export statistics of October 2026: not published on 2026-12-10.
+
+### Step 52. Watch the FIRST video "Coffee with Collin - New Match Start Process" (added 2026-12-11, round 57)
+
+Why: FIRST posted it on 2026-12-07 on its FRC YouTube channel. It shows the filming of BIOCORE matches. A field element or a game piece can be visible in the background. A script cannot watch it (YouTube shows a bot check).
+
+How:
+1. Open YouTube in a browser and search for "Coffee with Collin New Match Start Process" on the channel FIRST Robotics Competition (video id lB8P-D_10a8).
+2. Watch the full video at 0.5x speed. Pause at each wide view of the field.
+3. Write down each object that is not a normal field part: shape, size against a person or a robot, color, and the time in the video.
+
+What to send back: the time and a short description of each object, or "nothing seen". Do not send screenshots with faces or names of persons.
