@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-11, 03:35 UTC. The read continues in slices (slice B ended at 03:28 UTC, Part 10; slice C runs until 05:24 UTC). The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
+**State: 2026-12-11, 03:50 UTC. The read is paused (stop file of 03:47 UTC, the second stop after a rest; Part 10). It can start again after 11:12 UTC if the poll of 10:17 UTC gets answers from the host. The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3939,7 +3939,9 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - Taiwan class pages: 949 of 2,044 read (stop at the time limit, no stop file). 942 pages with records, 3,930 rows, 2,915 rows of the season (arrival from 2026-07-01), 157 of them with a hidden buyer. 7 server faults (HTTP 525, each with a rest of 60 s, never 2 in 20 requests), 0 refusals. (CONFIRMED)
 - Key texts (SSI/, 95066940, ABDCS2600K, PO T plus 5 digits, T3 plus 4 digits, RUGBY, ANDYMARK, KOKOMO, SOLITAIRE, ASF GLOBAL, MACRO GIANT, EX5464, INFLATABLE, BLADDER, BIOCORE): 0 hits. (CONFIRMED)
 - Hidden-buyer rows of the season to Norfolk, Chicago, Baltimore, Charleston or Savannah: 4 (subwoofer amplifiers and fan assemblies to Savannah). Level-1 rows (hidden buyer and a goods word): fidget balls and weighted vests (Keep Well Sports, to New York), basketballs (Continental Chemical, Yantian to Los Angeles), size 5 footballs (KD Sports, India to Los Angeles and New York), rubber hoses, ball studs, valves, hand tools. No row fits a game piece lot to AndyMark. (CONFIRMED rows; LIKELY not relevant)
-- Taiwan class pages tried to now: 1,680 of 2,775; 1,095 are left. Read slice C started at 03:29 UTC (Taiwan, then Pakistan A, deadline 05:24 UTC).
+- Taiwan class pages tried to now: 1,680 of 2,775 after slice B.
+- Read slice C (03:28 to 03:47 UTC): a container restart stopped it at 03:31 UTC (the journal and the scan file agree; no request lost); I started it again at 03:32 UTC. The reader stopped itself at 03:47 UTC (HTTP 525, the second server fault in 20 requests). 210 pages, 747 rows, 432 of the season, 41 with a hidden buyer. Key texts: 0 hits. Hidden-buyer rows with a ball, foam, toy, sport, rubber or 9503/9506 word: 0. (CONFIRMED)
+- Taiwan class pages tried: 1,890 of 2,775; 885 are left. This was the second stop after a rest: no new start before the scheduled poll of 10:17 UTC (`HANDOFF.md` Part 3 step 5).
 
 **Result of Part 10: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
 

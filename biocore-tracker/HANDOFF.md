@@ -48,9 +48,12 @@ The working folder of the last session was `/tmp/claude-0/s/702405430426/scratch
    `tar xzf data/directory/reader_state/selections.tar.gz -C W`
 3. The journal `tried_addresses.txt` is required: each address gets one try only, also in a later run.
    Never start a reader without it.
-4. The stop file: no stop file is active since 2026-12-11 02:05 UTC (slice B ended at its time limit). The old
-   stop files are in `reader_state/importkey.STOP.<time>`. Read the last lines of `reader_state/NOTES.txt` before
-   a start: if the last slice ended with a stop for server faults, rest as step 5 says.
+4. The stop file: the reader stopped itself at 2026-12-11 03:47:01 UTC (HTTP 525, the second server fault in
+   20 requests). This was the second stop after the rest of 02:05 UTC. Thus by step 5: no start before the poll of
+   10:17 UTC, and a start after 11:12 UTC only if its `importkey_companies` line shows answers. The copy is
+   `reader_state/importkey.STOP.active`; old stop files are `reader_state/importkey.STOP.<time>`. If W is new, it
+   has no stop file; then treat the host as stopped until that condition is met. Read the last lines of
+   `reader_state/NOTES.txt` before a start.
 
 **Next steps (in this order):**
 5. Restart rule (changed 2026-12-11 01:40 UTC): after a stop for server faults (HTTP 5xx, not a refusal), rest
