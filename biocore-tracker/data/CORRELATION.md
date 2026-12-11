@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-11 10:26
+Made (UTC): 2026-12-11 22:23
 
-Records compared: 11693
+Records compared: 11719
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -19,6 +19,7 @@ A high score is a correlation. It is not a proof.
 | 57 | LIKELY | 100 | 33 | 2025-11-06 | MACRO GIANT ENTERPRISES | ANDYMARK INC | ROUNDBALL | Ning Bo, China > Boston, Massachu | COSU6429710210 | importkey |
 | 51 | POSSIBLE | 60 | 43 | 2025-11-12 | MACRO GIANT ENTERPRISES | FOR INSPIRATION AND RECO | ROUNDBALL | Kao Hsiung, China > New York, New Yo | ONEYTPEF75534700 | importkey |
 | 43 | POSSIBLE | 44 | 42 | 2026-11-22 | SOLITAIRE LOGISTIC PVT LTD | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (PP GRIPPER CUP WITH LI QUID SILICONE  | Jawaharlal Nehrul, > Savannah, Georgi | ONEYMUMGA7184400 | importkey |
+| 43 | POSSIBLE | 44 | 42 | 2026-12-07 | SOLITAIRE LOGISTIC PVT LTD | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (PP GRIPPER CUP WITH LI QUID SILICONE  | Jawaharlal Nehrul, > Savannah, Georgi | ONEYMUMGB3341300 | importkey |
 | 41 | POSSIBLE | 55 | 30 | 2026-11-19 | SOLITAIRE LOGISTIC PRIVATE | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (YARN) - "HSCD_DESCRIPT ION" (YARN NOT | Mundra, India > Norfolk, Virgini | ONEYJAIG09752300 | importkey |
 | 41 | POSSIBLE | 55 | 30 | 2026-12-03 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL LLC | 49 PKGS (FORTY-NINE PACKAGES ONLY) YARN CONTAINING 85 OR MOR | Mundra, India > Norfolk, Virgini | CMDUEID1008277 | importkey |
 | 39 | POSSIBLE | 51 | 30 | 2026-11-15 | SOLITAIRE LOGISTIC PVT LTD | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (COTTON, MADE IN INDIA WOVEN DUCK FABR | Jawaharlal Nehrul, > Norfolk, Virgini | ONEYMUMGA4816300 | importkey |
@@ -39,7 +40,9 @@ A high score is a correlation. It is not a proof.
 | 36 | POSSIBLE | 32 | 40 | 2026-12-01 | C H ROBINSON FREIGHT SERVICES TAIW | No Record | BICYCLE PARTS (BRAKE) | Kao Hsiung, China > Los Angeles, Cal | COSU6471870710 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-12-01 | C H ROBINSON FREIGHT SERVICES TAIW | No Record | BICYCLE BICYCLE XXXXXXXXXXXXX | Kao Hsiung, China > Los Angeles, Cal | COSU6471870710 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-12-01 | C H ROBINSON FREIGHT SERVICES TAIW | No Record | BICYCLE PARTS (KS ELC CHNSTY CLAMP MNT) | Kao Hsiung, China > Los Angeles, Cal | COSU6471870710 | importkey |
+| 36 | POSSIBLE | 31 | 42 | 2026-12-09 | ASF ASIA SHANGHAI LIMITED NINGBO | ASF GLOBAL LLC | SUNGLASSES / READING GLASSES EASTER SQUISHY TOY PDQ MIX BEAD | Ning Bo, China > New York/Newark  | HLCUNG12610RDEH0 | importkey |
 | 35 | POSSIBLE | 25 | 50 | 2026-12-02 | QINGDAO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | P/O NO.63252505 ESTR PARENT N BBY PLSH LGE (HTS 9503000090)  | Ching Tao, China > Oakland, Califor | CMDUQGD3673477 | importkey |
+| 34 | WEAK | 38 | 30 | 2026-12-09 | NINGBO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | PLASTIC CUP TEETHER SC:XXXXXXXXXXXXXXXXXXXXXX | Ning Bo, China > Los Angeles, Cal | ZIMUNGB20768620 | importkey |
 | 33 | WEAK | 36 | 30 | 2026-06-09 | REAL LOCKS SECURITY CO LTD | No Record | LOCKS 6PLT 194CTNS HS CODE 8301.60 | Chi Lung, China > Los Angeles, Cal | ONEYTPEG35176600 | importkey |
 | 33 | WEAK | 27 | 40 | 2026-10-26 | SUPERWEIGH ENTERPRISE CO LTD | No Record | PHYSIOCYCLE XT, UPRIGHT BIKE UBE SERIAL NUMBER: 3XT800-ZJ-00 | Kao Hsiung, China > Tacoma, Washingt | YMJAW216183477 | importkey |
 | 33 | WEAK | 18 | 60 | 2026-11-11 | INTEX INDUSTRIES XIAMEN CO LTD | No Record | INTEX 64417ED 22IN QUEEN DURA-BEAM COMFORT PL USH HIGH-RISE  | Amoy, China > Long Beach, Cali | MEDUY0374312 | importkey |
@@ -48,6 +51,7 @@ A high score is a correlation. It is not a proof.
 | 33 | WEAK | 37 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | OXYGEN CONCENTRATOR+ OXYGEN CONCENTRATOR SPAR E PARTS S/C: 7 | Yantian, China > Long Beach, Cali | ZIMUSHH32393993 | importkey |
 | 33 | WEAK | 37 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | OXYGEN CONCENTRATOR S/C: 7100141208 N/A: USLA XZEXFA | Yantian, China > Long Beach, Cali | ZIMUSHH32393864 | importkey |
 | 33 | WEAK | 37 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | DIA PET BOWL 6.375IN; PLASTIC NON SLIP CAT BOWL; BRILLO UTIL | Yantian, China > Los Angeles, Cal | HLCUSZX2609FTNS3 | importkey |
+| 33 | WEAK | 36 | 30 | 2026-12-09 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Shanghai, China > Los Angeles, Cal | ZIMUSNH21411580 | importkey |
 | 31 | WEAK | 18 | 53 | 2026-06-17 | JIAOWAY SPORTING GOODS NANJING CO | No Record | BASKETBALLCYDOORAMS COLLECTFREIGHT COLLECTINV OICECREDIT PAR | Yangshan, China > Los Angeles, Cal | MAEU270107700 | importkey |
 | 31 | WEAK | 18 | 53 | 2026-06-26 | QINGDAO OUDUN SPORTS GOODS CO LTD | No Record | SPORTING GOODS GOLF BALL PO 53031090485303112 3435303112790  | Ching Tao, China > Los Angeles, Cal | MAEU802160519 | importkey |
 | 31 | WEAK | 18 | 53 | 2026-06-28 | YE GIN ENTERPRISE CO LTD | No Record | SPORTING GOODS (BASKETBALLVOLLEYBALL) HS CODE 950662 FOB SHI | Busan, South Korea > Los Angeles, Cal | MAEU270208957 | importkey |
@@ -64,6 +68,8 @@ A high score is a correlation. It is not a proof.
 | 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN FURNITURE TABLE, MEDIA CONSOLE FREIGHT COLLECT HBL AS | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPY7 | importkey |
 | 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | FURNITURE (SOFA CHAIR) FREIGHT COLLECT HBL ASFNVGLX2610506 S | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTOJ6 | importkey |
 | 31 | WEAK | 33 | 30 | 2026-12-03 | ASF GLOBAL VIETNAM COMPANY LIMITED | ASF GLOBAL LLC | WOODEN KD - FURNITURE NIGHTSTAND, 2 DRAWER CHEST, 5 DRAWER D | Vung Tau, Vietnam > Norfolk, Virgini | HLCUSGN2609BTPS0 | importkey |
+| 31 | WEAK | 33 | 30 | 2026-12-05 | SEVEN SEAS FREIGHT SDN BHD | ASF GLOBAL LLC | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Singapore, Singapo > Norfolk, Virgini | HLCUKUL2608AUZF1 | importkey |
+| 31 | WEAK | 33 | 30 | 2026-12-05 | SEVEN SEAS FREIGHT SDN BHD | ASF GLOBAL LLC | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Singapore, Singapo > Norfolk, Virgini | HLCUKUL2608AUZC9 | importkey |
 | 30 | WEAK | 22 | 40 | 2026-06-11 | XIAMEN EFIT SPORTS CO LTD | No Record | PO#XXXXXXXX UPPERCUTS OTD HOOP- CLAM SHELL HT S:9503000073 4 | Yantian, China > Long Beach, Cali | MEDUTB754926 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-08-19 | DANLI TOYS LONGCHUAN CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX DISNEY STITCH ULTI MATE STITCH IN | Yantian, China > Norfolk, Virgini | MEDUYE512767 | importkey |
 | 30 | WEAK | 22 | 42 | 2026-08-19 | HUIZHOU KIDTOYS CO LTD | No Record | HTS#9503000073 PO#XXXXXXXX BATTAT PLAY CIRCL E SINGING TEAPO | Yantian, China > Norfolk, Virgini | MEDUYE521321 | importkey |
@@ -81,6 +87,9 @@ A high score is a correlation. It is not a proof.
 | 30 | WEAK | 31 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED NINGBO | ASF GLOBAL LLC | OBD 4 PLY HOSE 75FT OBD 4 PLY HOSE 50FT ROTARY SPRINKLER OBD | Ning Bo, China > Savannah, Georgi | CMDUNGP4365277 | importkey |
 | 30 | WEAK | 31 | 30 | 2026-12-03 | ASF ASIA SHANGHAI LIMITED NINGBO | ASF GLOBAL LLC | INFANT SOCKS PLUNGER PLASTIC TABLEWARE BABY BIBS BOTTLE NIPP | Ning Bo, China > Savannah, Georgi | CMDUNGP4362099 | importkey |
 | 30 | WEAK | 30 | 30 | 2026-12-04 | ASF ASIA SHANGHAI LIMITED SHENZHEN | ASF GLOBAL LLC | "SHIPPER_DESCRIPTION" (LIGHTING FIXTURES) - " HTSCD_DESCRIPT | Yantian, China > Savannah, Georgi | ONEYCANG66604902 | importkey |
+| 30 | WEAK | 30 | 30 | 2026-12-07 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | OXYGEN CONCENTRATOR S/C: 7100141208 | Yantian, China > Savannah, Georgi | ZIMUSHH32363028 | importkey |
+| 30 | WEAK | 30 | 30 | 2026-12-07 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | OXYGEN CONCENTRATOR S/C: 7100141208 | Yantian, China > Savannah, Georgi | ZIMUSHH32363015 | importkey |
+| 30 | WEAK | 31 | 30 | 2026-12-09 | ASF ASIA SHANGHAI LIMITED NINGBO | ASF GLOBAL LLC | IN-WASH FRAGRANCE BOOSTER CLEAR WASHABLE GLUE 4Z LIQUID BLUS | Ning Bo, China > New York/Newark  | HLCUNG12610RDFM0 | importkey |
 | 29 | WEAK | 18 | 48 | 2026-07-14 | BUILD RAY ENTERPRISE CO LTD | No Record | FREE STANDING BALLET BAR MULTI-FUNCTIONAL EXERCISE BAR FREE  | Taibei, China > Oakland, Califor | WHLC001GX24232 | importkey |
 | 29 | WEAK | 18 | 48 | 2026-08-24 | KSK VIETNAM COMPANY LIMITED | No Record | BASEBALL GLOVES HTS 420321 | Vung Tau, Vietnam > Los Angeles, Cal | MAEU273970740 | importkey |
 | 29 | WEAK | 18 | 48 | 2026-09-17 | PT INKO JAVA | No Record | "SHIPPER_DESCRIPTION" (BASEBALL GLOVES) - "HT SCD_DESCRIPTIO | Singapore, Singapo > Los Angeles, Cal | ONEYJKTG61341303 | importkey |
@@ -100,6 +109,8 @@ A high score is a correlation. It is not a proof.
 | 28 | WEAK | 26 | 30 | 2026-12-03 | QINGDAO KEYUN LOGISTICS CO LTD | ASF GLOBAL LLC | PORTABLE OXYGEN CONCENTRATOR AND SPARE PARTS S/C:26-1563 NAC | Busan, South Korea > Savannah, Georgi | CMDUQGD3558406 | importkey |
 | 28 | WEAK | 26 | 30 | 2026-12-03 | EUROMAR S R L | ASF GLOBAL LLC | FURNITURE (CHAIR PARTS) INVOICE XXXXXX PO XXXXXXXXXX | Salerno, Italy > Savannah, Georgi | HLCUGOA2610ASLR8 | importkey |
 | 28 | WEAK | 26 | 30 | 2026-12-03 | EUROMAR S R L | ASF GLOBAL LLC | FURNITURE (CHAIR PARTS) INVOICE XXXXXX PO XXXXXXXXXX+4010064 | Salerno, Italy > Savannah, Georgi | HLCUGOA2610ASFL4 | importkey |
+| 28 | WEAK | 26 | 30 | 2026-12-07 | SEVEN SEAS FREIGHT SDN BHD | ASF GLOBAL LLC | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Tanjung Pelepas, M > Savannah, Georgi | HLCUKUL260958837 | importkey |
+| 28 | WEAK | 26 | 30 | 2026-12-07 | SEVEN SEAS FREIGHT SDN BHD | ASF GLOBAL LLC | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX | Tanjung Pelepas, M > Savannah, Georgi | HLCUKUL260912422 | importkey |
 | 27 | WEAK | 11 | 64 | 2026-07-10 | M P WORLD POLYMER CO LTD | No Record | RUBBER FOAM TOYS PO. 151332 RBR-01(P)-Z CF5821 ROLLER BAR HS | Laem Chabang, Thai > New York/Newark  | HDMUBKKM80731600 | importkey |
 | 27 | WEAK | 18 | 42 | 2026-08-24 | GENIUS WIN VIETNAM RUBBER PLASTIC  | No Record | MOBY WATERFALL RINSER BLUE, SLC PULL - PLAY SENSORY TOY, FAR | Vung Tau, Vietnam > Los Angeles, Cal | MAEU273921920 | importkey |
 | 27 | WEAK | 17 | 42 | 2026-09-29 | SATISH TOY MANUFACTURING LLP | No Record | GIRAFFE GOAL TOY YELLOW | Jawaharlal Nehrul, > New York/Newark  | HLCUBO12607DASA0 | importkey |
@@ -197,19 +208,8 @@ A high score is a correlation. It is not a proof.
 | 23 | WEAK | 18 | 30 | 2026-12-03 | CAN SPORTS VIETNAM CO LTD | No Record | 1392 PRS-PAIR OF GRD SCHOOL UNSX FOOTWEAR DES C: DIAMOND CLU | All Other Viet Nam > Long Beach, Cali | ZIMUHCM880907067 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-12-03 | CAN SPORTS VIETNAM CO LTD | No Record | OCM-CTP FREIGHT AS ARRANGED 702 PRS-PAIR OF G RD SCHOOL UNSX | All Other Viet Nam > Long Beach, Cali | ZIMUHCM880907067 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-12-03 | CAN SPORTS VIETNAM CO LTD | No Record | 954 PRS-PAIR OF GRD SCHOOL UNSX FOOTWEAR DESC : DIAMOND CLUT | All Other Viet Nam > Long Beach, Cali | ZIMUHCM880907067 | importkey |
+| 23 | WEAK | 36 | 15 | 2026-12-09 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | WHEELCHAIR ACTING AS AN AGENT ON BEHALF OF AS F GLOBAL LLC 3 | Shanghai, China > Los Angeles, Cal | ZIMUSNH21412337 | importkey |
 | 22 | WEAK | 22 | 22 | 2026-09-26 | SHAO GUAN EARLY LIGHT INTERNATIONA | No Record | HTS#9503000073 PO#XXXXXXXX TONKA STEEL CLASSI CS 4X4 PICKUP  | Yantian, China > Long Beach, Cali | MEDUAAT24964 | importkey |
-| 22 | WEAK | 10 | 48 | 2026-10-02 | KING CHOU MARINE TECHNOLOGY CO LTD | No Record | 102 P'KGS = 102 BALES NYLON GOLF BARRIER NET , NYLON BASEBAL | All Other Viet Nam > Tampa, Florida | ZIMUHCM80665481 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-10-24 | LUDHRA OVERSEAS | No Record | HS CODE42029100 11 POCKET SUEDE LEATHER TOOL BAG 10 POCKET L | Jawaharlal Nehrul, > Charleston, Sout | CMDUAMC2611443 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-11-24 | NINGBO EVER GREAT TOY CULTURE TECH | No Record | PO#XXXXX 2410CTNS LOT#300130 4800-4/100PC 4P K ENTERTAINMENT | Ning Bo, China > New York/Newark  | MAEU277042121 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-11-24 | NINGBO EVER GREAT TOY CULTURE TECH | No Record | PO#XXXXX 820CTNS LOT#301344 4800-4/ 100PC 4PK ENTERTAINMENT  | Ning Bo, China > New York/Newark  | MAEU277041733 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-11-24 | NINGBO EVER GREAT TOY CULTURE TECH | No Record | PO#XXXXX 7590CTNS LOT#300127/300128/300129/30 0130 4800-4/10 | Ning Bo, China > New York/Newark  | MAEU277042035 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-11-28 | DREAM INTERNATIONAL LIMITED | No Record | CARTOON BAGDE SHIPPER XXXXXXX PLANET INTERN ATIONAL LIMITED  | Ning Bo, China > Savannah, Georgi | MAEU276114743 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-11-28 | DREAM INTERNATIONAL LIMITED | No Record | CHARMS FOR DECORATION ON SHOES SHIPPER XXXX | Ning Bo, China > Savannah, Georgi | MAEU276114743 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-11-28 | DREAM INTERNATIONAL LIMITED | No Record | MMMN FIREWORKS OEPNCZMULTINO SIZE Q326 EW OKS OEPNCZMULTINO  | Ning Bo, China > Savannah, Georgi | MAEU276114743 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-12-02 | NINGBO GENERAL UNION CO LTD | No Record | SET OF 2 LARGE COLLAPSIBLE WITH CUT OUT | Ning Bo, China > New York/Newark  | COSU9510696130 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-12-03 | SEAMASTER GLOBAL FORWARDING HK LI | No Record | PARTY DECORATION VACUUM CLEANER PARTS FILTER BAG THIS SHIPM | Ning Bo, China > Savannah, Georgi | COSU9510389520 | importkey |
-| 22 | WEAK | 16 | 30 | 2026-12-03 | SEAMASTER GLOBAL FORWARDING HK LI | No Record | DOG STAIR THIS SHIPMENT CONTAINS NO WOOD PAC KING MATERIALS | Ning Bo, China > Savannah, Georgi | COSU9510662440 | importkey |
-| 21 | WEAK | 22 | 20 | 2026-07-21 | DONGGUAN TAIMEI TOYS COMPANY LIMIT | No Record | SNF - BATH SQUIRTERS (3-PACK) (SPIDEY, GHOST- SHIPPER LOAD A | Yantian, China > Long Beach, Cali | HDMUHKGM14950200 | importkey |
 
 ## Cause of each score (top 25 records)
 
@@ -297,6 +297,17 @@ A high score is a correlation. It is not a proof.
 - Source: <https://importkey.com/i/macro-giant-enterprises>
 
 ### 43 POSSIBLE: 2026-11-22 SOLITAIRE LOGISTIC PVT LTD / "SHIPPER_DESCRIPTION" (PP GRIPPER CUP WITH LI QUID SILICONE RUBBER STR
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +6: origin port jawaharlal
+- AM +1: US port savannah
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- GP +12: description contains 'rubber'
+- Source: <https://importkey.com/i/solitaire-logistic-pvt-ltd>
+
+### 43 POSSIBLE: 2026-12-07 SOLITAIRE LOGISTIC PVT LTD / "SHIPPER_DESCRIPTION" (PP GRIPPER CUP WITH LI QUID SILICONE RUBBER SPO
 - AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
 - AM +25: forwarder is one that AndyMark used (asf global)
 - AM +12: forwarder is one that AndyMark used (solitaire logistic)
@@ -450,13 +461,4 @@ A high score is a correlation. It is not a proof.
 - GP +10: arrival month is one in which game pieces arrived in past years
 - GP +30: description contains 'inflatable'
 - Source: <https://importkey.com/i/toys-ocean-amusement-equipment-co>
-
-### 36 POSSIBLE: 2026-11-17 BUILD RAY ENTERPRISE CO LTD / XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . .
-- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
-- AM +14: origin port kao hsiung
-- AM +8: US port los angeles
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- GP +10: origin is Taiwan (the 2026 piece came from Taiwan)
-- Source: <https://importkey.com/i/build-ray-enterprise-co-ltd>
 

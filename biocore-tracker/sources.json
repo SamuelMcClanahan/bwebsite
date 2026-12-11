@@ -103,6 +103,16 @@
    "change_bonus": 30
   },
   {
+   "id": "andymark_kitbot_2027_page",
+   "name": "AndyMark FIRST KitBot 2027 page (new in the sitemap on 2026-12-11)",
+   "type": "page",
+   "url": "https://andymark.com/pages/first-kitbot-2027",
+   "include_regex": "(?i)kitbot|biocore|scoring|game piece|element|ball|intake|shooter|hopper|roller|kick|pneumatic|inflat|rugby|am-59|am-\\d{4}|weight|dimension|\\.pdf|\\.step|cad|onshape|\\[img\\]",
+   "exclude_regex": "^\\[meta (og|twitter):|cart|newsletter|cookie|pinterest\\.com|facebook\\.com/sharer|twitter\\.com/(share|intent)",
+   "weight": 10,
+   "change_bonus": 30
+  },
+  {
    "id": "andymark_am5901_image",
    "name": "AndyMark am-5901 product image file",
    "type": "file",

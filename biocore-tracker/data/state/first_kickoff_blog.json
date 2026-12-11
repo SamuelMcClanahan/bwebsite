@@ -1,7 +1,7 @@
 {
- "block_sha256": "e82ae1bc0bd377842f632ac6a42facddb08a742dd5c9ceefe51c8dd96cf1b7a8",
+ "block_sha256": "e34b0d2644cffc27a384b1633b9e9971c1f8a2de6f91fa0e2d9ed69d5e585ac0",
  "fields": {},
- "last_ok": "2026-12-11T10:20:02Z",
+ "last_ok": "2026-12-11T22:17:08Z",
  "line_hashes": [
   "8d6867052750337c",
   "29689f07c4fa1266",
@@ -19,8 +19,18 @@
   "8ce4ace639f0ccb9"
  ],
  "pending": {},
- "post_log": {},
+ "post_log": {
+  "December 11, 2026|New Global Control System Advisors": {
+   "boxes": [],
+   "files": [],
+   "href": "https://www.firstinspires.org/community-blog/2026-new-global-control-system-advisors",
+   "read": true,
+   "ts": "2026-12-11T22:17:08Z",
+   "words": []
+  }
+ },
  "posts": [
+  "December 11, 2026|New Global Control System Advisors",
   "December 2, 2026|Systemcore Shipping Details",
   "December 9, 2026|2027 KitBot Shopping List",
   "November 12, 2026|2027 Kit of Parts Reminders",

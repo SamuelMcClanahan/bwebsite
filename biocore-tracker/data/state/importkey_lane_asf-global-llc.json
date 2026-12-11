@@ -19,6 +19,43 @@
    "bol": "CMDUSHZ8683117",
    "level": "",
    "words": []
+  },
+  {
+   "bol": "HLCUNG12610RDEH0",
+   "keys": [
+    "|2026-12-09|431e35|362cdf|4423392e10"
+   ],
+   "level": "",
+   "line": false,
+   "words": []
+  },
+  {
+   "bol": "HLCUNG12610RDFX1",
+   "keys": [
+    "|2026-12-09|431e35|362cdf|d8408b3be0",
+    "|2026-12-09|431e35|362cdf|10485ce57c"
+   ],
+   "level": "",
+   "line": false,
+   "words": []
+  },
+  {
+   "bol": "HLCUNG12610RDFM0",
+   "keys": [
+    "|2026-12-09|431e35|362cdf|ef17d34318"
+   ],
+   "level": "",
+   "line": false,
+   "words": []
+  },
+  {
+   "bol": "ZIMUNGB20768620",
+   "keys": [
+    "|2026-12-09|e11dc3|362cdf|3d8416bf13"
+   ],
+   "level": "NOTE",
+   "line": true,
+   "words": []
   }
  ],
  "first_ok": "2026-12-10T10:44:51Z",
@@ -256,23 +293,110 @@
     }
    ],
    "ts": "2026-12-11T10:20:02Z"
+  },
+  {
+   "chart": {
+    "2025-12": 851,
+    "2026-01": 1607,
+    "2026-02": 1234,
+    "2026-03": 1387,
+    "2026-04": 975,
+    "2026-05": 1097,
+    "2026-06": 1061,
+    "2026-07": 944,
+    "2026-08": 1213,
+    "2026-09": 890,
+    "2026-10": 1053,
+    "2026-11": 928,
+    "2026-12": 456
+   },
+   "ports": {
+    "LOS ANGELES, CALIFORNIA": 2359,
+    "NEW YORK/NEWARK AREA, NEWARK, NEW JERSEY": 1978,
+    "SAVANNAH, GEORGIA": 3817,
+    "VUNG TAU, VIETNAM": 6191,
+    "YANTIAN, CHINA": 1603
+   },
+   "problems": [],
+   "rows": [
+    {
+     "arrival_date": "2026-12-09",
+     "bol": "HLCUNG12610RDEH0",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "SUNGLASSES / READING GLASSES EASTER SQUISHY TOY PDQ MIX BEADS VIAL VAL SHAPED DRINK DISPENSER STICKER TUBE CONFETTI 7G X3 POUCH 21G SB PRINTD CUFF GLVE PAIR C",
+     "hs_code": "",
+     "origin_port": "Ning Bo, China",
+     "shipper": "ASF ASIA SHANGHAI LIMITED NINGBO",
+     "us_port": "New York/Newark Area, Newark, New Jersey"
+    },
+    {
+     "arrival_date": "2026-12-09",
+     "bol": "HLCUNG12610RDFX1",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PLASTIC TABLEWARE HOMELINE DUSTER REFILL LAVENDER 180 10CT HOMELINE PLAM SOAP BRUSH HOMELINE STEEL MESH SCRUBEE COTTON SWAB IBD VALUE SHOWER HOOKS CLEAR 12 CT",
+     "hs_code": "",
+     "origin_port": "Ning Bo, China",
+     "shipper": "ASF ASIA SHANGHAI LIMITED NINGBO",
+     "us_port": "New York/Newark Area, Newark, New Jersey"
+    },
+    {
+     "arrival_date": "2026-12-09",
+     "bol": "HLCUNG12610RDFM0",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "IN-WASH FRAGRANCE BOOSTER CLEAR WASHABLE GLUE 4Z LIQUID BLUSH BATTERIES HAND TOOL BAG PDQ SCRUB BUD GLOVE W/PRINTED CUFF DIVIDED SHEET STICKERS",
+     "hs_code": "",
+     "origin_port": "Ning Bo, China",
+     "shipper": "ASF ASIA SHANGHAI LIMITED NINGBO",
+     "us_port": "New York/Newark Area, Newark, New Jersey"
+    },
+    {
+     "arrival_date": "2026-12-09",
+     "bol": "ZIMUNGB20768620",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "PLASTIC CUP TEETHER SC:XXXXXXXXXXXXXXXXXXXXXX",
+     "hs_code": "",
+     "origin_port": "Ning Bo, China",
+     "shipper": "NINGBO KEYUN LOGISTICS CO LTD",
+     "us_port": "Los Angeles, California"
+    },
+    {
+     "arrival_date": "2026-12-09",
+     "bol": "HLCUNG12610RDFX1",
+     "consignee": "ASF GLOBAL LLC",
+     "description": "AUTO XT MCRFBR CLN TWL MLTPK AUTO XT MICROFIBER BONE SPNG COTTON SWAB PORTABLE MANICURE SYSTEM IBD BUTTER CHENILLE RUG BABY BIBS BOTTLE NIPPLE FANU3227566 001 IBD MIRROR BORDER ART SHOE RACK GARMENT RACK MDF TABLETOP RESIN TABLETOP PLASTIC WALL HOOKS IBD MEMORY FOAM BATH RUG FOLDING STEP STOOL 9IN FANU3227566 001 IBD PUCKER LIGHTS 2PK 6PCS HAIR CLIP RUGGED CHARGING CABLE MICRO TYPE C TO USB A 10FT - BRAIDED CABE OMB QUAD CHAIR ACRYLIC PAINT ASSORTED 10 COUNT CANVAS ART FLASHLIGHT FANU3227566 001 DRY BATTERY AA/R6P FRAMED ART MIRROR FRAME FP RETRACTABLE LEASH 16FT PLASTIC BAG NAIL CLIPPER XEMAI",
+     "hs_code": "HTS 2",
+     "origin_port": "Ning Bo, China",
+     "shipper": "ASF ASIA SHANGHAI LIMITED NINGBO",
+     "us_port": "New York/Newark Area, Newark, New Jersey"
+    }
+   ],
+   "ts": "2026-12-11T22:17:08Z"
   }
  ],
- "last_ok": "2026-12-11T10:20:02Z",
+ "last_ok": "2026-12-11T22:17:08Z",
  "months": {
   "2026-12": {
    "bills": [
     "CMDUNGP4316783",
     "CMDUNGP4316842",
     "CMDUNGP4316794",
-    "CMDUSHZ8683117"
+    "CMDUSHZ8683117",
+    "HLCUNG12610RDEH0",
+    "HLCUNG12610RDFX1",
+    "HLCUNG12610RDFM0",
+    "ZIMUNGB20768620"
    ],
    "rows": [
     "CMDUNGP4316783|362cdf|3fb4adc815",
     "CMDUNGP4316842|362cdf|cb49849590",
     "CMDUNGP4316794|362cdf|6ff3e146db",
     "CMDUNGP4316794|362cdf|017e62c2b1",
-    "CMDUSHZ8683117|362cdf|16d7c79f93"
+    "CMDUSHZ8683117|362cdf|16d7c79f93",
+    "HLCUNG12610RDEH0|362cdf|4423392e10",
+    "HLCUNG12610RDFX1|362cdf|d8408b3be0",
+    "HLCUNG12610RDFM0|362cdf|ef17d34318",
+    "ZIMUNGB20768620|362cdf|3d8416bf13",
+    "HLCUNG12610RDFX1|362cdf|10485ce57c"
    ]
   }
  },
@@ -284,7 +408,12 @@
   "CMDUNGP4316842|362cdf|cb49849590",
   "CMDUNGP4316794|362cdf|6ff3e146db",
   "CMDUNGP4316794|362cdf|017e62c2b1",
-  "CMDUSHZ8683117|362cdf|16d7c79f93"
+  "CMDUSHZ8683117|362cdf|16d7c79f93",
+  "HLCUNG12610RDEH0|362cdf|4423392e10",
+  "HLCUNG12610RDFX1|362cdf|d8408b3be0",
+  "HLCUNG12610RDFM0|362cdf|ef17d34318",
+  "ZIMUNGB20768620|362cdf|3d8416bf13",
+  "HLCUNG12610RDFX1|362cdf|10485ce57c"
  ],
  "slug": "asf-global-llc"
 }

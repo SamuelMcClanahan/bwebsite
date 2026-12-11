@@ -1,0 +1,217 @@
+[json-ld] { "@context": "http://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "item": { "@id": "/pages/first-kitbot-2027", "name": "FIRST KitBot 2027" } } ] }
+FIRST KitBot 2027 — AndyMark
+[meta description] FIRST KitBot 2027 The 2027 FIRST Kitbot is here to help expand the Kit Of Parts for all FRC teams. The KitBot is one component of the Kickoff Kit where some components are included in the Black Tote, Drive Base Kit, and Gray Tote (for rookies). The official shopping list from FIRST helps explain where you can get the i
+[img] //andymark.com/cdn/shop/files/AndyMark_Dark_Logo_300x56.png?v=1739885319
+[img] //andymark.com/cdn/shop/files/wishlist_60x60.png?v=1739885709
+[img] //andymark.com/cdn/shop/collections/New_for_2027_400x400.png?v=1796323018 New for 2027
+[img] //andymark.com/cdn/shop/collections/New_for_2026_400x400.png?v=1764705898 New for 2026
+[img] //andymark.com/cdn/shop/collections/New_for_2025_400x400.png?v=1748461422 New for 2025
+[img] //andymark.com/cdn/shop/collections/New_for_2024_400x400.png?v=1716990180 New for 2024
+[img] //andymark.com/cdn/shop/collections/New_for_2023_400x400.png?v=1716990186 New for 2023
+[img] //andymark.com/cdn/shop/collections/New_for_2022_400x400.png?v=1716990190 New for 2022
+[img] //andymark.com/cdn/shop/collections/On_Sale_Now_400x400.png?v=1716990118 Sale
+[img] //andymark.com/cdn/shop/collections/AndyMark_Merchandise_400x400.png?v=1716990410 AndyMark Merchandise
+[img] //andymark.com/cdn/shop/collections/Sporting_Playground_Equipment_400x400.png?v=1717091007 Sporting & Playground Equipment
+[img] //andymark.com/cdn/shop/collections/Clearance_Discontinued_400x400.png?v=1716990440 Discontinued
+[img] //andymark.com/cdn/shop/collections/DIY_Field_Sets_400x400.png?v=1788188408 DIY Field Kits
+[img] //andymark.com/cdn/shop/collections/FRC_Retired_Game_Pieces_and_Elements_400x400.png?v=1748461934 FRC Retired Season Specific Items
+[img] //andymark.com/cdn/shop/collections/FTC_Retired_Game_Pieces_and_Elements_400x400.png?v=1748461765 FTC Retired Game Pieces and Elements
+FTC Retired Game Pieces and Elements
+[img]
+[img] //andymark.com/cdn/shop/collections/View_All_400x400.png?v=1787835362 All Products
+[img] //andymark.com/cdn/shop/collections/Image-PH_bb684b5f-47f1-4e65-b4a6-83589fd4fe46_400x400.png?v=1716990918 Chassis & Drive Train
+[img] //andymark.com/cdn/shop/collections/Extrusion_Structure_400x400.png?v=1716990615 Extrusion & Structure
+[img] //andymark.com/cdn/shop/collections/Brackets_Plates_400x400.png?v=1716990460 Brackets & Plates
+[img] //andymark.com/cdn/shop/collections/Metal_Plastic_Sheet_400x400.png?v=1717091850 Sheet Material
+[img] //andymark.com/cdn/shop/collections/Bumpers_400x400.png?v=1716990622 Bumpers
+[img] //andymark.com/cdn/shop/collections/Mechanical_Tools_400x400.png?v=1717010438 Tools
+[img] //andymark.com/cdn/shop/collections/Single_Speed_Planetary_Gearboxes_400x400.png?v=1717002496 Planetary
+[img] //andymark.com/cdn/shop/collections/Bevel_Worm_Gearboxes_400x400.png?v=1717092753 Bevel & Worm
+[img] //andymark.com/cdn/shop/collections/Spur_400x400.png?v=1787771171 Spur
+[img] //andymark.com/cdn/shop/collections/swerve_400x400.png?v=1788537617 Swerve Modules
+[img]
+[img] //andymark.com/cdn/shop/collections/bearings_400x400.png?v=1716989591 Bearings
+[img] //andymark.com/cdn/shop/collections/bushings_400x400.png?v=1716990604 Bushings
+[img] //andymark.com/cdn/shop/collections/cable_ties_400x400.png?v=1716990451 Cable Ties
+[img] //andymark.com/cdn/shop/collections/Caps_Plugs_400x400.png?v=1716990608 Caps & Plugs
+[img] //andymark.com/cdn/shop/collections/Hardware-ShaftCollars_400x400.png?v=1716990512 Collar Clamps
+[img] //andymark.com/cdn/shop/collections/Machine_Keys_400x400.png?v=1716990423 Machine Keys
+[img] //andymark.com/cdn/shop/collections/Magnets_400x400.png?v=1716990418 Magnets
+[img] //andymark.com/cdn/shop/collections/Hardware-Nuts_400x400.png?v=1716990529 Nuts
+[img] //andymark.com/cdn/shop/collections/Hardware-Pins_400x400.png?v=1716990524 Pins
+[img] //andymark.com/cdn/shop/collections/Retaining_Clips_400x400.png?v=1716990125 Retaining Clips
+[img] //andymark.com/cdn/shop/collections/Rivets_400x400.png?v=1716990099 Rivets
+[img] //andymark.com/cdn/shop/collections/Hardware-Screws_400x400.png?v=1716990518 Screws
+[img] //andymark.com/cdn/shop/collections/Hardware-Spacers_400x400.png?v=1716990477 Spacers
+[img] //andymark.com/cdn/shop/collections/Springs_400x400.png?v=1718114328 Springs
+[img] //andymark.com/cdn/shop/collections/Standoffs_400x400.png?v=1716989758 Standoffs
+[img] //andymark.com/cdn/shop/collections/Threaded_Inserts_400x400.png?v=1716989752 Threaded Inserts
+[img] //andymark.com/cdn/shop/collections/Hardware-Washers_400x400.png?v=1716990487 Washers
+[img] //andymark.com/cdn/shop/collections/Miscellaneous_Hardware_400x400.png?v=1716990406 Miscellaneous Hardware
+[img] //andymark.com/cdn/shop/collections/Motors_400x400.png?v=1717091352 Motors
+[img] //andymark.com/cdn/shop/collections/Servos_400x400.png?v=1717004148 Servos
+[img] //andymark.com/cdn/shop/collections/Belts_400x400.png?v=1717090097 Belts
+[img] //andymark.com/cdn/shop/collections/Chain_400x400.png?v=1717088818 Chain
+[img] //andymark.com/cdn/shop/collections/Gears_400x400.png?v=1717075348 Gears
+[img] //andymark.com/cdn/shop/collections/Pulleys_400x400.png?v=1717007726 Pulleys
+[img] //andymark.com/cdn/shop/collections/Hubs_400x400.png?v=1717075061 Hubs
+[img] //andymark.com/cdn/shop/collections/Shafts_400x400.png?v=1717091188 Shafts
+[img] //andymark.com/cdn/shop/collections/Shaft_Adapters_400x400.png?v=1717005310 Shaft Adapters
+[img] //andymark.com/cdn/shop/collections/Sprockets_400x400.png?v=1717091000 Sprockets
+[img] //andymark.com/cdn/shop/collections/Mechanical_Actuators_400x400.png?v=1788537583 Linear Motion
+[img] //andymark.com/cdn/shop/collections/Wheels-Compliant_400x400.png?v=1716469568 Compliant & Intake
+Compliant & Intake
+[img] //andymark.com/cdn/shop/collections/drive_Wheels_400x400.png?v=1787771252 Traction Wheels
+[img] //andymark.com/cdn/shop/collections/Mecanum_and_omni_400x400.png?v=1787771300 Mecanum & Omni Wheels
+[img] //andymark.com/cdn/shop/collections/Rollers_and_Caster_400x400.png?v=1787771343 Rollers & Casters
+Rollers & Casters
+[img] //andymark.com/cdn/shop/collections/Image-PH_46f8a314-b0f3-4d35-b21d-1213d67b7881_400x400.png?v=1716210647 Tread
+Pneumatics
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Bundles_400x400.png?v=1788537726 Bundles
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Accumulation_400x400.png?v=1717008666 Accumulation
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Cylinders_400x400.png?v=1717006714 Cylinders
+[img] //andymark.com/cdn/shop/collections/Pneumatics_Fittings_400x400.png?v=1717091041 Fittings
+[img] //andymark.com/cdn/shop/collections/solenoids_and_controllers_400x400.png?v=1788537834 Solenoids & Controllers
+Solenoids & Controllers
+[img]
+[img] //andymark.com/cdn/shop/collections/Electrical_Bundles_400x400.png?v=1717082857 Bundles
+[img] //andymark.com/cdn/shop/collections/FRC_Control_System_400x400.png?v=1717076043 FRC Control System
+[img] //andymark.com/cdn/shop/collections/Robits_Control_System_400x400.png?v=1788281528 FTC Control System
+[img] //andymark.com/cdn/shop/collections/Hobby_Control_Systems_400x400.png?v=1788537647 Hobbyist Control System
+[img] //andymark.com/cdn/shop/collections/Joysticks_Buttons_400x400.png?v=1788537698 Joysticks & Controls
+[img]
+Speed Controllers
+[img] //andymark.com/cdn/shop/collections/Motors_400x400.png?v=1717091352 Motors
+[img] //andymark.com/cdn/shop/collections/Servos_400x400.png?v=1717004148 Servos
+[img] //andymark.com/cdn/shop/collections/AndyMArk_Sensors_400x400.png?v=1787771449 AndyMark Sensors
+[img] //andymark.com/cdn/shop/collections/Encoders_400x400.png?v=1788537998 Encoders
+[img] //andymark.com/cdn/shop/collections/Feedback_400x400.png?v=1787771518 Feedback
+[img] //andymark.com/cdn/shop/collections/Location_Sensors_400x400.png?v=1788188379 Location Sensors
+[img] //andymark.com/cdn/shop/collections/Vision_42582d90-34df-4fa3-9c50-d2e671dcff0c_400x400.png?v=1787771493 Vision Sensors
+[img] //andymark.com/cdn/shop/collections/Power_89d38a14-7207-40e0-970f-3b068dcb494b_400x400.png?v=1717088268 Batteries & Accessories
+[img] //andymark.com/cdn/shop/collections/Cables_and_Wires_400x400.png?v=1788545592 Cables & Wire
+[img] //andymark.com/cdn/shop/collections/Connectors_400x400.png?v=1717084639 Connectors
+[img] //andymark.com/cdn/shop/collections/Fuses_Breakers_Distribution_400x400.png?v=1792078067 Fuses Breakers & Distribution
+[img] //andymark.com/cdn/shop/collections/Cable_Management_400x400.png?v=1717088251 Cable Management
+[img] //andymark.com/cdn/shop/collections/All_Electrical_Tools_400x400.png?v=1788537967 Electrical Tools
+Pneumatics
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Bundles_400x400.png?v=1788537726 Bundles
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Accumulation_400x400.png?v=1717008666 Accumulation
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Cylinders_400x400.png?v=1717006714 Cylinders
+[img] //andymark.com/cdn/shop/collections/Pneumatics_Fittings_400x400.png?v=1717091041 Fittings
+[img] //andymark.com/cdn/shop/collections/solenoids_and_controllers_400x400.png?v=1788537834 Solenoids & Controllers
+Solenoids & Controllers
+[img]
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_2026_REBUILT_400x400.png?v=1752088492 FIRST® Robotics Competition 2026 REBUILT™
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_Bundles_400x400.png?v=1716989643 FRC Bundles
+[img] //andymark.com/cdn/shop/collections/FRC_Control_System_400x400.png?v=1717076043 FRC Control System
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_Perimeter_Accessories_400x400.png?v=1717079620 FRC Field Perimeter
+[img]
+[img]
+[img]
+[img] //andymark.com/cdn/shop/collections/Drive_Bases_400x400.png?v=1716989598 AM14U Family Chassis
+[img] //andymark.com/cdn/shop/collections/AM14U_Family_Chassis_efba4005-828b-4419-9f15-4f3f7da1933c_400x400.png?v=1788188429 AM14U Family Parts
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_Bundles_8353ed5b-297b-48bc-98c7-47c8659b400e_400x400.png?v=1717090630 AM14U Upgrades & Options
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_2025_REEFSCAPE_400x400.png?v=1748460103 FIRST® Robotics Competition 2025 REEFSCAPE℠
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_2024_CRESCENDO_400x400.png?v=1717078942 FIRST® Robotics Competition 2024 CRESCENDO℠
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_2023_CHARGED_UP_400x400.png?v=1717079726 FIRST® Robotics Competition 2023 CHARGED UP℠
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_2020-2021_INFINITE_RECHARGE_400x400.png?v=1717080395 FIRST® Robotics Competition 2020-2021 INFINITE RECHARGE℠
+[img] //andymark.com/cdn/shop/collections/FIRST_Robotics_Competition_2017_-_FIRST_STEAMworks_400x400.png?v=1717080475 FIRST® Robotics Competition 2017 - FIRST STEAMworks℠
+[img]
+[img] //andymark.com/cdn/shop/collections/FTC2026-27_400x400.png?v=1778166761 FIRST® Tech Challenge 2026-2027 - BIOBUZZ™
+[img] //andymark.com/cdn/shop/collections/FTC_Robot_Build_Bundles_400x400.png?v=1716990434 FTC Bundles
+[img] //andymark.com/cdn/shop/collections/Robits_Control_System_400x400.png?v=1788281528 FTC Control System
+[img] //andymark.com/cdn/shop/collections/FTC_Chassis_400x400.png?v=1717092063 FTC Chassis
+[img] //andymark.com/cdn/shop/collections/Robits_Sensors_400x400.png?v=1788278010 FTC Sensors
+[img] //andymark.com/cdn/shop/collections/Motors_and_Gearboxes_for_FTC_07ad0f7e-4d1e-413d-9050-5f893851131d_400x400.png?v=1788883582 FTC Motors & Gearboxes
+[img] //andymark.com/cdn/shop/collections/FIRST_Tech_Challenge_Perimeter_Accessories_400x400.png?v=1717092494 FTC Perimeter & Accessories
+[img] //andymark.com/cdn/shop/collections/robits_tools_400x400.png?v=1788282089 Robits Tools
+[img] //andymark.com/cdn/shop/collections/Robits_400x400.png?v=1777760793 Robits
+[img]
+[img]
+[img] //andymark.com/cdn/shop/collections/robits_tubes_400x400.png?v=1788275348 Tubes & Channels
+[img] //andymark.com/cdn/shop/collections/Robits_Gussets_400x400.png?v=1788275522 Gussets
+[img]
+[img] //andymark.com/cdn/shop/collections/Robits_Adapters_400x400.png?v=1788277797 Adapters
+[img] //andymark.com/cdn/shop/collections/Robits_Belts_400x400.png?v=1788276731 Belts
+[img] //andymark.com/cdn/shop/collections/Robits_BushingsBearings_400x400.png?v=1788277169 Bushings & Bearings
+[img] //andymark.com/cdn/shop/collections/Robits_Carriers_400x400.png?v=1788276311 Carriers
+[img] //andymark.com/cdn/shop/collections/Robits_Chain_400x400.png?v=1788276245 Chain
+[img] //andymark.com/cdn/shop/collections/Robits_Gearboxes_400x400.png?v=1788277609 Gearboxes
+[img] //andymark.com/cdn/shop/collections/Robits_Gears_400x400.png?v=1788275986 Gears
+[img] //andymark.com/cdn/shop/collections/Robits_Mounts_400x400.png?v=1788276931 Mounts
+[img] //andymark.com/cdn/shop/collections/Robits_Pulleys_400x400.png?v=1788277005 Pulleys
+[img]
+[img] //andymark.com/cdn/shop/collections/Robits_Sprockets_400x400.png?v=1788276068 Sprockets
+[img] //andymark.com/cdn/shop/collections/Robits_Wheels_400x400.png?v=1788275789 Wheels
+[img] //andymark.com/cdn/shop/collections/Robits_Motors_400x400.png?v=1788277695 Motors
+[img] //andymark.com/cdn/shop/collections/Robits_Servos_400x400.png?v=1788277871 Servos
+[img] //andymark.com/cdn/shop/collections/Robits_Batteries_and_Chargers_400x400.png?v=1788278288 Batteries & Chargers
+[img] //andymark.com/cdn/shop/collections/Robits_Cable_Management_400x400.png?v=1788278408 Cable Management
+[img] //andymark.com/cdn/shop/collections/Robits_Cables_400x400.png?v=1788278218 Cables
+[img] //andymark.com/cdn/shop/collections/Robits_Connectors_400x400.png?v=1788278351 Connectors
+[img] //andymark.com/cdn/shop/collections/Robits_Control_System_400x400.png?v=1788281528 Control System
+[img] //andymark.com/cdn/shop/collections/Robits_Power_Distribution_400x400.png?v=1788278159 Power Distribution
+[img] //andymark.com/cdn/shop/collections/Robits_Sensors_400x400.png?v=1788278010 Sensors
+[img] //andymark.com/cdn/shop/collections/Robits_Cable_Ties_400x400.png?v=1788278562 Cable Ties
+[img] //andymark.com/cdn/shop/collections/Robits_Collar_Clamps_400x400.png?v=1788278625 Collar Clamps
+[img] //andymark.com/cdn/shop/collections/Robits_Springs_400x400.png?v=1788279028 Elastics & Springs
+[img] //andymark.com/cdn/shop/collections/Robits_Nuts_400x400.png?v=1788278895 Nuts
+[img] //andymark.com/cdn/shop/collections/Robits_Screws_400x400.png?v=1788278698 Screws
+[img] //andymark.com/cdn/shop/collections/Robits_Spacers_400x400.png?v=1788282450 Spacers
+[img] //andymark.com/cdn/shop/collections/Robits_Standoffs_400x400.png?v=1788279173 Standoffs
+[img] //andymark.com/cdn/shop/collections/Robits_Washers_400x400.png?v=1788278968 Washers
+[img] //andymark.com/cdn/shop/collections/Robits_Bundles_400x400.png?v=1788279341 Bundles
+[img]
+[img] //andymark.com/cdn/shop/collections/Robits_Drive_Systems_400x400.png?v=1788279466 Drive Systems
+[img] //andymark.com/cdn/shop/collections/Robits_Expansion_Kits_400x400.png?v=1788279410 Expansion Kits
+[img] //andymark.com/cdn/shop/collections/Robits_Linear_Systems_400x400.png?v=1788281630 Linear Systems
+[img] //andymark.com/cdn/shop/collections/Robits_Rotary_Systems_400x400.png?v=1788279587 Rotary Systems
+[img]
+[img]
+[img]
+[img]
+[img]
+[img] //andymark.com/cdn/shop/collections/FIRST_Tech_Challenge_2025-2026_-_DECODE_400x400.png?v=1748459952 FIRST® Tech Challenge 2025-2026 - DECODE™
+[img] //andymark.com/cdn/shop/collections/FIRST_Tech_Challenge_2024-2025_-_INTO_THE_DEEP_400x400.png?v=1718217003 FIRST® Tech Challenge 2024-2025 - INTO THE DEEP℠
+[img] //andymark.com/cdn/shop/collections/FIRST_Tech_Challenge_2023-2024_-_CENTERSTAGE_400x400.png?v=1717076191 FIRST® Tech Challenge 2023-2024 - CENTERSTAGE℠
+[img] //andymark.com/cdn/shop/collections/FIRST_Tech_Challenge_2022-2023_-_POWERPLAY_400x400.png?v=1717076917 FIRST® Tech Challenge 2022-2023 - POWERPLAY℠
+[img] //andymark.com/cdn/shop/collections/FIRST_TECH_CHALLENGE_2021-2022_-_FREIGHT_FRENZY_400x400.png?v=1717091965 FIRST® Tech Challenge 2021-2022 - FREIGHT FRENZY℠
+[img] //andymark.com/cdn/shop/collections/FIRST_TECH_CHALLENGE_2020-2021_-_ULTIMATE_GOAL_400x400.png?v=1717077320 FIRST® Tech Challenge 2020-2021 - ULTIMATE GOAL℠
+[img] //andymark.com/cdn/shop/collections/FIRST_TECH_CHALLENGE_2017-2018_-_FIRST_RELIC_RECOVERY_400x400.png?v=1717077544 FIRST® Tech Challenge 2017-2018 - FIRST RELIC RECOVERY℠
+[img] //andymark.com/cdn/shop/collections/FIRST_TECH_CHALLENGE_2016-2017_-_VELOCITY_VORTEX_400x400.png?v=1717077659 FIRST® Tech Challenge 2016-2017 - VELOCITY VORTEX℠
+[img] //andymark.com/cdn/shop/collections/FIRST_TECH_CHALLENGE_2014-2015_-_Cascade_Effect_400x400.png?v=1717077813 FIRST® Tech Challenge 2014-2015 - Cascade Effect℠
+FIRST® Tech Challenge 2014-2015 - Cascade Effect℠
+[img] //andymark.com/cdn/shop/collections/Robot_Competition_Table_Parts_400x400.png?v=1717005598 Robot Competition Table & Parts
+[img] //andymark.com/cdn/shop/collections/challenge_400x400.png?v=1787771800 Challenge Sets
+[img] //andymark.com/cdn/shop/collections/Explore_400x400.png?v=1787771858 Explore Sets
+[img] //andymark.com/cdn/shop/collections/Discover_400x400.png?v=1787771835 Discover Sets
+[img] //andymark.com/cdn/shop/collections/Robits_400x400.png?v=1777760793 Robits
+[img] //andymark.com/cdn/shop/collections/FIRST_Tech_Challenge_Perimeter_Accessories_400x400.png?v=1717092494 Competition Accessories
+[img]
+Pneumatics
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Bundles_400x400.png?v=1788537726 Bundles
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Accumulation_400x400.png?v=1717008666 Accumulation
+[img] //andymark.com/cdn/shop/collections/Pneumatic_Cylinders_400x400.png?v=1717006714 Cylinders
+[img] //andymark.com/cdn/shop/collections/Pneumatics_Fittings_400x400.png?v=1717091041 Fittings
+[img] //andymark.com/cdn/shop/collections/solenoids_and_controllers_400x400.png?v=1788537834 Solenoids & Controllers
+Solenoids & Controllers
+FTC Retired Game Pieces and Elements
+Compliant & Intake
+Rollers & Casters
+Pneumatics
+Pneumatics
+Solenoids & Controllers
+Speed Controllers
+Pneumatics
+Pneumatics
+Solenoids & Controllers
+FIRST® Tech Challenge 2014-2015 - Cascade Effect℠
+Pneumatics
+Pneumatics
+Solenoids & Controllers
+FIRST KitBot 2027
+FIRST KitBot 2027
+The 2027 FIRST Kitbot is here to help expand the Kit Of Parts for all FRC teams. The KitBot is one component of the Kickoff Kit where some components are included in the Black Tote, Drive Base Kit, and Gray Tote (for rookies).
+The official shopping list from FIRST helps explain where you can get the items you need to build the KitBot and we'll help here by collecting the items you'll need all in one place.
+AndyMark Comparable Product for the 2027 FRC KitBot Bill of Materials
