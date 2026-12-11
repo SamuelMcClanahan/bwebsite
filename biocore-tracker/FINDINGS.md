@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-11, 14:30 UTC. The read is paused (stop file of 14:26 UTC, the second stop after the poll of 10:20 UTC; Part 10). It can start again after 23:12 UTC if the poll of 22:17 UTC gets answers from the host. The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
+**State: 2026-12-11, 23:00 UTC. The poll of 22:17 UTC got answers from the host (Part 10). The read starts again after 23:12 UTC (slice F). The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3949,6 +3949,9 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - Key texts in slice E: 6 hits, none relevant. 5 are Kang Chyau Industry (machines that blow plastic film, "plastic inflation machine", to named buyers). 1 is Xcel Corporation, PVC inflatable ski tubes (HS 9506.29) to Indian Industries, 2026-06-09, a named buyer, before the season. (CONFIRMED)
 - Hidden-buyer rows of the season in slice E with a goods word or an east or middle port: 14, none a candidate. Double Triumph International to Savannah, 2026-08-01 (licensed plastic toys with UPC codes, ornaments, bags, albums); Dan Chief Technology to Savannah (network wall plates); Rite Here Precision to New York and Newark (plumbing fixtures); Grand Dagu to Newark (ceiling speakers); Shaft Enterprises to Savannah (wheel trim); Kingdom Flow Control to Oakland (ball valves). (CONFIRMED)
 - Taiwan class pages tried: 2,620 of 2,775; 155 are left. This is the second stop after the poll of 10:20 UTC: no new start before the next poll (22:17 UTC), and a start after 23:12 UTC only if its `importkey_companies` line shows answers.
+- Poll of 22:17 UTC (run by hand; the scheduled task does not exist): `importkey_companies` 48 pages, 0 errors, 26 new records. The restart condition is met. ImportKey added a data batch: the ASF Global chart for December 2026 went from 223 to 456 rows (only the 5 newest show), Solitaire Logistic December 2026 from 0 to 4.
+- Offline check of the 26 new records (1 reader, 1 skeptic): 0 relevant. The only key-text hit is "INFLATABLE BALLS" in a mixed retail lot of Nanjing Handas to Baden Sports (named buyer, Shanghai to Charleston, YMJAE237086880). The 4 Solitaire rows go to Savannah (plastic cups to ASF; rubber mats to Uber Freight). 4 Seven Seas Freight rows to ASF have hidden goods but come from Singapore or Malaysia, after the B container. No odds change: A 0.76, B 0.64.
+- New AndyMark page `/pages/first-kitbot-2027` (in the sitemap on 2026-12-11). The tracker read it one time (source `andymark_kitbot_2027_page`): an intro text and a product list title only. It says nothing about the piece. The tracker now watches it.
 
 **Result of Part 10: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
 
