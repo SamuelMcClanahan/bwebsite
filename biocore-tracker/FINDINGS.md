@@ -3958,6 +3958,7 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - Kit 3 to 5: 83% if A. This agrees with the value 85% of section 0.42 Part 8.
 - If not A (24%): the best other candidate is a foam piece (kit approximately 12, field approximately 150; section 0.20). No foam lot is visible.
 - "Full field" is the count staged for one match only if AndyMark uses the term as in 2026 (65 to 70%, section 0.22).
+- Holding limit $h$ (question of the user): FIRST gives $h \ge 2$ and $h < k$ (section 0.3). Start values before the kit test: $h = 2$: 35%, 3: 40%, 4: 18%, 5 or more: 7% (sources: 2022 limit 2 for a ball of 9.5 in; teaser video with 3 berries carried; a robot of the 2026 size holds 2 to 4 size 5 balls). With the kit table above and the rule $h < k$: **$h = 2$: 46%, $h = 3$: 43%, $h = 4$: 10%, $h \ge 5$: 2% (if A).** The rule $h < k$ removes most of the high values, because a kit of 3 permits only $h = 2$ and a kit of 4 only $h = 2$ or 3.
 
 Scripts: `tools/importkey_directory/`. Data: `data/directory/`.
 
