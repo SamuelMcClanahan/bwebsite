@@ -273,6 +273,23 @@
  },
  {
   "level": 1,
+  "page": "JINGWELL INDUSTRIAL CO LTD",
+  "slug": "jingwell-industrial-co-ltd",
+  "country": "taiwan",
+  "cartons": 90,
+  "dir_shipments": 117,
+  "score": 32,
+  "arrival_date": "2026-10-19",
+  "shipper": "JINGWELL INDUSTRIAL CO LTD",
+  "consignee": "No Record",
+  "us_port": "Los Angeles, California",
+  "origin_port": "Kao Hsiung, China",
+  "bol": "EGLV003601200344",
+  "hs_code": "",
+  "description": "HARDWARE BLACK RUBBER SOCKET AND STEEL ZP CUP PULL LATCH & STRIKE"
+ },
+ {
+  "level": 1,
   "page": "WEY SHINE MUSICAL INSTRUMENT CO LTD",
   "slug": "wey-shine-musical-instrument-co-ltd",
   "country": "taiwan",

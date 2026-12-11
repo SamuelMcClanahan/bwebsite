@@ -1,0 +1,2 @@
+2026-12-10 20:0x UTC: reader stopped by the operator after the review. Address possibly in a request at the stop (no second try): king-sword-manufacturer-co-ltd
+2026-12-10T23:13:27Z stop file removed by the main session. Cause of the stop: 2026-12-10T21:29:12Z | https://importkey.com/i/taiwan-takisawa-technology-co-ltd | HTTP 525, the second server fault in 20 requests. Reason for the removal: the scheduled poll of 22:17 UTC got an answer for 51 of 52 importkey.com pages (1 HTTP 525, no refusal). Rest time: 104 minutes.

@@ -35,6 +35,40 @@ python3 scan_suppliers.py
 
 The scripts use only Python 3 and `curl`. No packages are necessary.
 
+### Supplier scan
+
+`scan_suppliers.py` makes one request at most for each company in one run. It does not guess a page name.
+The page name comes from the first of these sources that has one:
+
+1. The value of `importkey_slug` in `suppliers.json`.
+2. The page name that an earlier scan found for this name (`data/supplier_scan.json`).
+3. The page name that the company directory of the site gives for this name
+   (the newest file `data/directory/directory_*.jsonl.gz`).
+4. The one page name that the name scheme of the site gives: lower case, each sequence of other characters
+   is `-`, cut at 35 characters.
+
+The result of each company has the key `slug_source` (`given`, `earlier`, `directory` or `scheme`).
+
+If the newest directory file has a read fault (a cut file or damaged data), the scan uses no row of it. It then
+uses the other 3 sources.
+
+The scan makes one request at most for each address in one run. If 2 entries of `suppliers.json` have one page
+name, the second entry uses the answer of the first entry. Its result has the key `same_page_as`.
+
+The scan makes no request in the window of the scheduled poll (10:05 to 11:12 and 22:05 to 23:12 UTC). It tests
+the time before each request, and it waits. It also waits in the 3 seconds before the window, because the
+request can start 3 seconds after the test (the wait between 2 requests to one host). The scheduled poll starts
+the scan after `tracker.py` is complete, with the switch `--after-poll`. With this switch the scan does not wait.
+Use the switch only if no other reader of importkey.com runs.
+
+With `--after-poll` the scan first reads `data/health.json`. If the poll stopped its requests to importkey.com
+less than 2 hours ago (a refusal, a bot check, no answer, or 3 redirects), the scan makes no request. It prints
+the cause, changes no file, and ends with exit code 0.
+
+```bash
+python3 scan_suppliers.py --after-poll
+```
+
 ## What the tracker watches
 
 1. **AndyMark store data.** The product file
@@ -85,6 +119,14 @@ correlation engine:
 - If a site gives a bot check or a login wall, the source goes into the manual
   checklist in `data/REPORT.md`. The scripts do not try to get around the block.
 - The scripts wait between requests to the same host.
+- The scripts follow no redirect for importkey.com. An HTTP 3xx answer is a fault for that address
+  ("redirect not followed"). It gets no second try, and it is not "no page". After 3 such answers in one run
+  the scripts make no more request to importkey.com in that run. The status of the source is then "error", not
+  "blocked": a redirect is not a refusal.
+- The poll records each such answer of a company page with the page name and the status. The record is an
+  output line (`NOTE importkey.com <page name>: HTTP <status> redirect not followed`), an item of the key
+  `redirects` in `data/state/importkey_companies.json` (the last 20 items), and the start of the health note
+  (`redirects not followed: <page name> <status>`).
 - The scripts do not guess the addresses of files that the owner has not published.
 
 ## Vessel watch

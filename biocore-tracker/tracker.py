@@ -23,7 +23,9 @@ Rules the tracker obeys:
     host: the tracker follows one redirect, and only to the same host. The checks of the
     plan of round 40 (polls A to D) have a time limit of 90 seconds for one run.
   * For importkey.com: 3 seconds or more between two requests, and one try for each request
-    (also after HTTP 5xx).
+    (also after HTTP 5xx). The tracker follows no redirect for this host (round 56). An HTTP 3xx answer is a
+    fault for that address. It is not a refusal. After 3 such answers in one run the tracker makes no more
+    request to the host in that run.
   * For info.firstinspires.org (round 52, the blast watch): the tracker reads only an email address that is on the
     Team Blast archive page. First read: 1 email. Later polls: 2 new emails at most for each poll. No new email: no
     request. 7 seconds or more between two requests, one try, no redirect. It never requests a path that the
@@ -72,9 +74,16 @@ HOST_DELAYS = {"importkey.com": 3.0, "www.firstinspires.org": 7.0, "firstinspire
 # tries again. HTTP 404, 410 and 5xx answers and an answer with an empty body are not a refusal: the host stays open.
 # Hosts with strict rules: one try for each request (also after HTTP 5xx), and the tracker follows one redirect only.
 STRICT_HOSTS = {"www.firstinspires.org", "firstinspires.org", "community.firstinspires.org", "info.firstinspires.org"}
-# Hosts with one try for each request (also after HTTP 5xx). The redirect logic for these hosts is the default logic
-# (curl follows redirects). Each other host keeps its count of tries for HTTP 5xx and for an answer with an empty body.
+# Hosts with one try for each request (also after HTTP 5xx).
+# Each other host keeps its count of tries for HTTP 5xx and for an answer with an empty body.
 ONE_TRY_HOSTS = {"importkey.com"}
+# Hosts with no redirect (round 56). curl gets no -L, and the tracker does not request the redirect address: that
+# address can be on a path that the robots.txt of the host disallows, or on a different host. An HTTP 3xx answer is a
+# fault for the address ("redirect not followed"). It gets no second try. It is not a refusal: the host stays open.
+# REDIRECT_STOP answers of this type in one run stop the host for the run (the stop rule).
+NO_REDIRECT_HOSTS = {"importkey.com"}
+REDIRECT_STOP = 3
+REDIRECT_KEEP = 20          # records of HTTP 3xx answers that the state file of the ImportKey pages keeps (see h_importkey)
 BLOCK_MARKERS = (
     "just a moment...", "verifying your connection", "cf-mitigated",
     "attention required! | cloudflare", "enable javascript and cookies to continue",
@@ -97,6 +106,7 @@ BOT_ADDRESS_RX = re.compile(rb"""(?<![\w-])(?:src|href)\s?=\s?(?:"[^"<>]*"|'[^'<
 _last_hit: dict[str, float] = {}
 _new_used = [0.0]                       # seconds that the FIRST checks of round 42 used in this run (see first_fetch)
 _host_stopped: dict[str, str] = {}      # host -> cause. The stop rule puts a host in here: no more request in this run.
+_redirects: dict[str, int] = {}         # host of NO_REDIRECT_HOSTS -> count of HTTP 3xx answers in this run
 
 
 def now() -> str:
@@ -209,12 +219,17 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
     tries: the count of tries for an answer that is not a refusal (HTTP 5xx, an empty body). The hosts of STRICT_HOSTS and
     ONE_TRY_HOSTS always get one try.
     deadline: a time (time.time()). The answer must be there before it. A redirect is not followed if too little time is left.
-    redirect: False = the function follows no redirect (the blast watch: only an address that is on the archive page)."""
+    redirect: False = the function follows no redirect (the blast watch: only an address that is on the archive page).
+    The hosts of NO_REDIRECT_HOSTS always get redirect=False (round 56). For these hosts each HTTP 3xx answer has the
+    error text "redirect not followed" and no body, and the answer number REDIRECT_STOP of one run stops the host."""
     host = urllib.parse.urlsplit(url).netloc
     if host in _host_stopped:
         return Fetched(0, b"", f"no request: the run stopped for {host} ({_host_stopped[host]})")
     strict = host in STRICT_HOSTS
     one_try = strict or host in ONE_TRY_HOSTS
+    no_redirect = host in NO_REDIRECT_HOSTS
+    if no_redirect:
+        redirect = False
     if not redirect:
         same_host = True
     if strict:
@@ -231,6 +246,14 @@ def fetch(url: str, timeout: int = 40, tries: int = 3, headers: dict | None = No
             timeout = int(max(5, min(timeout, deadline - time.time())))
         last, target = _curl(url, timeout, headers, follow=not same_host)
         _last_hit[host] = time.time()
+        if no_redirect and 300 <= last.status < 400:
+            # No second try, and the body is not used. The address of the redirect is text of the server: only the
+            # characters of an ordinary address stay, and the function does not parse it.
+            _redirects[host] = _redirects.get(host, 0) + 1
+            if _redirects[host] >= REDIRECT_STOP:
+                _host_stopped[host] = f"{_redirects[host]} redirects in this run (HTTP {last.status})"
+            return Fetched(last.status, b"", "redirect not followed (rule: no redirect for this host): "
+                           + (re.sub(r"[^A-Za-z0-9:/?&=%._~-]", "", target)[:200] or "no address"))
         if same_host and last.status in (301, 302, 303, 307, 308):
             t = urllib.parse.urlsplit(urllib.parse.urljoin(url, target)) if target else None
             if not redirect:
@@ -1250,18 +1273,28 @@ def h_importkey(src: dict, run: Run) -> None:
     New shipments go into data/shipments.jsonl and get a correlation score.
     Each page gets one request for each poll. After a refusal (HTTP 401, 403, 429), a bot check, a timeout or a reset
     the handler reads no more page in this run: it stores the state of the pages that it read, and the fetch function makes
-    no more request to the host."""
+    no more request to the host.
+    No redirect is followed (round 56). An HTTP 3xx answer is a page error ("redirect not followed"): the handler does not
+    parse it, and the state of that page stays as it is. The answer number REDIRECT_STOP of one run stops the host.
+    The health status after that stop is "error", not "blocked": a redirect is not a refusal, and the status "blocked" is
+    for a bot check or a login wall (the manual list of the report, and the readers of tools/importkey_directory).
+    The record of each HTTP 3xx answer (page name and status): one output line ("NOTE importkey.com <page name>: HTTP <status>
+    redirect not followed"), the key "redirects" of the state file (the last REDIRECT_KEEP records), and the health note.
+    The health note is short. Thus the redirects come before the other page errors in it, in a short form."""
     import correlate
     prof = correlate.load_profile()
     st = load_state(src["id"])
     first_run = "companies" not in st
     comp_state = st.get("companies", {})
     n_new = n_read = lane_n = 0
-    errs: list[str] = []                    # pages with no usable answer
+    errs: list[str] = []                    # pages with no usable answer (not the HTTP 3xx answers: see moved)
+    moved: list[tuple[str, int]] = []       # (page name, status): the HTTP 3xx answers of this run, redirect not followed
     lane_warn: list[tuple[str, str]] = []   # (kind, text): layout, state, fault
     lane_reads: list[dict] = []             # the reads of the lane pages of this run (lane_poll)
     lane_slugs = tuple(c["slug"] for c in src["companies"] if isinstance(c, dict) and c.get("lane_watch"))
     stop = ""
+    redirect_stop = False                   # True: the cause of the stop is the count of redirects, not a refusal
+    stop_moved = False                      # True: the page of the stop gave an HTTP 3xx answer (it is the last item of moved)
     DATA.mkdir(exist_ok=True)
     try:
         for c in src["companies"]:
@@ -1270,10 +1303,20 @@ def h_importkey(src: dict, run: Run) -> None:
             slug, role = c["slug"], c.get("role", "supplier")
             url = f"https://importkey.com/i/{slug}"
             host = urllib.parse.urlsplit(url).netloc
-            r = fetch(url)
+            r = fetch(url, redirect=False)
+            is_moved = 300 <= r.status < 400
+            if is_moved:
+                # The record of the fault. The line comes now: it is there also if the run stops before the health note.
+                moved.append((slug, r.status))
+                print(cut(f"NOTE importkey.com {slug}: HTTP {r.status} redirect not followed", LINE_MAX), flush=True)
             if r.blocked or host in _host_stopped:
-                stop = f"{slug}: " + (f"HTTP {r.status}" + (" (bot check)" if r.bot_check else "") if r.status else (r.err or "no answer")[:90])
+                stop = f"{slug}: " + (f"HTTP {r.status}" + (" (bot check)" if r.bot_check else "") + (" redirect not followed" if is_moved else "")
+                                      if r.status else (r.err or "no answer")[:90])
+                redirect_stop = not r.blocked and _redirects.get(host, 0) >= REDIRECT_STOP
+                stop_moved = is_moved
                 break
+            if is_moved:
+                continue
             if not r.ok:
                 errs.append(f"{slug} HTTP {r.status}")
                 continue
@@ -1326,20 +1369,30 @@ def h_importkey(src: dict, run: Run) -> None:
         except Exception as e:
             lane_warn.append(("fault", f"{type(e).__name__}: {e}"[:100]))
     st.update({"companies": comp_state, "last_ok": run.ts})
+    if moved:       # the full record of the redirects. A run with no redirect does not change this key.
+        was = st.get("redirects") if isinstance(st.get("redirects"), list) else []
+        st["redirects"] = (was + [{"slug": s, "status": n, "ts": run.ts} for s, n in moved])[-REDIRECT_KEEP:]
     save_state(src["id"], st)
     correlate.write_report()
     # The health note is short (300 characters): the warnings come first.
     note = []
+    listed = moved[:-1] if stop_moved else moved        # the text of the stop already has the page of the stop
+    red = "redirects not followed: " + ", ".join(f"{s} {n}" for s, n in listed) if listed else ""
     if stop:
-        note.append(f"STOPPED at {stop}; {n_read} of {len(src['companies'])} pages read, no more request to importkey.com in this run")
+        end = f"; {n_read} of {len(src['companies'])} pages read, no more request to importkey.com in this run"
+        # A long cause of the stop is cut, so that the redirects stay in the 300 characters. No redirect: no cut.
+        note.append("STOPPED at " + cut(stop, max(60, 300 - len("STOPPED at ") - len(end) - len(red) - 2)) + end)
+    if red:
+        note.append(red)
     for kind, head in (("layout", "LAYOUT WARNING"), ("fault", "LANE WATCH FAULT"), ("state", "LANE STATE REPAIRED")):
         texts = [t for k, t in lane_warn if k == kind]
         if texts:
             note.append(f"{head}: " + "; ".join(texts))
-    note.append(f"{len(src['companies'])} company pages, {n_new} new shipment records, {len(errs)} page errors"
-                + (" (" + ", ".join(errs[:4]) + (", ..." if len(errs) > 4 else "") + ")" if errs else "")
+    shown = ([f"{len(listed)} redirects"] if listed else []) + errs[:4]
+    note.append(f"{len(src['companies'])} company pages, {n_new} new shipment records, {len(listed) + len(errs)} page errors"
+                + (" (" + ", ".join(shown) + (", ..." if len(errs) > 4 else "") + ")" if shown else "")
                 + (f"; lane watch (round 50): {lane_n} pages" if lane_n else ""))
-    run.set_health(src, "blocked" if stop else "error" if errs or lane_warn else "ok", "; ".join(note))
+    run.set_health(src, "blocked" if stop and not redirect_stop else "error" if stop or errs or moved or lane_warn else "ok", "; ".join(note))
 
 
 # --------------------------------------------------------------------------

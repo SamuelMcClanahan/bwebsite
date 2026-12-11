@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-10, 21:30 UTC. The read continues. This section gets the final counts when the job is complete.**
+**State: 2026-12-11, 01:35 UTC. The read is paused (stop file of 00:04 UTC). It continues after the poll of 10:17 UTC shows that the host answers. See `HANDOFF.md`. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3886,7 +3886,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 **Part 5. Host state.** 11 of approximately 1,090 requests got HTTP 525 or 520 (a fault between the content network and the server of the site; not a refusal). No address got a second request. At 21:29 UTC the reader got 2 such answers in 20 requests and stopped itself (stop file). The read starts again only after a scheduled poll shows that the host answers.
 
-**Part 6. Plan.** The 28 Taiwan pages with a class word in the name (Part 7), then Taiwan (2,245 pages left), then Pakistan (46 with a sports word, 635 small firms with a date from 2026-09-01), India (128 with a sports, ball, toy, rubber or foam word; then 2,439 small firms with a date from 2026-10-01), the rest of Hong Kong, the United States letter A pages (to find other name forms of AndyMark), China (directory 2,417 pages, then firms by name words). Then an audit of all new rows by agents.
+**Part 6. Plan.** (Updated after Part 8: the 28 class pages and the United States letter A pages are done; Taiwan has 2,044 pages left.) Next: 3 new name forms of Part 8 (`andy-mark`, `asf-global-logistics`, `asf-global-847-walt-miller-street`), then Taiwan, then Pakistan (46 with a sports word, 635 small firms with a date from 2026-09-01), India (128 with a sports, ball, toy, rubber or foam word; then 2,439 small firms with a date from 2026-10-01), the rest of Hong Kong, the United States letter A pages (to find other name forms of AndyMark), China (directory 2,417 pages, then firms by name words). Then an audit of all new rows by agents.
 
 **Part 7. Audit of the first 660 pages (2026-12-10, 3 agents, offline; 2 auditors and 1 skeptic who tried to prove them wrong).**
 
@@ -3911,6 +3911,27 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 - 12 pages got no answer (server fault) and get no second try.
 
 **Result of Part 7: A = 0.76 and B = 0.64 do not change.**
+
+**Part 8. Second read slice (2026-12-10 23:13 UTC to 2026-12-11 00:04 UTC).** The poll of 22:17 UTC got an answer for 51 of 52 importkey.com pages (1 HTTP 525, no refusal). Thus I removed the stop file at 23:13 UTC, after the poll window.
+
+| Step | Result | Level |
+|---|---|---|
+| 28 Taiwan pages with a class word in the name (Part 7) | 27 with records, 1 server fault (Toyota Tsusho Taiwan). The goods are seals, O-rings, gaskets, tires, mallets, foam sheet for an industrial buyer, chair arms, Christmas balls (decorations), remote-control models, skateboard parts, exercise equipment, orthopaedic goods. Each season row has a named buyer, but 1 row (Winner Rubber, rubber cleats, buyer HT Enterprises). No ball, no inflatable, no single custom item for a hidden buyer. | CONFIRMED |
+| United States directory, letter A (373 of 374 pages, 37,284 firms) | AndyMark has 2 name forms: `andymark-inc` (140 shipments, "Last Updated" 2026-02-03; the poll reads this page) and `andy-mark` (38 shipments, 2024-11-14; not read). ASF has more name forms than the poll reads: `asf-global-logistics` (95, 2026-04-05), `asf-global-847-walt-miller-street` (4, 2026-08-22), `asf-logistics-inc` (998), `asf-logistics` (427), `asf-shipping-services` (296), `asf-keystone-inc` (112). No other AndyMark form (no "AM", "ANDY MARK INC", "ANDYMARK LLC"). | CONFIRMED (directory rows) |
+| Meaning of the AndyMark directory date | No row in the name of AndyMark as buyer after 2026-02-03 in this database. This agrees with the lead: the season lots of AndyMark come in the name of a forwarder (ASF Global). The directory date can differ from the page (Part 2). | LIKELY |
+| 145 more Taiwan pages (selection of Part 7) | 140 with records. 631 season rows in this slice, 49 with a hidden buyer. The one hidden row with a class word is hardware (rubber socket and latch, Jingwell Industrial). The key texts (`SSI/`, `ABDCS2600K`, `95066940`, `PO T` and 5 digits, RUGBY, ANDYMARK, KOKOMO, SOLITAIRE, ASF GLOBAL, MACRO GIANT): 0 real hits (1 false hit on a swimwear row). | CONFIRMED |
+| Host state | 6 server faults (HTTP 520 or 525) in approximately 160 requests. At 00:04 UTC the reader stopped itself (2 faults in 20 requests; stop file). In all of round 56: 1,616 requests, 18 server faults, 0 refusals. | CONFIRMED |
+
+Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India, Pakistan, Hong Kong and China selections: 0 read.
+
+**Result of Part 8: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
+
+**Part 9. Repair of the poll scripts (2026-12-11).** A rules reviewer of round 56 found 3 defects in the scheduled poll scripts. A builder agent repaired them on a copy and a verifier agent tried to break the repair (3 rounds, 0 real requests, final verdict READY with 6 low defects only). The repair is in the repository now:
+- F1 (`tracker.py`): no redirect is followed for importkey.com (new set `NO_REDIRECT_HOSTS`). An HTTP 3xx answer gets no second request, is not parsed, is not "not found", and is recorded (output line, state file, health note). The third redirect of one run stops the host for that run.
+- F2 (`scan_suppliers.py`): one page address for each firm, no guessed forms. Order: the name in `suppliers.json`, the page that an earlier scan found, the exact address of the company directory (`data/directory/directory_*.jsonl.gz`), the site's own name scheme. The result has the key `slug_source`. A full scan now asks for 6,935 addresses at most (before: up to 14,809).
+- F3 (`scan_suppliers.py`): no request in the poll windows (10:05 to 11:12 and 22:05 to 23:12 UTC), tested before each request. The switch `--after-poll` is for the scheduled poll only: then the scan does not wait, and it makes no request if the poll stopped its requests to importkey.com less than 2 hours before.
+- Tests: `tests/run_tests.sh` (464, 51 and 102 tests; all pass; no network).
+- Open low defects (not repaired, no rule break with the sources of today): 280 firms in `suppliers.json` have a given page name that differs from the page that an earlier scan found, and 322 given names are longer than 35 characters (a data correction needs the owner's approval); host test by exact text (an address with `www.` or a port would get `-L`); `h_head` uses `curl -I -L` directly (no importkey.com address uses it); with `--after-poll` the scan does not wait for the next window (a full scan takes approximately 8 hours); 2 small text functions treat non-ASCII names differently.
 
 Scripts: `tools/importkey_directory/`. Data: `data/directory/`.
 

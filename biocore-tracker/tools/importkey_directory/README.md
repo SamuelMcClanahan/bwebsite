@@ -1,7 +1,9 @@
 # ImportKey company directory (round 56, 2026-12-10)
 
-These scripts are a record of the round 56 job. They are stored as they ran. The folder constant `BASE` in each
-script points to the scratch folder of the session that ran them. Change `BASE` (and `REPO`) before a new run.
+These scripts are a record of the round 56 job. They are stored as they ran, with one exception: `dir_scan.py` has
+2 changes that the repair of `scan_suppliers.py` made necessary (see "Changes after the run"). The folder constant
+`BASE` in each script points to the scratch folder of the session that ran them. Change `BASE` (and `REPO`) before a
+new run.
 
 ## What the directory is
 
@@ -35,6 +37,22 @@ Two review passes by independent agents (round 56). Pass 1 found 6 high defects 
 the new versions offline with a fake `curl` (962 calls, 0 real requests) and gave replacement files that pass all its
 tests (answer matrix 66 of 66). `rk.py`, `dir_fetch.py` and `dir_scan.py` are these replacement files.
 `sm_fetch.py` has the same fixes but was not tested by an agent.
+
+## Changes after the run
+
+`dir_scan.py` uses `scan_suppliers.scan_one`. The repair of round 56 changed that function. `dir_scan.py` got 2 changes
+to keep its rules:
+
+1. `scan_one` gets its page name from `scan_suppliers.page_slug`. `dir_scan.py` puts its own function in that place:
+   the page name is the name of the selection row, with no change. The request goes to the address that the journal
+   has. The row has `slug_source` = `directory`. (Before the repair, `dir_scan.py` put its function in the place of
+   `slug_variants`. `scan_one` does not call that function now.)
+2. `scan_one` sets the key `fault` for an HTTP 200 answer with no content. That answer can be a soft block.
+   `dir_scan.py` stops the host for it, as it did before. Only a page that the parser cannot read (an exception) is
+   an exception from the stop "HTTP 200 with no records".
+
+These 2 changes have tests with a stub in the place of curl (no request). `dir_scan.py` did not run on the network
+after these changes.
 
 ## Data
 
