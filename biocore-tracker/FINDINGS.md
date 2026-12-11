@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-11, 01:35 UTC. The read is paused (stop file of 00:04 UTC). It continues after the poll of 10:17 UTC shows that the host answers. See `HANDOFF.md`. This section gets the final counts when the job is complete.**
+**State: 2026-12-11, 03:35 UTC. The read continues in slices (slice B ended at 03:28 UTC, Part 10; slice C runs until 05:24 UTC). The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3933,6 +3933,31 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - Tests: `tests/run_tests.sh` (464, 51 and 102 tests; all pass; no network).
 - Data correction (2026-12-11): in `suppliers.json`, 280 firms had a given page name that differs from the page that an earlier scan found. The given name now is the found page. 206 given names were longer than 35 characters (the site cuts names at 35) and never gave a page: they are removed, and the scan uses the next source. The old value of each changed firm is in the key `importkey_slug_old`. Tests pass.
 - Open low defects (not repaired, no rule break with the sources of today): host test by exact text (an address with `www.` or a port would get `-L`); `h_head` uses `curl -I -L` directly (no importkey.com address uses it); with `--after-poll` the scan does not wait for the next window (a full scan takes approximately 8 hours); 2 small text functions treat non-ASCII names differently.
+
+**Part 10. Read slice B (2026-12-11, 02:05 to 03:28 UTC).** I removed the stop file of 00:04 UTC at 02:05 UTC, after a rest of 2 hours (restart rule of `HANDOFF.md` Part 3 step 5).
+- The 3 new name forms of the United States directory: `andy-mark` is a buyer "MARK" (Chinese clothing and furniture, 2024), not AndyMark. `asf-global-847-walt-miller-street` is Sevenseas Global Express, Colombo to Savannah, clay artware (May to August 2026). `asf-global-logistics` (stored scan, not read again) is Seamaster Shanghai to Long Beach, furniture and mattress covers. None is relevant. (CONFIRMED)
+- Taiwan class pages: 949 of 2,044 read (stop at the time limit, no stop file). 942 pages with records, 3,930 rows, 2,915 rows of the season (arrival from 2026-07-01), 157 of them with a hidden buyer. 7 server faults (HTTP 525, each with a rest of 60 s, never 2 in 20 requests), 0 refusals. (CONFIRMED)
+- Key texts (SSI/, 95066940, ABDCS2600K, PO T plus 5 digits, T3 plus 4 digits, RUGBY, ANDYMARK, KOKOMO, SOLITAIRE, ASF GLOBAL, MACRO GIANT, EX5464, INFLATABLE, BLADDER, BIOCORE): 0 hits. (CONFIRMED)
+- Hidden-buyer rows of the season to Norfolk, Chicago, Baltimore, Charleston or Savannah: 4 (subwoofer amplifiers and fan assemblies to Savannah). Level-1 rows (hidden buyer and a goods word): fidget balls and weighted vests (Keep Well Sports, to New York), basketballs (Continental Chemical, Yantian to Los Angeles), size 5 footballs (KD Sports, India to Los Angeles and New York), rubber hoses, ball studs, valves, hand tools. No row fits a game piece lot to AndyMark. (CONFIRMED rows; LIKELY not relevant)
+- Taiwan class pages tried to now: 1,680 of 2,775; 1,095 are left. Read slice C started at 03:29 UTC (Taiwan, then Pakistan A, deadline 05:24 UTC).
+
+**Result of Part 10: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
+
+**Part 11. Kit count and field count with the billed weights (2026-12-11, question of the user; all GUESS).** This combines the size table of section 0.15 (size 5 52%, size 4 25%, size 3 11%, midi 9%, mini 3%, if A), the billed weights of section 2.1.1 (kit 5 lb, 1/5 field 11 lb) and the price model of section 0.20 ($n/k = 2.41$ to $2.69$, $F = 5n$).
+- Kit count for each class: size 5: 3 (35%), 4 (55%), 5 (10%); size 4: 4 or 5 (50% each); size 3: 5 or 6 (50% each); midi: 5 to 10; mini: 8 to 17.
+
+| Kit $k$ | 1/5 field $n$ | Full field $F$ | Chance if A |
+|---|---|---|---|
+| 3 | 8 | 40 | 18% |
+| 4 | 10 | 50 | 41% |
+| 5 | 12 or 13 | 60 or 65 | 24% |
+| 6 | 15 or 16 | 75 or 80 | 8% |
+| 7 to 10 | 17 to 27 | 85 to 135 | 6% |
+| 11 or more | 28 or more | 140 or more | 3% |
+
+- Kit 3 to 5: 83% if A. This agrees with the value 85% of section 0.42 Part 8.
+- If not A (24%): the best other candidate is a foam piece (kit approximately 12, field approximately 150; section 0.20). No foam lot is visible.
+- "Full field" is the count staged for one match only if AndyMark uses the term as in 2026 (65 to 70%, section 0.22).
 
 Scripts: `tools/importkey_directory/`. Data: `data/directory/`.
 
