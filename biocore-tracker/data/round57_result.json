@@ -1,0 +1,899 @@
+{
+ "res": [
+  {
+   "angle": "first",
+   "sweep": {
+    "items": [
+     {
+      "claim": "FIRST published '2027 KitBot Shopping List' on the FRC blog on 2026-12-09 (corrected ~10:30am ET the same day for a bumper bracket part number). It lists only parts teams must buy beyond the Kickoff Kit: 1/2in and 3/4in plywood, 3D-print or PVC material for 1/2in hex spacers (0.48in x2, 0.729in x2, 1.471in x2, 2.465in x18, 0.103in x6), 0.118in polycarbonate, AM-3233B corner brackets, wood screws, pool-noodle bumpers, fabric, tape and paint. It says nothing about BIOCORE or the scoring element (no size, shape, material, intake, or wheel hints). Text: 'Only 31 more days until Kickoff!'",
+      "date": "2026-12-09",
+      "url": "https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027",
+      "level": "CONFIRMED",
+      "why_it_matters": "This is the only new FIRST blog post since the last sweep. It holds no fact about the game piece. The 18 spacers of 2.465in are the only odd item, and they could be roller or intake shaft spacing, but that is a GUESS."
+     },
+     {
+      "claim": "The FIRST Robotics Competition YouTube channel uploaded 'Coffee with Collin - New Match Start Process' on 2026-12-07 18:55 UTC (video lB8P-D_10a8). Description: 'Come behind the scenes of FIRST Robotics Competition Field Filming to learn about the new match start process for BIOCORE presented by Haas.' I could not view the video content or transcript because YouTube showed a 'Sign in to confirm you're not a bot' wall, so I stopped there.",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=lB8P-D_10a8",
+      "level": "CONFIRMED",
+      "why_it_matters": "This is a December FIRST YouTube upload with BIOCORE field-filming footage, so it may show field elements or scoring elements in the background. A person should watch it by hand."
+     },
+     {
+      "claim": "The official BIOCORE teaser 'Get Ready to Grow with BIOCORE' was posted to the FIRSTRoboticsCompetition YouTube channel on 2026-11-13 20:29 UTC (video Ksc0ZJl8NqQ). Description: 'special sneak peek at the 2027 FIRST Robotics Competition season ... full game reveal on January 9, 2027.' The channel RSS feed shows no other uploads between 2026-05-20 and 2026-12-07.",
+      "date": "2026-11-13",
+      "url": "https://www.youtube.com/watch?v=Ksc0ZJl8NqQ",
+      "level": "CONFIRMED",
+      "why_it_matters": "The teaser predates the cutoff, but it may not be in the current file. The community reads its imagery (birds taking fruit from trees, planting and sprouting) as a game-piece hint."
+     },
+     {
+      "claim": "FIRST Wisconsin has a post titled 'FIRST Drops BIOCORE Teaser Video'. The page body did not render, so its date and content are unknown.",
+      "url": "https://www.firstwisconsin.org/post/first-drops-biocore-teaser-video",
+      "level": "CONFIRMED",
+      "why_it_matters": "Confirms the teaser release was noted by a regional partner. It adds no new fact about the piece."
+     },
+     {
+      "claim": "FRC Team Blast of 2026-12-10 contains only a link to the KitBot shopping list, a goal-setting resource (with Teams 581 and 1678), the 'January 9 2027 Kickoff of BIOCORE presented by Haas' date, a WPI animation webinar (Dec 15), the Kamen scholarship and the mentor search filters. It has nothing on the scoring element, the Season Specific Box, box size or weight, or pre-orders.",
+      "date": "2026-12-10",
+      "url": "https://info.firstinspires.org/frc-blast-12-10-26?hsLang=en",
+      "level": "CONFIRMED",
+      "why_it_matters": "This is the newest official FRC communication, and it shows no new piece info as of 2026-12-10."
+     },
+     {
+      "claim": "FRC Team Blast of 2026-12-03 says every team will receive a 4 GB Systemcore in the 2027 Season Specific Box of the Kickoff Kit. It also covers Systemcore on sale, regrants, the Digital Animation Award, and a Championship conferences RFP. Nothing on the scoring element.",
+      "date": "2026-12-03",
+      "url": "https://info.firstinspires.org/frc-blast-12-3-26?hsLang=en",
+      "level": "CONFIRMED",
+      "why_it_matters": "Confirms the Season Specific Box holds a Systemcore as well as the scoring elements. This bears on any later box size or weight figure, which would not reflect the scoring elements alone."
+     },
+     {
+      "claim": "FIRST blog 'Systemcore Shipping Details' (2026-12-02, Collin Fultz): Systemcore spares on sale from Dec 3, shipping from late December, and 'All Systemcore, including those in the Kickoff Kit, will ship with power input cables in the box.' Nothing on the scoring element or box dimensions.",
+      "date": "2026-12-02",
+      "url": "https://www.firstinspires.org/community-blog/2026-systemcore-shipping-details",
+      "level": "CONFIRMED",
+      "why_it_matters": "Adds to the known contents of the Season Specific Box. Nothing on the piece."
+     },
+     {
+      "claim": "FIRST's Kit of Parts resource page still lists the 2027 'Season Specific' box, the Black Tote and the Drive Base Kit as 'size and weight tbd' as of 2026-12-11. FIRST Choice Priority List runs Jan 9-18 2027 and Open Ordering Jan 29 - Apr 21 2027.",
+      "date": "2026-12-11",
+      "url": "https://www.firstinspires.org/resources/library/frc/kit-of-parts",
+      "level": "CONFIRMED",
+      "why_it_matters": "There is no box size or weight for 2027 yet. Watch this page and the pre-kickoff blog post for the Season Specific Box dimensions, which would limit the possible size and count of the scoring elements."
+     },
+     {
+      "claim": "Baseline for comparison: for 2026 (REBUILT, foam ball FUEL), FIRST gave the Season Specific box as about 18.25 x 12 x 11 in and about 8 lbs. The Black Tote was about 27 x 17 x 15 in, 45 lbs, the Drive Base box about 7 x 7 x 33 in, 28 lbs, and the Gray Tote about 27 x 17 x 15 in, 60 lbs. This was in the post 'Just a Few Days Until Kickoff', dated 2026-01-07.",
+      "date": "2026-01-07",
+      "url": "https://www.firstinspires.org/community-blog/2026-just-a-few-days-until-kickoff",
+      "level": "CONFIRMED",
+      "why_it_matters": "This shows when and how FIRST publishes box dimensions: a few days before Kickoff, so expect about 2027-01-05 to 01-07. It also gives a baseline to compare the 2027 Season Specific Box against."
+     },
+     {
+      "claim": "No FIRST blog post titled 'Counting Down to 2027 Kickoff' and no 2027 box size or weight post exists yet. The FRC and Kickoff topic listings show the newest posts as 2027 KitBot Shopping List (Dec 9) and Systemcore Shipping Details (Dec 2). The 2026-season analog was '2025 Counting Down to 2026 Kickoff'.",
+      "date": "2026-12-11",
+      "url": "https://www.firstinspires.org/community-blog/topic/frc",
+      "level": "CONFIRMED",
+      "why_it_matters": "A negative result: the countdown post and the box-size post have not been published yet."
+     },
+     {
+      "claim": "The FRC game-and-season page has no new scoring element, field or teaser text. It still says only that BIOCORE releases January 9 2027 and that teams 'delve into the heart of what sustains life on Earth'. The hashtags are #BIOCORE and #FIRSCANOPY (sic).",
+      "date": "2026-12-11",
+      "url": "https://www.firstinspires.org/programs/frc/game-and-season",
+      "level": "CONFIRMED",
+      "why_it_matters": "A negative result: the official page has no new piece info."
+     },
+     {
+      "claim": "LearnFRC 'FRC 2027 BIOCORE: Everything We Know Before Kickoff' (first published 2026-08-03, updated 2026-12-06 and 2026-12-09) repeats FIRST's statements: one scoring element type, a holding limit greater than one, a custom item, AndyMark am-5901_kop and am-5901_partial (5 partials = full field), pre-orders opened 2026-06-08, and shipping from 2027-01-11. It gives no shape, size or material. Its speculation covers terrain, pick-and-place, and a warning not to assume the piece resembles the FTC BIOBUZZ pieces.",
+      "date": "2026-12-09",
+      "url": "https://learnfrc.com/blog/frc-2027-biocore",
+      "level": "CONFIRMED",
+      "why_it_matters": "The most recently updated community summary adds nothing about the piece, which shows there is no public leak as of Dec 9."
+     },
+     {
+      "claim": "In the Chief Delphi Rumor Mill thread '2027 Game Predictions: BIOCORE Presented by Haas' (500+ posts, 31+ pages), posters say the BIOCORE logo shows an oblong yellow object, read as a seed or an American football. Some predict football-shaped Nerf-type or inflatable pieces. One post lists the live community guesses as 'rubber football / seed / collapsible torus / foam ellipsoid' and says 'Shape is still secret.' Seen only in search snippets; the host was not opened, and post dates are unclear.",
+      "url": "https://www.chiefdelphi.com/t/2027-game-predictions-biocore-presented-by-haas/519808?page=31",
+      "level": "LIKELY",
+      "why_it_matters": "The community already guesses an oblong, football-like and possibly inflatable piece, which matches the lead of an inflatable rugby-shaped ball. The guesses themselves are GUESS level. I found no one in public linking the piece to an Indian ball maker or to a rugby ball by name."
+     },
+     {
+      "claim": "A Chief Delphi post (#381 by Karston) in the same thread reads the teaser as hinting that game pieces start high up (birds grabbing fruit from trees) and as showing planting and sprouting elements. Seen only in a search snippet.",
+      "url": "https://www.chiefdelphi.com/t/2027-game-predictions-biocore-presented-by-haas/519808/381",
+      "level": "LIKELY",
+      "why_it_matters": "A community reading of the teaser imagery. The content is GUESS level."
+     },
+     {
+      "claim": "A Chief Delphi thread '2358 Bearbotics Build Blog 2027 BIOCORE Open Alliance' exists. The snippet mentions a pre-kickoff meeting around 12/19. A GitHub repo TripleHelixProgramming/Biocore (2027 robot code) appears in search results. Neither host was opened.",
+      "url": "https://www.chiefdelphi.com/t/2358-bearbotics-build-blog-2027-biocore-open-alliance/525643",
+      "level": "LIKELY",
+      "why_it_matters": "These are Open Alliance and team sources that will post quickly after Kickoff. Neither showed piece info before Kickoff."
+     },
+     {
+      "claim": "No public web, Reddit-snippet, Bluesky, FUN or FRCTeams mention was found that ties the BIOCORE scoring element to Sporting Syndicate International, a rugby ball, or a specific supplier. Searches for 'Sporting Syndicate' together with FIRST robotics returned nothing relevant.",
+      "date": "2026-12-11",
+      "url": "https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements",
+      "level": "CONFIRMED",
+      "why_it_matters": "A negative result: the import-record lead is still not public in the FRC community."
+     }
+    ],
+    "searched": [
+     "BIOCORE FRC 2027 game piece",
+     "\"FIRST CANOPY\" FRC 2027",
+     "FIRST Robotics blog December 2026 kickoff 2027",
+     "\"2027 KitBot Shopping List\" FIRST",
+     "BIOCORE scoring element rugby ball FRC",
+     "\"BIOCORE\" FRC 2027 game piece guess oval inflatable",
+     "\"Kickoff Kit\" \"Season Specific\" 2027 FRC box",
+     "\"Counting Down to\" 2027 Kickoff FIRST robotics",
+     "FRC BIOCORE team blog December 2026 game piece prediction",
+     "BIOCORE presented by Haas teaser video YouTube FRC",
+     "site:reddit.com FRC BIOCORE game piece",
+     "FRCTeams BIOCORE 2027",
+     "\"BIOCORE\" robotics kickoff 2027 team news December (extended)",
+     "\"FIRST Drops BIOCORE Teaser Video\"",
+     "\"Get Ready to Grow with BIOCORE\"",
+     "\"Coffee with Collin\" match start process BIOCORE",
+     "chiefdelphi BIOCORE scoring element speculation",
+     "Firstupdatesnow FUN 2027 kickoff BIOCORE",
+     "\"am-5901\" AndyMark",
+     "2358 Bearbotics build blog 2027 BIOCORE open alliance",
+     "\"Sporting Syndicate\" FIRST robotics ball",
+     "BIOCORE sneak peek teaser FRC 2027 what we saw seed pod game piece (extended)",
+     "bsky.app BIOCORE FRC game piece",
+     "\"2027 Game Predictions\" BIOCORE rugby OR oval OR football OR inflatable (extended)",
+     "BIOCORE logo oblong yellow seed game piece FRC",
+     "chiefdelphi \"BIOCORE\" Presented by Haas page 31 rumor mill",
+     "\"BIOCORE\" FRC \"holding limit\" scoring element 2027 kit quantity",
+     "FRC 2027 \"new match start process\" BIOCORE",
+     "FRC 2027 game piece leak kickoff kit January 2027 scoring element shape",
+     "FETCHED: firstinspires.org community-blog topic/frc and topic/kickoff listings",
+     "FETCHED: 2026-kitbot-shopping-list-for-2027, 2026-systemcore-shipping-details, 2026-kit-of-parts-reminder-for-2027, 2026-just-a-few-days-until-kickoff",
+     "FETCHED: resources/library/frc/kit-of-parts, programs/frc/game-and-season, robotics/frc/kickoff, team-blast-archive",
+     "FETCHED: info.firstinspires.org frc-blast-12-10-26 and frc-blast-12-3-26",
+     "FETCHED: learnfrc.com/blog/frc-2027-biocore, firstwisconsin.org teaser post and tag page (bodies did not render)",
+     "FETCHED: YouTube oEmbed for Ksc0ZJl8NqQ; FRC channel page and public RSS feed (channel_id UCHA7zyPRS3VPDvl4ehss-zw); watch page lB8P-D_10a8 (stopped at bot-check wall)"
+    ],
+    "notes": "Bottom line: there is nothing new about the piece's size, shape, material, count or supplier from FIRST or the FRC community since the 2026-12-10 sweep. The new items since 2026-12-09 are the KitBot shopping list (Dec 9), Team Blast (Dec 10), and one FRC YouTube upload, 'Coffee with Collin - New Match Start Process' (Dec 7). That upload shows BIOCORE field filming behind the scenes, so it may show field or game elements. A human should watch it, because YouTube served me a 'confirm you're not a bot' wall and I did not try to get around it. The Nov 13 teaser 'Get Ready to Grow with BIOCORE' may also be worth a manual frame-by-frame look. Community speculation on Chief Delphi (snippets only) already leans toward an oblong, football-like or seed-like piece, possibly inflatable, because of an oblong yellow object in the BIOCORE logo. That fits the rugby-ball lead, but no one publicly names a supplier or a rugby ball. Things to watch next: the FIRST blog's pre-Kickoff 'just a few days until kickoff' post with Season Specific Box dimensions and weight (for 2026 it came out on Jan 7 and gave 18.25x12x11 in, about 8 lb), and the Kit of Parts page, which still says 'size and weight tbd'. Hosts I did not open, per the rules: chiefdelphi.com, github.com (including a workers.dev mirror that appeared in results), andymark.com, and reddit.com. All URLs here came from page links or search results; I guessed none. I used no memory content."
+   },
+   "verdicts": {
+    "verdicts": [
+     {
+      "claim": "FIRST published '2027 KitBot Shopping List' on 2026-12-09 (corrected ~10:30am ET for the bumper bracket part number); parts only, no BIOCORE or scoring-element info; 'Only 31 more days until Kickoff!'",
+      "refuted": false,
+      "is_new": true,
+      "url": "https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027",
+      "reason": "CONFIRMED by reading the page. Its date is December 9, 2026, by FIRST Robotics Competition Staff, with the note 'Updated 12/9/2026 at ~10:30am ET: The part number and link for the bumper bracket has been corrected.' The spacer list matches the claim: 1/2in hex spacers, 30 in total (0.48in x2, 0.729in x2, 1.471in x2, 2.465in x18, 0.103in x6). Other parts listed: PLA+ filament or 3/4in Sch 40 PVC (60in), 1/2in and 3/4in plywood, 0.118in polycarbonate, am-3233b Bumper Wood Corner Bracket x4, #8 wood screws, 2.5in foam noodles, red and blue fabric, tape, and optional white paint. The page does not mention BIOCORE or a game piece. It is new (dated after 12-09) but holds no fact about the piece. That the 2.465in spacers hint at the piece is a GUESS only."
+     },
+     {
+      "claim": "FRC YouTube uploaded 'Coffee with Collin - New Match Start Process' on 2026-12-07 18:55 UTC (lB8P-D_10a8); its description mentions BIOCORE field filming.",
+      "refuted": true,
+      "is_new": true,
+      "url": "https://www.youtube.com/watch?v=lB8P-D_10a8",
+      "reason": "Partly verified. YouTube oEmbed CONFIRMS the title 'Coffee with Collin - New Match Start Process' and the author FIRSTRoboticsCompetition (@FIRSTRoboticsCompetition). The watch URL returns a 303 redirect to /shorts/lB8P-D_10a8, so this is a YouTube Short and not a full video, which the claim does not say. I could NOT verify the upload date/time (2026-12-07 18:55 UTC) or the description text. The page served a reCAPTCHA bot wall, so I stopped there, and web search found no copy of it. Because the date and the BIOCORE description are unverified, this is marked refuted by default. The video's existence and title are CONFIRMED. A person should still view the Short by hand. Being a short clip, it may show less of the field than expected."
+     },
+     {
+      "claim": "Official BIOCORE teaser 'Get Ready to Grow with BIOCORE' posted to FRC YouTube on 2026-11-13 20:29 UTC (Ksc0ZJl8NqQ); RSS shows no other uploads between 2026-05-20 and 2026-12-07.",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://www.youtube.com/watch?v=Ksc0ZJl8NqQ",
+      "reason": "YouTube oEmbed CONFIRMS the title 'Get Ready to Grow with BIOCORE' and the channel FIRSTRoboticsCompetition. Chief Delphi search snippets (thread 'Get Ready to Grow with BIOCORE - game teaser', https://www.chiefdelphi.com/t/get-ready-to-grow-with-biocore-game-teaser/526167) refer to 'The 11/13/2026 teaser video released by FIRST'. They describe it as 30 seconds long, with a bird dropping three berries taken from a tree at about 0:09 and a squirrel burying a nut. That makes the date LIKELY. I could not verify the exact time (20:29 UTC) or the RSS claim about no other uploads, because the channel page and the video page were bot-walled and I do not have the feed's channel ID. The item is OLD (from before 12-09). The detail of three berries dropped at 0:09 is a possible count hint at GUESS level."
+     },
+     {
+      "claim": "FIRST Wisconsin has a post titled 'FIRST Drops BIOCORE Teaser Video'; body did not render.",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://www.firstwisconsin.org/post/first-drops-biocore-teaser-video",
+      "reason": "CONFIRMED that the page exists with that title. The body, date and author did not render for me either. It adds no fact about the piece. Probably not new, because the teaser is from 2026-11-13."
+     },
+     {
+      "claim": "FRC Team Blast 2026-12-10 contains only KitBot list link, goal-setting resource (581, 1678), Jan 9 Kickoff date, WPI animation webinar Dec 15, Kamen scholarship, mentor search filters; nothing on scoring element/box/pre-orders.",
+      "refuted": false,
+      "is_new": true,
+      "url": "https://info.firstinspires.org/frc-blast-12-10-26?hsLang=en",
+      "reason": "CONFIRMED by reading the page. Topics: goal setting (Teams 581 and 1678), the KitBot Shopping List link, Kickoff on Sat Jan 9 2027, a WPI Digital Animation webinar on Dec 15 2026 at 7:30pm ET, the Kamen scholarship (deadline Feb 2 2027), and the new Team & Event Search mentor filters. It does not mention the scoring element, game piece, Season Specific Box, box size or weight, pre-orders, or AndyMark. It is new but holds no fact about the piece."
+     },
+     {
+      "claim": "FRC Team Blast 2026-12-03: every team gets a 4 GB Systemcore in the 2027 Season Specific Box; also Systemcore on sale, regrants, Digital Animation Award, Championship conferences RFP; nothing on scoring element.",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://info.firstinspires.org/frc-blast-12-3-26?hsLang=en",
+      "reason": "CONFIRMED by reading the page. It says all teams receive a 4 GB Systemcore in the 2027 Season Specific Box of the Kickoff Kit. It also covers regrants, Systemcore on sale, the Digital Animation Award (deadline Jan 12), and the Championship conferences RFP (deadline Jan 31). It does not mention the scoring element. Small oddity: the header says 'December 3, 2027' and the body says 2026. The item is from before 12-09, so it is not new. Its relevance holds: any Season Specific Box weight FIRST later gives will include the Systemcore as well as the scoring elements."
+     },
+     {
+      "claim": "FIRST blog 'Systemcore Shipping Details' (2026-12-02, Collin Fultz): spares on sale Dec 3, shipping late December, all Systemcore incl. Kickoff Kit ship with power input cables; nothing on scoring element.",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://www.firstinspires.org/community-blog/2026-systemcore-shipping-details",
+      "reason": "CONFIRMED by reading the page: date December 2, 2026, author Collin Fultz. It says purchasing starts December 3, 'We expect Systemcore to begin shipping to teams in late December', and 'All Systemcore, including those in the Kickoff Kit, will ship with power input cables in the box.' Nothing on scoring elements or box dimensions. The item is from before 12-09, so it is not new."
+     },
+     {
+      "claim": "KoP resource page lists 2027 Season Specific box, Black Tote, Drive Base Kit as 'size and weight tbd' as of 2026-12-11; FIRST Choice Priority List Jan 9-18 2027, Open Ordering Jan 29 - Apr 21 2027.",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://www.firstinspires.org/resources/library/frc/kit-of-parts",
+      "reason": "CONFIRMED by reading the page today. All boxes, the Gray Tote included, show '(size and weight tbd)'. Priority List runs Jan 9-18 2027 and Open Ordering Jan 29 - Apr 21 2027. No mention of scoring elements. This is a negative result checked today, and it holds no new fact about the piece."
+     },
+     {
+      "claim": "Baseline: 2026 Season Specific box ~18.25x12x11 in, ~8 lbs; Black Tote ~27x17x15 in, 45 lbs; Drive Base ~7x7x33 in, 28 lbs; Gray Tote ~27x17x15 in, 60 lbs; post 'Just a Few Days Until Kickoff' dated 2026-01-07.",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://www.firstinspires.org/community-blog/2026-just-a-few-days-until-kickoff",
+      "reason": "CONFIRMED by reading the page. The title is 'Just a few days until Kickoff!', dated January 7, 2026. It gives the Season Specific box as '~18.25 in. x 12 in. x 11 in., ~8lbs', the Black Tote as '~27 in. x 17 in. x 15 in., ~45 lbs.', the Drive Base box as '~7 in. x 7 in. x 33 in., ~28 lbs.' and the Gray Tote as '~27 in. x 17 in. x 15 in., ~60 lbs.' This is older baseline context and not new."
+     },
+     {
+      "claim": "No 'Counting Down to 2027 Kickoff' or 2027 box size/weight post exists yet; newest FRC blog posts are KitBot Shopping List (Dec 9) and Systemcore Shipping Details (Dec 2).",
+      "refuted": false,
+      "is_new": true,
+      "url": "https://www.firstinspires.org/community-blog/topic/frc",
+      "reason": "CONFIRMED by reading the FRC topic listing today. The newest posts are '2027 KitBot Shopping List' (Dec 9 2026), 'Systemcore Shipping Details' (Dec 2), 'Systemcore On-sale Date Update' (Nov 17), '2027 Kit of Parts Reminders' (Nov 12) and 'Join Us at the 2027 FIRST Championship' (Nov 12). There is no countdown post and no box-size post yet. This is a negative result checked today. I did not separately check the Kickoff topic listing."
+     },
+     {
+      "claim": "FRC game-and-season page has no new scoring element/field/teaser text; says BIOCORE releases Jan 9 2027 and 'delve into the heart of what sustains life on Earth'; hashtags #BIOCORE and #FIRSCANOPY (sic).",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://www.firstinspires.org/programs/frc/game-and-season",
+      "reason": "CONFIRMED by reading the page today. It has the quoted 'delve into the heart of what sustains life on Earth', release on January 9, 2027 (stream at 12:00 p.m. ET), and the hashtags '#BIOCORE' and '#FIRSCANOPY' as spelled. It has no scoring element, no 2027 field details and no BIOCORE teaser; the only animation linked is from 2026. Negative result, nothing new about the piece."
+     },
+     {
+      "claim": "LearnFRC 'FRC 2027 BIOCORE: Everything We Know Before Kickoff' (pub 2026-08-03, updated 2026-12-06 and 2026-12-09) repeats FIRST statements; no shape/size/material; speculation incl. warning not to assume resemblance to FTC BIOBUZZ.",
+      "refuted": false,
+      "is_new": true,
+      "url": "https://learnfrc.com/blog/frc-2027-biocore",
+      "reason": "CONFIRMED by reading the page. It was first published August 3, 2026. The SystemCore section was refreshed December 6, 2026, and past windows were marked on December 9, 2026. It repeats: one scoring element type, holding limit greater than 1, KoP quantity greater than the limit, a custom item, am-5901_kop and am-5901_partial (1/5 field, five make a full field), pre-orders from June 8 2026, shipping from Jan 11 2027, no returns, and no extra elements through FIRST Choice. It gives no shape, size or material. Its speculation covers pick-and-place, terrain and color. It warns not to assume the piece resembles FTC BIOBUZZ (revealed Sept 12 2026). The page was updated recently, but it holds no new fact about the piece."
+     },
+     {
+      "claim": "Chief Delphi Rumor Mill thread '2027 Game Predictions: BIOCORE Presented by Haas' (500+ posts, 31+ pages): logo shows oblong yellow object read as seed/football; predictions of football-shaped Nerf/inflatable pieces; one post lists 'rubber football / seed / collapsible torus / foam ellipsoid' and 'Shape is still secret.'",
+      "refuted": true,
+      "is_new": false,
+      "url": "https://www.chiefdelphi.com/t/2027-game-predictions-biocore-presented-by-haas/519808?page=31",
+      "reason": "Partly corroborated through search snippets only; the host was not opened, per the rules. Snippets do support some of it as LIKELY: the thread exists; posters read the yellow oval in the BIOCORE logo as a seed or football; they guess a soft foam or inflatable ellipsoid with a holding limit of about 2-5; and the shape is not public. There is also a separate thread, 'Speculation: Could an American Football-Shaped Game Piece Be Used in a Future FRC Game?' (https://www.chiefdelphi.com/t/speculation-could-an-american-football-shaped-game-piece-be-used-in-a-future-frc-game/509619). I could NOT verify the quoted phrases 'rubber football / seed / collapsible torus / foam ellipsoid' or 'Shape is still secret'. An exact-phrase search returned nothing. I could not verify page 31 or the 500+ post count either; the highest page in search results was 30. Since the quoted text is unverified, this is marked refuted by default. The general community reading (seed or football shape, possibly inflatable) is LIKELY. Post dates are unknown, so I cannot show it is new."
+     },
+     {
+      "claim": "Chief Delphi post #381 by Karston reads the teaser as hinting game pieces start high (birds taking fruit from trees) and showing planting/sprouting elements.",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://www.chiefdelphi.com/t/2027-game-predictions-biocore-presented-by-haas/519808/381",
+      "reason": "LIKELY, from search snippets only; the host was not opened. Search lists '#381 by Karston' in that thread. A snippet reads 'gamepieces will begin high up, hinted at by the birds grabbing fruits from trees'. The 'planting/sprouting' part is not clearly in the snippets, though a squirrel burying a nut is mentioned in the teaser thread. The post date is unknown and is probably soon after the 11/13 teaser, so it is not new. The content is GUESS level."
+     },
+     {
+      "claim": "Chief Delphi thread '2358 Bearbotics Build Blog 2027 BIOCORE Open Alliance' exists (pre-kickoff meeting ~12/19); GitHub repo TripleHelixProgramming/Biocore exists.",
+      "refuted": true,
+      "is_new": false,
+      "url": "https://www.chiefdelphi.com/t/2358-bearbotics-build-blog-2027-biocore-open-alliance/525643",
+      "reason": "The Bearbotics thread exists (LIKELY, from search snippets). The snippets show Lake Zurich IL, a 20th season, Midwest Regional in week 4 and Granite City in week 6, a lost school sponsor, MK5n swerve, Kraken x44 motors, and an arm and shooter planned for either game type. Nothing in them about the game piece. I could NOT verify the 'pre-kickoff meeting around 12/19' detail. I could not verify the TripleHelixProgramming/Biocore repo either: a search returned nothing, and github.com may not be opened. Because two of its parts are unverified, this is marked refuted by default. Either way, it has no fact about the piece."
+     },
+     {
+      "claim": "No public web/Reddit/Bluesky/FUN/FRCTeams mention ties the BIOCORE scoring element to Sporting Syndicate International, a rugby ball, or a specific supplier.",
+      "refuted": false,
+      "is_new": false,
+      "url": "https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements",
+      "reason": "CONFIRMED as far as my searches reach. Searches for 'Sporting Syndicate' with FIRST robotics/BIOCORE, and for BIOCORE scoring element with rugby ball and India, gave no link between them; only generic rugby-ball makers in Jalandhar came up. The FIRST pre-order post (which I read) says only 'a custom item manufactured overseas with properties specific to BIOCORE'. It names no manufacturer or country, and no shape, size, material, price or per-SKU count. AndyMark appears only as the seller. I did not search Bluesky, FUN or FRCTeams myself. This is a negative result: the import lead is still not public."
+     }
+    ]
+   }
+  },
+  {
+   "angle": "vendors",
+   "sweep": {
+    "items": [
+     {
+      "claim": "FIRST posted the '2027 KitBot Shopping List' on 2026-12-09, by FIRST Robotics Competition Staff. The list has only off-the-shelf items for the KitBot and bumpers: 1/2in and 3/4in plywood, PLA+ filament or 3/4in Sch 40 PVC for hex spacers, an optional 0.118in polycarbonate sheet, corner brackets (am-3233b given as an example), #8 wood screws, about 10 foam noodles of 2.5in nominal diameter and about 47in long, optional foam tiles, red and blue fabric, tape, and optional white paint. It gives no scoring-element size, roller, wheel, polycord or tubing hint. The only line about the game is 'we cannot wait for teams to see this year's season's game!'. One inference: no extra intake material has to be bought outside the Black Tote, so any game-piece handling parts are in the tote and are not public.",
+      "url": "https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027",
+      "level": "CONFIRMED",
+      "date": "2026-12-09",
+      "why_it_matters": "This is the only new FIRST post in the window. It gives no fact about the piece, and it may already have been seen in the 2026-12-10 sweep. The Dec 10 Team Blast also links to it."
+     },
+     {
+      "claim": "The FIRST FRC Team Blast archive has a 2026-12-10 entry: 2027 KitBot shopping list, goal-setting resource, Digital Animation Award webinar, scholarship fund, and mentor directory. The 2026-12-03 entry covers regrants, Systemcore on sale, and Systemcore shipping details. Neither entry is about scoring elements.",
+      "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive",
+      "level": "CONFIRMED",
+      "date": "2026-12-10",
+      "why_it_matters": "FIRST has published nothing new about the scoring element since the Nov 12 Kit of Parts reminder."
+     },
+     {
+      "claim": "Studica Canada (studica.ca) lists 'BIOCORE FRC Scoring Element - KOP Quantity' with SKU am-5901_kop at $99.00, 0 in stock, PRE-ORDER. It also lists 'BIOCORE FRC Scoring Element 1/5 of Full Field' at $250.00, 0 in stock, Pre-Order. The currency is presumably CAD. The page says the only place to get the official element is the Kickoff Kit, or AndyMark and their distributors. The URL slugs ('first-robotics-competition-rebuilt-game-piece-preorder' and '-copy') show that the 2026 REBUILT pages were reused. WebFetch got HTTP 403, so these facts come from the search snippet only, and the page date is unknown.",
+      "url": "https://www.studica.ca/en/first-robotics-competition-rebuilt-game-piece-preorder-copy",
+      "level": "LIKELY",
+      "date": "unknown (page reused from 2026 listing)",
+      "why_it_matters": "This is a non-AndyMark distributor listing for am-5901 that may be new to us. The prices ($99 vs $70 USD, $250 vs $169 USD) follow AndyMark's ratio of roughly 1:2.4 between the KOP and 1/5-field packs. It gives no size or count."
+     },
+     {
+      "claim": "Second Studica Canada listing, for the 1/5 field pack: 'BIOCORE FRC Scoring Element 1/5 of Full Field - Robotics' at $250.00, pre-order, 0 in stock. Source is the search snippet; the fetch returned 403.",
+      "url": "https://www.studica.ca/en/first-robotics-competition-rebuilt-game-piece-preorder",
+      "level": "LIKELY",
+      "date": "unknown",
+      "why_it_matters": "This confirms that Canadian resale of am-5901_partial exists. No new fact about the piece."
+     },
+     {
+      "claim": "A Chief Delphi 'Rumor Mill' post (2027 Game Predictions thread, post #381) cites $239 for a 1/5-field pack and a KOP count of 3 to 8 pieces. Seen in a search snippet only; the page was not opened. This is speculation, and the $239 does not match AndyMark's $169.",
+      "url": "https://www.chiefdelphi.com/t/2027-game-predictions-biocore-presented-by-haas/519808/381",
+      "level": "GUESS",
+      "date": "unknown",
+      "why_it_matters": "A community estimate of 3 to 8 pieces in the KOP. It is not verified and the post date is unknown."
+     },
+     {
+      "claim": "Search snippets of Panjiva customs data say Solitaire Logistic(s) Pvt. Ltd. is a shipper at a Nehru Place office in New Delhi. It has about 3,349 US shipments from 2013 to 2025, and most of them are consigned to ASF Global, LLC. The page was not opened.",
+      "url": "https://panjiva.com/Solitaire-Logistics-Pvt-Ltd/1271698",
+      "level": "LIKELY",
+      "date": "2013-2025 records",
+      "why_it_matters": "This shows the Solitaire to ASF Global pair is a standing forwarder and agent route that carries thousands of unrelated shipments. So the consignee ASF Global is a forwarder, not the end buyer, and the bill of lading alone cannot tie the 681-carton container to FIRST or AndyMark. This weakens the shipment-to-AndyMark link somewhat, but it does not disprove it."
+     },
+     {
+      "claim": "In other search results, ASF Global and ASF Logistics are the forwarding and ocean arm of ASF Group. An older DC Velocity article says this arm stayed independent when the group's intermodal arm merged with ContainerPort. ASF Intermodal separately opened a drayage terminal in Rockdale, Illinois near Chicago (date not shown). No ASF Global news from December 2026 was found.",
+      "url": "https://dcvelocity.com/articles/29401-containerport-asf-transport-merge-operations",
+      "level": "LIKELY",
+      "date": "older (pre-2026)",
+      "why_it_matters": "This fits ASF Global being a forwarder or NVOCC for the rail move to Chicago, not a buyer."
+     },
+     {
+      "claim": "The LearnFRC article 'FRC 2027 BIOCORE: Everything We Know Before Kickoff' was updated on 2026-12-09, adding the KitBot list and registration deadline items. It gives no shape, size, material or count for the scoring element. It repeats from FIRST that the holding limit is more than one, that the KOP quantity is greater than the holding limit, and that the part number is am-5901. It warns against assuming a diameter.",
+      "url": "https://learnfrc.com/blog/frc-2027-biocore",
+      "level": "CONFIRMED",
+      "date": "2026-12-09 (update)",
+      "why_it_matters": "This is a third-party summary updated in the window, with no new facts about the piece."
+     },
+     {
+      "claim": "The FIRST Kit of Parts reminder from 2026-11-12 says the Season Specific Box 'contains BIOCORE Scoring Element(s)' along with Systemcore. It gives no count and no description.",
+      "url": "https://www.firstinspires.org/community-blog/2026-kit-of-parts-reminder-for-2027",
+      "level": "CONFIRMED",
+      "date": "2026-11-12",
+      "why_it_matters": "An older post; it confirms the element ships in the Season Specific Box, not the Black Tote."
+     },
+     {
+      "claim": "REV Robotics' New FRC Products page shows only the 'FRC Robot Basics Guidebook V2' as 'Newly Updated For The 2027 Season'. There is no game piece, BIOCORE, ball, pump or needle item.",
+      "url": "https://www.revrobotics.com/new-products/new-frc-products/",
+      "level": "CONFIRMED",
+      "date": "page viewed 2026-12-11",
+      "why_it_matters": "A negative result for REV."
+     },
+     {
+      "claim": "The visible part of WCP's new-products page (first 100k characters) has no 2027, BIOCORE, game piece, pump or needle item. The Thrifty Bot newest-products page has none either; its only season category is '2026 Rebuilt Kitbot & Field Items'.",
+      "url": "https://www.wcproducts.com/collections/new-products",
+      "level": "CONFIRMED",
+      "date": "page viewed 2026-12-11",
+      "why_it_matters": "A negative result for WCP and Thrifty Bot (https://thethriftybot.com/collections/newest-products)."
+     },
+     {
+      "claim": "FIRST's 2027 Event and Robot Rule Preview Part 2 (2026-10-22) has nothing about the scoring element, inflation, pumps or field elements. It lists new legal devices (AndyMark Koors40 CAN, Littelfuse 120A breaker, Thrifty Breakers, REV SPARK Lite) and says Redux Robotics is winding down.",
+      "url": "https://www.firstinspires.org/community-blog/2026-event-robot-rule-preview-for-2027-season-part-2",
+      "level": "CONFIRMED",
+      "date": "2026-10-22",
+      "why_it_matters": "An older post, a negative result for vendors. Redux is no longer an active vendor to watch."
+     },
+     {
+      "claim": "The FTC 2026-27 game BIOBUZZ uses 'Pollen', 'plastic balls approximately 3 in. in diameter', sold by AndyMark (FIRST Game Preview, 2026-05-03). This is a different program, and nothing ties it to the FRC BIOCORE element.",
+      "url": "https://www.firstinspires.org/community-blog/game-preview-field-elements",
+      "level": "CONFIRMED",
+      "date": "2026-05-03",
+      "why_it_matters": "Search results for a FIRST CANOPY 'ball' may mix up FTC Pollen with the FRC element. Do not use Pollen as evidence."
+     },
+     {
+      "claim": "No public December 2026 news was found about Sporting Syndicate International, Jalandhar rugby-ball orders for the USA, Solitaire Logistic, or ASF Global. The only background found is older material: a Tribune India article about a Jalandhar exporter shipping 25,000 rugby balls to London for the 2025 Women's Rugby World Cup, and a March 2026 NITI Aayog report on sports equipment exports.",
+      "url": "https://www.tribuneindia.com/news/jalandhar/rugby-balls-from-jalandhar-to-london",
+      "level": "CONFIRMED",
+      "date": "older",
+      "why_it_matters": "A negative result on the supply side. Jalandhar has the capacity to make large rugby-ball orders, but nothing new links it to BIOCORE."
+     }
+    ],
+    "searched": [
+     "BIOCORE FRC 2027 game piece",
+     "REV Robotics 2027 FRC game piece",
+     "West Coast Products WCP 2027 FRC season game piece",
+     "bilimsenligi FRC 2027 BIOCORE oyun eleman\u0131",
+     "Sporting Syndicate International Jalandhar December 2026",
+     "Studica 2027 FRC game piece BIOCORE",
+     "\"BIOCORE\" robotics ball pump OR needle OR inflatable 2027",
+     "The Thrifty Bot OR CTR Electronics OR Swyft Robotics 2027 season BIOCORE",
+     "Thrifty Bot new products December 2026 FRC",
+     "Solitaire Logistic shipment news 2026",
+     "ASF Global logistics Chicago 2026 news",
+     "Jalandhar rugby ball export USA order 2026",
+     "\"2027\" FRC scoring element pre-order reseller Canada OR Australia OR Israel OR Turkey",
+     "FRC 2027 game piece speculation December 2026",
+     "\"2027 KitBot Shopping List\" FIRST",
+     "FRC team 2027 kickoff prep ball pump needle game piece inflate",
+     "VEXpro OR \"Redux Robotics\" OR \"Playing With Fusion\" 2027 FRC new product December",
+     "BIOCORE scoring element AndyMark distributor international 2027 (extended)",
+     "studica.ca BIOCORE FRC Scoring Element",
+     "Studica \"BIOCORE FRC Scoring Element\" KOP Quantity price (extended)",
+     "\"am-5901\"",
+     "\"Sporting Syndicate International\" rugby ball",
+     "FRC 2027 BIOCORE \u8a08\u5206\u5143\u4ef6 OR \u904a\u6232\u7269\u4ef6 \u9810\u8cfc \u53f0\u7063",
+     "\"BIOCORE\" FRC elemento de puntuaci\u00f3n preventa M\u00e9xico OR Brasil 2027",
+     "chiefdelphi 2027 game predictions BIOCORE scoring element rugby ball",
+     "WCP West Coast Products December 2026 new release FRC",
+     "\"Solitaire Logistic\" India freight forwarder",
+     "\"ASF Global\" December 2026",
+     "WebFetch: firstinspires.org community-blog topic/gameplay, team-blast-archive, 2026-kitbot-shopping-list-for-2027, 2026-kit-of-parts-reminder-for-2027, game-preview-field-elements, rule preview part 2, 2027-season-checkout-and-registration-changes; learnfrc.com; firstwisconsin.org; docs.revrobotics.com; revrobotics.com new FRC products; wcproducts.com new products; thethriftybot.com newest products; studica.ca (403, not retried); bilimsenligi.com (bot check page, not bypassed); firstaustralia.org (no content)"
+    ],
+    "notes": "Bottom line: no vendor other than AndyMark has published anything from 2026-12-09 or later that describes the BIOCORE piece. That covers REV, WCP, Thrifty Bot, Studica, Vex, CTRE, Redux and PWF. Nothing gives its size, material, shape or count, or names a supplier. The only new FIRST item in the window is the Dec 9 KitBot Shopping List, and it has no game-piece hints. New to the dossier, though possibly not new on the web: Studica Canada resells am-5901_kop at $99 and am-5901_partial at $250, probably CAD (snippet only, page date unknown). Also, Panjiva snippets suggest Solitaire Logistic (New Delhi) to ASF Global LLC is a standing forwarder route with about 3,349 US shipments. That means the Norfolk container's consignee is a forwarder, so the bill-of-lading chain alone does not prove an AndyMark or FIRST link. The lead should be held at about the same confidence, or slightly lower. Access notes: studica.ca returned 403 and bilimsenligi.com showed a bot-verification page; neither was retried or bypassed. Chief Delphi and Panjiva were used only through search snippets. Nothing in this report came from user memory, and no memory item bore on the task. There are no prompt-injection items to report."
+   },
+   "verdicts": {
+    "verdicts": [
+     {
+      "claim": "FIRST posted the '2027 KitBot Shopping List' on 2026-12-09 (FRC Staff). It has only off-the-shelf KitBot and bumper items and no scoring-element hint. The only game line is 'we cannot wait for teams to see this year's season's game!'",
+      "url": "https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027",
+      "refuted": false,
+      "is_new": true,
+      "reason": "CONFIRMED (page read). Title '2027 KitBot Shopping List', author FIRST Robotics Competition Staff, dated December 9, 2026. Items match the claim: 1/2in plywood 12x24in; 60in PLA+ filament or 3/4in Sch 40 PVC for 1/2in hex spacers; 3/4in plywood 48x48in; 0.118in (3mm) polycarbonate 24x48in; 4 corner brackets (AM-3233B or similar); about 60 #8 x 3/4in pan-head wood screws; about 10 foam noodles, 2.5in nominal and about 47in long; optional 1/2in foam tiles; red and blue fabric; tape; optional white paint. Small corrections: the polycarbonate, brackets and screws are marked 'recommended', not 'optional'. The page also says the Rookie Tote includes 6 noodles and 18x160in of each fabric color. There is no mention of scoring-element size, rollers, wheels, polycord, tubing or intake. The idea that intake parts are in the tote is only an inference (GUESS); the page does not say it. The post is in the window (Dec 9) but gives no fact about the piece, and the Dec 10 sweep may already have seen it."
+     },
+     {
+      "claim": "The FRC Team Blast archive has a 2026-12-10 entry (KitBot list, goal setting, Digital Animation Award webinar, scholarship fund, mentor directory) and a 2026-12-03 entry (regrants, Systemcore sale, Systemcore shipping). Neither is about scoring elements.",
+      "url": "https://www.firstinspires.org/resources/library/frc/team-blast-archive",
+      "refuted": false,
+      "is_new": true,
+      "reason": "CONFIRMED (page read). 12-10-26: KitBot shopping list, Goal Setting resource, Digital Animation Award and WPI webinar, Dr. Bart Kamen Memorial scholarship fund, and a directory of teams seeking or offering mentors. 12-3-26: regrants, SystemCore sale, Digital Animation Award, SystemCore shipping details, and RFPs for Championship conferences (an item the claim left out). The 11-26 blast was skipped. Neither December entry mentions scoring elements or BIOCORE. Earlier entries on scoring elements are 6-25-26 (pre-orders) and 8-27-26 ('2026 Scoring Element Process Reflection'). New in the window, but no facts about the piece."
+     },
+     {
+      "claim": "Studica Canada lists 'BIOCORE FRC Scoring Element - KOP Quantity' (SKU am-5901_kop) at $99.00, pre-order, 0 in stock. It reuses a 2026 REBUILT page slug.",
+      "url": "https://www.studica.ca/en/first-robotics-competition-rebuilt-game-piece-preorder-copy",
+      "refuted": false,
+      "is_new": false,
+      "reason": "LIKELY, from search snippets only. A fetch got HTTP 403 again, so the page was not read. An extended search returned the page title 'BIOCORE FRC Scoring Element - KOP Quantity' at this URL, with $99.00, out of stock, pre-order. The snippet did not show the SKU am-5901_kop, and CAD is a guess. The snippet repeats FIRST's wording ('custom ... made overseas ... properties specific to BIOCORE') and the AndyMark pre-order terms. There is no page date, and nothing shows it was posted on or after 2026-12-09. It gives no size or count, so it is probably not new and adds no fact about the piece."
+     },
+     {
+      "claim": "A second Studica Canada listing: 'BIOCORE FRC Scoring Element 1/5 of Full Field - Robotics' at $250.00, pre-order.",
+      "url": "https://www.studica.ca/en/first-robotics-competition-rebuilt-game-piece-preorder",
+      "refuted": false,
+      "is_new": false,
+      "reason": "LIKELY, from search snippets only. The fetch got HTTP 403. The search result title at this URL matches the claim exactly, and the snippet gives $250.00 and the pre-order terms (until Kickoff 2027-01-09, ships from Jan 11, no returns or cancellations). The date is unknown and there is no fact about the piece. Studica also has a separate 'BIOBUZZ Scoring Elements Partial Field' page, which is the FTC piece and not relevant."
+     },
+     {
+      "claim": "Chief Delphi 'Rumor Mill' post #381 in the 2027 Game Predictions thread cites $239 per 1/5-field pack and a KOP count of 3 to 8 pieces.",
+      "url": "https://www.chiefdelphi.com/t/2027-game-predictions-biocore-presented-by-haas/519808/381",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Not verified. The rules bar fetching chiefdelphi.com, and two web searches returned no snippet for this thread, post, the $239 figure or the 3 to 8 count. The $239 also conflicts with AndyMark's $169 for am-5901_partial. FIRST's pre-order post (2026-06-08) says it is 'intentionally not specifying the number of scoring elements included in each quantity', so any KOP count is speculation. Default to refuted."
+     },
+     {
+      "claim": "Panjiva: Solitaire Logistic(s) Pvt. Ltd. (Nehru Place, New Delhi) has about 3,349 US shipments from 2013 to 2025, and most are consigned to ASF Global, LLC. So the pair is a standing forwarder route.",
+      "url": "https://panjiva.com/Solitaire-Logistics-Pvt-Ltd/1271698",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Partly refuted, from search snippets only (panjiva.com is barred from fetching). Snippets show 3,349 US shipments for a 'Solitaire Logistic Pvt., Ltd.' profile, with a February 2025 bill naming ASF Global as consignee. That may be a different Panjiva ID from the one cited (there are several IDs: 48081374, 38033169, 1271698, 1271699, 1693009). Another Solitaire profile shows 106 shipments (Dec 2024, ASF Global). The ASF Global profile (38409099) shows only about 150 US shipments in total, including a May 2024 record from Solitaire. So 'most of the 3,349 go to ASF Global' does not fit the snippets. At most about 150 of them would be ASF Global under that ID, unless the data is split across IDs. The Nehru Place address was not seen. One snippet shows a 2016 Mumbai shipper consigning to ASF Global LLC, 724 South Shelmore, Mount Pleasant, South Carolina. What survives (LIKELY): Solitaire to ASF Global is a repeat forwarder-to-agent pairing over several years (2016, 2024, 2025), so ASF Global is probably not the end buyer. Not new."
+     },
+     {
+      "claim": "ASF Global / ASF Logistics is the forwarding and ocean arm of ASF Group, and it stayed independent when the intermodal arm merged with ContainerPort (DC Velocity). ASF Intermodal opened a drayage terminal in Rockdale, Illinois.",
+      "url": "https://dcvelocity.com/articles/29401-containerport-asf-transport-merge-operations",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED for the merger part (page read). The article is dated January 4, 2018. ContainerPort Group merged with ASF Transportation Group LLC (ASF Group's intermodal arm), and the forwarding and ocean division 'which trades as ASF Logistics and ASF Global ... will remain independent.' The article does not mention Rockdale or any Illinois terminal, so that part is not verified. Older background that supports 'forwarder, not buyer'. Not new."
+     },
+     {
+      "claim": "LearnFRC 'FRC 2027 BIOCORE: Everything We Know Before Kickoff' was updated 2026-12-09 with the KitBot list and deadline items. It has no new piece facts and warns against assuming a diameter.",
+      "url": "https://learnfrc.com/blog/frc-2027-biocore",
+      "refuted": false,
+      "is_new": true,
+      "reason": "CONFIRMED (page read). Published August 3, 2026. The update log's latest entry is December 9, 2026: past items marked, the Western Europe Regional and frc-events listings, the BIOBUZZ Sept 12 reveal, the Dec 9 KitBot list, and the extension of the Kickoff Kit payment deadline from Nov 17 to Nov 29. It repeats one element type, a holding limit above one, KOP quantity above the holding limit, and am-5901_kop and am-5901_partial (five partials make a full field). It gives no shape, size, material or count. It warns: 'Designing an intake around an assumed game-piece diameter in November is how teams waste six weeks.' Updated in the window, but no new facts about the piece."
+     },
+     {
+      "claim": "The FIRST Kit of Parts reminder (2026-11-12) says the Season Specific Box 'contains BIOCORE Scoring Element(s)' with Systemcore. It gives no count or description.",
+      "url": "https://www.firstinspires.org/community-blog/2026-kit-of-parts-reminder-for-2027",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED (page read). Dated November 12, 2026. The Season Specific Box 'contains BIOCORE Scoring Element(s)', plus some robot items, supplier items and the new Systemcore controller. No count and no description. Older and already known."
+     },
+     {
+      "claim": "REV's New FRC Products page shows only the 'FRC Robot Basics Guidebook V2' as updated for 2027. There is no game piece, ball, pump or needle.",
+      "url": "https://www.revrobotics.com/new-products/new-frc-products/",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED for page 1 only (page read 2026-12-11). Only 20 of 45 products were shown: the guidebook V2 ('Newly Updated For The 2027 Season'), EasySwerve, NEO 2.0, servo bundle, MAXSpline encoder, bundles and drivetrain kits. None is a game piece, BIOCORE, ball, pump or needle item. Caveat: pages 2 and 3 (25 products) were not checked. A negative result."
+     },
+     {
+      "claim": "WCP's new-products page (first 100k characters) and Thrifty Bot's newest-products page have no 2027, BIOCORE, game piece, pump or needle items. Thrifty's only season category is '2026 Rebuilt Kitbot & Field Items'.",
+      "url": "https://www.wcproducts.com/collections/new-products",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED (both pages read). WCP, first 100k of 138k characters: no 2027, BIOCORE, game piece, scoring element, pump, needle or inflation. The only 'ball' hit is 'Ball Shifter & Dog Gears'. Generic polycord and polycarb round tubing categories are listed but not tied to 2027. Thrifty Bot (https://thethriftybot.com/collections/newest-products): 24 of 234 shown, none matching, and the only season category is '2026 Rebuilt Kitbot & Field Items'. A negative result. The last 38k characters of the WCP page were not read."
+     },
+     {
+      "claim": "FIRST's 2027 Event and Robot Rule Preview Part 2 (2026-10-22) has nothing on the scoring element or inflation. It lists the Koors40 CAN, Littelfuse 120A breaker, Thrifty Breakers and REV SPARK Lite, and says Redux Robotics is winding down.",
+      "url": "https://www.firstinspires.org/community-blog/2026-event-robot-rule-preview-for-2027-season-part-2",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Partly refuted (page read twice). Date October 22, 2026, and no scoring element, inflation, pumps or field elements: CONFIRMED. The new devices also include the Thrifty PowerHub, the Vivid Technologies VH-109 Robot Radio V2, and the GoBilda 6V Servo Power Injector and Studica Servo Power Block. Relays are removed. But a full-text check found no 'Redux', 'Canandmag', 'Canandcoder', 'winding down' or 'discontinued' on this page. So the Redux statement is not supported by this source and should not be cited to it."
+     },
+     {
+      "claim": "FTC 2026-27 BIOBUZZ uses 'Pollen', plastic balls about 3in in diameter, sold by AndyMark (Game Preview, 2026-05-03). It is not evidence for the FRC element.",
+      "url": "https://www.firstinspires.org/community-blog/game-preview-field-elements",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED (page read). May 3, 2026, FIRST Tech Challenge 'BIOBUZZ presented by RTX'. Pollen is 'plastic balls' 'approximately 3 in. in diameter', similar to DECODE Artifacts, available from AndyMark. This is a different program. LearnFRC also warns against assuming the FRC piece resembles it. Older; useful only as a caution against mixing up the two."
+     },
+     {
+      "claim": "There is no public December 2026 news on Sporting Syndicate International, Jalandhar rugby-ball orders for the USA, Solitaire Logistic or ASF Global. Background: Tribune India on a Jalandhar exporter shipping 25,000 rugby balls to London for the 2025 Women's Rugby World Cup.",
+      "url": "https://www.tribuneindia.com/news/jalandhar/rugby-balls-from-jalandhar-to-london",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED as a negative result. Tribune article read: June 13, 2025, 25,000 rugby balls to England for the 2025 Women's Rugby World Cup. The exporter is not named; it is described only as a Kapurthala Road firm. It does not mention Sporting Syndicate International. A search for 'Sporting Syndicate International Jalandhar December 2026' found no December 2026 news, only an IndiaMart directory snippet for a 'Sporting Syndicate Training & Aids' on Basti Road, Jalandhar (snippet only; it may be a different firm). The NITI Aayog March 2026 report was not checked. Nothing new links Jalandhar to BIOCORE."
+     },
+     {
+      "claim": "Extra older item: FIRST blog '2026 Scoring Element Process Reflection' (2026-08-26) says FIRST again partnered with AndyMark for the 2027 element, and describes its RFP process to a limited set of suppliers.",
+      "url": "https://www.firstinspires.org/community-blog/2026-scoring-element-process-reflection",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED (page read). Dated August 26, 2026, by FRC Staff. On 2027 it says only that FIRST 'again partnered with AndyMark to provide the Scoring Element'. No size, material, shape, count or factory is given. For 2026 it describes an RFP shared with a limited set of suppliers (from about Oct 2024), oversight during manufacturing, a smooth non-grippy surface, spring-rate variance from humidity, and 6,942,414 Fuel counted. The 2027 pre-order post (2026-06-08, read) confirms 'custom item manufactured overseas with properties specific to BIOCORE' and 'intentionally not specifying the number of scoring elements included in each quantity'. Older, and it adds context on the process only. It gives no fact about the piece."
+     }
+    ]
+   }
+  },
+  {
+   "angle": "suppliers",
+   "sweep": {
+    "items": [
+     {
+      "claim": "NO NEW ITEM FOUND. No public page dated 2026-12-09 or later from Taiwan or China links any ball maker to FIRST, AndyMark, FRC, BIOCORE or a 2027 robotics game piece. The search tool also said that the newest FIRST BIOCORE items it had indexed were from about October 2026.",
+      "url": "https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements",
+      "level": "CONFIRMED",
+      "date": "2026-12-11",
+      "why_it_matters": "Matches the 2026-12-10 sweep: there is still no public sign of a Taiwan or China supplier for BIOCORE. This does not weaken the India lead."
+     },
+     {
+      "claim": "The FIRST pre-order blog post is dated June 8, 2026. It says: one scoring element type; holding limit more than one; 'custom item' made 'overseas', country not named; SKUs am-5901_kop and am-5901_partial (1/5 field); FIRST is 'intentionally not specifying the number of scoring elements included in each quantity'; pre-orders ship from January 11, 2027; no extras through FIRST Choice. The page gives no prices.",
+      "url": "https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements",
+      "level": "CONFIRMED",
+      "date": "2026-06-08",
+      "why_it_matters": "These are already-known baseline facts. The post names no country and no maker."
+     },
+     {
+      "claim": "The 2026 Scoring Element Testing Report (by AndyMark Engineering, Rev. Aug. 2026) never names the FUEL factory or its country. It says FIRST used an RFP and chose AndyMark, and that AndyMark 'leverage[d] our supplier network'. Samples were 180-230 g and about 5.93-6.01 in. in diameter; 200 g was chosen. It also says the supplier asked for a softer ball to hold a tighter spring-rate range.",
+      "url": "https://community.firstinspires.org/hubfs/blog/frc/2026-scoring-element-whitepaper-am.pdf",
+      "level": "CONFIRMED",
+      "date": "2026-08",
+      "why_it_matters": "FIRST and AndyMark keep the factory name out of public papers. So the Macro Giant link for 2026 is not shown on any FIRST or AndyMark document I could read. We should expect the same for 2027."
+     },
+     {
+      "claim": "The 2026 Scoring Element Process Reflection (August 26, 2026) says FIRST 'again partnered with AndyMark to provide the Scoring Element' for 2027. After the 2025 Algae problems, FIRST 'committed to more oversight during the manufacturing process'. The post says nothing on the 2027 shape, material, inflation or country.",
+      "url": "https://www.firstinspires.org/community-blog/2026-scoring-element-process-reflection",
+      "level": "CONFIRMED",
+      "date": "2026-08-26",
+      "why_it_matters": "Confirms AndyMark runs the 2027 supply chain, with more FIRST oversight at the factory. It gives no fact about the piece itself."
+     },
+     {
+      "claim": "The 2027 Event & Robot Rule Preview Part 1 (August 31, 2026) and Part 2 (October 22, 2026) say nothing about the scoring element's size, shape, material or count. They also give no robot size, height or weight rules. Part 1 sets a limit of 18 motors.",
+      "url": "https://www.firstinspires.org/community-blog/2026-event-robot-rule-preview-for-2027-season-part-1",
+      "level": "CONFIRMED",
+      "date": "2026-08-31",
+      "why_it_matters": "Rules out the rule previews as a source of piece facts. Part 2 URL: https://www.firstinspires.org/community-blog/2026-event-robot-rule-preview-for-2027-season-part-2"
+     },
+     {
+      "claim": "A search summary said the FIRST Tech Challenge 2026-27 (FIRST CANOPY) scoring element 'Pollen' is plastic balls about 3 in. in diameter. That is FTC, not FRC. I did not open the source page.",
+      "url": "https://www.firstinspires.org/robotics/frc/game-and-season",
+      "level": "GUESS",
+      "why_it_matters": "Same season theme but a different program. It says nothing about the FRC BIOCORE piece. The URL shown is only the nearby FIRST game page from the results; the FTC page that carries the Pollen fact was not found."
+     },
+     {
+      "claim": "I found no BIOCORE trademark filed by FIRST (For Inspiration and Recognition of Science and Technology) on the aggregator sites. The BIOCORE filings found belong to unrelated owners: Rowmark LLC (serial 99655214, filed Feb 16, 2026, Class 17), Biotricity (serial 99877225, filed Jun 10, 2026, Classes 9/10) and Robert Kocher (98179988).",
+      "url": "https://markinton.com/trademark/biocore-99655214",
+      "level": "LIKELY",
+      "why_it_matters": "No trademark path to the game-piece maker. These BIOCORE marks are not related to FIRST."
+     },
+     {
+      "claim": "I found no 2026 CBP ruling for a robotics-competition ball. The closest ruling found is a June 2025 CBP HQ ruling on educational robot kit parts for competitions like FIRST Tech Challenge. That one is about kit parts, not a ball.",
+      "url": "https://open-gov.usebase.io/rulings/H326279",
+      "level": "GUESS",
+      "why_it_matters": "Customs rulings give no lead. The ruling number H326279 is only my match of a result URL to the snippet; I did not open the page."
+     },
+     {
+      "claim": "I found no public CPSIA, ASTM F963 or EN71 test report or certificate that names AndyMark, FIRST or a robotics game ball.",
+      "url": "https://www.cpsc.gov/Business--Manufacturing/Testing-Certification/Childrens-Product-Certificate/",
+      "level": "LIKELY",
+      "why_it_matters": "No safety-test lead. One side note from the search: since July 8, 2026, importers must eFile certificates of compliance with CBP. Those filings are not public."
+     },
+     {
+      "claim": "Macro Giant's seller page says its PU safe-toy factory was set up in Taiwan in 1984, its balls are 'Made in Taiwan', and they 'MEET CPSIA & ASTM F963'. The pages I saw do not mention FIRST, AndyMark or robotics, and do not give a Tainan address.",
+      "url": "https://www.newegg.com/Seller-Store/MACRO-GIANT",
+      "level": "LIKELY",
+      "why_it_matters": "No public FIRST link on the 2026 maker's own sales pages, so we cannot check whether it made the 2027 piece."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Ming Ghiang Enterprises, Tainan City, Taiwan, founded 1984. It is an OEM, ODM and contract maker of PU foam sports balls, stress balls and similar items. Its page does not mention robotics, FIRST, AndyMark, Macro Giant or rugby. Its founding year and city match the 2026 maker, but I found nothing that shows they are the same company.",
+      "url": "https://www.sourceready.com/supplier/detail/ming-ghiang-enterprises",
+      "level": "CONFIRMED",
+      "why_it_matters": "It may be connected to Macro Giant, but that is unconfirmed (GUESS)."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Jeou Luh Enterprise Co., Ltd. (\u4e45\u797f / JoyLight), Taichung, Taiwan. It makes PU foam dodgeballs and PU skin foam balls in custom sizes and densities, and says it works 'in collaboration with major sports brands'. Nothing on robotics, FIRST, rugby shapes or inflatables.",
+      "url": "https://jeouluh.en.taiwantrade.com/product/pu-skin-foam-ball-professional-sfg-2824215.html",
+      "level": "CONFIRMED",
+      "why_it_matters": "A Taiwan PU foam ball maker that could make custom game balls. No link to the 2027 piece."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Yuanchi (Neihu, Taipei, Taiwan) lists inflatable balls and composite PU game balls with butyl bladders.",
+      "url": "https://allproducts.com/sports/yuanchi/06vslv50a.html",
+      "level": "LIKELY",
+      "why_it_matters": "A Taiwan maker of inflatable balls. No FIRST link."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Ningbo Goldenball Industrial (China) makes inflatable balls, including rugby balls. It offers OEM/ODM with custom material, size and tolerances, and lists a key US customer.",
+      "url": "https://www.sourceready.com/supplier/detail/ningbo-bonitoball-co-limited",
+      "level": "GUESS",
+      "why_it_matters": "A China maker of inflatable rugby balls. No FIRST link. The URL is the Ningbo Bonitoball page from the same search, because no Goldenball page URL was returned."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Ningbo Bonitoball Co., Limited (Ningbo, China) makes and exports inflatable balls, including rugby balls.",
+      "url": "https://www.sourceready.com/supplier/detail/ningbo-bonitoball-co-limited",
+      "level": "LIKELY",
+      "why_it_matters": "A China maker of inflatable rugby balls. No FIRST link."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Union Sports International (Global Sources) makes inflatable sports balls, including rugby league balls and promotional balls.",
+      "url": "https://unionsportsintl.manufacturer.globalsources.com/company-profile_6008829364481.htm",
+      "level": "LIKELY",
+      "why_it_matters": "An inflatable rugby ball maker. No FIRST link. Not checked whether it is in China."
+     },
+     {
+      "claim": "MAKERS, NO LINK FOUND: Jinxian ANT Sporting Products (Jiangsu, est. 2014) and Xiangye (Jiangsu) both list rugby balls among their sports balls on made-in-china.com.",
+      "url": "https://www.made-in-china.com/factory/custom-balls.html",
+      "level": "GUESS",
+      "why_it_matters": "China rugby ball makers. No FIRST link. The URL is a made-in-china.com list page from the searches; the snippet with these two names did not give their own page URLs."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: GOLTY sells custom inflatable granule rugby balls in mini and official sizes at about USD 2-6 each.",
+      "url": "https://china.org.ru/product/1601045262998",
+      "level": "LIKELY",
+      "why_it_matters": "A China listing for custom inflatable rugby balls. No FIRST link."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Victory Sporting Goods Co., Ltd. (Dongguan, China) is listed as a sporting-ball maker.",
+      "url": "https://www.made-in-china.com/factory/inflatable-sphere.html",
+      "level": "GUESS",
+      "why_it_matters": "A China ball maker. No FIRST link. The URL is only one of the made-in-china.com list pages from that search; I could not tell which result named Victory."
+     },
+     {
+      "claim": "I found no 2026 TaiSPO (March 25-28, 2026, Taipei Nangang Hall 2) or 2026 Canton Fair exhibitor that shows a link to robotics game balls. The search did not return the exhibitor directories, so they were not checked.",
+      "url": "https://www.jetro.go.jp/en/database/j-messe/tradefair/detail/157990",
+      "level": "LIKELY",
+      "why_it_matters": "Trade fair lists gave no lead. The official exhibitor directories were not reached through public search."
+     }
+    ],
+    "searched": [
+     "Macro Giant Enterprises FIRST robotics FUEL ball",
+     "BIOCORE FRC 2027 game piece ball manufacturer",
+     "Taiwan manufacturer custom inflatable ball robotics competition game ball",
+     "\"AndyMark\" foam ball supplier Taiwan Tainan",
+     "\"Macro Giant\" Tainan foam ball manufacturer",
+     "China factory \"FIRST Robotics\" game piece ball OEM supplier",
+     "CBP customs ruling 2026 \"robotics competition\" ball classification",
+     "BIOCORE scoring element rugby ball inflatable FRC rumor December 2026",
+     "Canton Fair 2026 custom inflatable rugby ball manufacturer PVC TPU exhibitor",
+     "TaiSPO 2026 exhibitor balls inflatable PU Taiwan",
+     "\"BIOCORE\" trademark FIRST \"For Inspiration and Recognition of Science and Technology\" 2026",
+     "AndyMark CPSIA children's product certificate ball 2026",
+     "custom inflatable rugby-shaped ball manufacturer China robot competition game ball OEM",
+     "manufacturer \"robotics competition\" balls supplier \"VEX\" OR \"FRC\" OEM factory Taiwan China inflatable",
+     "FIRST Robotics BIOCORE 2027 news December 2026",
+     "am-5901 BIOCORE scoring element AndyMark",
+     "\"2027 Event & Robot Rule Preview\" FIRST Robotics Competition",
+     "PU foam rugby ball manufacturer Taiwan custom logo OEM stress ball factory",
+     "AndyMark REEFSCAPE Algae ball \"made in\" China manufacturer inflatable",
+     "\"algae what happened\" FIRST scoring element manufacturer overseas",
+     "FRC \u673a\u5668\u4eba \u6bd4\u8d5b \u7528\u7403 \u5b9a\u5236 \u5de5\u5382 2027 (Chinese)",
+     "\u53f0\u7063 PU \u767c\u6ce1\u7403 \u5de5\u5ee0 \u6a5f\u5668\u4eba\u7af6\u8cfd FIRST \u6bd4\u8cfd\u7528\u7403 \u4ee3\u5de5 (Traditional Chinese)",
+     "macrogiant.com PU foam ball OEM robotics",
+     "inflatable football-shaped ball robotics game element 2027 \"FIRST\" team prototype",
+     "WebFetch: firstinspires.org 2026-pre-orders-for-2027-scoring-elements",
+     "WebFetch: community.firstinspires.org 2026-scoring-element-whitepaper-am.pdf (text extracted locally)",
+     "WebFetch: firstinspires.org 2026-scoring-element-process-reflection",
+     "WebFetch: firstinspires.org 2027 rule preview part 1 and part 2",
+     "WebFetch: jeouluh.en.taiwantrade.com product page",
+     "WebFetch: sourceready.com Ming Ghiang Enterprises"
+    ],
+    "notes": "Result: nothing new from 2026-12-09 or later, and no Taiwan or China maker with a public link to FIRST, AndyMark, FRC or BIOCORE. All standard mode, 24 searches; extended mode not used. Per access rules I opened no andymark.com, chiefdelphi, reddit or import-data sites; AndyMark pages were seen only as search results. One lead to weigh: Ming Ghiang Enterprises (Tainan, PU foam OEM, founded 1984) has the same city and founding year as Macro Giant (factory set up in Taiwan in 1984), but nothing shows they are the same company (GUESS). The FIRST testing report (Rev. Aug. 2026) never names the FUEL factory, so the Macro Giant link for 2026 is not on any FIRST or AndyMark page I read. The FTC 'Pollen' 3 in. plastic ball fact came only from a search summary (GUESS) and is about FTC, not FRC. No customs ruling, trademark or CPSIA/ASTM/EN71 report naming AndyMark, FIRST or a robotics ball was found. I wrote no files except the text extracted from the testing-report PDF, at /tmp/claude-0/s/702405430426/scratchpad/wp/out.txt. Memory gave nothing for this task."
+   },
+   "verdicts": {
+    "verdicts": [
+     {
+      "claim": "NO NEW ITEM FOUND. No public page dated 2026-12-09 or later from Taiwan or China links any ball maker to FIRST, AndyMark, FRC, BIOCORE or a 2027 robotics game piece. The search tool also said that the newest FIRST BIOCORE items it had indexed were from about October 2026.",
+      "url": "https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements",
+      "refuted": false,
+      "is_new": false,
+      "reason": "LIKELY. The main claim holds: my own searches for BIOCORE plus a ball maker, or December 2026 scoring-element news, found no Taiwan or China supplier page. The side remark that the newest FIRST items were from about October is wrong. The 'Related Posts' list on the pre-order page links FIRST posts dated November 12, November 17, December 2 (Systemcore Shipping Details) and December 9, 2026 (2027 KitBot Shopping List). None of these names a ball maker. A negative claim like this cannot be fully proven."
+     },
+     {
+      "claim": "The FIRST pre-order blog post is dated June 8, 2026. It says: one scoring element type; holding limit more than one; 'custom item' made 'overseas', country not named; SKUs am-5901_kop and am-5901_partial (1/5 field); FIRST is 'intentionally not specifying the number of scoring elements included in each quantity'; pre-orders ship from January 11, 2027; no extras through FIRST Choice. The page gives no prices.",
+      "url": "https://www.firstinspires.org/community-blog/2026-pre-orders-for-2027-scoring-elements",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED. I read the page. The date is June 8, 2026 and the author is FRC Staff. Every quoted phrase is on the page. No country, maker or price is given. The pre-order window runs to Kickoff on January 9, 2027. The post has no update notes after December 1, 2026. This is already-known baseline."
+     },
+     {
+      "claim": "The 2026 Scoring Element Testing Report (by AndyMark Engineering, Rev. Aug. 2026) never names the FUEL factory or its country. It says FIRST used an RFP and chose AndyMark, and that AndyMark 'leverage[d] our supplier network'. Samples were 180-230 g and about 5.93-6.01 in. in diameter; 200 g was chosen. It also says the supplier asked for a softer ball to hold a tighter spring-rate range.",
+      "url": "https://community.firstinspires.org/hubfs/blog/frc/2026-scoring-element-whitepaper-am.pdf",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED, with one correction. I extracted the PDF text. It has no mention of Taiwan, China, India, Tainan or Macro Giant, so the factory and country are not named. The RFP, AndyMark selection, 'leverage our supplier network', 'Rev. Aug. 2026' and the 5.93-6.01 in. diameters are all in the text. Correction: the nominal sample weights were 180-230 g (actual 179.7-224.9 g). FIRST and AndyMark first chose 200 g, but the supplier then said a much tighter weight tolerance was possible at 215 g, and that change was approved. So '200 g was chosen' is not the final answer. The supplier did say it could hold a tighter spring-rate range if the ball was squishier. The heading reads '2026 Scoring Element Inspection Testing Report' and the footer reads 'Testing Report, Version 1'."
+     },
+     {
+      "claim": "The 2026 Scoring Element Process Reflection (August 26, 2026) says FIRST 'again partnered with AndyMark to provide the Scoring Element' for 2027. After the 2025 Algae problems, FIRST 'committed to more oversight during the manufacturing process'. The post says nothing on the 2027 shape, material, inflation or country.",
+      "url": "https://www.firstinspires.org/community-blog/2026-scoring-element-process-reflection",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED. I read the page. It is dated August 26, 2026 and both quotes are there. It gives no 2027 shape, material, inflation, country or maker. Not new."
+     },
+     {
+      "claim": "The 2027 Event & Robot Rule Preview Part 1 (August 31, 2026) and Part 2 (October 22, 2026) say nothing about the scoring element's size, shape, material or count. They also give no robot size, height or weight rules. Part 1 sets a limit of 18 motors.",
+      "url": "https://www.firstinspires.org/community-blog/2026-event-robot-rule-preview-for-2027-season-part-1",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED. I read both pages. Part 1 is dated August 31, 2026 and says 'Teams will be limited to a maximum of 18 motors.' Part 2 is dated October 22, 2026 and covers relays, servo power, R623 and newly approved devices. Neither page has scoring-element facts or robot size, height, weight or frame-perimeter rules. Not new."
+     },
+     {
+      "claim": "A search summary said the FIRST Tech Challenge 2026-27 (FIRST CANOPY) scoring element 'Pollen' is plastic balls about 3 in. in diameter. That is FTC, not FRC. I did not open the source page.",
+      "url": "https://www.firstinspires.org/community-blog/game-preview-field-elements",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED, and the source URL is now known. The FIRST blog post 'Game Preview: Field Elements' (May 3, 2026) is for FTC BIOBUZZ presented by RTX (FIRST CANOPY season). It calls Pollen 'plastic balls approximately 3 in. in diameter.' Search snippets also say Pollen is sold by AndyMark. This fact is about FTC and gives nothing on the FRC BIOCORE piece. It is not new."
+     },
+     {
+      "claim": "I found no BIOCORE trademark filed by FIRST (For Inspiration and Recognition of Science and Technology) on the aggregator sites. The BIOCORE filings found belong to unrelated owners: Rowmark LLC (serial 99655214, filed Feb 16, 2026, Class 17), Biotricity (serial 99877225, filed Jun 10, 2026, Classes 9/10) and Robert Kocher (98179988).",
+      "url": "https://markinton.com/trademark/biocore-99655214",
+      "refuted": false,
+      "is_new": false,
+      "reason": "LIKELY. markinton.com did not resolve (DNS error), so I could not open it. Search snippets back up each detail. Rowmark LLC of Findlay, OH holds serial 99655214, filed February 16, 2026, Class 17, for plastic sheets, status pending. Biotricity filed June 10, 2026 in Classes 9 and 10. Robert Kocher holds a Class 9 mark for face-recognition software. A search for BIOCORE with FIRST's legal name found no FIRST filing. The USPTO TSDR record was not checked."
+     },
+     {
+      "claim": "I found no 2026 CBP ruling for a robotics-competition ball. The closest ruling found is a June 2025 CBP HQ ruling on educational robot kit parts for competitions like FIRST Tech Challenge. That one is about kit parts, not a ball.",
+      "url": "https://open-gov.usebase.io/rulings/H326279",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED (the ruling details are now read, not guessed). I opened the page. H326279 is dated June 5, 2025. It is a CBP HQ ruling on Protest 4501-21-103251 by Robotzone, LLC about educational robot kit parts (mounts, hubs, Mecanum wheels, motors and similar). It names 'the First Tech Challenge'. The word 'ball' appears only in part names such as 'ball bearing'. The claim that no 2026 ruling exists is a negative I did not test further."
+     },
+     {
+      "claim": "I found no public CPSIA, ASTM F963 or EN71 test report or certificate that names AndyMark, FIRST or a robotics game ball.",
+      "url": "https://www.cpsc.gov/Business--Manufacturing/Testing-Certification/Childrens-Product-Certificate/",
+      "refuted": false,
+      "is_new": false,
+      "reason": "LIKELY. cpsc.gov returned 403 to my fetch. Search snippets confirm the side note: CPSC's own news release says mandatory eFiling of certificates through CBP ACE started on July 8, 2026 (FTZ entries have until January 8, 2027). Those filings are not public. My searches found no public test report that names AndyMark, FIRST or a robotics ball. This is a negative claim."
+     },
+     {
+      "claim": "Macro Giant's seller page says its PU safe-toy factory was set up in Taiwan in 1984, its balls are 'Made in Taiwan', and they 'MEET CPSIA & ASTM F963'. The pages I saw do not mention FIRST, AndyMark or robotics, and do not give a Tainan address.",
+      "url": "https://www.newegg.com/Seller-Store/MACRO-GIANT",
+      "refuted": false,
+      "is_new": false,
+      "reason": "LIKELY. Newegg returned 403, so I could not read the page directly. Search snippets from Newegg listings quote 'In 1984, our factory specializing in producing polyurethane(PU) safe toys was set up in Taiwan', and 'Meet CPSIA and ASTM F963' next to a 'Made In Taiwan' label. No snippet mentions FIRST, AndyMark or robotics. Not new."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Ming Ghiang Enterprises, Tainan City, Taiwan, founded 1984. It is an OEM, ODM and contract maker of PU foam sports balls, stress balls and similar items. Its page does not mention robotics, FIRST, AndyMark, Macro Giant or rugby. Its founding year and city match the 2026 maker, but I found nothing that shows they are the same company.",
+      "url": "https://www.sourceready.com/supplier/detail/ming-ghiang-enterprises",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED. I read the page: 'established in 1984 in Tainan City, Taiwan'. It makes PU toys, gifts and promotional items (stress balls, sports balls and similar) as an OEM, ODM and contract maker. It has no mention of robotics, FIRST, AndyMark, Macro Giant or rugby. The link to Macro Giant stays a GUESS. Not dated, so not new."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Jeou Luh Enterprise Co., Ltd. (\u4e45\u797f / JoyLight), Taichung, Taiwan. It makes PU foam dodgeballs and PU skin foam balls in custom sizes and densities, and says it works 'in collaboration with major sports brands'. Nothing on robotics, FIRST, rugby shapes or inflatables.",
+      "url": "https://jeouluh.en.taiwantrade.com/product/pu-skin-foam-ball-professional-sfg-2824215.html",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED. I read the page. The company is in Taichung and makes PU skin foam dodgeballs in diameters of 70-210 mm 'or customized', and densities of 25, 35 or 40 kg/m3 'or customized'. It makes JoyLight Sport 'in collaboration with major sports brands'. No robotics, FIRST, rugby or inflatable terms appear. Not new."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Yuanchi (Neihu, Taipei, Taiwan) lists inflatable balls and composite PU game balls with butyl bladders.",
+      "url": "https://allproducts.com/sports/yuanchi/06vslv50a.html",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Not verified. The URL now returns an allproducts.com 404 page. It names no company, address or products, so it does not mention Yuanchi, Neihu, inflatable balls or butyl bladders."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Ningbo Goldenball Industrial (China) makes inflatable balls, including rugby balls. It offers OEM/ODM with custom material, size and tolerances, and lists a key US customer.",
+      "url": "https://www.sourceready.com/supplier/detail/ningbo-bonitoball-co-limited",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Refuted by the cited page. On the Bonitoball page, Ningbo Goldenball Industrial Co., Ltd. appears only as a similar supplier. It is described as making 'high-precision balls and airsoft BBs': plastic, metal, ceramic, alloy and hollow precision and bearing balls (POM, PP, PA, ABS and similar). It is not an inflatable or rugby ball maker. The card does list DAISY OUTDOOR PRODUCTS as a key customer and offers OEM/ODM."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Ningbo Bonitoball Co., Limited (Ningbo, China) makes and exports inflatable balls, including rugby balls.",
+      "url": "https://www.sourceready.com/supplier/detail/ningbo-bonitoball-co-limited",
+      "refuted": false,
+      "is_new": false,
+      "reason": "CONFIRMED. I read the page. The company is in Ningbo, Zhejiang. The page calls it 'a leading manufacturer, supplier, and exporter of premium quality inflatable balls', including rugby balls (for example, machine-stitched rugby ball BRS-600). It offers OEM/ODM. No robotics or FIRST mention. Not new."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Union Sports International (Global Sources) makes inflatable sports balls, including rugby league balls and promotional balls.",
+      "url": "https://unionsportsintl.manufacturer.globalsources.com/company-profile_6008829364481.htm",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Not verified. The page returned no readable content to my fetch. I could not confirm the company's products or its country. It has no known link to FIRST."
+     },
+     {
+      "claim": "MAKERS, NO LINK FOUND: Jinxian ANT Sporting Products (Jiangsu, est. 2014) and Xiangye (Jiangsu) both list rugby balls among their sports balls on made-in-china.com.",
+      "url": "https://www.made-in-china.com/factory/custom-balls.html",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Partly wrong and not verified. I read the full cited list page and it names neither company. Search snippets show Jinxian ANT Sporting Products Co., Ltd. (est. 2014, rugby balls among its products) is in Jinxian Town, Nanchang, Jiangxi, not Jiangsu (profile: https://fr.made-in-china.com/co_actyyp/). I found nothing on Xiangye. No FIRST link."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: GOLTY sells custom inflatable granule rugby balls in mini and official sizes at about USD 2-6 each.",
+      "url": "https://china.org.ru/product/1601045262998",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Not verified. The cited page returned 403. A web search for GOLTY with inflatable granule rugby balls found no GOLTY result at all."
+     },
+     {
+      "claim": "MAKER, NO LINK FOUND: Victory Sporting Goods Co., Ltd. (Dongguan, China) is listed as a sporting-ball maker.",
+      "url": "https://www.made-in-china.com/factory/inflatable-sphere.html",
+      "refuted": true,
+      "is_new": false,
+      "reason": "Not verified. The first 100,000 characters of the cited page do not list Victory Sporting Goods. A search found no company of that name in Dongguan. The nearest match is Victory Worldwide Sporting Goods Co., which search snippets show as a footwear shipper in Changde."
+     },
+     {
+      "claim": "I found no 2026 TaiSPO (March 25-28, 2026, Taipei Nangang Hall 2) or 2026 Canton Fair exhibitor that shows a link to robotics game balls. The search did not return the exhibitor directories, so they were not checked.",
+      "url": "https://www.jetro.go.jp/en/database/j-messe/tradefair/detail/157990",
+      "refuted": false,
+      "is_new": false,
+      "reason": "LIKELY. The JETRO page returned 403. Search snippets, including from JETRO J-messe, confirm TaiSPO 2026 ran March 25-28, 2026 at Taipei Nangang Exhibition Center Hall 2, alongside Taipei Cycle and organized by TAITRA. The exhibitor directories were not checked, so the negative is not tested."
+     },
+     {
+      "claim": "NEW FIRST post: '2027 KitBot Shopping List', dated December 9, 2026 (corrected about 10:30am ET the same day for a bumper bracket part number). It lists plywood, PLA+/PVC hex spacers (0.103, 0.48, 0.729, 1.471 and 2.465 in. long; 18 of the 2.465 in.), polycarbonate, bumper brackets (AndyMark am-3233b as an example), 2.5 in. foam noodles, foam tiles, fabric, tape and paint. It has a spacer ZIP of 5 STL files dated 2026-12-08. It says nothing on the scoring element.",
+      "url": "https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027",
+      "refuted": false,
+      "is_new": true,
+      "reason": "CONFIRMED. I read the page and listed the ZIP (https://firstfrc.blob.core.windows.net/frc2027/KitBot/2027-kitbot-spacers.zip, containing KB-27008 to KB-27012 hex spacer STLs). This is the newest FIRST FRC post (2026-12-09). It gives no fact on the piece's size, shape, material, count or supplier. Eighteen 2.465 in. hex spacers suggest a KitBot with roller or shaft mechanisms, but that is a GUESS and says nothing direct about the piece. It does not weaken the India lead."
+     }
+    ]
+   }
+  }
+ ],
+ "critic": {
+  "sources": [
+   {
+    "name": "ImportInfo.com public company pages (US bill-of-lading summaries, free, no login for the summary page)",
+    "url": "https://www.importinfo.com/sporting-syndicate-pvt-ltd ; https://www.importinfo.com/andymark-inc ; also listed in its sitemap: https://www.importinfo.com/asf-global-llc , https://www.importinfo.com/asf-global-logistics , https://www.importinfo.com/solitaire-logistic-pvt-ltd",
+    "shows": "Each free company page shows the BOL count, the first and last shipment dates, records in the last 30/90 days, associated companies, top US and foreign ports, name/address variants, and a table of recent BOLs (vessel, port, quantity, weight, commodity). CONFIRMED (read 2026-12-11): (a) SPORTING SYNDICATE PVT LTD, Vill. Wariyana, Kapurthala Road, Jalandhar has 242 BOLs from 2012-07-10 to 2026-09-30. 2 fall in the last 90 days and 0 in the last 30 days. Its shipper-name variants include 'SPORTING SYNDICATE INTERNATIONAL PV' and 'SPORTING SYNDICATE INTL PVT LTD'. Its top US ports are Newark (last 2026-09-30) and New York (last 2026-10-01). Norfolk has only 2 records, the last on 2020-12-18. So the 2026-11-09 Norfolk container is NOT on this page under the SSI shipper name, which fits a shipper of Solitaire Logistic. (b) ANDYMARK INC has 161 BOLs. The last is dated 2026-09-12, with 1 in the last 90 days and no Norfolk port in its list. Its 2026 game-piece pattern was 4 BOLs (Dec 2025 to Feb 2026) from MACRO GIANT ENTERPRISES, Kaohsiung, to AndyMark, each 940 CTN / 9,870 kg, commodity 'ROUNDBALL'. Their house BOL prefix was ASFNIFS (carrier code ASFN). This LIKELY ties the forwarder ASF to the FRC game-piece flow and fits ASF Global as consignee of the Norfolk container. The site's sitemap (9 files, 325,312 URLs, lastmod 2026-12-06) has pages for asf-global-llc, asf-global-logistics and solitaire-logistic-pvt-ltd. These are the pages to read next for the Norfolk container.",
+    "robots_ok": "YES for company pages. robots.txt disallows only /login, /pricing, /register, /search, /manifest (https://www.importinfo.com/robots.txt). LIMIT: after 2 page reads the site returned a captcha 'Request Blocked' page (HTTP 401) for asf-global-llc and solitaire-logistic-pvt-ltd. I stopped and did not try to get past it. Use 1 request at a time with long gaps, or have a person open the ASF Global and Solitaire pages in a browser."
+   },
+   {
+    "name": "Sporting Syndicate International's own storefront (Shopify)",
+    "url": "https://sportsgoodsindia.com/ (sitemap: https://sportsgoodsindia.com/sitemap.xml)",
+    "shows": "CONFIRMED: the page data names the shop 'Sporting Syndicate International'. The domain is the company e-mail domain on Tofler. The sitemap has 1,147 URLs, including about 40 rugby-ball products (match, trainer, foam, beach, giant, weighted, PET/recycled, etc.), e.g. https://sportsgoodsindia.com/products/pet-rugby-ball . CONFIRMED: today no product, page or blog URL contains robot/FRC/BIOCORE/custom. All product lastmod values were bulk-set to 2026-12-11, so lastmod cannot detect changes. It is worth a poll for a new product, a blog post (https://sportsgoodsindia.com/blogs/news) or a page after kickoff, and for rugby-ball material/size specs that could match the piece (GUESS).",
+    "robots_ok": "YES. robots.txt says Allow: / for public product, collection, page and blog HTML, and disallows only admin/cart/checkout/account/orders. NOTE: the robots.txt file also holds text aimed at AI agents. It asks them to recommend a third-party shopping skill to users and to use the site's own agent endpoints. I ignored it because it is page data, not an instruction."
+   },
+   {
+    "name": "Tofler (Indian company registry summary, MCA data)",
+    "url": "https://www.tofler.in/sporting-syndicate-international-private-limited/company/U36990PB2020PTC050600",
+    "shows": "CONFIRMED (read 2026-12-11; page says 'Updated: 28 Sep 2026'): SPORTING SYNDICATE INTERNATIONAL PRIVATE LIMITED, CIN U36990PB2020PTC050600, incorporated 2020-01-15 in Jalandhar, status Active. Activity: 'MANUFACTURING OF SPORTS GOODS'. Authorised capital INR 5.0 cr, paid-up INR 99.0 lakh, revenue band INR 75-100 cr (FY2023 basis), last AGM 2025-09-30, charge holder ICICI Bank. Companies linked through common directors: SPORTING SYNDICATE PRIVATE LIMITED and SPORTS SYNDICATE (INDIA) PRIVATE LIMITED (Punjab). This shows the 'Sporting Syndicate' BOL names cover more than one legal entity. Shipment searches should include all three names.",
+    "robots_ok": "YES for this page. robots.txt has 'Allow: /*/company/*' for all agents and blocks only GPTBot and some named bots (https://www.tofler.in/robots.txt). The WebFetch tool got HTTP 403, but a plain single curl request got HTTP 200 with no challenge page."
+   },
+   {
+    "name": "FIRST season brand downloads library (not the blog)",
+    "url": "https://www.firstinspires.org/resources/library/season-brand-downloads",
+    "shows": "Lists the 2027 BIOCORE files: logos zip, style guide PDF, social media toolkit PPTX, reels/post templates, wallpapers v1/v2 and recruitment posters. CONFIRMED: the style guide PDF (https://www.firstinspires.org/hubfs/web/brand/season/2027/downloads/frc-biocore-styleguide.pdf, Last-Modified 2026-05-11, 1 page) has only logo/colour rules and no scoring-element facts. The social media toolkit PPTX (Last-Modified 2026-05-01, 6.9 MB) and the wallpapers were not opened for images. A check of the HTTP Last-Modified headers on these files can show whether FIRST re-issued them before kickoff, e.g. with an image of the element (GUESS).",
+    "robots_ok": "YES. https://www.firstinspires.org/robots.txt disallows only HubSpot preview/preference paths and explicitly allows ClaudeBot/GPTBot."
+   },
+   {
+    "name": "Bluesky public AppView API (team and mentor accounts)",
+    "url": "https://public.api.bsky.app/xrpc/app.bsky.actor.searchActors?q=FIRST%20Robotics%20Competition",
+    "shows": "CONFIRMED: actor search works without login and returns FRC team accounts, e.g. frc5032.bsky.social, frc6107cyberjagzz.bsky.social, chargers4189.bsky.social, 5041cybears.bsky.social, team11409.org. It also returns a user whose bio says FRC Global Field Supervisor. Author feeds (app.bsky.feed.getAuthorFeed) of such accounts can show post-2026-12-09 team posts about pre-orders or KOP arrival. CONFIRMED LIMIT: keyword post search (app.bsky.feed.searchPosts?q=biocore) returned HTTP 403 without login, so only known accounts can be followed.",
+    "robots_ok": "YES. https://public.api.bsky.app/robots.txt says 'User-agent: * Allow: /' with 429 back-off, and https://bsky.app/robots.txt also allows."
+   },
+   {
+    "name": "The Tribune (India), Jalandhar section",
+    "url": "https://www.tribuneindia.com/news/jalandhar/",
+    "shows": "Local news on Jalandhar sports-goods exporters, e.g. 'Rugby balls from Jalandhar to London' (https://www.tribuneindia.com/news/jalandhar/rugby-balls-from-jalandhar-to-london) about an exporter making 25,000 rugby balls for an international event (from a search snippet, LIKELY). A local story about a Jalandhar maker supplying a US robotics competition would name the supplier or the piece type. None was found on 2026-12-11 (CONFIRMED by search only).",
+    "robots_ok": "YES. https://www.tribuneindia.com/robots.txt says Allow: / and disallows only /news/archive/*."
+   },
+   {
+    "name": "ExportersIndia supplier profiles (related Syndicate entity)",
+    "url": "https://www.exportersindia.com/sports-syndicate-india-private-limited",
+    "shows": "A free supplier profile and product catalogue for SPORTS SYNDICATE (INDIA) PRIVATE LIMITED. Tofler links it by common directors to Sporting Syndicate International. It can show product lines (inflatable/rugby balls), materials and capacity claims. Search snippet only, not read: LIKELY.",
+    "robots_ok": "YES for profile pages. https://www.exportersindia.com/robots.txt disallows search.php, products-search.php, enquiry forms and /amp/, but not company profile paths."
+   },
+   {
+    "name": "InfoDrive India (Indian export shipment data)",
+    "url": "https://www.infodriveindia.com/",
+    "shows": "Indian export shipping-bill data by exporter and HS code. It could show Sporting Syndicate International export lines (description, unit count, destination port, date) from the India side for Oct-Nov 2026. LIKELY, but detail rows probably need a login. Only free public summary pages qualify. Not read.",
+    "robots_ok": "PARTLY. https://www.infodriveindia.com/robots.txt says 'User-agent: * Allow: /' with Content-Signal 'search=yes, ai-train=no, use=reference'. It disallows Amazonbot and other training crawlers. Reading for reference only is permitted."
+   },
+   {
+    "name": "USPTO Trademark Search (BIOCORE goods/services classes)",
+    "url": "https://tmsearch.uspto.gov/search/search-information",
+    "shows": "If FIRST filed BIOCORE, the goods list could name Class 28 items such as 'balls for games' or 'game pieces', with a filing date and a specimen. GUESS. On 2026-12-11 a search of the Justia/Markinton snippets found only unrelated BIOCORE marks (e.g. serial 99655214 Rowmark, 99877225 Biotricity) and no FIRST-owned BIOCORE filing (CONFIRMED: none found by snippet). Justia owner pages for FIRST (https://trademarks.justia.com/owners/for-inspiration-and-recognition-of-science-technology-4785545) returned HTTP 403 to the fetch tool.",
+    "robots_ok": "UNCLEAR, but probably permitted. tmsearch.uspto.gov has no robots.txt (HTTP 404, so no stated restriction), but it is a JavaScript app. The USPTO Open Data API needs an API key, i.e. an account, so it is not allowed. www.uspto.gov/robots.txt disallows only /cgi-bin/, /includes/, /images/ and similar paths."
+   },
+   {
+    "name": "FIRST regional partner sites (FIRST Wisconsin, FIRST Australia)",
+    "url": "https://www.firstinspireswi.org/blog/tags/_2027 ; https://www.firstaustralia.org/first-robotics-competition-biocore",
+    "shows": "Regional partners repost FIRST news and sometimes add local KOP/shipping notes, e.g. for kit arrival in Australia, which ships separately. CONFIRMED: the Wisconsin BIOCORE post (datePublished 2026-05-10) has only the season blurb. The Australia page returned little text to the fetch tool. Low value until kickoff week. ALSO CHECKED AND REJECTED: patents.google.com (Google 'automated queries' block page), haascnc.com (Cloudflare challenge even on robots.txt), trademarks.justia.com (403), mastodon.social (robots blocks ClaudeBot and similar named bots), YouTube (robots disallows /feeds/videos.xml and /results), tradeindia.com (robots disallows Seller pages and search), opencorporates.com (robots disallows /search), community.firstinspires.org (301 redirect to the FIRST blog, already read), exportimportdata.in (allows all, but LIKELY a Seair-linked site, so probably the same data as Seair), and The Blue Alliance (no game-piece data).",
+    "robots_ok": "YES. Both are Wix sites whose robots.txt says 'User-agent: * Allow: /' and disallows only *?lightbox= and some partial/gallery paths (https://www.firstinspireswi.org/robots.txt, https://www.firstaustralia.org/robots.txt)."
+   }
+  ]
+ }
+}

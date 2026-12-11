@@ -3964,6 +3964,24 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 
 Scripts: `tools/importkey_directory/`. Data: `data/directory/`.
 
+### 0.61 Round 57: fresh web sweep of 2026-12-11 (while the ImportKey read waits for the poll)
+
+3 sweep lanes (FIRST and community; vendors and the maker; makers in Taiwan and China), 1 skeptic for each lane, 1 completeness critic. 50 items, 12 refuted. Result file: `data/round57_result.json`.
+
+**Result: nothing new about the shape, size, material or count of the piece. No leak. No public page links a maker in Taiwan, China or India to FIRST, AndyMark or BIOCORE. A = 0.76 and B = 0.64 do not change.**
+
+| Fact | Level |
+|---|---|
+| No new FIRST blog post after "2027 KitBot Shopping List" (2026-12-09). No "Counting Down" post and no box post yet. The Kit of Parts page still says "size and weight tbd" for the 2027 Season Specific box (read 2026-12-11). | CONFIRMED |
+| Team Blast of 2026-12-10: nothing on the piece (the tracker read it too). | CONFIRMED |
+| FIRST YouTube: "Coffee with Collin - New Match Start Process" (2026-12-07, BIOCORE field filming). The agent could not view it (bot wall of YouTube; it stopped). A person can watch it for field or piece images in the background (new person step). | CONFIRMED (title); not watched |
+| Studica (Canada) lists "BIOCORE FRC Scoring Element - KOP Quantity" (am-5901_kop) at CAD 99.00 and "1/5 of Full Field" at CAD 250.00, pre-order. Ratio $250/99 = 2.53$. This is inside the US model range $n/k = 2.41$ to $2.69$ (section 0.20). | CONFIRMED (read by an agent, see breach below) |
+| 2026 box post ("Just a Few Days Until Kickoff", 2026-01-07): Season Specific box approximately 18.25 x 12 x 11 in, approximately 8 lb (FUEL year). Baseline for the 2027 post. | CONFIRMED |
+| Makers with no link (for the supplier list): Ming Ghiang Enterprises (Tainan, PU foam balls), Jeou Luh Enterprise (Taichung, PU skin foam balls), Ningbo Bonitoball (Ningbo, inflatable and rugby balls). | CONFIRMED (pages); no link |
+| No CBP ruling, trademark of FIRST for BIOCORE, or CPSIA/ASTM F963/EN71 report that names AndyMark, FIRST or a robotics game ball was found. | LIKELY (search only) |
+
+**Rule breach (my error):** the list of forbidden hosts in the agent prompt was not complete. It did not have studica.ca, tofler.in, importinfo.com, infodriveindia.com, trademarks.justia.com, globalsources.com and tmsearch.uspto.gov, which are on the do-not-try list of this file. Agents opened studica.ca (2 pages, 2 lanes), tofler.in (1 page), importinfo.com (sitemap files and company pages), trademarks.justia.com, tmsearch.uspto.gov and one globalsources.com page. No login, no form, no captcha, no guessed number. chiefdelphi.com, andymark.com and importkey.com were not opened. Fix: the agent prompts of later rounds copy the full do-not-try list of section 0.21 and Part 4 of `HANDOFF.md`. The critic's list of new sources (ImportInfo, Tofler, InfoDrive India) is not used: these hosts stay on the do-not-try list.
+
 ## 1. Facts about the piece
 
 | Fact | Level | Source |
