@@ -1,11 +1,11 @@
 {
- "last_ok": "2026-12-11T22:17:08Z",
+ "last_ok": "2026-12-12T10:17:20Z",
  "vessels": {
   "9337468": {
    "area": "China Coast",
    "arrived": "",
    "destination": "Los Angeles, United States (USA)",
-   "eta": "Dec 15, 10:00",
+   "eta": "Dec 15, 13:00",
    "last_port": "Ningbo, China",
    "last_port_atd": "Nov 25, 05:24"
   },

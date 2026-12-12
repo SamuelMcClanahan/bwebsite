@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-12, 06:05 UTC. The read is paused (stop file of 05:56 UTC, the second stop after the poll of 22:17 UTC; Part 10). It starts again after the poll of 10:17 UTC, at 11:12 UTC or later, if that poll shows answers. The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
+**State: 2026-12-12, 10:35 UTC. The read is paused (stop file of 05:56 UTC). The poll of 10:17 UTC shows answers, so the read starts again after 11:12 UTC with the rest of the China directory. The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3961,6 +3961,8 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - The only Norfolk sports row in slice G is Ceela Sports (India) to Net World Sports OH, 2026-08-22, 2,224 kg net. The buyer is named and the date is before the Norfolk container. 69 hidden rows with a goods word or an east port: pillow cases, towels, socks, auto hoses, V-belts, gloves, plush toys, slime, pins, furniture. None is a candidate. No odds change.
 - Slice H (03:24 to 05:20 UTC) read 1,552 China directory pages and ended at its deadline, with no stop (4 server faults, never 2 in 20). Slice I started at once (05:20 UTC) and read 418 more pages. At 05:56 UTC the reader stopped itself (HTTP 525, the second server fault in 20 requests). This is the second stop after the poll of 22:17 UTC: no start before the poll of 10:17 UTC, and a start after 11:12 UTC only if its `importkey_companies` line shows answers.
 - China directory: 1,974 of 2,421 pages saved, 447 left (from letter v). Directory pages list company names, counts and dates only, with no shipment rows. The offline parse gives 275,792 directory rows in all (China 196,206; 113,935 of them with a date from 2026-07-01). The repo copy is `data/directory/directory_2026-12-12.jsonl.gz`.
+- Poll of 10:17 UTC (run by hand): `importkey_companies` 48 pages, 0 errors, 7 new records. The restart condition is met (start after 11:12 UTC). New records: Solitaire Logistic to ASF Global, 2026-12-09, Mundra to Savannah, 889 cartons of Indian handicrafts (CMDUEID1008061); 4 ASF Ningbo retail lots to Newark (sunglasses, squishy toys, glue, tableware, microfiber cloths); 2 Leader Premiums lots to named buyers. None is relevant. Census November 2026 file: not published. CORRELATION top is still the Norfolk container.
+- Two new forum posts (prediction topic #632 and #633, 2026-12-11) by a user who reads AndyMark and FIRST customs records. #633 says the 2026 piece (FUEL) showed in customs records as a round ball in late October 2025. This is a claim about last season; it agrees with the method of this job but gives no 2027 fact. #632 says the field-structure shipments of FIRST from Shanghai Jiaxi weigh 377 kg per field (281 kg in 2025, 290 kg in 2024, 185 kg in 2022) and reads this as more steel truss. This is about the field, not the piece. The tracker keeps watching that topic. No odds change: A 0.76, B 0.64.
 
 **Result of Part 10: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
 

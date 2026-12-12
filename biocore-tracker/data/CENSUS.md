@@ -1,6 +1,6 @@
 # Census watch: hidden imports in US trade statistics
 
-Made (UTC): 2026-12-11 22:24
+Made (UTC): 2026-12-12 10:24
 
 Data: US Census Bureau, State Imports by HS6, months 202501 to 202610. The next file (202611) comes approximately 5 weeks after the end of that month.
 

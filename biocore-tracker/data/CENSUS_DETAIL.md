@@ -1,6 +1,6 @@
 # Census detail watch (10-digit import file)
 
-Written: 2026-12-11 22:24 UTC. Months in the store: 202506 to 202610.
+Written: 2026-12-12 10:24 UTC. Months in the store: 202506 to 202610.
 
 One line is one 10-digit code, one country, one district of entry and one district of unlading. "Entries" is the number of customs entries in the line.
 

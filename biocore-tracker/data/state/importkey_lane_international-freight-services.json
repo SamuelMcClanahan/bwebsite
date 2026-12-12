@@ -334,9 +334,87 @@
     }
    ],
    "ts": "2026-12-11T22:17:08Z"
+  },
+  {
+   "chart": {
+    "2025-12": 12,
+    "2026-01": 13,
+    "2026-02": 7,
+    "2026-03": 2,
+    "2026-04": 4,
+    "2026-05": 2,
+    "2026-06": 3,
+    "2026-07": 4,
+    "2026-08": 2,
+    "2026-09": 1,
+    "2026-10": 7,
+    "2026-11": 4,
+    "2026-12": 2
+   },
+   "ports": {
+    "KAO HSIUNG, CHINA": 29,
+    "LOS ANGELES, CALIFORNIA": 26,
+    "OAKLAND, CALIFORNIA": 8,
+    "SAVANNAH, GEORGIA": 22,
+    "SHANGHAI, CHINA": 17
+   },
+   "problems": [],
+   "rows": [
+    {
+     "arrival_date": "2026-12-01",
+     "bol": "EGLV003601319244",
+     "consignee": "COSMIC EXPRESS CORP",
+     "description": "SOCKETS,WRENCH,DIE GRINDER 465 CTNS = 16 PLTS SOCKETS / 820420000 WRENCH / 82041100 DIE GRINDER/ 84672930001 OIL DRAIN PAN / 3926.90.90.90.8 POUCH BAG / 4202.92.90.9 2 - 7",
+     "hs_code": "",
+     "origin_port": "Kao Hsiung, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES",
+     "us_port": "Los Angeles, California"
+    },
+    {
+     "arrival_date": "2026-12-01",
+     "bol": "EGLV003601314218",
+     "consignee": "COSMIC EXPRESS CORP",
+     "description": "GEAR REDUCERS AND PARTS 1136 PKGS= 517 UNITS(15PLTS)+619 PCS(1W/CASE)= 16 PKGS GEAR REDUCERS AND PARTS HS CODE 848340, 848390",
+     "hs_code": "HS CODE 848340",
+     "origin_port": "Kao Hsiung, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES",
+     "us_port": "Los Angeles, California"
+    },
+    {
+     "arrival_date": "2026-11-21",
+     "bol": "EGLV003601287784",
+     "consignee": "COSMIC EXPRESS CORP",
+     "description": "RUBBER HOSE",
+     "hs_code": "",
+     "origin_port": "Taibei, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES",
+     "us_port": "Los Angeles, California"
+    },
+    {
+     "arrival_date": "2026-11-21",
+     "bol": "EGLV003601287784",
+     "consignee": "COSMIC EXPRESS CORP",
+     "description": "RUBBER HOSE 3,554 PKGS=3,534 COILS+20 REELS=36 PLTS RUBBER HOSE JACKHAMMER HOSE HS CODE 4009.42",
+     "hs_code": "HOSE 3,HS CODE 4009.42",
+     "origin_port": "Taibei, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES",
+     "us_port": "Los Angeles, California"
+    },
+    {
+     "arrival_date": "2026-11-17",
+     "bol": "EGLV003601262366",
+     "consignee": "COSMIC EXPRESS CORP",
+     "description": "SOCKET,WRENCH,AIR DUSTER 1070 CTNS = 34 PALLETS TOOLS 1.SOCKET-- HS CODE 8204.20 2.WRENCH-- HS CODE 8204.11 3.AIR DUSTER-- HS CODE 8424.20",
+     "hs_code": "HS CODE 8204.20,HS CODE 8204.11,HS CODE 8424.20",
+     "origin_port": "Kao Hsiung, China",
+     "shipper": "INTERNATIONAL FREIGHT SERVICES",
+     "us_port": "Los Angeles, California"
+    }
+   ],
+   "ts": "2026-12-12T10:17:20Z"
   }
  ],
- "last_ok": "2026-12-11T22:17:08Z",
+ "last_ok": "2026-12-12T10:17:20Z",
  "months": {
   "2026-11": {
    "bills": [

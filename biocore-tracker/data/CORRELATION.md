@@ -1,8 +1,8 @@
 # Shipment correlation report
 
-Made (UTC): 2026-12-11 22:23
+Made (UTC): 2026-12-12 10:24
 
-Records compared: 11719
+Records compared: 11722
 
 Each record has 2 scores. **AM** = agreement with AndyMark's shipping pattern. **GP** = agreement with a game piece. **Combined** = the geometric mean of the two.
 
@@ -33,6 +33,7 @@ A high score is a correlation. It is not a proof.
 | 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 95 BOXES (NINETY FIVE BOXES ONLY) CONTAINING PIPE STAND/JACK | Mundra, India > Charleston, Sout | CMDUCAD0911896 | importkey |
 | 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 40 BOXES (FOURTY BOXES ONLY) CONTAINING PIPE STAND/JACK ACCE | Mundra, India > Charleston, Sout | CMDUCAD0910723 | importkey |
 | 38 | POSSIBLE | 47 | 30 | 2026-11-22 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL | 45 BOXES (FOURTY FIVE ONLY) CONTAINING PIPE STAND/JACK ACCES | Mundra, India > Charleston, Sout | CMDUCAD0913189 | importkey |
+| 38 | POSSIBLE | 48 | 30 | 2026-12-09 | SOLITAIRE LOGISTIC PRIVATE LIMITED | ASF GLOBAL LLC | 889 CARTONS (EIGHT HUNDRED EIGHTY NINE) CARTONS ONLY CONTAIN | Mundra, India > Savannah, Georgi | CMDUEID1008061 | importkey |
 | 36 | POSSIBLE | 22 | 58 | 2026-06-11 | XIAMEN EFIT SPORTS CO LTD | No Record | PO#XXXXXXXX UPPERCUTS POP-UP BASEBALL PITCHER SET HTS:950300 | Yantian, China > Long Beach, Cali | MEDUTB754926 | importkey |
 | 36 | POSSIBLE | 22 | 60 | 2026-09-04 | TOYS OCEAN AMUSEMENT EQUIPMENT CO | IOR | XXXXXXXXX MATTRESSES & OTHR INFLATABLE ARTICLES,OTHERS | Yantian, China > Los Angeles, Cal | ONEYSZPGM6752600 | importkey |
 | 36 | POSSIBLE | 32 | 40 | 2026-11-17 | BUILD RAY ENTERPRISE CO LTD | No Record | XXXXXXXXXXXXXXXXXXXXXXXXXXX SET . . . . | Kao Hsiung, China > Los Angeles, Cal | EGLV003601341738 | importkey |
@@ -209,7 +210,6 @@ A high score is a correlation. It is not a proof.
 | 23 | WEAK | 18 | 30 | 2026-12-03 | CAN SPORTS VIETNAM CO LTD | No Record | OCM-CTP FREIGHT AS ARRANGED 702 PRS-PAIR OF G RD SCHOOL UNSX | All Other Viet Nam > Long Beach, Cali | ZIMUHCM880907067 | importkey |
 | 23 | WEAK | 18 | 30 | 2026-12-03 | CAN SPORTS VIETNAM CO LTD | No Record | 954 PRS-PAIR OF GRD SCHOOL UNSX FOOTWEAR DESC : DIAMOND CLUT | All Other Viet Nam > Long Beach, Cali | ZIMUHCM880907067 | importkey |
 | 23 | WEAK | 36 | 15 | 2026-12-09 | ASF ASIA SHANGHAI LIMITED | ASF GLOBAL LLC | WHEELCHAIR ACTING AS AN AGENT ON BEHALF OF AS F GLOBAL LLC 3 | Shanghai, China > Los Angeles, Cal | ZIMUSNH21412337 | importkey |
-| 22 | WEAK | 22 | 22 | 2026-09-26 | SHAO GUAN EARLY LIGHT INTERNATIONA | No Record | HTS#9503000073 PO#XXXXXXXX TONKA STEEL CLASSI CS 4X4 PICKUP  | Yantian, China > Long Beach, Cali | MEDUAAT24964 | importkey |
 
 ## Cause of each score (top 25 records)
 
@@ -444,6 +444,16 @@ A high score is a correlation. It is not a proof.
 - GP +10: arrival month is one in which game pieces arrived in past years
 - Source: <https://importkey.com/i/asf-global>
 
+### 38 POSSIBLE: 2026-12-09 SOLITAIRE LOGISTIC PRIVATE LIMITED / 889 CARTONS (EIGHT HUNDRED EIGHTY NINE) CARTONS ONLY CONTAINING INDIAN
+- AM +0: the named buyer is a freight forwarder that AndyMark uses (master bill; the true buyer is not shown)
+- AM +25: forwarder is one that AndyMark used (asf global)
+- AM +12: forwarder is one that AndyMark used (solitaire logistic)
+- AM +10: origin port mundra
+- AM +1: US port savannah
+- GP +20: arrival date is in the 2027-season window
+- GP +10: arrival month is one in which game pieces arrived in past years
+- Source: <https://importkey.com/i/solitaire-logistic-private-limited>
+
 ### 36 POSSIBLE: 2026-06-11 XIAMEN EFIT SPORTS CO LTD / PO#XXXXXXXX UPPERCUTS POP-UP BASEBALL PITCHER SET HTS:9503000073 40029
 - AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
 - AM +4: origin port yantian
@@ -452,13 +462,4 @@ A high score is a correlation. It is not a proof.
 - GP +20: description contains '\bhts:? ?(9503|9506|3926|3921|4016)'
 - GP +18: description contains 'ball'
 - Source: <https://importkey.com/i/xiamen-efit-sports-co-ltd>
-
-### 36 POSSIBLE: 2026-09-04 TOYS OCEAN AMUSEMENT EQUIPMENT CO / XXXXXXXXX MATTRESSES & OTHR INFLATABLE ARTICLES,OTHERS
-- AM +10: the buyer name is hidden or blank (this agrees with AndyMark's confidential status)
-- AM +4: origin port yantian
-- AM +8: US port los angeles
-- GP +20: arrival date is in the 2027-season window
-- GP +10: arrival month is one in which game pieces arrived in past years
-- GP +30: description contains 'inflatable'
-- Source: <https://importkey.com/i/toys-ocean-amusement-equipment-co>
 
