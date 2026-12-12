@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-12, 03:30 UTC. Slice G ended with no stop (Part 10). Slice H reads the China directory. The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
+**State: 2026-12-12, 06:05 UTC. The read is paused (stop file of 05:56 UTC, the second stop after the poll of 22:17 UTC; Part 10). It starts again after the poll of 10:17 UTC, at 11:12 UTC or later, if that poll shows answers. The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3959,7 +3959,8 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - Slice G (2026-12-12 02:09 to 03:23 UTC) ended by its steps, with no stop: 805 requests, 794 answers, 11 server faults (HTTP 525, 521, 520; never 2 in 20), 0 refusals. Pakistan list b is complete (244), India list a is complete (128), the Hong Kong directory (67 read, 38 skipped) and Hong Kong lists a (59) and b (307) are complete. 738 pages, 2,948 rows, 2,172 of the season, 106 hidden.
 - Key hits in slice G: 7, none relevant. Soft and sports balls of Expo Star and S S Corporation (Karachi) go to named buyers GMaster and Swax Lax at Newark. Rugby headgear of Pro Tech goes to World Rugby Shop and Rugby Imports. The others are an inflatable air blower and a stage-effect lot. 0 rows with ASF Global, Solitaire Logistic or AndyMark.
 - The only Norfolk sports row in slice G is Ceela Sports (India) to Net World Sports OH, 2026-08-22, 2,224 kg net. The buyer is named and the date is before the Norfolk container. 69 hidden rows with a goods word or an east port: pillow cases, towels, socks, auto hoses, V-belts, gloves, plush toys, slime, pins, furniture. None is a candidate. No odds change.
-- Slice H started at once (03:24 UTC): the China directory (`china_dir`), deadline 05:20 UTC.
+- Slice H (03:24 to 05:20 UTC) read 1,552 China directory pages and ended at its deadline, with no stop (4 server faults, never 2 in 20). Slice I started at once (05:20 UTC) and read 418 more pages. At 05:56 UTC the reader stopped itself (HTTP 525, the second server fault in 20 requests). This is the second stop after the poll of 22:17 UTC: no start before the poll of 10:17 UTC, and a start after 11:12 UTC only if its `importkey_companies` line shows answers.
+- China directory: 1,974 of 2,421 pages saved, 447 left (from letter v). Directory pages list company names, counts and dates only, with no shipment rows. The offline parse gives 275,792 directory rows in all (China 196,206; 113,935 of them with a date from 2026-07-01). The repo copy is `data/directory/directory_2026-12-12.jsonl.gz`.
 
 **Result of Part 10: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
 

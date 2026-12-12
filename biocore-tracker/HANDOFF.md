@@ -41,23 +41,23 @@ The working folder of the last session was `/tmp/claude-0/s/702405430426/scratch
 **If the scratch folder is gone, rebuild it before any request:**
 1. Make a new folder W in your scratchpad. Copy all `tools/importkey_directory/*.py` and `slice.sh` into W.
    Set `BASE = "<W>"` in each script that has it, and the `cd` line of `slice.sh`.
-2. `gunzip -c data/directory/directory_2026-12-11.jsonl.gz > W/directory.jsonl`
+2. `gunzip -c data/directory/directory_2026-12-12.jsonl.gz > W/directory.jsonl`
    `gunzip -c data/directory/dir_scan_round56.jsonl.gz > W/dir_scan.jsonl`
    `gunzip -c data/directory/reader_state/requests.log.gz > W/requests.log`
    `cp data/directory/reader_state/tried_addresses.txt data/directory/reader_state/NOTES.txt W/`
    `tar xzf data/directory/reader_state/selections.tar.gz -C W`
 3. The journal `tried_addresses.txt` is required: each address gets one try only, also in a later run.
    Never start a reader without it.
-4. The stop file: the last stop was at 2026-12-12 00:07:01 UTC (HTTP 525, the second server fault in 20 requests;
-   slice F), the first stop after the poll of 22:17 UTC. After a rest of 2 hours, slice G (02:09 to 03:23 UTC) ended
-   with no stop. Slice H (china_dir) started at 03:24 UTC with deadline 05:20 UTC. A stop in slice H is the second stop
-   after the poll of 22:17 UTC: then no start before the poll of 10:17 UTC, and a start after 11:12 UTC only if its
-   `importkey_companies` line shows answers. No slice runs in 10:05-11:12 UTC. The copy of the last stop file is
+4. The stop file: the last stop was at 2026-12-12 05:56:03 UTC (HTTP 525, the second server fault in 20 requests;
+   slice I, step china_dir). It is the second stop after the poll of 22:17 UTC (the first was at 00:07:01 UTC). Thus
+   by step 5: no start before the poll of 10:17 UTC, and a start after 11:12 UTC only if its `importkey_companies`
+   line shows answers. No slice runs in 10:05-11:12 or 22:05-23:12 UTC. The copy of the last stop file is
    `reader_state/importkey.STOP.active`; old stop files are `reader_state/importkey.STOP.<time>`. If W is new, it
    has no stop file; then treat the host as stopped until that condition is met. Read the last lines of
    `reader_state/NOTES.txt` before a start. Complete: Taiwan (2,775), Pakistan lists a and b, India list a, Hong Kong
-   directory and lists a and b. Left: china_dir (running), then the China selections (dir_parse, dir_siblings,
-   dir_select), then india_b.
+   directory and lists a and b. China directory: 1,974 of 2,421 pages saved (447 left; dir_fetch.py skips the saved
+   pages). Left: the rest of china_dir, then dir_parse, dir_siblings and dir_select (offline), then a new slice.sh
+   step for each new China selection file (sel_china_c2, c3 and c4; slice.sh has no such step now), then india_b.
 
 **Next steps (in this order):**
 5. Restart rule (changed 2026-12-11 01:40 UTC): after a stop for server faults (HTTP 5xx, not a refusal), rest
