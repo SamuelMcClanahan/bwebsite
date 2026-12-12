@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-12, 13:45 UTC. The China directory is complete. Slice K read 1,231 step0 pages and stopped for server faults; the read rests until 15:35 UTC (Part 10). The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
+**State: 2026-12-12, 17:00 UTC. The China directory is complete. Slices K and L read 1,947 step0 pages; slice L made the second stop after the poll of 10:17 UTC, so the read waits for the poll of 22:17 UTC (Part 10). The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3966,6 +3966,8 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - Slice J (11:13 to 11:46 UTC) read the last 438 China directory pages with no stop (1 server fault). The China directory is complete: 2,412 of 2,421 pages saved. Offline, dir_parse gives 319,433 directory rows; dir_siblings and dir_select give new lists to read: step0 2,836 (3 forwarder lanes, 256 name forms of list suppliers, 2,577 sister names), china_c2 525 (Taiwan words), china_c3 2,158 and china_c4 255 (sport, toy, plastic words), Hong Kong a 115 and b 664 (new, from the China directory), and India b 2,439. That is about 9,000 pages, about 11 hours of reads at 4 s each.
 - Slice K started at 11:47 UTC with step0 (sorted: lanes, list names, strong words first), deadline 13:45 UTC. A first start failed at once with 0 requests (a limit of 3,000 above the reader maximum of 2,500; fixed).
 - Slice K (step0, 11:47-13:34 UTC): 1,231 pages, 1,222 answers, 9 server faults (8x525, 1x520), 0 refusals. It stopped at 13:34:01 (the second 525 in 20 requests). This is the first stop after the poll of 10:17 UTC, so the read rests 2 hours. Rows: 5,372 (4,641 in season, 187 hidden). 22 KEY rows (inflatable toys, air mattresses, training balls, nylon balls to MTI USA, a ball lot to Baden Sports) and 88 hidden rows: all routine goods, each to a named buyer that is not FIRST or AndyMark. 0 ASF, Solitaire, AndyMark or rugby rows. 0 ball rows at Chicago, Cleveland or Norfolk. About 1,600 step0 pages are not read yet.
+- Slice L (rest of step0, 15:35-16:43 UTC, after the 2-hour rest): 716 pages, 704 answers, 12 server faults (11x525, 1x520), 0 refusals. It stopped at 16:43:01. This is the second stop after the poll of 10:17 UTC, so the next read waits for the poll of 22:17 UTC. Rows: 2,677 (1,884 in season, 58 hidden). 25 KEY rows and 28 hidden rows: routine goods to named buyers (Amer Sports basketballs, Baden-type ball sets, SUP boards, tire inflators). 0 Solitaire, AndyMark or rugby rows. About 890 step0 pages are not read yet.
+- New row (CONFIRMED as text): `asf-asia-shanghai-limited-shenzhe`, 2026-10-13, ASF ASIA SHANGHAI LIMITED SHENZHEN to ASF GLOBAL LLC, Shanghai to Long Beach, Matson master bill MATS5470926000, goods text "GOAL RIB AM-8566_BLUE AM-8566_RED". Red and blue are the FRC alliance colors, and AndyMark part numbers have the form am-NNNN_red. But am-8566 is not in the saved AndyMark catalog; the saved AndyMark numbers stop near am-6000. A research workflow checks this row (result below when it ends). It is about a field part, not the piece.
 
 **Result of Part 10: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
 

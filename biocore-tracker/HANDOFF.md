@@ -48,15 +48,15 @@ The working folder of the last session was `/tmp/claude-0/s/702405430426/scratch
    `tar xzf data/directory/reader_state/selections.tar.gz -C W`
 3. The journal `tried_addresses.txt` is required: each address gets one try only, also in a later run.
    Never start a reader without it.
-4. The stop file: the last stop was at 2026-12-12 13:34:01 UTC (slice K), the first stop after the poll of 10:17 UTC.
-   Rest 2 hours: the next slice starts at or after 15:35 UTC with the rest of step0. A second stop from now waits
-   for the poll of 22:17 UTC. No slice runs in
+4. The stop file: the last stop was at 2026-12-12 16:43:01 UTC (slice L), the second stop after the poll of 10:17 UTC.
+   The next slice starts after 23:12 UTC only if the poll of 22:17 UTC shows importkey_companies answers. It reads
+   the rest of step0 (about 890 pages), then the other lists. A first stop after that start rests 2 hours. No slice runs in
    10:05-11:12 or 22:05-23:12 UTC. The copy of the last stop file is `reader_state/importkey.STOP.active`; old stop
    files are `reader_state/importkey.STOP.<time>`. If W is new, it has no stop file; then treat the host as stopped
    until that condition is met. Read the last lines of `reader_state/NOTES.txt` before a start. Complete: Taiwan,
    Pakistan lists a and b, India list a, the Hong Kong directory and the old Hong Kong lists, the China directory
    (2,412 of 2,421 pages). New lists from dir_select (2026-12-12 11:47 UTC; in `reader_state/selections.tar.gz`):
-   step0 2,836 (1,231 read in slice K), hk_a 115, china_c2 525, china_c4 255, china_c3 2,158, hk_b 664, india_b 2,439.
+   step0 2,836 (1,947 read in slices K and L), hk_a 115, china_c2 525, china_c4 255, china_c3 2,158, hk_b 664, india_b 2,439.
    Order: step0, hk_a, china_c2, china_c4, china_c3, hk_b, india_b. `slice.sh` (copy in `tools/importkey_directory/`)
    has the steps step0, china_c2, china_c3 and china_c4. The request limit of one step is 2,500 at most.
 
