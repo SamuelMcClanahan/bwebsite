@@ -477,6 +477,23 @@
  },
  {
   "level": 1,
+  "page": "FOCALPRO INTERNATIONAL",
+  "slug": "focalpro-international",
+  "country": "pakistan",
+  "cartons": 13,
+  "dir_shipments": 34,
+  "score": 32,
+  "arrival_date": "2026-11-12",
+  "shipper": "FOCALPRO INTERNATIONAL",
+  "consignee": "No Record",
+  "us_port": "Los Angeles, California",
+  "origin_port": "Shekou, China",
+  "bol": "WHLC058G104356",
+  "hs_code": "",
+  "description": "SOCCER BALLS"
+ },
+ {
+  "level": 1,
   "page": "WEY SHINE MUSICAL INSTRUMENT CO LTD",
   "slug": "wey-shine-musical-instrument-co-ltd",
   "country": "taiwan",

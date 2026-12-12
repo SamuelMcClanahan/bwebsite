@@ -48,12 +48,13 @@ The working folder of the last session was `/tmp/claude-0/s/702405430426/scratch
    `tar xzf data/directory/reader_state/selections.tar.gz -C W`
 3. The journal `tried_addresses.txt` is required: each address gets one try only, also in a later run.
    Never start a reader without it.
-4. The stop file: the reader stopped itself at 2026-12-11 14:26:02 UTC (HTTP 525, the second server fault in 20
-   requests). This was the second stop after the poll of 10:20 UTC (run by hand: the scheduled poll task was not found
-   and was not made again). Thus by step 5: no start before the poll of 22:17 UTC, and a start after 23:12 UTC only if
-   its `importkey_companies` line shows answers. The copy is `reader_state/importkey.STOP.active`; old stop files are
-   `reader_state/importkey.STOP.<time>`. If W is new, it has no stop file; then treat the host as stopped until that
-   condition is met. Read the last lines of `reader_state/NOTES.txt` before a start. Taiwan: 155 pages are left.
+4. The stop file: the reader stopped itself at 2026-12-12 00:07:01 UTC (HTTP 525, the second server fault in 20
+   requests; slice F). This was the first stop after the poll of 22:17 UTC (run by hand: the scheduled poll task
+   does not exist). Thus by step 5: rest 2 hours, then a start after 02:07 UTC (and not in 10:05-11:12 UTC). The copy
+   is `reader_state/importkey.STOP.active`; old stop files are `reader_state/importkey.STOP.<time>`. If W is new, it
+   has no stop file; then treat the host as stopped until that condition is met. Read the last lines of
+   `reader_state/NOTES.txt` before a start. Taiwan is complete (2,775 of 2,775). Pakistan list a is complete. Pakistan
+   list b: 243 of 635 left. Not started: india_a, hk_dir, hk_a, hk_b, china_dir, india_b.
 
 **Next steps (in this order):**
 5. Restart rule (changed 2026-12-11 01:40 UTC): after a stop for server faults (HTTP 5xx, not a refusal), rest

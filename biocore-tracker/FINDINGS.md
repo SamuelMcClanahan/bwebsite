@@ -3845,7 +3845,7 @@ Corrections: section 0.47 says "15 saved AndyMark bills"; the store has 17 (Los 
 
 ### 0.60 Round 56: the company directory of ImportKey (2026-12-10, in progress)
 
-**State: 2026-12-11, 23:00 UTC. The poll of 22:17 UTC got answers from the host (Part 10). The read starts again after 23:12 UTC (slice F). The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
+**State: 2026-12-12, 00:10 UTC. The read is paused (stop file of 00:07 UTC, the first stop after the poll of 22:17 UTC; Part 10). It starts again after 02:07 UTC (slice G). The restart rule is in `HANDOFF.md` Part 3 step 5. This section gets the final counts when the job is complete.**
 
 **Result until now: no rival lot and no second lot. A = 76% and B = 64% do not change (GUESS).**
 
@@ -3952,6 +3952,10 @@ Count after Part 8: Taiwan selection 731 of 2,775 pages tried, 2,044 left. India
 - Poll of 22:17 UTC (run by hand; the scheduled task does not exist): `importkey_companies` 48 pages, 0 errors, 26 new records. The restart condition is met. ImportKey added a data batch: the ASF Global chart for December 2026 went from 223 to 456 rows (only the 5 newest show), Solitaire Logistic December 2026 from 0 to 4.
 - Offline check of the 26 new records (1 reader, 1 skeptic): 0 relevant. The only key-text hit is "INFLATABLE BALLS" in a mixed retail lot of Nanjing Handas to Baden Sports (named buyer, Shanghai to Charleston, YMJAE237086880). The 4 Solitaire rows go to Savannah (plastic cups to ASF; rubber mats to Uber Freight). 4 Seven Seas Freight rows to ASF have hidden goods but come from Singapore or Malaysia, after the B container. No odds change: A 0.76, B 0.64.
 - New AndyMark page `/pages/first-kitbot-2027` (in the sitemap on 2026-12-11). The tracker read it one time (source `andymark_kitbot_2027_page`): an intro text and a product list title only. It says nothing about the piece. The tracker now watches it.
+- Slice F (2026-12-11 23:13 to 2026-12-12 00:07 UTC): 592 pages read, 586 answers, 6 server faults (HTTP 525), 0 refusals. 2,622 rows, 2,203 of the season, 65 hidden. The Taiwan list is complete (2,775 of 2,775). Pakistan list a is complete (46). Pakistan list b: 392 of 635 tried, 243 left.
+- Key hits in slice F: 3, none relevant (a tire inflator of ITW to Long Beach; 2 Adidas Mexico sample cartons through Newark, one of soccer balls of 4.82 kg). 0 rows with ASF Global, Solitaire Logistic or AndyMark.
+- Ball rows of Pakistan makers in slice F: all named retail buyers (Blue Plus Gold, Krave Games, M Usman, Elahi Bridge) or west coast. One hidden ball row: Focalpro soccer balls to Los Angeles (2026-11-12). No rugby ball, no ball to Norfolk or Chicago with a hidden buyer. 31 other hidden rows with a goods word or an east port: mops, denim, gloves, garments, soup cups, compressors, flashlights, hand tools. None is a candidate. No odds change.
+- First stop after the poll of 22:17 UTC: rest until 02:07 UTC, then slice G (Pakistan list b, India list a, Hong Kong).
 
 **Result of Part 10: no rival lot and no second lot. A = 0.76 and B = 0.64 do not change.**
 
