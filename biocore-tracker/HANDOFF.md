@@ -48,13 +48,16 @@ The working folder of the last session was `/tmp/claude-0/s/702405430426/scratch
    `tar xzf data/directory/reader_state/selections.tar.gz -C W`
 3. The journal `tried_addresses.txt` is required: each address gets one try only, also in a later run.
    Never start a reader without it.
-4. The stop file: the reader stopped itself at 2026-12-12 00:07:01 UTC (HTTP 525, the second server fault in 20
-   requests; slice F). This was the first stop after the poll of 22:17 UTC (run by hand: the scheduled poll task
-   does not exist). Thus by step 5: rest 2 hours, then a start after 02:07 UTC (and not in 10:05-11:12 UTC). The copy
-   is `reader_state/importkey.STOP.active`; old stop files are `reader_state/importkey.STOP.<time>`. If W is new, it
+4. The stop file: the last stop was at 2026-12-12 00:07:01 UTC (HTTP 525, the second server fault in 20 requests;
+   slice F), the first stop after the poll of 22:17 UTC. After a rest of 2 hours, slice G (02:09 to 03:23 UTC) ended
+   with no stop. Slice H (china_dir) started at 03:24 UTC with deadline 05:20 UTC. A stop in slice H is the second stop
+   after the poll of 22:17 UTC: then no start before the poll of 10:17 UTC, and a start after 11:12 UTC only if its
+   `importkey_companies` line shows answers. No slice runs in 10:05-11:12 UTC. The copy of the last stop file is
+   `reader_state/importkey.STOP.active`; old stop files are `reader_state/importkey.STOP.<time>`. If W is new, it
    has no stop file; then treat the host as stopped until that condition is met. Read the last lines of
-   `reader_state/NOTES.txt` before a start. Taiwan is complete (2,775 of 2,775). Pakistan list a is complete. Pakistan
-   list b: 243 of 635 left. Not started: india_a, hk_dir, hk_a, hk_b, china_dir, india_b.
+   `reader_state/NOTES.txt` before a start. Complete: Taiwan (2,775), Pakistan lists a and b, India list a, Hong Kong
+   directory and lists a and b. Left: china_dir (running), then the China selections (dir_parse, dir_siblings,
+   dir_select), then india_b.
 
 **Next steps (in this order):**
 5. Restart rule (changed 2026-12-11 01:40 UTC): after a stop for server faults (HTTP 5xx, not a refusal), rest
